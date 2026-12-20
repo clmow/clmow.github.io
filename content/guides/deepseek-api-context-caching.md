@@ -92,7 +92,7 @@ body_en: |
   - **Minimum cache length**: The current docs don't give a minimum cacheable length or the token size of the fixed intervals (unverified).
   - **DeepSeek on other platforms**: Whether third-party platforms serving DeepSeek models cache, and how they bill it, depends on each platform's own pages.
 
-  ## Related on BrickSub
+  ## Related on CLMOW
 
   To try DeepSeek without paying first, start with the free third-party DeepSeek endpoints we list; allowances and limits are on each entry page.
 

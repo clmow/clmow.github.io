@@ -1,4 +1,4 @@
-# BrickSub — eSIM prices
+# CLMOW — eSIM prices
 
 > eSIM plan prices read from each provider's own page, per GB and per day calculated, with the date each price was read and the unlimited speed caps where the provider publishes them. English only.
 

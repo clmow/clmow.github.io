@@ -195,7 +195,7 @@ body_en: |
 
   ## About the links in this guide
 
-  The provider names above link to their own official sites. As of 13 December 2026 BrickSub has no affiliate or referral agreement with Ubigi, Airalo or Saily, so no link in this guide earns us a commission; the descriptions are written from the public help pages and terms listed under Sources.
+  The provider names above link to their own official sites. As of 13 December 2026 CLMOW has no affiliate or referral agreement with Ubigi, Airalo or Saily, so no link in this guide earns us a commission; the descriptions are written from the public help pages and terms listed under Sources.
 ---
 主号能不能收到银行验证码、旅行卡会不会悄悄开机就扣日费，这两件事在出发前十分钟里就能查清楚大半。但它们都压在一个前提上：主号在目的地得先有信号——运营商在当地没有漫游合作，或者号码的漫游功能没开，验证码一条也到不了，而这只能出发前查。这一页是行前检查清单，不是套餐评测：先说清哪些事手机在出发前真的能验证、哪些必须落地才知道，再看是哪个开关在决定账单。菜单路径按 2026 年 12 月的 iPhone 与 Android 写；日费数字取美国三大运营商，机制部分各国通用。
 

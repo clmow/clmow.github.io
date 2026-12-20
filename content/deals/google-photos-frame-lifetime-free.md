@@ -38,7 +38,7 @@ source: 开发者 LomanApps 的 OzBargain 自推帖 2026-12-15 14:09（帖内原
 last_verified: '2026-12-15'
 verified: true
 draft: false
-title_en: 'Google Photos Frame: Free Lifetime Unlock | BrickSub'
+title_en: 'Google Photos Frame: Free Lifetime Unlock | CLMOW'
 value_en: Lifetime unlock $9.99 to $0 (monthly stays $2.99)
 highlight_en: 'A developer Christmas code, CHRISTMASLAUNCH, gives the $9.99 Lifetime unlock for free: paste one shared Google Photos album link and the app plays it as a photo frame, with a 14-day full trial and no ads or trackers'
 meta_desc_en: 'Google Photos Frame Lifetime, normally $9.99, is free with the developer code CHRISTMASLAUNCH until 25 December or while stock lasts; redeem on iOS 16.3+.'

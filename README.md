@@ -1,4 +1,4 @@
-# 羊毛情报局 / Deal Hunter
+# CLMOW / Deal Hunter
 
 全球优惠情报导航：AI 工具大全、Crypto 空投与积分、海外银行·U卡·跨境汇款、全球 VPS 与云资源、全球 eSIM 指南、软件与数字服务。
 每个条目都带价值、门槛与截止时间，点击直达官方活动页。
@@ -43,7 +43,7 @@ scripts/i18n.py            # 界面文案的中英对照表、类别 / 门槛英
 scripts/maintain_deals.py  # 去重、状态标记、归档、meta 与 sitemap（索引 + 分片，含 /en/ 与 hreflang）
 scripts/build_site.py      # 由 deals.json + deals_en.json 生成中英两个 index.html、全部 /d/<id>/ 与 /en/d/<id>/ 详情页、12 个分类目录页，并重建 sitemap.xml（索引）+ sitemap-N.xml（分片），精简诊断版 sitemap-plain.xml 只写 reports/
 scripts/check_schema.py    # 结构化数据体检：每段 ld+json 必须合法 JSON，Offer（价格 / 币种 / 日期格式、validFrom ≤ priceValidUntil）/ HowTo 字段齐全（构建时自动跑，也可单独跑）
-scripts/check_brand_titles.py # 英文页 <title> 不许出现旧品牌「Deal Hunter」（应为「| BrickSub」）：构建时自动跑，命中即停；也可单独跑
+scripts/check_brand_titles.py # 英文页 <title> 不许出现旧品牌「Deal Hunter」（应为「| CLMOW」）：构建时自动跑，命中即停；也可单独跑
 scripts/make_og_cover.py   # 生成中英两张分享封面（`python3 scripts/make_og_cover.py` 全出，加 `en` 只出英文）
 scripts/plan_round.py      # 采集调度器：按轮次挑到期源、轮转关键词、排重核队列、回写抓取时间（--dry-run / --json / --status / --validate）
 scripts/eligibility.py     # 参与资格 6 个字段的枚举、默认值、双语标签与 JSON-LD（eligibleRegion / ineligibleRegion）取数
@@ -362,4 +362,4 @@ python3 scripts/build_site.py       # 再生成中英两个页面（会顺便把
     （一行一个，`_` 开头不会被当成文章读）——指南没有改名跳转表，改名不登记就会停构建。
   · 已在架的条目这次没通过校验被跳过、或有字段没写进去（`end: 2026-2-31`、枚举值写错、英文字段清空）→ 停构建，
     不再出现「CMS 里改了、线上照跑旧值、工作流全绿」（新条目不在此列，仍然只提醒）；
-  · 英文页 `<title>` 出现旧品牌「Deal Hunter」→ 停构建（`scripts/check_brand_titles.py`，防整文件提交把「| BrickSub」盖回去）。
+  · 英文页 `<title>` 出现旧品牌「Deal Hunter」→ 停构建（`scripts/check_brand_titles.py`，防整文件提交把「| CLMOW」盖回去）。

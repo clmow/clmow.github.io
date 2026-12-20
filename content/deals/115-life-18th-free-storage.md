@@ -42,7 +42,7 @@ source: 115 官方微博 2026-12-12 14:00《115生活18周年感恩回馈 免费
 last_verified: '2026-12-15'
 verified: true
 draft: false
-title_en: '115 Life 18th Anniversary: Free 205TB Storage | BrickSub'
+title_en: '115 Life 18th Anniversary: Free 205TB Storage | CLMOW'
 value_en: Up to 205TB of long-term storage (90TB by account age plus 115TB from past spending)
 highlight_en: 'Older accounts claim a free anniversary storage grant: 5TB for every year registered, up to 90TB, plus up to 115TB for past purchases on the same account, 205TB in all, once per account and long-term'
 meta_desc_en: '115 Life 18th anniversary: free long-term storage, 5TB a year registered plus up to 115TB from past purchases, 205TB at most, one claim per account.'

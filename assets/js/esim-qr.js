@@ -2097,7 +2097,7 @@
   }
 
   // 给验收脚本一个入口：识别 / 绘制两段纯函数可以在无浏览器环境里直接跑（本地实测用，页面不依赖）
-  window.BrickSubEsimQR = { parseBulk: parseBulk, parseBulkDetail: parseBulkDetail, parseLPA: parseLPA, drawCard: drawCard, matrixOf: matrixOf,
+  window.CLMOWEsimQR = { parseBulk: parseBulk, parseBulkDetail: parseBulkDetail, parseLPA: parseLPA, drawCard: drawCard, matrixOf: matrixOf,
     v2parseEsim: v2parseEsim, v2parsePlain: v2parsePlain, v2drawEsim: v2drawEsim, v2drawPlain: v2drawPlain, V2CARD: V2CARD,
     setRadius: function (v) { RAD = Math.max(0, Math.min(0.5, Number(v) || 0)); return RAD; },
     setLayout: function (quiet, padMul) { QUIET = quiet || QUIET; PAD_MUL = padMul || PAD_MUL; return [QUIET, PAD_MUL]; },

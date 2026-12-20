@@ -1,4 +1,4 @@
-/* 羊毛情报局 — Cookie 同意（Consent）管理 + GA4 统计加载
+/* CLMOW — Cookie 同意（Consent）管理 + GA4 统计加载
    全站共用的一份轻量脚本：首页 / 分类页 / 详情页 / 合规页都加载它。
    1. 把选择存进 localStorage["dh_consent_v1"]（necessary / analytics / ads / ts）；
    2. 暴露 window.__dhConsent（get / has / allows / set / open）与 dh:consent-changed 事件；
@@ -15,7 +15,7 @@
   "use strict";
 
   var KEY = "dh_consent_v1";
-  var GA_ID = "G-6VNXQT4Z4Y";   /* BrickSub 的 GA4 网页数据流衡量 ID（公开前端配置） */
+  var GA_ID = "G-6VNXQT4Z4Y";   /* CLMOW 的 GA4 网页数据流衡量 ID（公开前端配置） */
   var root = document.documentElement;
   var LANG = root.getAttribute("data-lang") === "en" ? "en" : "zh";
   var REQUIRED = root.getAttribute("data-consent-required") === "1";
