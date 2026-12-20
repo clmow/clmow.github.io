@@ -485,7 +485,7 @@ TG_GROUP_URL = LINKBIO_TG_INVITE
 # OG / Twitter 分享封面（og-cover*.jpg，线上引用；同名 PNG 只是母版）的缓存版本参数。
 # Telegram、X、WhatsApp 等平台会把抓过的封面长缓存，换图后不加新参数就不会重抓；
 # 每次重制 og-cover.jpg / og-cover-en.jpg 时，把这里改成当天日期（YYYYMMDD）。
-OG_IMAGE_VER = "20261215"
+OG_IMAGE_VER = "20261215"  # 占位；asset_ver() 定义后改成封面内容哈希，换图自动刷新缓存
 
 
 # 2026-12-05 每篇指南独立分享图：assets/og/guides/<slug>.jpg（中文）与 <slug>-en.jpg（英文），
@@ -814,6 +814,11 @@ def asset_ver(rel: str) -> str:
     if not path.exists():
         return "1"
     return hashlib.sha1(path.read_bytes()).hexdigest()[:8]
+
+
+# 分享封面的 ?v= 改成封面文件的内容哈希：换图即自动刷新缓存，不用再手工改日期常量
+# （2026-12-20：旧的手工常量在每次自动重建时会把新的 ?v= 盖回旧值，平台缓存就会继续吐旧图）
+OG_IMAGE_VER = asset_ver("assets/og-cover.jpg")
 
 
 # ------------------------------------------- 静态资源压缩 + 样式按页拆文件
@@ -5404,7 +5409,7 @@ def render_links_page(lang: str, today) -> str:
         <p>{e(page["lead"])}</p>
         <p class="fl-cnt">{e(count_line)}</p>
       </div>
-      <img class="fl-logo" src="/assets/links/bricksub-logo.webp" alt="{e(site_name)}"
+      <img class="fl-logo" src="/assets/links/bricksub-logo.webp?v={asset_ver('assets/links/bricksub-logo.webp')}" alt="{e(site_name)}"
            width="240" height="62" decoding="async">
     </header>
 
@@ -5628,7 +5633,7 @@ def render_linkbio_page(lang: str, today) -> str:
 
 <main id="top">
   <div class="shell lb-wrap">
-    <img class="lb-logo" src="/assets/links/bricksub-logo.webp" alt="{e(page["logo_alt"])}"
+    <img class="lb-logo" src="/assets/links/bricksub-logo.webp?v={asset_ver('assets/links/bricksub-logo.webp')}" alt="{e(page["logo_alt"])}"
          width="208" height="54" decoding="async">
     <h1 class="lb-name">{e(page["name"])}</h1>
     <p class="lb-lead">{e(page["lead"])}</p>
