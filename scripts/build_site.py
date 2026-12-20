@@ -3221,8 +3221,8 @@ def ga_unit(ad: dict, is_en: bool) -> str:
     window.__dhGa 建 ins 并 push，避免「push 不带目标 → 填错格子」。外层 class 需带 ga-slot。"""
     # AdSense 展示位置政策：广告只能用「Advertisements」或「Sponsored Links」标注（中文「广告」对应前者）。
     # 2026-12-09 Hark 按政策原文挑刺：单数「Advertisement」也不在原文允许的两种写法里，改回复数 Advertisements。
-    if not ADSENSE_ENABLED:
-        return ""  # 2026-12-20 广告关闭：不出广告位、不出 push 脚本、不出「广告」标注
+    if not ADSENSE_ENABLED:  # 2026-12-20 关闭时不出广告格、push 脚本与「广告」标注
+        return ""
     label = "Advertisements" if is_en else "广告"
     # 舌头放在 .ga-box 外面（兄弟节点）：.ga-box 有 overflow: hidden，放在里面会被裁掉。
     # 位置由 CSS 定到框外顶边，JS 只认 .ga-box，不受影响。
@@ -3234,6 +3234,10 @@ def ga_unit(ad: dict, is_en: bool) -> str:
 
 
 def _load_home_ads() -> dict[str, list[dict]]:
+    # 2026-12-20 站长「先注释广告相关代码」：广告位代码原样保留在下面，只是不再加载/渲染。
+    # 恢复广告：把 ADSENSE_ENABLED 改回 True 即可，模板与样式一行都不用动。
+    if not ADSENSE_ENABLED:
+        return {c: [] for c in HOME_AD_CATS}
     path = ROOT / "content" / "settings" / "home-ads.yml"
     out: dict[str, list[dict]] = {c: [] for c in HOME_AD_CATS}
     if not path.exists():
@@ -3342,6 +3346,8 @@ def ad_banner_link(ad: dict, is_en: bool, extra_cls: str = "") -> str:
 
 
 def home_ad_card(ad: dict) -> str:
+    if not ADSENSE_ENABLED:  # 2026-12-20 关闭时不出广告卡（含「广告」标注与空位）
+        return ""
     is_en = CUR_LANG == "en"
     if ad.get("google"):
         return f'<article class="card is-sp ga-slot" data-sp-pos="{ad["pos"]}">{ga_unit(ad, is_en)}</article>'
@@ -7295,6 +7301,9 @@ def _parse_ad_list(lst, where: str) -> list[dict]:
 
 
 def _load_cat_ads() -> dict[str, dict[str, list[dict]]]:
+    # 2026-12-20 同 ADSENSE_ENABLED：关闭时不加载分类页广告位（代码保留）
+    if not ADSENSE_ENABLED:
+        return {}
     path = ROOT / "content" / "settings" / "category-ads.yml"
     if not path.exists():
         return {}
@@ -7325,6 +7334,9 @@ CAT_ADS = _load_cat_ads()
 
 
 def _load_simple_ads(name: str, keys) -> dict[str, list[dict]]:
+    # 2026-12-20 同 ADSENSE_ENABLED：关闭时不加载指南 / 详情页广告位（代码保留）
+    if not ADSENSE_ENABLED:
+        return {}
     """content/settings/<name>.yml：{key: [广告]}（详情页按分类 / 指南合集用 ads 一组）。"""
     path = ROOT / "content" / "settings" / f"{name}.yml"
     if not path.exists():

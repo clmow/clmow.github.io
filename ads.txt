@@ -1,2 +1,1 @@
-# ads.txt: 站点当前不投放广告（2026-12-20 站长要求关闭 AdSense）。
-# 恢复广告时再把 google.com, pub-6092071115962598, DIRECT, f08c47fec0942fa0 这一行加回来。
+google.com, pub-6092071115962598, DIRECT, f08c47fec0942fa0
