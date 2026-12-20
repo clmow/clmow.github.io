@@ -3688,6 +3688,53 @@
   "backlogged": false
  },
  {
+  "id": "wiro-student-200-credits",
+  "title": "[全球]Wiro学生认证送最高$200额度：学校邮箱申请，12个月有效",
+  "brand": "Wiro",
+  "domain": "wiro.ai",
+  "category": "ai",
+  "value": "最高 $200 额度",
+  "value_num": 200,
+  "cost": "真正免费",
+  "highlight": "Wiro 的学生计划：在读学生用学校邮箱申请，审核通过后拿到最高 $200 的 Wiro 额度，12 个月有效。额度不分学生版，和普通账号一样能跑全部 1000+ 图像、视频、音频、3D 与语言模型，一套 API、一个 key，也能接 OpenAI 兼容端点。",
+  "regions": "[全球] 官方页面未写地区限制，以学校邮箱能否收到验证信为准",
+  "start": "",
+  "end": "",
+  "content": "Wiro 的学生计划：在读学生用学校邮箱申请，提交在读证明，审核通过后拿到最高 $200 的额度，12 个月有效。额度不是缩水的学生版，和普通账号一样能跑 1000+ 图像、视频、音频、3D 和语言模型，一个 key 走全部模型；要接自己项目时把 base URL 换成 llm.wiro.ai/v1，现有 OpenAI SDK 直接能用。页面写的是「最高 $200」，实际按审核结果发放，也没写活动截止日。",
+  "conditions": "要在读学生身份，用学校邮箱（.edu 一类）申请并提交在读证明，审核通过才发放；额度最高 $200，不是人人都满额，以审核结果为准；额度 12 个月有效，过期作废；页面未写活动截止日。",
+  "steps": [
+   "打开 wiro.ai/student，点申请，填学校邮箱",
+   "按提示提交在读证明，等审核通过",
+   "审核通过后额度进账户，在 Studio 或 API 里直接花",
+   "需要接自己项目时，把 base URL 换成 llm.wiro.ai/v1，沿用 OpenAI SDK"
+  ],
+  "url": "https://wiro.ai/student",
+  "aff_url": "",
+  "affiliate": false,
+  "source_url": "https://wiro.ai/student",
+  "source": "Wiro 官方学生页（2026-12-20 实读：「Enrolled students get up to $200 in Wiro credits」「School email」「Proof」「12 months」「Over 1000 image, video, audio, 3D and language models」「OpenAI-compatible endpoint at llm.wiro.ai/v1」）",
+  "risk": "页面写「up to $200」，实际额度按审核结果发放，不保证满额；额度 12 个月到期作废，用不完不折现；申请必须用学校邮箱并提交在读证明，个人邮箱不能作为凭证；页面没写截止日，随时可能收口。",
+  "origin": "phone",
+  "last_verified": "2026-12-20",
+  "verified": true,
+  "identity_requirement": "email",
+  "funding_requirement": "none",
+  "value_tier": "mid",
+  "utility": 1,
+  "backlogged": false,
+  "platform_requirement": [
+   "web"
+  ],
+  "geo_restriction": [
+   "GLOBAL"
+  ],
+  "added": "2026-12-20",
+  "status": "active",
+  "added_at": "2026-12-20T18:31:09+08:00",
+  "dedup_key": "wiro|ai|global|student-200-credits",
+  "kyc_level": "none"
+ },
+ {
   "id": "digitalocean-200-credit-trial",
   "title": "[全球]DigitalOcean $200额度：60天试用，要绑信用卡",
   "brand": "DigitalOcean",
@@ -7409,6 +7456,52 @@
   "utility": 0,
   "value_tier": "mid",
   "backlogged": false
+ },
+ {
+  "id": "replit-pro-2-months-free",
+  "title": "[全球]Replit Pro免费2个月：企业邮箱注册即可，12-31 前",
+  "brand": "Replit",
+  "domain": "replit.com",
+  "category": "ai",
+  "value": "2 个月 Replit Pro（约 $50）",
+  "value_num": 50,
+  "cost": "真正免费",
+  "highlight": "Replit 假日活动：2026-12-10 到 2026-12-31 23:59 PST 期间用企业邮箱注册，验证邮箱后送 2 个月 Replit Pro，不用绑卡。Pro 含最多 15 个 builder、10 个并行 Agent 任务和可滚存的 Workspace 额度。",
+  "regions": "[全球] 官方条款只要求企业邮箱域名经 Replit 认定合格，未列国家限制",
+  "start": "2026-12-10",
+  "end": "2026-12-31",
+  "content": "Replit 假日活动：2026-12-10 到 2026-12-31 23:59 PST，用企业邮箱注册新账号，验证邮箱后送 2 个月 Replit Pro，不绑卡、每人限一次。Pro 含最多 15 个 builder、10 个并行 Agent 任务，以及可滚存到下月的 Workspace 额度。个人邮箱不参加，公司域名是否合格由 Replit 判定，注册前先确认。",
+  "conditions": "只在活动期内新注册、且用企业邮箱（合格公司域名，由 Replit 判定）的用户；个人邮箱、以及邮箱已绑定有付费订阅的 Replit 账号不参加；验证邮箱后开始计 2 个月，每人限一次、不可转让；不绑卡，因此不会自动扣费；2 个月到期后的账号状态、项目和部署怎么处理，条款没有写。",
+  "steps": [
+   "打开 Replit 假日活动页，用公司邮箱注册新账号",
+   "完成邮箱验证，Pro 权益从验证时开始计 2 个月",
+   "在账号里确认 Pro 已生效（15 builders、10 个并行 Agent 任务、Workspace 额度可滚存）"
+  ],
+  "url": "https://replit.com/holiday-promo-2026",
+  "aff_url": "",
+  "affiliate": false,
+  "source_url": "https://replit.com/holiday-promo-2026",
+  "source": "Replit 官方活动页与条款（2026-12-20 实读：「Two free months of Replit Pro」「Valid December 10, 2026 through December 31, 2026, 11:59 p.m. PST」「business email at an eligible company domain」「Personal emails and emails already linked to a Replit account with an existing subscription are not eligible」「No credit card required」「Limit one per person」；Pro 含 up to 15 builders、up to 10 parallel Agent tasks、pooled Workspace credits that roll over）",
+  "risk": "条款写明「eligible company domain, as determined by Replit」，gmail/outlook 这类个人邮箱不通过，部分公司域名也可能被判不合格，注册前先确认；2 个月到期后 Pro 权益结束，账号状态和项目、部署是否保留条款都没写，以 Replit 当时的规则为准；活动期到 12-31 23:59 PST（北京时间 2027-01-01 15:59）为止。",
+  "origin": "phone",
+  "last_verified": "2026-12-20",
+  "verified": true,
+  "kyc_level": "none",
+  "identity_requirement": "business",
+  "funding_requirement": "none",
+  "value_tier": "mid",
+  "utility": 1,
+  "backlogged": false,
+  "platform_requirement": [
+   "web"
+  ],
+  "geo_restriction": [
+   "GLOBAL"
+  ],
+  "added": "2026-12-20",
+  "status": "active",
+  "added_at": "2026-12-20T18:31:09+08:00",
+  "dedup_key": "replit|ai|global|pro-2-months-free"
  },
  {
   "id": "remitly-us-global-card",
@@ -15133,6 +15226,53 @@
   "backlogged": false
  },
  {
+  "id": "inferaft-5m-tokens-free-daily",
+  "title": "[全球]Inferaft每天免费500万token：DeepSeek V4.1 Flash，免绑卡",
+  "brand": "Inferaft",
+  "domain": "inferaft.com",
+  "category": "ai",
+  "value": "每天 500 万 token（至 2027-03-30）",
+  "value_num": 10,
+  "cost": "真正免费",
+  "highlight": "Inferaft 官方定价页写明：到 2027-03-30 之前，DeepSeek V4.1 Flash 每天免费 500 万 token，不用买套餐、不用绑卡，额度每天 00:00 UTC 重置。付费套餐从 $10/30 天起，每一档都能用全部模型和 API 格式，没有分层限制。",
+  "regions": "[全球] 官方页面未写地区限制",
+  "start": "",
+  "end": "2027-03-30",
+  "content": "Inferaft 官方定价页：到 2027-03-30 之前，DeepSeek V4.1 Flash 每天免费 500 万 token，不用买套餐、不用绑卡，每天 00:00 UTC 重置，当天没用完不累计。付费套餐 $10/30 天起，每一档都能用全部模型和 API 格式，没有分层限制，收款走 Paddle（卡、Apple Pay、Google Pay）。免费额度只覆盖 DeepSeek V4.1 Flash 一个模型。",
+  "conditions": "免费额度只覆盖 DeepSeek V4.1 Flash 一个模型，每天 500 万 token、00:00 UTC 重置、不累计；不用买套餐也不用绑卡，注册即可；活动期到 2027-03-30，之后要么上付费套餐要么停；付费走 Paddle，支持卡、Apple Pay、Google Pay。",
+  "steps": [
+   "打开 inferaft.com 注册账号，不用绑卡",
+   "在模型列表里选 DeepSeek V4.1 Flash，直接用免费额度调用",
+   "需要别的模型时再上套餐（$10/30 天起），额度按 30 天计、可滚存 12 个月",
+   "每天 00:00 UTC 后额度重置，批量任务按这个节奏排"
+  ],
+  "url": "https://inferaft.com/pricing",
+  "aff_url": "",
+  "affiliate": false,
+  "source_url": "https://inferaft.com/pricing",
+  "source": "Inferaft 官方定价页（2026-12-20 实读：「Free until March 30, 2027: 5M tokens a day on DeepSeek V4.1 Flash, without a plan or a card. Resets at 00:00 UTC.」「Every model and API format is in every plan」「$10/ 30 days ≈$36 of usage」「Pay by card, Apple Pay or Google Pay through Paddle」）",
+  "risk": "免费只给 DeepSeek V4.1 Flash，想跑 Claude、GPT 这类模型要买套餐；每天 500 万 token 不累计，当天没用完就作废；活动截止 2027-03-30，官方可能提前调整；套餐额度有「任意 7 天最多用 50%」的限制，跑集中任务要算好；付费由 Paddle 作为登记商家收款。",
+  "origin": "phone",
+  "last_verified": "2026-12-20",
+  "verified": true,
+  "kyc_level": "none",
+  "identity_requirement": "email",
+  "funding_requirement": "none",
+  "value_tier": "mid",
+  "utility": 1,
+  "backlogged": false,
+  "platform_requirement": [
+   "web"
+  ],
+  "geo_restriction": [
+   "GLOBAL"
+  ],
+  "added": "2026-12-20",
+  "status": "active",
+  "added_at": "2026-12-20T18:31:09+08:00",
+  "dedup_key": "inferaft|ai|global|5m-tokens-free-daily"
+ },
+ {
   "id": "nameslink-free-xyz-domain",
   "title": "[全球]NamesLink 免费 .xyz 域名首年 $0：Linkraft AI 生成网站预览就能领券，分享再得 $2.99 .com",
   "brand": "NamesLink",
@@ -19475,6 +19615,53 @@
   "backlogged": false
  },
  {
+  "id": "openrouter-intellect-4-free",
+  "title": "[全球]OpenRouter免费跑INTELLECT-4：284B MoE、1M上下文的开源旗舰",
+  "brand": "OpenRouter",
+  "domain": "openrouter.ai",
+  "category": "ai",
+  "value": "免费 API（INTELLECT-4，284B MoE）",
+  "value_num": 5,
+  "cost": "真正免费",
+  "highlight": "Prime Intellect 的 INTELLECT-4 在 OpenRouter 上以 :free 版本免费开放：284B 参数 MoE、13B 激活，1M token 上下文，支持 low/high/max 三档推理强度，面向长跑 Agent 任务，能自己写 Python 调工具、压缩上下文、派子 Agent。2026-12-19 发布。",
+  "regions": "[全球] OpenRouter 页面注明「Not currently available through EU in-region routing」，欧盟区内路由暂不支持，其余地区未写限制",
+  "start": "",
+  "end": "",
+  "content": "Prime Intellect 的 INTELLECT-4 在 OpenRouter 上以 :free 版本免费开放：284B 参数 MoE、13B 激活，从 DeepSeek-V4-Flash-Base 后训练而来，专为长跑 Agent 任务设计，能在常驻 Python kernel 里写代码调工具、自己压缩上下文、把子任务派给子 Agent。上下文 1M token，推理强度分 low / high / max 三档，2026-12-19 发布，目前只有一家 provider 供货。注册 OpenRouter 账号、不绑卡即可调用，免费档的速率限制以账号页为准。",
+  "conditions": "注册 OpenRouter 账号即可调用 :free 版本，不用绑卡；免费版只有一家 provider 在供，OpenRouter 不做路由；免费端点受 OpenRouter 速率限制约束，页面指向其 rate limit 文档，具体数字没写在这一页，高峰期可能排队；模型 2026-12-19 才发布，权重和行为还在早期。",
+  "steps": [
+   "注册 OpenRouter 账号，在模型页搜 prime-intellect/intellect-4:free",
+   "建一个 API key，把 model 名填成 prime-intellect/intellect-4:free",
+   "需要更强推理时把 reasoning effort 设成 high 或 max",
+   "长任务里让它用 Python kernel 调工具、压缩上下文，跑多步 Agent"
+  ],
+  "url": "https://openrouter.ai/prime-intellect/intellect-4:free",
+  "aff_url": "",
+  "affiliate": false,
+  "source_url": "https://openrouter.ai/prime-intellect/intellect-4:free",
+  "source": "OpenRouter 模型页（2026-12-20 实读：「INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work」「1M-token context with low, high, and max reasoning effort」「Price Free」「Released Dec 19, 2026」「This model is hosted by one provider」）",
+  "risk": "免费端点按 OpenRouter 的 rate limit 文档限流，这一页没给数字，跑批量任务前先查文档和账号里的额度；欧盟区内路由暂不支持，欧盟节点访问要走区外；:free 版本由单一 provider 供货，该 provider 掉线就没有备份路由；模型刚发布，第三方评测还很少，重要任务建议先用小样本对比；训练数据来自 DeepSeek-V4-Flash-Base，长上下文里的行为未经验证。",
+  "origin": "phone",
+  "last_verified": "2026-12-20",
+  "verified": true,
+  "kyc_level": "none",
+  "identity_requirement": "email",
+  "funding_requirement": "none",
+  "value_tier": "low",
+  "utility": 1,
+  "backlogged": false,
+  "platform_requirement": [
+   "web"
+  ],
+  "geo_restriction": [
+   "GLOBAL"
+  ],
+  "added": "2026-12-20",
+  "status": "active",
+  "added_at": "2026-12-20T18:31:09+08:00",
+  "dedup_key": "openrouter|ai|global|intellect-4-free"
+ },
+ {
   "id": "agentphone-5-credit",
   "title": "[全球]AgentPhone 新户送 $5 额度：够开一个月美/加本地号码，语音短信按量计费",
   "brand": "AgentPhone",
@@ -22472,6 +22659,52 @@
   "status": "active",
   "added_at": "2026-12-08T22:59:47+08:00",
   "dedup_key": "airsime|esim|global|500-yen-credit"
+ },
+ {
+  "id": "google-vids-25-free-videos",
+  "title": "[全球]Google Vids免费生成25条AI视频：个人号也能领，1月31日前",
+  "brand": "Google Vids",
+  "domain": "blog.google",
+  "category": "ai",
+  "value": "25 条 AI 视频（平时每月 4 条）",
+  "value_num": 3,
+  "cost": "真正免费",
+  "highlight": "Google 官方博客写明：2026-12-16 到 2027-01-31，个人 Google 账号和 Google Workspace 账号都能在 Google Vids 里免费生成最多 25 条 AI 视频，用 Omni 2.1 Flash 与 Lyria 3.5 模型；平时免费额度是每月 4 条，这次是 6 倍。",
+  "regions": "[全球] 官方公告未写地区限制；能否打开 vids.new 取决于当地网络",
+  "start": "2026-12-16",
+  "end": "2027-01-31",
+  "content": "Google 官方博客 12 月 16 日的公告：到 2027-01-31 之前，个人 Google 账号和 Google Workspace 账号都能在 Google Vids 里免费生成最多 25 条 AI 视频，平时免费额度只有每月 4 条。生成用 Omni 2.1 Flash 出画面、Lyria 3.5 出音乐，入口是 vids.new，不用绑卡也不用订阅。25 条是活动期内的总量，1 月 31 日之后回到每月 4 条。",
+  "conditions": "要有个人 Google 账号或 Google Workspace 账号，官方写「at no cost」，个人号或 Workspace 号都算合格；博客 2026-12-16 发布、写明「Through January 31, 2027」，25 条是活动期内的总量，不是每月 25 条；官方另写明平时的免费额度是每月 4 条。",
+  "steps": [
+   "用个人 Google 账号或 Workspace 账号打开 vids.new",
+   "在 Google Vids 里新建视频，选 AI 生成（Omni 2.1 Flash 出画面、Lyria 3.5 出音乐）",
+   "活动期内累计生成不超过 25 条，超出要等额度或升级"
+  ],
+  "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+  "aff_url": "",
+  "affiliate": false,
+  "source_url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+  "source": "Google 官方博客（2026-12-20 实读：「Through January 31, 2027, anyone with a personal Google or Google Workspace account can generate up to 25 AI videos in Google Vids at no cost」「Up from four video generations per month」，模型 Omni 2.1 Flash 与 Lyria 3.5，入口 vids.new）",
+  "risk": "官方公告只写「最多 25 条」，没有逐条说明 25 条怎么计数、单条时长上限和导出分辨率，生成前先在 Vids 里看剩余额度；公告没有逐字写「不用绑卡」，也没有写模板、头像、字幕这些功能是否同样免费，按页面实际提示为准；平时额度只有每月 4 条，做长期内容不能按 25 条/月规划。",
+  "origin": "phone",
+  "last_verified": "2026-12-20",
+  "verified": true,
+  "kyc_level": "none",
+  "identity_requirement": "email",
+  "funding_requirement": "none",
+  "value_tier": "low",
+  "utility": 0,
+  "backlogged": false,
+  "platform_requirement": [
+   "web"
+  ],
+  "geo_restriction": [
+   "GLOBAL"
+  ],
+  "added": "2026-12-20",
+  "status": "active",
+  "added_at": "2026-12-20T18:31:09+08:00",
+  "dedup_key": "google-vids|ai|global|25-free-videos"
  },
  {
   "id": "airalo-mastercard-discover-esim",
