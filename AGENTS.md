@@ -1,7 +1,17 @@
 # AGENTS.md — CLMOW（公开接手入口）
 
-本仓库是「CLMOW」的全部源码与已发布产物：中文站 <https://bricksub.com/>，英文站 `/en/`。
+本仓库是「CLMOW」的全部源码与已发布产物：中文站 <https://clmow.github.io/>，英文站 `/en/`。
 纯静态、零后端，`main` 分支直接由 GitHub Pages 发布。
+
+## 红线（Jun 2026-12-20 交办，每次更新必守）
+
+下面四条优先于本文其余说明与 `docs/` 的任何口径；与旧规范冲突时以本节为准，改站前先对照一遍。
+
+1. **AdSense 保持关闭**：没有 Jun 明确指示，不得开启 AdSense，也不得加任何广告脚本；页面里现有的屏蔽守卫与 Cookie 同意逻辑照旧，不要自行改动或「顺手恢复」。
+2. **既有地址不动**：已上线条目的 URL（`/d/<id>/`、`/en/d/<id>/`）与根目录的搜索引擎验证文件（`googleb403ab28aa8c2b3e.html`、`e4ecde03aa1a475c932d455016e9b95b.txt`、`BingSiteAuth.xml` 等）不得改路径、改名或删除，避免老外链与已收录页面失效；条目要下线只走归档，或写进 `data/redirects.json` 做跳转，不删地址。
+3. **封面图不被构建覆盖**：`assets/og-cover.jpg`、`assets/og-cover.png`、`assets/og-cover-en.jpg`、`assets/og-cover-en.png`、`assets/links/bricksub-logo.webp` 是 Jun 本人交付的原图，构建脚本不得重绘或覆盖；`?v=` 缓存参数继续按文件内容哈希自动计算（`build_site.OG_IMAGE_VER = asset_ver(...)`），不要改回手工日期常量。
+4. **大改动先确认**：改站内结构（目录、路由、专题分节）、删大批页面、或改推送口径（TG 频道 / 群、发布节奏）之前，先向 Jun 说明并拿到确认再推。
+
 
 ## 目录
 
