@@ -10638,6 +10638,58 @@
   "backlogged": false
  },
  {
+  "id": "scottish-widows-25-app-cashback",
+  "title": "[英区]Scottish Widows开户送£25现金：注册App点开账户即得",
+  "brand": "Scottish Widows",
+  "domain": "scottishwidows.co.uk",
+  "category": "bank",
+  "value": "£25 现金返还（2027-02-10 前打进账户）",
+  "value_num": 25,
+  "cost": "真正免费",
+  "highlight": "开一个 Share Dealing Account 或 Stocks & Shares ISA，下载 Scottish Widows App 注册登录，在首页点开「Share Dealing」看一眼账户，£25 现金就在 2027-02-10 前打进这个账户；开户免费、无年费，官方页面没要求入金或投资。活动 2026-10-19 至 2027-01-04。",
+  "regions": "[英区]仅限英国居民18岁以上",
+  "start": "2026-10-19",
+  "end": "2027-01-04",
+  "content": "Scottish Widows（Lloyds 银行集团旗下）开户礼：2026-10-19 到 2027-01-04 开一个 Share Dealing Account 或 Stocks & Shares ISA，下载 App 注册登录，在首页点开「Share Dealing」看一眼账户，£25 就在 2027-02-10 前打进该账户。开户免费、无年费，官方没要求入金或投资，但点开账户这步不能省；注册使用同一支 App 还能参加 £10,000 抽奖（2026-12-31 前）。",
+  "conditions": "2026-10-19至2027-01-04开户并完成App注册、登录、点开Share Dealing；仅限首次注册App者，拿过£25礼品卡的不能参加；一人一次，账户在发钱时须仍开立。",
+  "steps": [
+   "在活动期内开一个 Share Dealing Account 或 Stocks & Shares ISA（开户免费，无年费）",
+   "下载 Scottish Widows App，注册并登录（开户后 1 个工作日可用）",
+   "在 App 首页点「Share Dealing」磁贴看一眼账户，看不到就从底部「Wealth」进「Investments」",
+   "2027-02-10 前 £25 打进你的 Share Dealing 账户，账户保持开立就能收到"
+  ],
+  "url": "https://www.scottishwidows.co.uk/investing/share-dealing-offer.html",
+  "aff_url": "",
+  "affiliate": false,
+  "source_url": "https://www.scottishwidows.co.uk/investing/share-dealing-offer.html",
+  "source": "Scottish Widows 官网活动页（2026-12-20 实读：£25 cash back，活动 19 October 2026 至 04 January 2027，需下载 App 注册登录并在 App 内点开 Share Dealing，2027-02-10 前打入账户，UK 居民 18 岁以上，仅限未注册过 App 且未领过 £25 礼品卡者）+ 账户页（开户免费、无账户年费、英国交易 £5 佣金）+ mysidegig 列表（2026-12-08 更新，标注 No Deposit）",
+  "risk": "£25 打进 Share Dealing 账户、不是直接进银行卡，账户在发放时关了就收不到；只限首次注册 App 的人，之前拿过 £25 礼品卡的不能再领；开户要过英国身份与地址核验；官方写明报名人数远超预期时可能提前结束。",
+  "origin": "phone",
+  "last_verified": "2026-12-20",
+  "verified": true,
+  "cn_usable": false,
+  "kyc_level": "foreign_only",
+  "identity_requirement": "photo_id",
+  "residency_requirement": "local_resident",
+  "phone_requirement": "local_number",
+  "funding_requirement": "none",
+  "value_tier": "mid",
+  "utility": 0,
+  "backlogged": false,
+  "kyc_note": "开户要做英国身份与地址核验（Share Dealing 服务由 Halifax Share Dealing Limited 运营）；不需要中国身份证件，但要有英国地址和能过 KYC 的资料",
+  "meta_desc": "Scottish Widows开户送£25：2026-10-19至2027-01-04开Share Dealing账户或ISA，注册App点开账户即得。",
+  "platform_requirement": [
+   "web"
+  ],
+  "geo_restriction": [
+   "GB"
+  ],
+  "added": "2026-12-20",
+  "status": "active",
+  "added_at": "2026-12-20T16:45:21+08:00",
+  "dedup_key": "scottish|bank|gb|widows-25-app-cashback"
+ },
+ {
   "id": "gigsky-visa-complimentary-data",
   "dedup_key": "gigsky|esim|global|visa-complimentary-data",
   "title": "[全球/按发卡地]GigSky×Visa免费eSIM：Infinite 25GB/365天，最高100GB",
