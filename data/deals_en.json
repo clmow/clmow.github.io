@@ -15186,5 +15186,21 @@
    "To use them in your own project, point the base URL at llm.wiro.ai/v1 with the OpenAI SDK"
   ],
   "source": "Wiro official student page (read 20 December 2026: \"Enrolled students get up to $200 in Wiro credits\", \"School email\", \"Proof\", \"12 months\", \"Over 1000 image, video, audio, 3D and language models\", \"OpenAI-compatible endpoint at llm.wiro.ai/v1\")"
+ },
+ "tencent-lighthouse-10-08-year": {
+  "title": "[Global] Tencent Cloud Lighthouse at $10.08 a year: 2 vCPU 2GB, first purchase only",
+  "highlight": "Tencent Cloud's international Lighthouse offer prices a 2 vCPU 2GB Linux instance at $10.08 a year, advertised as up to 80% off a first Lighthouse instance. It is limited to accounts that have never bought Lighthouse and to one instance per user, which suits a blog, a panel or a small agent host.",
+  "value": "$10.08 a year for 2 vCPU 2GB (about $40 off)",
+  "conditions": "First Lighthouse purchase only, one instance per user; $10.08 is the headline one-year price and the package tabs list 2 vCPU 2GB one-year Linux, so confirm the exact configuration and price at checkout, while Windows and larger configurations cost more; this is a paid product, so online payment is required; the page does not give the renewal price, which is normally higher than the first-purchase price; no end date is published.",
+  "regions": "[Global] The international Tencent Cloud campaign page; available regions are set at checkout and not listed on the page (pending verification)",
+  "risk": "The price applies to one first-purchase instance and the renewal price is not published but is normally higher, so work out the long-run cost; with no published end date the price can change; this is a real charge and $10.08 is a commitment; the international site differs from the mainland one in accounts, regions and filing rules, so check speed and compliance for mainland visitors yourself; 2 vCPU 2GB is tight for heavy workloads.",
+  "content": "Tencent Cloud's international site sells a Lighthouse 2 vCPU 2GB Linux instance for $10.08 a year to accounts that have never bought Lighthouse, one instance per user, advertised as up to 80% off. The price is the headline one-year rate and the package tabs list 2 vCPU 2GB one-year Linux, Windows and larger configurations cost more, online payment is required, and the page does not publish the renewal price. No end date is published for the campaign, and regions are chosen at checkout.",
+  "steps": [
+   "Open the international Lighthouse campaign page, register and add a card",
+   "Choose the 2 vCPU 2GB Linux package for one year; the price should be $10.08",
+   "Pick a region and image, then pay",
+   "Decide about renewal at the regular price before it expires"
+  ],
+  "source": "Tencent Cloud international Lighthouse campaign page (read 20 December 2026: \"Get up to 80% off your first Lighthouse instance. ONLY $10.08/year.\", \"Enjoy discounts starting from 80% off if you've never purchased Lighthouse before. Limited to 1 instance per user.\", \"2vCPUs 2GB packages\")"
  }
 }

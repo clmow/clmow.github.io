@@ -8,7 +8,7 @@ brand: Tencent Cloud
 dedup_key: tencent-cloud|cloud|global|lighthouse-10-08-year
 value: 年付 $10.08（2 核 2G，约 8 折省 $40）
 value_num: 40
-cost: $10.08/年
+cost: 需要充值
 value_tier: high
 utility: true
 backlogged: false
