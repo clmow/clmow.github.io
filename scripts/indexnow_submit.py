@@ -41,7 +41,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://bricksub.com"
+SITE = "https://clmow.github.io"
 KEY = "e4ecde03aa1a475c932d455016e9b95b"
 ENDPOINT = "https://api.indexnow.org/indexnow"
 BATCH = 1000
@@ -151,7 +151,7 @@ def clean(urls: list[str]) -> list[str]:
             u = SITE + u
         # www 与 http 统一改写成 https://bricksub.com/：请求体的 host 写死为 bricksub.com，
         # 混进别的 host 会让整批被拒；其它域名一律丢弃
-        u = re.sub(r"^https?://(?:www\.)?bricksub\.com(?=/|$)", SITE, u)
+        u = re.sub(r"^https?://(?:www\.)?clmow\.github\.io(?=/|$)", SITE, u)
         if not u.startswith(SITE + "/"):
             if u == SITE:
                 u = SITE + "/"
@@ -173,7 +173,7 @@ def submit(urls: list[str], endpoint: str = ENDPOINT) -> int:
         chunk = urls[i:i + BATCH]
         body = json.dumps(
             {
-                "host": "bricksub.com",
+                "host": "clmow.github.io",
                 "key": KEY,
                 "keyLocation": f"{SITE}/{KEY}.txt",
                 "urlList": chunk,

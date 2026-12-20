@@ -1805,9 +1805,9 @@ LINKS_PAGE: dict[str, dict] = {
             "收到后一周内回复；长期打不开的站会移出列表。",
         ),
         "own": (
-            ("名称", "CLMOW CLMOW", ""),
-            ("网址", "https://bricksub.com/", ""),
-            ("图标", "https://bricksub.com/assets/apple-touch-icon.png", ""),
+            ("名称", "CLMOW", ""),
+            ("网址", "https://clmow.github.io/", ""),
+            ("图标", "https://clmow.github.io/assets/apple-touch-icon.png", ""),
             ("简介", None, "fl-desc"),  # None：渲染时填首页 meta description（build_site.ZH_DESC）
         ),
         "apply_btn": "提交申请",
@@ -1856,8 +1856,8 @@ LINKS_PAGE: dict[str, dict] = {
         ),
         "own": (
             ("Name", "CLMOW", ""),
-            ("URL", "https://bricksub.com/", ""),
-            ("Logo", "https://bricksub.com/assets/apple-touch-icon.png", ""),
+            ("URL", "https://clmow.github.io/", ""),
+            ("Logo", "https://clmow.github.io/assets/apple-touch-icon.png", ""),
             ("Description", None, "fl-desc"),  # None：渲染时填首页 meta description（build_site.EN_DESC）
         ),
         "apply_btn": "Submit",
