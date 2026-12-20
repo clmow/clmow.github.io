@@ -95,15 +95,19 @@ content:
         options:
           placeholder: 搜索或选择条目
           values:
+            - { value: "scottish-widows-25-app-cashback", label: "[英区]Scottish Widows开户送£25现金：注册App点开账户即得 · scottish-widows-25-app-cashback" }
+            - { value: "edf-energy-75-switch", label: "[英区]EDF Energy 转户奖：新客拿 £75 电费抵扣，老用户每带一人再拿 £100 · edf-energy-75-switch" }
+            - { value: "so-energy-50-referral", label: "[英区]So Energy 推荐奖：转户双方各拿 £50 账单抵扣 · so-energy-50-referral" }
+            - { value: "agentphone-5-credit", label: "[全球]AgentPhone 新户送 $5 额度：够开一个月美/加本地号码，语音短信按量计费 · agentphone-5-credit" }
+            - { value: "chatgpt-pro-api-credits", label: "[全球]ChatGPT Pro 订阅每月送等额 API 额度：$100/$200/$500 三档 · chatgpt-pro-api-credits" }
             - { value: "travesim-asia-1gb-100yen", label: "[全球]TRAVeSIM亚洲周游eSIM 1GB/7天100日元 · travesim-asia-1gb-100yen" }
             - { value: "epic-bunnyhop-free", label: "[全球]Epic免费领Bunnyhop：原价$4.99的治愈系横版冒险（2027-01-01 … · epic-bunnyhop-free" }
             - { value: "ashampoo-burning-studio-2027-free", label: "[全球]Ashampoo Burning Studio 2027免费完整版（COMPUTER … · ashampoo-burning-studio-2027-free" }
-            - { value: "google-photos-frame-lifetime-free", label: "[全球]Google Photos Frame 终身解锁免费：CHRISTMASLAUNCH · google-photos-frame-lifetime-free" }
             - { value: "115-life-18th-free-storage", label: "[中国区]115生活18周年免费领空间：最高205TB、长期有效 · 115-life-18th-free-storage" }
+            - { value: "google-photos-frame-lifetime-free", label: "[全球]Google Photos Frame 终身解锁免费：CHRISTMASLAUNCH · google-photos-frame-lifetime-free" }
             - { value: "gemini-agent-free", label: "Gemini Agent 免费吗？哪国能用、大陆能用吗 · gemini-agent-free" }
             - { value: "workbuddy-250-credits-new-user", label: "[全球]腾讯WorkBuddy国际版新用户送250积分：首次登录到账、14天有效 · workbuddy-250-credits-new-user" }
             - { value: "smol-machines-100-free-credit", label: "[全球]smol machines新号送$100云额度：免绑卡、无卡限4台 · smol-machines-100-free-credit" }
-            - { value: "brimstone-brawlers-free-keep", label: "[全球]Steam免费入库Brimstone Brawlers：12-19 1.0 转付费前领… · brimstone-brawlers-free-keep" }
             - { value: "world-esim-free-1gb-japan", label: "[日区]World eSIM免费1GB日本eSIM：走活动链接注册即送，1天从激活起算 · world-esim-free-1gb-japan" }
             - { value: "popvpn-free6m-180days-premium", label: "[全球]PopVPN码FREE6M领180天Premium（免绑卡，止12/28） · popvpn-free6m-180days-premium" }
             - { value: "aomei-christmas-carnival-2026", label: "[全球]AOMEI圣诞嘉年华2026：21款付费软件免费领（列价$1,212.98，至2027… · aomei-christmas-carnival-2026" }
@@ -140,11 +144,9 @@ content:
             - { value: "hetzner-promo-code-50", label: "[全球]Hetzner新客€50额度：只抵兑换当月账单 · hetzner-promo-code-50" }
             - { value: "instacart-40-off-two-orders", label: "[美区]Instacart新客：前两单各40%off，最多省$30 · instacart-40-off-two-orders" }
             - { value: "asari-100-credits", label: "[全球]Asari AI送$20推理额度：名额有限，至2026-12-31 · asari-100-credits" }
-            - { value: "skull-and-bones-deluxe-edition", label: "[全球]Epic免费领Skull and Bones豪华版：原价$39.99的海战RPG（20… · skull-and-bones-deluxe-edition" }
             - { value: "langsmith-managed-agents-plus-free-seat", label: "[全球]LangSmith Managed Agents：新升级 Plus 首月免1席（$39… · langsmith-managed-agents-plus-free-seat" }
             - { value: "gemini-team-standard-free-trial", label: "[美区]Gemini Team Standard：30天$0试用（1–5席，要绑卡） · gemini-team-standard-free-trial" }
             - { value: "moss-live-1-1-free", label: "[全球]MOSS-Live-1.1限时免费：实时语音/视频通话￥0、无截止日 · moss-live-1-1-free" }
-            - { value: "tello-unlimited-15-3-months", label: "[美区]Tello圣诞Unlimited：前3个月$15/月（原$25，需在美国激活） · tello-unlimited-15-3-months" }
             - { value: "ampere-free-1gb-esim", label: "[全球]Ampere免费1GB eSIM：90国7天，要装Ampere App注册（仅iOS） · ampere-free-1gb-esim" }
             - { value: "heydeer-free-code-review", label: "[全球]HeyDeer免费档：GitHub PR代码审查每月300 credits（首月1,0… · heydeer-free-code-review" }
             - { value: "wondering-heart-free", label: "[全球]Epic免费送Wondering Heart：21幅插画拼图（原价$4.99，至202… · wondering-heart-free" }
@@ -168,8 +170,6 @@ content:
             - { value: "qwenwork-desktop-activation-30d", label: "[中国区]千问办公桌面端首次激活送30天个人基础版会员 · qwenwork-desktop-activation-30d" }
             - { value: "proton-pass-basic-free-teams", label: "[全球]Proton Pass Basic：团队版永久免费（人数口径待核实） · proton-pass-basic-free-teams" }
             - { value: "fal-happy-wan-2-free-videos", label: "[全球]fal HappyWan登录送2段480p视频：限首发周（12/7起） · fal-happy-wan-2-free-videos" }
-            - { value: "nogravity-switchmas-2026", label: "[美区]Switchmas 2026：11款Switch游戏限免（需持他家游戏） · nogravity-switchmas-2026" }
-            - { value: "merry-shipmas-2026", label: "[全球]Merry Shipmas黑客松：注册即送$100 OpenAI API免费额度（12… · merry-shipmas-2026" }
             - { value: "wows-ishizuchi-starter-pack-free", label: "[全球]World of Warships礼包限免$24.20（2026-12-25 前） · wows-ishizuchi-starter-pack-free" }
             - { value: "aws-quick-plus-amazon-seller-12m", label: "[全球]Amazon卖家12个月免费AWS Quick Plus：需卖家主账号（2026-12… · aws-quick-plus-amazon-seller-12m" }
             - { value: "agenta-cloud-hobby-free-credits", label: "[全球]Agenta Cloud免费档：注册送500积分，每天再领75 · agenta-cloud-hobby-free-credits" }
@@ -181,11 +181,11 @@ content:
             - { value: "coarena-free-key-24-models", label: "[全球]Coarena免费Key：一个Key调24款模型 · coarena-free-key-24-models" }
             - { value: "glary-malware-hunter-pro-1year-free", label: "[全球]Glary Malware Hunter Pro免费1年（洛杉矶2026-12-30 … · glary-malware-hunter-pro-1year-free" }
             - { value: "youcom-api-100-credits", label: "[全球]You.com API送$100额度：注册先给$10，验证账号再给$90，免绑卡，最高… · youcom-api-100-credits" }
-            - { value: "tencentcloud-openclaw-free-30d", label: "[中国区]腾讯云OpenClaw：免费1个月，迁移成功再续3个月 · tencentcloud-openclaw-free-30d" }
             - { value: "aliyun-wanzhizhi-ai-site-15", label: "[中国区]阿里云万小智AI建站首月15元：送2000灵感值+1年.CN域名（日常¥30/月） · aliyun-wanzhizhi-ai-site-15" }
             - { value: "priorlabs-tabpfn-free-api", label: "[全球]Prior Labs TabPFN-4-Plus免费API：每日500万计算Token… · priorlabs-tabpfn-free-api" }
             - { value: "createos-sandbox-500-credits", label: "[全球]CreateOS Sandbox新号送500 credits：Firecracker微… · createos-sandbox-500-credits" }
             - { value: "glen-team-memory-free", label: "[全球]Glen团队共享记忆：前15,000条记忆免费（最多3人，Claude Code/Co… · glen-team-memory-free" }
+            - { value: "tencentcloud-openclaw-free-30d", label: "[中国区]腾讯云OpenClaw：免费1个月，迁移成功再续3个月 · tencentcloud-openclaw-free-30d" }
             - { value: "runable-free-1500-daily-credits", label: "[全球]Runable免费档每天1,500 credits：建站做App，限时送$50广告额度 · runable-free-1500-daily-credits" }
             - { value: "agentbarn-free-10-usage", label: "[全球]Agent Barn免费档送$10用量：1个Telegram Agent · agentbarn-free-10-usage" }
             - { value: "landingai-1000-free-credits", label: "[全球]LandingAI新账号送1,000 credits：约$10文档解析额度 · landingai-1000-free-credits" }
@@ -227,7 +227,6 @@ content:
             - { value: "fish-audio-s3-pro-free-api", label: "[全球]Fish Audio语音合成API：s3-pro-free模型$0 · fish-audio-s3-pro-free-api" }
             - { value: "alwaysdata-free-plan-for-life", label: "[全球]alwaysdata终身免费托管：1GB SSD/256MB内存（限个人） · alwaysdata-free-plan-for-life" }
             - { value: "cloudways-managed-ai-agents-5-day-trial", label: "[全球]Cloudways托管AI Agent免绑卡试用5天 · cloudways-managed-ai-agents-5-day-trial" }
-            - { value: "trae-kuka-t-free-2weeks", label: "[中国区]TRAE匿名模型Kuka-T限免两周（至2026-12-17） · trae-kuka-t-free-2weeks" }
             - { value: "beachsim-app-free-1gb", label: "[全球]BeachSIM App免费试用：1GB/3天 · beachsim-app-free-1gb" }
             - { value: "subquadratic-subq-savant-15-free", label: "[全球]Subquadratic SubQ Savant：前 1 万名注册送 $15 API … · subquadratic-subq-savant-15-free" }
             - { value: "follow-builders-digest-skill", label: "[全球]follow-builders：每日AI Builder动态与播客日报Skill，免A… · follow-builders-digest-skill" }
@@ -276,7 +275,6 @@ content:
             - { value: "zapier-mcp-free-tool-calls-2027", label: "[全球]Zapier MCP 限时免任务：成功调用不计任务数（至2027/1/5） · zapier-mcp-free-tool-calls-2027" }
             - { value: "worklittle-jobs-api-free-quota", label: "[全球]Worklittle Jobs API：搜职位/公司/薪资接口免费用，每月1,000条… · worklittle-jobs-api-free-quota" }
             - { value: "waymatrix-free-matrix-api", label: "[美区/加区]WayMatrix 免费距离矩阵 API：每月25,000 elements、免… · waymatrix-free-matrix-api" }
-            - { value: "berry-esim-jmb-700-coupon-2026", label: "[日区]ベリーeSIM×JMB：700円券先到1万名，2026-12-18 前 · berry-esim-jmb-700-coupon-2026" }
             - { value: "netfront-hk-kvm-1gb-bf2026", label: "[港区]NetFront黑五KVM：1核1GB/20GB年付$28，HKIX直连＋4个快照 · netfront-hk-kvm-1gb-bf2026" }
             - { value: "hostnamaste-bf2026-kvm-1gb", label: "[全球]HostNamaste黑五KVM：1GB年付$14.99再送1GB内存（洛杉矶/多伦多… · hostnamaste-bf2026-kvm-1gb" }
             - { value: "mbank-ekonto-biedronka-1300", label: "[波区]mBank新户eKonto最高1300zł：1000zł现金＋6张50zł Biedr… · mbank-ekonto-biedronka-1300" }
@@ -394,14 +392,12 @@ content:
             - { value: "povo2-povo-ai-chatgpt55-free", label: "[日区]povo2.0用户免费用ChatGPT 5.5/5.5 Pro/5.5 Thinkin… · povo2-povo-ai-chatgpt55-free" }
             - { value: "factory-droid-free-plan", label: "[全球]Factory Droid免费版$0：自带模型（ChatGPT/Copilot/Ope… · factory-droid-free-plan" }
             - { value: "racknerd-adminbolt-100-free-vps", label: "[美区]RackNerd×AdminBolt送100台免费VPS一年：3核4GB/60GB S… · racknerd-adminbolt-100-free-vps" }
-            - { value: "ctexcel-uk-bf-half-6m", label: "[英区]CTExcel英国黑五半价：中英通22GB/月买6个月£29.70，含中国漫游（码CT… · ctexcel-uk-bf-half-6m" }
             - { value: "linemo-perplexity-pro-6m-free", label: "[日区]LINEMO×Perplexity Pro：回线用户前6个月免费，每月省¥2,950 · linemo-perplexity-pro-6m-free" }
             - { value: "uppcoder-free-spark-paas", label: "[全球]Uppcoder免费Spark层：容器自带编辑器/SSH/终端，无期限免绑卡（含Pos… · uppcoder-free-spark-paas" }
             - { value: "privjet-free-esim-1gb-74", label: "[全球]PrivJet免费eSIM：每账号1GB/7天、74国可用（需先评价App，Whats… · privjet-free-esim-1gb-74" }
             - { value: "freeai-free-tokens-30k-daily", label: "[全球]Free.ai免费额度：注册每日3万Tokens、.edu每月50万（573款模型，免… · freeai-free-tokens-30k-daily" }
             - { value: "regolo-free-30-day-1m-tokens", label: "[全球]Regolo 30天免费：每天100万token全核心模型，免绑卡（欧盟机房/零留存） · regolo-free-30-day-1m-tokens" }
             - { value: "tokenrouter-free-model-route", label: "[全球]TokenRouter：DeepSeek V4.1 Flash输入输出$0免费 · tokenrouter-free-model-route" }
-            - { value: "packet-token-factory-free-models", label: "[全球]Packet.ai Token Factory开放权重模型API全免费至2026-12… · packet-token-factory-free-models" }
             - { value: "simba-16-recharge-roamfree-500", label: "[新加坡]SIMBA充$16送500GB中日韩漫游（360天）再返$16 · simba-16-recharge-roamfree-500" }
             - { value: "arena-ai-50-starter-credits", label: "[全球]Arena AI新注册送$50额度：Claude 5.5、GPT-6按官方价直连，免绑卡 · arena-ai-50-starter-credits" }
             - { value: "kiro-paid-subscribers-10k-credits-dec2026", label: "[全球]Kiro（AWS）个人付费订户12/2自动加送1万Credits：任意模型可用，值约$… · kiro-paid-subscribers-10k-credits-dec2026" }
@@ -445,7 +441,6 @@ content:
             - { value: "wechat-miniapp-ai-growth-10b-tokens", label: "[中国区]微信小程序成长计划：免费领10亿Token+10万张生图，6个月有效 · wechat-miniapp-ai-growth-10b-tokens" }
             - { value: "rikkahub-android-llm-client", label: "[全球]RikkaHub：免费开源的Android LLM客户端，供应商随意切换（AGPL-3… · rikkahub-android-llm-client" }
             - { value: "quote-trade-alphaleague-paper", label: "[全球]Quote.Trade AlphaLeague模拟盘：1,000USDC奖池 · quote-trade-alphaleague-paper" }
-            - { value: "gnoland-gnome-tavern-hackathon", label: "[全球]Gno.land「Gnome Tavern」黑客松：$20,000奖池（GNOT发放） · gnoland-gnome-tavern-hackathon" }
             - { value: "opencode-zen-free-models", label: "[全球]OpenCode客户端13款免费模型：新增SubQ Savant 1.4、Tinsel… · opencode-zen-free-models" }
             - { value: "google-ai-pro-coursera-3m", label: "[全球]Coursera报课领3个月Google AI Pro：证书课即送 · google-ai-pro-coursera-3m" }
             - { value: "akamai-linode-100-credit", label: "[全球]Akamai Cloud（原Linode）新客$100额度：60天有效，需绑卡 · akamai-linode-100-credit" }
@@ -624,7 +619,6 @@ content:
             - { value: "agnes-ai-flash-free-api", label: "[全球/中国区]Agnes AI Flash全系$0：文本+图片+视频免费API（OpenAI… · agnes-ai-flash-free-api" }
             - { value: "onlook-free-designer-desktop", label: "[全球]Onlook（YC W25）开源agentic设计工具：桌面版免费 · onlook-free-designer-desktop" }
             - { value: "tabstack-free-10k-credits", label: "[全球]Tabstack（Mozilla）：新账号10,000credits免费、免绑卡 · tabstack-free-10k-credits" }
-            - { value: "tsb-uk-25-amazon-gift-card", label: "[英区]TSB Spend&Save开户送£25Amazon礼品卡（2026-12-16 前，… · tsb-uk-25-amazon-gift-card" }
             - { value: "barclays-uk-switch-300", label: "[英区]Barclays转户最高£300：£150开户+£30×5月（10/27起） · barclays-uk-switch-300" }
             - { value: "revolut-mobile-ireland", label: "[爱尔兰]Revolut Mobile eSIM：前2.5万名€9.99/月（原价€12.99… · revolut-mobile-ireland" }
             - { value: "starryblu-free-virtual-card", label: "[全球]Starryblu免费虚拟Mastercard：新加坡Wotransfer发行、护照可… · starryblu-free-virtual-card" }
@@ -807,6 +801,7 @@ content:
             - { value: "gate-us-35-usdt-new-user", label: "[已归档] [美区]Gate US新客：KYC+入金$50+现货$50，最多领35USDT券（至2026-… · gate-us-35-usdt-new-user" }
             - { value: "zi-free", label: "[已归档] [全球]Epic免费领Zi：原价$9.99的坦克射击＋地图编辑器（2026-12-14 前） · zi-free" }
             - { value: "julai-free", label: "[已归档] [全球]Epic免费领Julai：原价$9.99的太空射击小品（2026-12-14 前） · julai-free" }
+            - { value: "skull-and-bones-deluxe-edition", label: "[已归档] [全球]Epic免费领Skull and Bones豪华版：原价$39.99的海战RPG（20… · skull-and-bones-deluxe-edition" }
       # <<< deal-options
       - name: deals
         label: 更多关联条目（可选，多选；出现在文末「站内相关」，这些条目的详情页也会链回本文）
