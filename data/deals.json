@@ -31535,6 +31535,56 @@
   "dedup_key": "google|software|global|photos-frame-lifetime-free"
  },
  {
+  "id": "xbox-bebok-invasion-free",
+  "title": "[全球]Xbox免费领Bebok Invasion：原价$4.49→$0（12-21 04:59 前）",
+  "brand": "Xbox",
+  "domain": "xbox.com",
+  "category": "software",
+  "value": "完整游戏（原价 $4.49）",
+  "value_num": 4.49,
+  "cost": "真正免费",
+  "highlight": "Xbox 商店把 Bebok Invasion 从 $4.49 直降到 $0：PC、Xbox One、Xbox Series X|S 都能领，点 Get 即入账号",
+  "regions": "[全球] 商店页实读 $4.49 → Free（美国站）；能不能领以你所在地区商店页为准",
+  "start": "2026-12-20",
+  "end": "2026-12-21",
+  "content": "Bebok Invasion 是 Mediakomp 的动作平台射击游戏，Xbox 商店上 PC、Xbox One、Xbox Series X|S 都能玩。商店页现在价格显示 $4.49 Free，点 Get 就能免费加进账号，不用绑卡。优惠结束时间换算成北京时间是 12 月 21 日 04:59，过期恢复 $4.49。",
+  "conditions": "要一个 Microsoft/Xbox 账号；商店页价格显示「$4.49 Free」，按钮是 Get，领了即入账号、不绑卡；PC、Xbox One、Xbox Series X|S 都支持；截止按商店页活动结束时间为 2026-12-21 04:59（北京时间）。",
+  "steps": [
+   "登录 Microsoft/Xbox 账号",
+   "打开商店页，确认价格显示 Free",
+   "点 Get 领取，游戏进入账号库",
+   "北京时间 12-21 04:59 前完成，之后在 PC 或主机下载"
+  ],
+  "url": "https://www.xbox.com/en-US/games/store/bebok-invasion/9nmsm9fhgqx4",
+  "aff_url": "",
+  "affiliate": false,
+  "source_url": "https://www.xbox.com/en-US/games/store/bebok-invasion/9nmsm9fhgqx4",
+  "source": "Xbox 商店页（2026-12-20 实读：价格区「$4.49 Free」，分级 Teen，平台 PC/Xbox One/Xbox Series X|S，发行 Mediakomp）",
+  "risk": "截止时间是商店页活动结束时间换算的北京时间 12-21 04:59，以商店页倒计时为准；这是限时 100% off，不是永久免费游戏，过期恢复 $4.49；部分地区商店可能不显示这个价格。",
+  "origin": "phone",
+  "last_verified": "2026-12-20",
+  "verified": true,
+  "kyc_level": "none",
+  "identity_requirement": "email",
+  "residency_requirement": "none",
+  "phone_requirement": "none",
+  "funding_requirement": "none",
+  "value_tier": "low",
+  "utility": 0,
+  "backlogged": false,
+  "meta_desc": "Xbox 商店限免：Bebok Invasion 原价 $4.49 现 $0，PC 与 Xbox 主机都能领，北京时间 12 月 21 日 04:59 截止。",
+  "platform_requirement": [
+   "windows"
+  ],
+  "geo_restriction": [
+   "GLOBAL"
+  ],
+  "added": "2026-12-20",
+  "status": "expiring_soon",
+  "added_at": "2026-12-20T18:20:09+08:00",
+  "dedup_key": "xbox|software|global|bebok-invasion-free"
+ },
+ {
   "id": "ttpk-stove-free",
   "title": "[全球]STOVE免费领TTPK：竖屏像素节奏动作（原价KRW 3,400，至2026-12-24）",
   "brand": "STOVE",
@@ -31583,6 +31633,106 @@
   "geo_restriction": [
    "GLOBAL"
   ]
+ },
+ {
+  "id": "steam-vampire-party-free",
+  "title": "[全球]Steam免费入库Vampire Party：100% off，原价$1.99→$0（12-21 00:00 前）",
+  "brand": "Steam",
+  "domain": "store.steampowered.com",
+  "category": "software",
+  "value": "完整游戏（原价 $1.99，待核实）",
+  "value_num": 1.99,
+  "cost": "真正免费",
+  "highlight": "poncle（Vampire Survivors 团队）新作 Vampire Party 打 -100%：加进库就永久保留，不绑卡，4 人同屏派对玩法",
+  "regions": "[全球] 商店页实读 -100%（美国出口）；能不能领以你所在地区商店页为准",
+  "start": "2026-12-20",
+  "end": "2026-12-21",
+  "content": "Vampire Party 是 Vampire Survivors 团队 poncle 的四人同屏派对游戏，Steam 现在打 -100%。商店页标题直接写着 Save 100% on Vampire Party，Steam 的 appdetails 接口也返回 is_free: true。在北京时间 12 月 21 日 00:00（商店页写的太平洋时间 12/20 08:00）前加进账号就永久保留，不绑卡；注意是加库，不是点开始玩。",
+  "conditions": "要一个 Steam 账号；商店页按钮是「Add to Account」/「Play Game」，加库即永久保留、不绑卡；商店页标注限免截止 12/20 08:00（太平洋时间），换算北京时间是 12-21 00:00；多人同屏玩法，具体人数以商店页的本地多人说明为准（本轮未核）。",
+  "steps": [
+   "登录 Steam",
+   "打开商店页，确认价格区显示 100% off / $0",
+   "点「Add to Account」把游戏加进库（不是试玩）",
+   "北京时间 12-21 00:00 前完成，之后可随时下载"
+  ],
+  "url": "https://store.steampowered.com/app/5711280/Vampire_Party/",
+  "aff_url": "",
+  "affiliate": false,
+  "source_url": "https://store.steampowered.com/app/5711280/Vampire_Party/",
+  "source": "Steam 商店页（2026-12-20 实读：标题「Save 100% on Vampire Party on Steam」）+ Steam appdetails 接口（appids=5711280&cc=us，同日实读 is_free: true，type game，controller_support full）",
+  "risk": "截止时间是商店页按太平洋时间写的 12/20 08:00，换算成北京时间 12-21 00:00，以商店页倒计时为准；原价 $1.99 来自外部报告，商店页现在只显示 $0，未能回读，标题已标待核实；加库才算领取，只点「Play」不算。",
+  "origin": "phone",
+  "last_verified": "2026-12-20",
+  "verified": true,
+  "kyc_level": "none",
+  "identity_requirement": "email",
+  "residency_requirement": "none",
+  "phone_requirement": "none",
+  "funding_requirement": "none",
+  "value_tier": "low",
+  "utility": 0,
+  "backlogged": false,
+  "meta_desc": "Steam 限时 100% off：Vampire Survivors 团队新作 Vampire Party 免费入库，北京时间 12 月 21 日 00:00 截止。",
+  "platform_requirement": [
+   "windows"
+  ],
+  "geo_restriction": [
+   "GLOBAL"
+  ],
+  "added": "2026-12-20",
+  "status": "expiring_soon",
+  "added_at": "2026-12-20T18:20:09+08:00",
+  "dedup_key": "steam|software|global|vampire-party-free"
+ },
+ {
+  "id": "epic-1000xresist-free",
+  "title": "[全球]Epic免费领1000xRESIST：原价付费的叙事神作，12-21 00:00 前领",
+  "brand": "Epic Games",
+  "domain": "store.epicgames.com",
+  "category": "software",
+  "value": "完整游戏（原价待核实）",
+  "value_num": 0,
+  "cost": "真正免费",
+  "highlight": "Epic 假日 15 连送第 4 款：1000xRESIST 现在 $0，点 Get 走 $0 结账即永久入库，不绑卡",
+  "regions": "[全球] 商店页实读 $0（美国出口）；能不能领以你所在地区商店页为准",
+  "start": "2026-12-20",
+  "end": "2026-12-21",
+  "content": "1000xRESIST 是 Epic 假日 15 连送的第 4 款。商店页在架，Epic 官方免费游戏接口给出的窗口是 2026-12-19 16:00Z 到 2026-12-20 16:00Z，也就是北京时间 12 月 20 日 00:00 到 12 月 21 日 00:00。点 Get 走 $0 结账即永久入库；不绑卡与「领了永久保留」是 Epic 免费档的通行做法，本轮未走完结账实测；只送 Windows 版。原价这次在商店页和接口里都只返回 $0，具体数字没能回读，先按「原价付费」表述。",
+  "conditions": "要一个 Epic Games 账号（免费注册），网页或客户端都能领；按钮是「Get」，走 $0 结账即永久入库，不绑卡、不订阅；只送 Windows 版。免费窗口按 Epic 官方免费游戏接口为 2026-12-20 00:00 至 12-21 00:00（北京时间），到点换成下一款 Mystery Game。",
+  "steps": [
+   "登录或注册 Epic Games 账号",
+   "打开商店页，确认按钮是「Get」而不是价格",
+   "点 Get 走 $0 结账，游戏进库",
+   "北京时间 12-21 00:00 前领完，之后随时可下载"
+  ],
+  "url": "https://store.epicgames.com/p/1000xresist-fd0537",
+  "aff_url": "",
+  "affiliate": false,
+  "source_url": "https://store.epicgames.com/p/1000xresist-fd0537",
+  "source": "Epic 官方免费游戏接口（store-site-backend freeGamesPromotions，country=US，2026-12-20 实读：1000xRESIST promotionalOffers 2026-12-19T16:00Z–2026-12-20T16:00Z，discountPercentage 0；下一位 Mystery Game 5 从 2026-12-20T16:00Z 接档）+ Epic 商店商品页（同日 200，页面无划线价）",
+  "risk": "窗口只有 24 小时，北京时间 12-21 00:00 结束，过后换下一款；原价这次在商店页和 Epic 免费接口里都只返回 $0，未能回读具体数字，标题按「原价付费」表述，等官方价目可读时再补；只送 Windows 版。",
+  "origin": "phone",
+  "last_verified": "2026-12-20",
+  "verified": true,
+  "kyc_level": "none",
+  "identity_requirement": "email",
+  "residency_requirement": "none",
+  "phone_requirement": "none",
+  "funding_requirement": "none",
+  "value_tier": "low",
+  "utility": 0,
+  "backlogged": false,
+  "meta_desc": "Epic 假日连送第 4 款 1000xRESIST 免费领，点 Get 即永久入库、不绑卡，北京时间 12 月 21 日 00:00 截止。",
+  "platform_requirement": [
+   "windows"
+  ],
+  "geo_restriction": [
+   "GLOBAL"
+  ],
+  "added": "2026-12-20",
+  "status": "expiring_soon",
+  "added_at": "2026-12-20T18:20:09+08:00",
+  "dedup_key": "epic-games|software|global|1000xresist-free"
  },
  {
   "id": "kaktus-czech-free-data-game",

@@ -15060,5 +15060,53 @@
    "Turn the line on after landing, and top up paid data on the same QR code when it runs out"
   ],
   "source": "NINJA WiFi official free-trial page (read 2026-12-20: \"500MB Free\", \"No Credit Card Required\", \"Supported in over 150 countries and regions\", \"Keep using the same QR code\", \"Limited Campaign for Japan Travel\"; no end date and no top-up pricing on the page)"
+ },
+ "epic-1000xresist-free": {
+  "title": "Epic gives away 1000xRESIST free until 00:00 Beijing on 21 December",
+  "highlight": "Epic holiday giveaway day 4: 1000xRESIST is $0 right now; hit Get, check out at $0 and it stays in your library with no card",
+  "value": "Full game (list price pending verification)",
+  "conditions": "An Epic Games account (free), on the web or in the client; the button reads Get and the $0 checkout keeps the game for good, no card and no subscription; Windows only. The free window runs 2026-12-20 00:00 to 12-21 00:00 Beijing time according to Epic's own free-games endpoint, after which the next Mystery Game takes over.",
+  "regions": "[Global] The store page reads $0 from a US exit; whether you can claim it depends on the store page for your region",
+  "risk": "The window is 24 hours and closes at 00:00 Beijing on 21 December; the list price now reads $0 both on the store page and in Epic's free-games endpoint, so the exact original price is not restated here; Windows only.",
+  "content": "1000xRESIST is the fourth title in Epic's 15-day holiday run. The store page is live and Epic's own free-games endpoint lists it with a 0% discount between 19 December 16:00 UTC and 20 December 16:00 UTC, which is 20 December 00:00 to 21 December 00:00 in Beijing. Claim it with the Get button and a $0 checkout; the no-card and keep-forever behaviour is Epics standard free-tier convention rather than something tested end to end this round; Windows only.",
+  "steps": [
+   "Sign in or create a free Epic Games account",
+   "Open the store page and check that the button reads Get rather than a price",
+   "Hit Get and finish the $0 checkout so the game lands in your library",
+   "Claim before 00:00 Beijing on 21 December, then download whenever you like"
+  ],
+  "source": "Epic official free-games endpoint (store-site-backend freeGamesPromotions, country=US, read 2026-12-20: promotionalOffers 2026-12-19T16:00Z to 2026-12-20T16:00Z, discountPercentage 0; Mystery Game 5 starts 2026-12-20T16:00Z) plus the store product page (200, no struck-through price shown)"
+ },
+ "steam-vampire-party-free": {
+  "title": "Vampire Party is 100% off on Steam: add it to your library for $0",
+  "highlight": "Vampire Party from poncle, the Vampire Survivors studio, is at -100%: add it to your account and it is yours for good, no card, four-player couch play",
+  "value": "Full game ($1.99 list, pending verification)",
+  "conditions": "A Steam account; the button reads Add to Account / Play Game and adding it keeps the game for good with no card; the store page puts the free window at 08:00 Pacific on 20 December, which is 00:00 Beijing on 21 December; couch multiplayer, with the exact player count to be read off the store page (not verified this round).",
+  "regions": "[Global] The store page reads -100% from a US exit; whether you can claim it depends on the store page for your region",
+  "risk": "The cutoff is written as 08:00 Pacific on 20 December, i.e. 00:00 Beijing on 21 December, so trust the store countdown; the $1.99 list price comes from an external report and the store now only shows $0, so it is marked pending verification; you must add it to the account, not just press Play.",
+  "content": "Vampire Party is a four-player couch party game from poncle, the studio behind Vampire Survivors, and Steam currently lists it at a 100% discount. The store page title itself reads Save 100% on Vampire Party, and Steam's appdetails endpoint returns is_free true. Add it to your account before 08:00 Pacific on 20 December, which is 00:00 Beijing on 21 December, and it stays in your library with no card required.",
+  "steps": [
+   "Sign in to Steam",
+   "Open the store page and confirm the price area reads 100% off / $0",
+   "Press Add to Account so the game is added to your library, not just played",
+   "Finish before 00:00 Beijing on 21 December, then download whenever you like"
+  ],
+  "source": "Steam store page (read 2026-12-20: page title \"Save 100% on Vampire Party on Steam\") plus the Steam appdetails endpoint (appids=5711280, cc=us, same day: is_free true, type game, controller support full)"
+ },
+ "xbox-bebok-invasion-free": {
+  "title": "Bebok Invasion is free on Xbox: $4.49 down to $0",
+  "highlight": "The Xbox store has cut Bebok Invasion from $4.49 to $0 on PC, Xbox One and Xbox Series X|S; press Get and it lands in your account",
+  "value": "Full game ($4.49 list)",
+  "conditions": "A Microsoft/Xbox account; the price line reads $4.49 Free and the button is Get, which puts the game in your account with no card; PC, Xbox One and Xbox Series X|S are supported; the store's end time works out to 04:59 Beijing on 21 December.",
+  "regions": "[Global] The store page reads $4.49 then Free from the US store; whether you can claim it depends on your region's store page",
+  "risk": "The cutoff is the store's end time converted to 04:59 Beijing on 21 December, so trust the store countdown; this is a limited 100% discount, not a permanently free game, and it returns to $4.49 afterwards; some regional stores may not show this price.",
+  "content": "Bebok Invasion is a Mediakomp action-platformer on the Xbox store, listed for PC, Xbox One and Xbox Series X|S. The store page currently shows the price as $4.49 Free, so the Get button adds it to your account at no cost and with no card. The discount ends when the store's promotion does, which works out to 04:59 Beijing time on 21 December.",
+  "steps": [
+   "Sign in with your Microsoft/Xbox account",
+   "Open the store page and check the price shows Free",
+   "Press Get to add the game to your account",
+   "Do it before 04:59 Beijing on 21 December, then download on PC or console"
+  ],
+  "source": "Xbox store page (read 2026-12-20: price line \"$4.49 Free\", Teen rating, PC/Xbox One/Xbox Series X|S, published by Mediakomp)"
  }
 }
