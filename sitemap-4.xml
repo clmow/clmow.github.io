@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://clmow.github.io/d/quadcode-ai-1000-credits/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/quadcode-ai-1000-credits/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/quadcode-ai-1000-credits/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/quadcode-ai-1000-credits/"/>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/quadcode-ai-1000-credits/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/quadcode-ai-1000-credits/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/quadcode-ai-1000-credits/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/quadcode-ai-1000-credits/"/>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://clmow.github.io/d/cli-anything-open-source/</loc>
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/cli-anything-open-source/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/cli-anything-open-source/"/>
@@ -4030,24 +4048,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/porkbun-black-friday-2026/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/porkbun-black-friday-2026/"/>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/d/reactive-omni-buildathon/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/reactive-omni-buildathon/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/reactive-omni-buildathon/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/reactive-omni-buildathon/"/>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/reactive-omni-buildathon/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/reactive-omni-buildathon/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/reactive-omni-buildathon/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/reactive-omni-buildathon/"/>
-    <lastmod>2026-12-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

@@ -15044,5 +15044,21 @@
   "meta_desc": "Scottish Widows gives £25 cash when you open a Share Dealing Account or ISA and view it in the app by 4 January 2027, paid by 10 February 2027.",
   "source": "Scottish Widows offer page (read 20 December 2026: £25 cash back, offer runs 19 October 2026 to 4 January 2027, requires downloading the app, registering, logging in and tapping the Share Dealing tile, paid into the account by 10 February 2027, UK residents 18+, first-time app users only, excludes anyone who took the £25 gift voucher) + the Share Dealing Account page (free to open, no annual fee, £5 UK commission) + the mysidegig listing updated 8 December 2026, tagged No Deposit",
   "brand_en": "Scottish Widows"
+ },
+ "ninjawifi-free-500mb-esim": {
+  "title": "[Global]NINJA WiFi free 500MB eSIM: claim from the Japan-travel page, no card, same QR code can be topped up",
+  "highlight": "Claim 500MB of free eSIM data from the Japan-travel campaign page: no card, just registration; the official page says 150+ countries and regions, and the same QR code can be reused and topped up",
+  "value": "500MB (about $2)",
+  "conditions": "New users only, one per account; registration details only, no card; an eSIM-capable phone is required (the page does not say whether it must be unlocked, so treat that as pending); the free allowance is only 500MB and continued use needs a paid top-up plan whose price the page does not show; no published end date; data-only, no number.",
+  "regions": "[Global] The official page says 150+ countries and regions; which of them the free 500MB actually covers is not listed (pending verification); the campaign page is aimed at Japan travel",
+  "risk": "500MB only covers maps and ride-hailing on arrival, not video; top-ups are paid plans with no price on the campaign page, so check the price in the app before installing; no end date is published and the page can go away at any time; \"150+ countries and regions\" is not broken down per country and mainland China is not mentioned; the page does not say whether the phone must be unlocked.",
+  "content": "NINJA WiFi runs a Japan-travel campaign page where new users claim a free 500MB eSIM with no card required, only registration details. The page says the eSIM works in over 150 countries and regions and that the same QR code can be reused and topped up when the data runs out. The free allowance is 500MB, the paid top-ups carry no price on the campaign page, and no end date is published.",
+  "steps": [
+   "Open the NINJA WiFi free-trial page and start registration",
+   "Enter the requested details and pick the FREE 500MB plan",
+   "Install the eSIM from the QR code in the email before you fly",
+   "Turn the line on after landing, and top up paid data on the same QR code when it runs out"
+  ],
+  "source": "NINJA WiFi official free-trial page (read 2026-12-20: \"500MB Free\", \"No Credit Card Required\", \"Supported in over 150 countries and regions\", \"Keep using the same QR code\", \"Limited Campaign for Japan Travel\"; no end date and no top-up pricing on the page)"
  }
 }

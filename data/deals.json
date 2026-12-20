@@ -23572,6 +23572,55 @@
   "backlogged": false
  },
  {
+  "id": "ninjawifi-free-500mb-esim",
+  "title": "[全球]NINJA WiFi免费500MB eSIM：赴日旅客专页领取，免绑卡、同一二维码可续用",
+  "brand": "NINJA WiFi",
+  "domain": "ninjawifi.com",
+  "category": "esim",
+  "value": "500MB（≈$2）",
+  "value_num": 2,
+  "cost": "真正免费",
+  "highlight": "赴日旅客活动页领 500MB 免费 eSIM：免绑卡、只填注册信息；官网称 150+ 国家/地区可用，同一二维码可续用与充值",
+  "regions": "[全球] 官网称覆盖 150+ 国家/地区；免费 500MB 的逐国适用范围官网未列明（待核实）；活动页面向赴日旅客",
+  "start": "",
+  "end": "",
+  "content": "NINJA WiFi 的赴日旅客活动页：新用户注册即可领一张 500MB 免费 eSIM，不用绑卡，只填注册信息。官网写明覆盖 150+ 国家/地区，同一个二维码可以一直续用、用完直接充值付费流量包。免费额度只有 500MB，活动页没有标流量包价格，也没有公示截止日，装之前建议先在 App 里确认续用价格。",
+  "conditions": "仅限新用户、每账号一次；只填注册信息即可领取，不用绑卡；需 eSIM 机型（页面未写是否必须无锁，按待核实处理）；免费额度只有 500MB，续用要买付费流量包，官网活动页未标价；页面没有公示活动截止日；纯流量，无号码。",
+  "steps": [
+   "打开 NINJA WiFi 免费试用页，按提示开始注册",
+   "填所需信息（邮箱等），在套餐列表里选 FREE 500MB 计划",
+   "邮件收到 eSIM 二维码，出发前装到手机",
+   "落地后启用该线路；同一二维码可继续充值付费流量包"
+  ],
+  "url": "https://ninjawifi.com/en/lp/free-trial",
+  "aff_url": "",
+  "affiliate": false,
+  "source_url": "https://ninjawifi.com/en/lp/free-trial",
+  "source": "NINJA WiFi 官方免费试用页（2026-12-20 实读：「500MB Free」「No Credit Card Required」「Supported in over 150 countries and regions」「Keep using the same QR code」「Limited Campaign for Japan Travel」；页面无截止日、无流量包价格）",
+  "risk": "免费额度只有 500MB，落地查地图叫车够用，看视频不够；续用是付费流量包，活动页没有标价，装之前先在 App 里确认价格；页面没有写活动截止日，随时可能下线；官网只说「150+ 国家/地区可用」，没有逐国说明免费额度范围，中国大陆能不能用未写；页面未注明是否必须无锁机。",
+  "origin": "phone",
+  "last_verified": "2026-12-20",
+  "verified": true,
+  "kyc_level": "none",
+  "identity_requirement": "email",
+  "funding_requirement": "none",
+  "value_tier": "low",
+  "utility": 0,
+  "backlogged": false,
+  "vowifi": "n/a",
+  "platform_requirement": [
+   "android",
+   "ios"
+  ],
+  "geo_restriction": [
+   "GLOBAL"
+  ],
+  "added": "2026-12-20",
+  "status": "active",
+  "added_at": "2026-12-20T18:03:56+08:00",
+  "dedup_key": "ninja-wifi|esim|global|free-500mb-esim"
+ },
+ {
   "id": "heinemann-free-200mb-esim",
   "title": "[全球]Heinemann免费200MB eSIM：100+国漫游、装好起3天",
   "brand": "Heinemann",
