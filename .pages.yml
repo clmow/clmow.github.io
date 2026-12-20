@@ -460,7 +460,7 @@ content:
             - { value: "plugsky-free-llm-api", label: "[全球]Plugsky免费LLM API：新号每天100次/5万Token，老号保留500次/… · plugsky-free-llm-api" }
             - { value: "netspend-200-dd-400", label: "[美区]NetSpend开户送$200：60天内工资直存满$400（需SSN，留到第90天） · netspend-200-dd-400" }
             - { value: "nuyek-black-friday-11-vps", label: "[美区]Nuyek黑五VPS：1C2G/25GB NVMe/8TB年付$11（每天放1台到元旦） · nuyek-black-friday-11-vps" }
-            - { value: "nodaroo-free-container-host", label: "[美区/欧区]Nodaroo免费VPS/容器：2C4G50G KVM或2C6G容器（IPv6免… · nodaroo-free-container-host" }
+            - { value: "nodaroo-free-container-host", label: "[美区/欧区]Vertex Nodes免费VPS/容器：2C4G50G KVM或2C6G容器（… · nodaroo-free-container-host" }
             - { value: "wanderly-free-esim-trial-500mb", label: "[全球]Wanderly免费eSIM：500MB/7天、103国（App内验卡） · wanderly-free-esim-trial-500mb" }
             - { value: "roam-app-quest-free-esim", label: "[全球]Roam官方App免费领500MB全球eSIM流量：首次打卡与看广告再各+100MB（… · roam-app-quest-free-esim" }
             - { value: "quppy-gb-iban-usdt-2026", label: "[全球]Quppy：中国身份证可开的GB英国IBAN，SEPA/英镑收付+USDT出入金（卡未… · quppy-gb-iban-usdt-2026" }
