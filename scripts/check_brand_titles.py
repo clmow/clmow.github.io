@@ -22,7 +22,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-BAD = "Deal Hunter"  # 英文品牌从 2026-12-07 19:28 起统一为 BrickSub
+BAD = "Deal Hunter"  # 英文品牌从 2026-12-07 19:28 起统一为 CLMOW
 TITLE_RE = re.compile(r"<title[^>]*>(.*?)</title>", re.S | re.I)
 
 
@@ -56,10 +56,10 @@ def main() -> int:
     for rel, title in bad:
         if args.list:
             print(f"  · {rel}：{title}")
-        print(f"::error file={rel}::<title> 含旧品牌「Deal Hunter」（应为「| BrickSub」）：{title}", file=sys.stderr)
+        print(f"::error file={rel}::<title> 含旧品牌「Deal Hunter」（应为「| CLMOW」）：{title}", file=sys.stderr)
     print(
         f"英文页 <title> 有 {len(bad)} 个命中旧品牌「Deal Hunter」"
-        "（品牌从 2026-12-07 起统一为 BrickSub，后缀由 build_site._SITE_NAMES / _suffix 决定）",
+        "（品牌从 2026-12-07 起统一为 CLMOW，后缀由 build_site._SITE_NAMES / _suffix 决定）",
         file=sys.stderr,
     )
     return 1

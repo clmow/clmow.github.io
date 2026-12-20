@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""羊毛情报局 — 数据维护脚本。
+"""CLMOW — 数据维护脚本。
 
 做四件事：
   1. 去重：同一活动（同标题或同链接）只保留信息更全 / 更新更近的一条；
@@ -153,7 +153,7 @@ def dedupe(deals: list[dict], apply: bool = False) -> tuple[list[dict], list[str
 
 
 # ---------------------------------------------------------- 官网活动页状态码排查
-URL_CHECK_UA = "Mozilla/5.0 (compatible; YangMaoBot/1.0; +https://clmow.github.io/)"
+URL_CHECK_UA = "Mozilla/5.0 (compatible; YangMaoBot/1.0; +https://bricksub.com/)"
 # 这些状态码就单独归类为「需要登录 / 被拦」，不当成下架
 URL_CHECK_SOFT_CODES = {401, 403, 405, 429, 501}
 

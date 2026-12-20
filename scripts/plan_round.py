@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""羊毛情报局采集调度器：按轮次挑源、轮转关键词、排重核队列、回写抓取时间。
+"""CLMOW采集调度器：按轮次挑源、轮转关键词、排重核队列、回写抓取时间。
 
 用法（在仓库根目录）：
 
@@ -1153,7 +1153,7 @@ def resolve_sources_path(explicit: str | None) -> Path:
 
 
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description="羊毛情报局采集调度器")
+    ap = argparse.ArgumentParser(description="CLMOW采集调度器")
     ap.add_argument("--sources", default=None,
                     help="sources.json 路径（默认 data/sources.json；本地缺失时回退 ../deals-kb/data/sources.json）")
     ap.add_argument("--now", help="假装现在是这个时间（ISO 8601，默认取系统时间）")

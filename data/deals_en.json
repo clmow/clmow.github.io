@@ -14972,5 +14972,59 @@
   ],
   "source": "PR TIMES release from BerryMobile dated 15 December 2026 12:30 JST (campaign runs 15 December 2026 12:00 to 10 January 2027 23:59 Japan time, Asia 1GB/7 days from JPY 500 to JPY 100, settlement in JPY only, 18 countries including Japan, start within 90 days of purchase, a parallel full-refund campaign, and the note that installing in Japan starts the validity) + the official campaign page at travesim.com/jp/campaigns/20261215-20270110 (refund scope and conditions, validity starting at QR scan, LINE support 12:30-20:30 Japan time) + the official Asia page at travesim.com/jp/rounds/asia (1GB/7 days from JPY 500 to JPY 100, the 18-country list, about 10% off the other tiers) + the Specified Commercial Transactions Act page at travesim.com/jp/commerce (credit card VISA/JCB/MasterCard prepaid, no other charges, delivery within 10 minutes, no cancellation after delivery) + the official FAQ (purchase from any country, SMS OTP on a first purchase, no real-name registration for China/Taiwan/Hong Kong, hotspot allowed, data stops when used up); all read on 15 December 2026, with the cart checked to a total of JPY 100 (no sign-up and no payment)",
   "brand_en": "TRAVeSIM (BerryMobile)"
+ },
+ "agentphone-5-credit": {
+  "title": "[Global] AgentPhone gives new accounts $5 of credit, about a month of a US or Canada number",
+  "highlight": "Every new account starts with $5 of credit; US and Canada local numbers cost $3 a month and usage runs 13 cents a minute for voice and 2 cents a message, so the credit covers about a month of a number plus a little traffic, with a card on file and auto-recharge required to open the number",
+  "value": "$5 signup credit, roughly one month of a number",
+  "conditions": "New accounts receive $5 of credit automatically; a number costs $3 per number per month for a US or Canada local number with voice and messaging, voice runs $0.13 a minute ($0.22 when AgentPhone hosts the agent), SMS $0.02 a segment, MMS $0.03 and call recording $5 a month; opening a number requires a card on file with auto-recharge, and usage is billed once the credit runs out; deleting the number stops the monthly charge; no end date is published.",
+  "regions": "[Global] The site sets no country limit; numbers are US and Canada local only and the card must work internationally",
+  "risk": "The $5 covers one month of a number only, after which usage is billed, and auto-recharge means the card is charged automatically, so set a cap or delete the number; numbers exist only for the US and Canada and whether a given service accepts them for verification depends on its own checks; the pricing page requires a card on file, so this is not a zero-cost permanent number.",
+  "content": "AgentPhone is a telephony API aimed at agents and gives every new account $5 of credit. A US or Canada local number costs $3 a month with voice and messaging enabled, voice runs 13 cents a minute, 22 cents when AgentPhone hosts the agent, SMS costs 2 cents a segment, MMS 3 cents and call recording adds $5 a month. The $5 therefore covers about a month of a number plus a little traffic. Opening a number requires a card on file with auto-recharge, so charges start once the credit is used up, and deleting the number stops the monthly fee. The pricing page lists no end date for the signup credit.",
+  "steps": [
+   "Sign up at agentphone.ai and check that the balance shows $5",
+   "Add a card and enable auto-recharge in the console, which opening a number requires",
+   "Create a US or Canada local number through the API or console, with $3 taken from the credit",
+   "Point a webhook or use the console to send and receive SMS and calls, and delete the number to stop the monthly fee"
+  ],
+  "meta_desc": "AgentPhone signup credit: $5 free for new accounts, numbers at $3 a month, voice 13 cents a minute and SMS 2 cents, card and auto-recharge required.",
+  "source": "AgentPhone's own pricing page (read 20 December 2026: every new account starts with $5 of credit; numbers $3 per number per month, voice 13 cents a minute, SMS 2 cents a segment, MMS 3 cents, recording $5 a month; the numbers block is marked card on file, auto-recharge) + a December 2026 post in linux.do's welfare category, whose claim of no card needed conflicts with the pricing page, so the page governs",
+  "brand_en": "AgentPhone"
+ },
+ "edf-energy-75-switch": {
+  "title": "[UK] EDF Energy switch: new customers get £75 credit, referrers £100 each",
+  "highlight": "Switch to EDF through an existing customer's referral link before 5 January 2027 and £75 is credited to your account; the referrer gets £100. Both are paid automatically once you have switched and paid your first bill, with no form or call needed",
+  "value": "£75 account credit (the referrer gets £100 per friend)",
+  "conditions": "The referral window runs from 16 November 2026 to 5 January 2027; the friend must be new to EDF, sign up through the referrer's personal link inside that window and complete the switch; both rewards are paid only after the switch completes and the friend has paid the first bill; one reward per friend, with no cap on how many friends a referrer can bring; EDF small business customers can also refer friends with homes.",
+  "regions": "[UK] UK domestic supply addresses only; both the referrer and the friend must be EDF domestic customers",
+  "risk": "The £75 is account credit, not cash, and only lands if you actually move your supply to EDF and pay the first bill; a switch takes about five working days and your old supplier may charge an exit fee depending on your contract; UK unit rates move with the Ofgem cap, so do not sign a pricier fixed tariff just for £75; the window closes on 5 January 2027 and the official page gives no time of day, so treat the end of that day, UK time, as the deadline.",
+  "content": "EDF's festive referral runs from 16 November 2026 to 5 January 2027. An existing EDF domestic customer shares their personal referral link, and a friend who switches to EDF through it gets £75 credited to their account while the referrer earns £100 for each friend who joins. Both credits are paid automatically once the friend's switch completes and the first bill has been paid, so there is no form to submit. The offer is for UK domestic supply addresses, one reward per friend, with no limit on the number of friends a referrer brings.",
+  "steps": [
+   "Ask a current EDF domestic customer for their referral link, which sits in their EDF account",
+   "Use that link to pick a tariff and submit the switch before 5 January 2027",
+   "Wait for the switch to complete, then pay the first bill",
+   "Check the EDF account balance, where the £75 credit is applied automatically and the referrer's £100 lands in theirs"
+  ],
+  "meta_desc": "EDF Energy referral: switch with a referral link between 16 November 2026 and 5 January 2027 to get £75 credit, while the referrer gets £100, paid after the switch and first bill.",
+  "source": "EDF's own switching page, section It's the season for sharing (read 20 December 2026: 16 November 2026 to 5 January 2027, friend gets £75, referrer gets £100 per friend, credited automatically after the switch and first payment) + the r/beermoneyuk post of 19 December 2026 for the same offer (headline reads temporary boost until 5th January 2027)",
+  "brand_en": "EDF Energy"
+ },
+ "so-energy-50-referral": {
+  "title": "[UK] So Energy referral: £50 credit for both sides",
+  "highlight": "Sign up through an existing So Energy customer's referral link and complete the switch, and both accounts get £50 credit once supply starts; there is no cap on referrals and the official page shows no end date",
+  "value": "£50 account credit each",
+  "conditions": "The friend must be new to So Energy and must sign up through the referrer's personal link, as a link added afterwards cannot be applied; once the switch completes and supply starts, £50 credit is added to each account; there is no limit on referrals; the official page gives neither an end date nor the exact number of days the credit takes to arrive.",
+  "regions": "[UK] UK domestic supply addresses only",
+  "risk": "The £50 is account credit rather than cash and only lands once supply actually moves; the sign-up must use the referral link, since a link supplied afterwards is normally refused; UK unit rates move with the Ofgem cap, and the page notes the cap rising £443 to £2,166 a year on 1 January 2027, so do not pick a pricier tariff just for the £50; no end date is published, so the offer can close at any time.",
+  "content": "So Energy pays £50 to each side when a new customer switches in through an existing customer's referral link. The friend picks a fixed tariff, submits the switch through that link, and once the switch completes and supply starts, £50 credit lands in both accounts. The official page puts no limit on how many people one customer can refer, and it publishes no end date, so the offer stands until So Energy withdraws it. The same page flags the Ofgem price cap rising £443 to £2,166 a year on 1 January 2027, which is worth weighing against the credit.",
+  "steps": [
+   "Ask a current So Energy customer for their referral link, found in their energy account",
+   "Sign up through that link on a fixed tariff and submit the switch",
+   "Wait for the switch to complete and supply to start",
+   "Check both accounts, where £50 credit is applied to each"
+  ],
+  "meta_desc": "So Energy referral: switch with a referral link and both sides get £50 account credit once supply starts, on a 100% renewable fixed tariff.",
+  "source": "So Energy's referral page (read 20 December 2026: share the link, the friend signs up with it, £50 each once supply starts, unlimited referrals, no end date shown) + the r/beermoneyuk post of 19 December 2026 for the same offer",
+  "brand_en": "So Energy"
  }
 }

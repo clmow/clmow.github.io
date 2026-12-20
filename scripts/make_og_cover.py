@@ -127,7 +127,7 @@ def coupon_icon(img: Image.Image, cx: int, cy: int, size: int) -> None:
 def brand_row(img: Image.Image, d: ImageDraw.ImageDraw, en: bool = False) -> None:
     icon = Image.open(ICON).convert("RGBA").resize((30, 30), Image.LANCZOS)
     img.alpha_composite(icon, (78, 82))
-    text(d, (118, 97), "clmow.github.io", 21, INK3, anchor="lm", en=en)
+    text(d, (118, 97), "bricksub.com", 21, INK3, anchor="lm", en=en)
 
 
 def chips(d: ImageDraw.ImageDraw, items: list[str], y: int = 392, en: bool = False,
@@ -159,7 +159,7 @@ def compose_zh() -> Image.Image:
     d = ImageDraw.Draw(img)
 
     # 主标题
-    text(d, (74, 158), "羊毛情报局", 104, INK, bold=2)
+    text(d, (74, 158), "CLMOW", 104, INK, bold=2)
     text(d, (80, 300), "全球免费资源与优惠情报", 40, INK2)
 
     # 五个分类胶囊（Ur.io 最新文案，勿改字序）
@@ -179,7 +179,7 @@ def compose_en() -> Image.Image:
     brand_row(img, d, en=True)
     d = ImageDraw.Draw(img)
 
-    title = "BrickSub"
+    title = "CLMOW"
     t_size = fit_size(d, title, 100, 660, en=True)
     text(d, (74, 144), title, t_size, INK, bold=3, en=True)
 

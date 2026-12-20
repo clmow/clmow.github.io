@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""羊毛情报局 — 静态页面生成器。
+"""CLMOW — 静态页面生成器。
 
 读取 data/deals.json 与 data/meta.json，生成纯静态 index.html
 （卡片全部是真实 HTML，方便搜索引擎抓取；筛选 / 手风琴 / 折叠由 app.js 增强）。
@@ -137,7 +137,7 @@ try:
 except ImportError:  # Pillow 缺失时图标退化为字母块，不阻塞构建
     Image = None  # type: ignore[assignment]
 
-FAV_UA = "Mozilla/5.0 (compatible; YangMaoBot/1.0; +https://clmow.github.io/)"
+FAV_UA = "Mozilla/5.0 (compatible; YangMaoBot/1.0; +https://bricksub.com/)"
 FAV_SIZE = 48
 FAV_QUALITY = 82
 FAV_METHOD = 6
@@ -162,17 +162,17 @@ CONSENT_REQUIRED = "1"
 # ------------------------------------------------ 站点身份（Google 站点名 / 图标）
 # Google 每个 hostname（域或子域）只认一个站点名，而且不支持子目录级：/en/ 是子目录，
 # 只能沿用根域的名字。所以两个首页共用同一个 WebSite 节点——@id 固定在根域 #website，
-# name 用主名 BrickSub，alternateName 依次给出中文名与域名，让 Google 自己挑。
+# name 用主名 CLMOW，alternateName 依次给出中文名与域名，让 Google 自己挑。
 # /en/ 不再单独声明另一个站名的 WebSite（那会跟根域的站点名互相打架，
 # Google 打架时直接退回平台名 GitHub）。改主名只需要动这三行。
 SITE_WEB_ID = SITE_URL + "#website"
-# 2026-12-07 站长第二次拍板：主名改回 BrickSub（与域名一致）——JSON-LD 的 WebSite name 与
+# 2026-12-07 站长第二次拍板：主名改回 CLMOW（与域名一致）——JSON-LD 的 WebSite name 与
 # 全站 og:site_name（中英统一）都取这个常量；<title>、H1、页头 Logo、页脚与 Organization 用
-# 各自语言的内容名（羊毛情报局 / BrickSub）。2026-12-12 站长下令「站内旧英文品牌全改 BrickSub」，
-# 英文内容名换成 BrickSub，alternateName 里的旧英文名同时撤掉。
-SITE_WEB_NAME = "BrickSub"
+# 各自语言的内容名（CLMOW / CLMOW）。2026-12-12 站长下令「站内旧英文品牌全改 CLMOW」，
+# 英文内容名换成 CLMOW，alternateName 里的旧英文名同时撤掉。
+SITE_WEB_NAME = "CLMOW"
 # 备用名顺序有意义：Google 按顺序挑写得最像站点名的那个，中文名在前、英文名随后。
-SITE_WEB_ALT = ["羊毛情报局", "clmow.github.io"]
+SITE_WEB_ALT = ["CLMOW", "clmow.github.io"]
 
 
 def ld_json(obj, **kw) -> str:
@@ -786,7 +786,7 @@ ZH_DESC = (
     "全球优惠与免费资源情报平台，持续收录并人工核验免费 AI Token、Crypto 空投、海外银行开户奖励、"
     "跨境汇款优惠、免费 VPS 和 eSIM 流量。提供参与条件、适用地区、领取步骤、官方来源与截止时间。"
 )
-EN_TITLE = "BrickSub – Free AI Credits, eSIM Trials & Bank Bonuses"
+EN_TITLE = "CLMOW – Free AI Credits, eSIM Trials & Bank Bonuses"
 EN_DESC = (
     "Hand-checked free deals that still work: free AI credits, eSIM trial data, VPS and bank "
     "bonuses, each with cost, region and deadline."
@@ -1209,7 +1209,7 @@ _ADBLOCK_RECOVERY = (
 # 现在：后台切「Enable with JS Snippet installation」，beacon 改由这里内联判断后才动态插入，
 # 与 AdSense loader 同一套写法、同一道门；没有标记时与官方 snippet 等价（beacon.min.js +
 # data-cf-beacon 里的 token）。代价：动态插入比边缘注入晚一点，首屏前就离开的极短停留可能不计，
-# 换来调试流量彻底不进统计。token 是 clmow.github.io 在 Web Analytics 的站点 tag，不是密钥；换站点才要改。
+# 换来调试流量彻底不进统计。token 是 bricksub.com 在 Web Analytics 的站点 tag，不是密钥；换站点才要改。
 _CF_BEACON_TOKEN = "f0bf781ae01a42b3b256774125d28cb2"
 
 
@@ -4089,7 +4089,7 @@ def render_deal_page(deal: dict, en: dict, lang: str, today, en_map: dict, relat
         ui("dp_switch_aria_zh") if is_en else ui("dp_switch_aria")
     )
     canon = deal_url(deal_id, lang)
-    site_name = "BrickSub" if is_en else "羊毛情报局"
+    site_name = "CLMOW" if is_en else "CLMOW"
     page_title = _SHORT_TITLES.get((lang, deal_id)) or titled(title_text, is_en)
     seo_title = page_title
 
@@ -4886,7 +4886,7 @@ def render_legal_page(kind: str, lang: str, today) -> str:
     set_lang(lang)
     is_en = lang == "en"
     page = LEGAL_PAGES[kind][lang]
-    site_name = "BrickSub" if is_en else "羊毛情报局"
+    site_name = "CLMOW" if is_en else "CLMOW"
     home = "/en/" if is_en else "/"
     canon = SITE_URL + legal_path(kind, lang)
     other_lang = "zh" if is_en else "en"
@@ -5064,7 +5064,7 @@ def write_legal_pages(today) -> int:
 # 已定口径：示例占位站全删、首条放真站（冷川档案馆）；「写信申请」换成表单直投现有 GAS
 # （Deal Hunter Submit，字段照对方友链表的四项）；不写联系邮箱。
 # 样式全部 .fl- 前缀、随页面内联，全站 style.min.css / detail.min.css 一个字都不动。
-# 2026-12-10 站长点名（手机截图）：≤768px 头图区 H1（友情链接 / Links）在左、BrickSub 标志在右
+# 2026-12-10 站长点名（手机截图）：≤768px 头图区 H1（友情链接 / Links）在左、CLMOW 标志在右
 # 同一行并排，标志缩到与标题行相称（120px 宽 ≈ 29px 高，与 23px 的 H1 行同高）；桌面端仍是
 # flex 一行、标志 240px，一个字不动。手机端靠 display:contents 把文案 div 拆成 grid 项：H1 与标志
 # 进第 1 行，导语与计数各占整行；老浏览器不认 contents 时退回「左文案块 / 右标志」两列，同样并排。
@@ -5223,7 +5223,7 @@ def render_links_page(lang: str, today) -> str:
     is_en = lang == "en"
     page = LINKS_PAGE[lang]
     form = page["form"]
-    site_name = "BrickSub" if is_en else "羊毛情报局"
+    site_name = "CLMOW" if is_en else "CLMOW"
     home = "/en/" if is_en else "/"
     canon = SITE_URL + legal_path("links", lang)
     other_lang = "zh" if is_en else "en"
@@ -5529,7 +5529,7 @@ def render_linkbio_page(lang: str, today) -> str:
     set_lang(lang)
     is_en = lang == "en"
     page = LINKBIO_PAGE[lang]
-    site_name = "BrickSub" if is_en else "羊毛情报局"
+    site_name = "CLMOW" if is_en else "CLMOW"
     home = "/en/" if is_en else "/"
     canon = SITE_URL + legal_path("i", lang)
     other_lang = "zh" if is_en else "en"
@@ -5913,11 +5913,11 @@ def short_title(
 # 2026-12-05 审计 L5：整条 <title>（含「 · 站名」后缀）也守 _TITLE_MAX（中文显示宽度 34 / 英文 60 字符），
 # 否则搜索结果把后缀截掉。做法是改后缀策略而不是手改标题：先给正文留出后缀的宽度再收短；
 # 收短后正文剩不到上限的六成（只剩品牌名）时宁可不带后缀，正文按原上限收。
-# 2026-12-10 站长拍板：英文 <title> 后缀统一「| BrickSub」——品牌词 bricksub 28 天 230 展只 21 击，
+# 2026-12-10 站长拍板：英文 <title> 后缀统一「| CLMOW」——品牌词 bricksub 28 天 230 展只 21 击，
 # 标题写旧英文品牌让搜索者以为点错站。当天只动 <title>：og:site_name 与 JSON-LD 的 name/alternateName
-# 不动，页面上的可见品牌文字（logo、H1、页脚）也不动。2026-12-12 站长下令站内旧英文品牌全改 BrickSub，
-# 可见品牌与 SEO 字段一起改（见 SITE_WEB_ALT 一节），标题后缀仍是「| BrickSub」。中文侧仍是「· 羊毛情报局」。
-_SITE_NAMES = {"en": "BrickSub", "zh": "羊毛情报局"}
+# 不动，页面上的可见品牌文字（logo、H1、页脚）也不动。2026-12-12 站长下令站内旧英文品牌全改 CLMOW，
+# 可见品牌与 SEO 字段一起改（见 SITE_WEB_ALT 一节），标题后缀仍是「| CLMOW」。中文侧仍是「· CLMOW」。
+_SITE_NAMES = {"en": "CLMOW", "zh": "CLMOW"}
 _SUFFIX_SEP = {"en": " | ", "zh": " · "}
 
 
@@ -7950,7 +7950,7 @@ def render_category_page(
         else CAT_META[slug]["label"]
     )
 
-    site_name = "BrickSub" if is_en else "羊毛情报局"
+    site_name = "CLMOW" if is_en else "CLMOW"
     home = "/en/" if is_en else "/"
     canon = cat_url(slug, lang)
     other_lang = "zh" if is_en else "en"
@@ -9764,7 +9764,7 @@ def esim_qr_html_v2(lang: str, cfg: dict | None = None) -> str:
         '<div class="eq2-band">'
         '<div class="eq2-head">'
         f'<span class="eq2-logo"><img src="/assets/img/esimqr/logo.webp?v={logo_v}" width="620" height="159" '
-        f'alt="clmow.github.io" decoding="async" fetchpriority="low"></span>'
+        f'alt="CLMOW.com" decoding="async" fetchpriority="low"></span>'
         f'<p class="eq2-slogan"><span>{e(ui["slogan"])}</span></p>'
         '<svg class="eq2-trail" viewBox="0 0 70 26" aria-hidden="true" focusable="false">'
         '<path d="M2 22C18 8 40 4 64 11" fill="none" stroke="#EFA24B" stroke-width="2.4" '
@@ -10168,7 +10168,7 @@ def render_prose_guide_page(guide: dict, deals_by_id: dict, en_map: dict, today,
     # 常见问题折叠（2026-12-14 推广到全部指南）：有 acc 问答块的页面才注入 FAQ_ACC_CSS；
     # 枢纽页（本来就有 game-toc）也走这条，样式与拆之前逐字一致。
     has_faq_acc = any(b.get("acc") for sec in guide["sections"] for b in sec["blocks"])
-    site_name = "BrickSub" if is_en else "羊毛情报局"
+    site_name = "CLMOW" if is_en else "CLMOW"
     home = "/en/" if is_en else "/"
     canon = guide_url(slug, lang)
     other = "zh" if is_en else "en"
@@ -10712,7 +10712,7 @@ def render_guides_index_page(today, lang: str, deals_by_id: dict | None = None, 
     # 2026-12-05 Jun：底部 .gd-cta 不放「回首页看全部优惠」（指南页底部一律不回首页），只留怀旧小屋。
     set_lang(lang)
     is_en = lang == "en"
-    site_name = "BrickSub" if is_en else "羊毛情报局"
+    site_name = "CLMOW" if is_en else "CLMOW"
     home = "/en/" if is_en else "/"
     total_pages = gi_total_pages(lang)
     canon = SITE_URL + gi_page_path(lang, page)
@@ -11101,7 +11101,7 @@ def render_archive_page(archived: list[dict], en_map: dict, today, lang: str,
     lead = U["archive_lead"][pick].format(n=n)
     desc = fit_description(U["archive_desc"][pick])
 
-    site_name = "BrickSub" if is_en else "羊毛情报局"
+    site_name = "CLMOW" if is_en else "CLMOW"
     home = "/en/" if is_en else "/"
     canon = archive_url(lang)
     other_lang = "zh" if is_en else "en"
@@ -12687,11 +12687,11 @@ def main() -> None:
         index_url = f"/data/{index_name}?v={hashlib.sha1(index_bytes).hexdigest()[:8]}"
 
 
-        title = EN_TITLE if is_en else "羊毛情报局 - 全球免费资源、AI额度、VPS、eSIM与返现奖励"
+        title = EN_TITLE if is_en else "CLMOW - 全球免费资源、AI额度、VPS、eSIM与返现奖励"
         desc = EN_DESC if is_en else ZH_DESC
-        og_title = EN_TITLE if is_en else "羊毛情报局 · 全球优惠与免费额度情报"
+        og_title = EN_TITLE if is_en else "CLMOW · 全球优惠与免费额度情报"
         og_desc = EN_OG_DESC if is_en else "每日核验的全球优惠导航：AI 工具大全、Crypto 空投与积分、海外银行·U卡·跨境汇款、全球 VPS 与云资源、全球 eSIM 指南、软件与数字服务。价值、门槛、截止时间一眼看清，直达官方链接。"
-        site_name = "BrickSub" if is_en else "羊毛情报局"
+        site_name = "CLMOW" if is_en else "CLMOW"
         home = "/en/" if is_en else "/"
         canonical = SITE_URL + ("en/" if is_en else "")
 
@@ -13171,12 +13171,12 @@ html:not(.js) .module:not(.hot-strip) .pager-bar{{ display: none; }}</style></no
     if bad_titles:
         print(
             f"英文页 <title> 出现旧品牌「Deal Hunter」{len(bad_titles)} 个，已停止构建"
-            "（后缀应为「| BrickSub」，由 _SITE_NAMES / _suffix 决定）：",
+            "（后缀应为「| CLMOW」，由 _SITE_NAMES / _suffix 决定）：",
             file=sys.stderr,
         )
         for rel, title in bad_titles[:20]:
             print(f"  · {rel}：{title}", file=sys.stderr)
-            print(f"::error file={rel}::<title> 含旧品牌「Deal Hunter」，应为「| BrickSub」：{title}",
+            print(f"::error file={rel}::<title> 含旧品牌「Deal Hunter」，应为「| CLMOW」：{title}",
                   file=sys.stderr)
         if len(bad_titles) > 20:
             print(f"  … 另 {len(bad_titles) - 20} 个", file=sys.stderr)
@@ -13294,8 +13294,8 @@ def render_404_page(today) -> str:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 {security_meta()}
-<title>{e("页面走丢了 · 羊毛情报局")}</title>
-<meta name="description" content="{e("这个页面不存在：链接可能已过期或活动已下架。回到羊毛情报局首页、站内搜索、分类目录或怀旧小屋继续找在架的免费资源与优惠。")}">
+<title>{e("页面走丢了 · CLMOW")}</title>
+<meta name="description" content="{e("这个页面不存在：链接可能已过期或活动已下架。回到CLMOW首页、站内搜索、分类目录或怀旧小屋继续找在架的免费资源与优惠。")}">
 {nf_head_script}
 <meta name="robots" content="noindex, follow">
 <meta name="theme-color" content="#FAF4EC">
@@ -13304,17 +13304,17 @@ def render_404_page(today) -> str:
 <meta property="og:site_name" content="{SITE_WEB_NAME}">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
-<meta property="og:title" content="{e("页面走丢了 · 羊毛情报局")}">
-<meta property="og:description" content="{e("这个页面不存在：链接可能已过期或活动已下架。回到羊毛情报局首页、站内搜索、分类目录或怀旧小屋继续找在架的免费资源与优惠。")}">
+<meta property="og:title" content="{e("页面走丢了 · CLMOW")}">
+<meta property="og:description" content="{e("这个页面不存在：链接可能已过期或活动已下架。回到CLMOW首页、站内搜索、分类目录或怀旧小屋继续找在架的免费资源与优惠。")}">
 <meta property="og:url" content="{SITE_URL}">
 <meta property="og:image" content="{OG_IMAGE}?v={OG_IMAGE_VER}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:alt" content="羊毛情报局 · 每日核验的全球优惠情报">
+<meta property="og:image:alt" content="CLMOW · 每日核验的全球优惠情报">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{e("页面走丢了 · 羊毛情报局")}">
-<meta name="twitter:description" content="{e("这个页面不存在：链接可能已过期或活动已下架。回到羊毛情报局首页、站内搜索、分类目录或怀旧小屋继续找在架的免费资源与优惠。")}">
+<meta name="twitter:title" content="{e("页面走丢了 · CLMOW")}">
+<meta name="twitter:description" content="{e("这个页面不存在：链接可能已过期或活动已下架。回到CLMOW首页、站内搜索、分类目录或怀旧小屋继续找在架的免费资源与优惠。")}">
 <meta name="twitter:image" content="{OG_IMAGE}?v={OG_IMAGE_VER}">
 
 <link rel="icon" href="/favicon.ico" sizes="48x48">

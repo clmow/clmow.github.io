@@ -94,10 +94,10 @@ body_en: |
 
   When the QR code will not install or the model is uncertain, start here:
 
-  - [eSIM compatible phones and devices 2026](https://clmow.github.io/en/guides/esim-compatible-phones-devices-list/): check your model and region, and that the phone is unlocked.
-  - [Fixing eSIM activation errors 3, 8 and timeouts](https://clmow.github.io/en/guides/fix-esim-activation-errors-3-8-timeout/): what to do when the QR code will not install.
-  - [eSIM deals on this site](https://clmow.github.io/en/#esim): free and low-cost data plans still live.
-  - [Banking and credit card benefits](https://clmow.github.io/en/#bank): what to check before applying for a card.
+  - [eSIM compatible phones and devices 2026](https://bricksub.com/en/guides/esim-compatible-phones-devices-list/): check your model and region, and that the phone is unlocked.
+  - [Fixing eSIM activation errors 3, 8 and timeouts](https://bricksub.com/en/guides/fix-esim-activation-errors-3-8-timeout/): what to do when the QR code will not install.
+  - [eSIM deals on this site](https://bricksub.com/en/#esim): free and low-cost data plans still live.
+  - [Banking and credit card benefits](https://bricksub.com/en/#bank): what to check before applying for a card.
 
   ## Sources
 
@@ -186,10 +186,10 @@ body_en: |
 
 装不上或机型不确定时，先看这几篇：
 
-- [2026 支持 eSIM 的手机与设备清单](https://clmow.github.io/guides/esim-compatible-phones-devices-list/)：先确认机型和地区版本支持 eSIM，且没有运营商锁。
-- [eSIM 安装与激活失败全解](https://clmow.github.io/guides/fix-esim-activation-errors-3-8-timeout/)：扫码报错 3、8 或超时的排查步骤。
-- [站内 eSIM 分类](https://clmow.github.io/#esim)：还在线的免费与低价流量条目。
-- [银行与信用卡权益](https://clmow.github.io/#bank)：办卡前先看这一类。
+- [2026 支持 eSIM 的手机与设备清单](https://bricksub.com/guides/esim-compatible-phones-devices-list/)：先确认机型和地区版本支持 eSIM，且没有运营商锁。
+- [eSIM 安装与激活失败全解](https://bricksub.com/guides/fix-esim-activation-errors-3-8-timeout/)：扫码报错 3、8 或超时的排查步骤。
+- [站内 eSIM 分类](https://bricksub.com/#esim)：还在线的免费与低价流量条目。
+- [银行与信用卡权益](https://bricksub.com/#bank)：办卡前先看这一类。
 
 ## 来源与参考
 

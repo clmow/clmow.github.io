@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""羊毛情报局 — IndexNow 提交（Bing 等）。
+"""CLMOW — IndexNow 提交（Bing 等）。
 
 默认只推「有变化」的 URL：拿当前 sitemap 分片里每个 <loc> 的 <lastmod>，与基线比较，
 新出现的 URL 或 lastmod 变了的 URL 才提交（IndexNow 只建议推送新增 / 有改动的页面，
@@ -24,8 +24,8 @@
 规则：
   · `/404.html` 带 noindex，推它只会让搜索引擎多抓一遍无效页，永远排除；
   · 任何以 `indexnow-` 开头的临时 JSON / 非站点路径一律跳过；
-  · `www.clmow.github.io` 与 `http://` 一律改写成 `https://clmow.github.io/`（请求体的 host 只能是
-    clmow.github.io，混进别的 host 整批都会被拒），其它域名直接丢弃；
+  · `www.bricksub.com` 与 `http://` 一律改写成 `https://bricksub.com/`（请求体的 host 只能是
+    bricksub.com，混进别的 host 整批都会被拒），其它域名直接丢弃；
   · IndexNow 单次请求上限 10,000 条，这里按 1,000 条一批，稳妥且便于看状态码。
 """
 from __future__ import annotations
@@ -41,7 +41,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://clmow.github.io"
+SITE = "https://bricksub.com"
 KEY = "e4ecde03aa1a475c932d455016e9b95b"
 ENDPOINT = "https://api.indexnow.org/indexnow"
 BATCH = 1000
@@ -149,7 +149,7 @@ def clean(urls: list[str]) -> list[str]:
             continue
         if u.startswith("/"):
             u = SITE + u
-        # www 与 http 统一改写成 https://clmow.github.io/：请求体的 host 写死为 clmow.github.io，
+        # www 与 http 统一改写成 https://bricksub.com/：请求体的 host 写死为 bricksub.com，
         # 混进别的 host 会让整批被拒；其它域名一律丢弃
         u = re.sub(r"^https?://(?:www\.)?bricksub\.com(?=/|$)", SITE, u)
         if not u.startswith(SITE + "/"):
@@ -173,7 +173,7 @@ def submit(urls: list[str], endpoint: str = ENDPOINT) -> int:
         chunk = urls[i:i + BATCH]
         body = json.dumps(
             {
-                "host": "clmow.github.io",
+                "host": "bricksub.com",
                 "key": KEY,
                 "keyLocation": f"{SITE}/{KEY}.txt",
                 "urlList": chunk,
@@ -185,7 +185,7 @@ def submit(urls: list[str], endpoint: str = ENDPOINT) -> int:
             headers={
                 "Content-Type": "application/json; charset=utf-8",
                 # 2026-12-07 站长口径：别伪装浏览器 UA，用自己的产品署名（IndexNow 不要求 UA）
-                "User-Agent": "BrickSubIndexNow/1.0",
+                "User-Agent": "CLMOWIndexNow/1.0",
             },
         )
         code, retry_after = _post(req)

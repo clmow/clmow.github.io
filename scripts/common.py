@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""羊毛情报局 — 共享常量与工具。
+"""CLMOW — 共享常量与工具。
 
 所有与时间、日期、类别、状态有关的规则都放在这里，
 maintain_deals.py 与 build_site.py 共用，避免两处口径不一致。
@@ -40,7 +40,7 @@ SITEMAP_SHARD_RE = re.compile(r"^sitemap-(\d+)\.xml$")
 OUT = ROOT / "index.html"
 FAV_DIR = ROOT / "assets" / "fav"
 
-SITE_URL = "https://clmow.github.io/"   # 2026-11-30 自定义域名 clmow.github.io（GitHub Pages 自定义域 + Cloudflare 灰云 CNAME；2026-11-30 由上一自定义域名二次迁移）
+SITE_URL = "https://clmow.github.io/"   # 2026-11-30 自定义域名 bricksub.com（GitHub Pages 自定义域 + Cloudflare 灰云 CNAME；2026-11-30 由上一自定义域名二次迁移）
 
 OG_IMAGE = SITE_URL + "assets/og-cover.jpg"
 OG_IMAGE_EN = SITE_URL + "assets/og-cover-en.jpg"

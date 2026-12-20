@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""羊毛情报局 — 结构化数据体检（JSON-LD）。
+"""CLMOW — 结构化数据体检（JSON-LD）。
 
 构建产物里每一段 `<script type="application/ld+json">` 都必须是合法 JSON，
 而且关键类型的字段要齐：
@@ -7,15 +7,15 @@
   · 详情页（`d/<id>/`、`en/d/<id>/`）：必须有 WebPage + Article + BreadcrumbList；2026-12-05 起**不得**出现
     Product / Offer（优惠不是在售商品，GSC 商家信息会报缺运费 / 退货政策）；
     2026-12-06 起 HowTo 全部退役（Google 已下线该富结果），统一由 Article 承担；
-  · 全站：任何页面都不得出现 Product / Offer；BreadcrumbList 每项 item 必须以 https://clmow.github.io/ 开头；
+  · 全站：任何页面都不得出现 Product / Offer；BreadcrumbList 每项 item 必须以 https://bricksub.com/ 开头；
   · 分类目录页（`category/<slug>/`、`en/category/<slug>/`）：CollectionPage + ItemList；
   · 常青指南页（`guides/<slug>/`、`en/guides/<slug>/`）：Article + BreadcrumbList；只发一种语言的文章给缺的那版写的
     noindex 跳转占位页豁免（同 d/ 的跳转页）；
     带对比表（`.gd-table`）的榜单式指南还必须有 ItemList（推荐条目逐条带 position / name /
     url 指向站内详情页）；两种指南都不得出现 Product / Offer。
   · 首页（`/`、`/en/`）：ItemList；站点名由根首页唯一的 WebSite 节点承担——中文首页必须声明
-    `name`（BrickSub）与 `alternateName`（含羊毛情报局 / clmow.github.io），英文首页不得再声明第二个 WebSite，
-    只允许用 isPartOf 引用根域 `https://clmow.github.io/#website`；任何页面的 WebSite 引用都必须是这个 @id。
+    `name`（CLMOW）与 `alternateName`（含CLMOW / bricksub.com），英文首页不得再声明第二个 WebSite，
+    只允许用 isPartOf 引用根域 `https://bricksub.com/#website`；任何页面的 WebSite 引用都必须是这个 @id。
 
 为什么单独一个脚本：手写模板里少一个逗号、某个字段拼出了 `</script>`、
 或者 HowTo 只在部分页面生成，肉眼看不出来，Google 那边却是静默不收录。
@@ -36,13 +36,14 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT / "scripts") not in sys.path:
     sys.path.insert(0, str(ROOT / "scripts"))
 
-BREADCRUMB_PREFIX = "https://clmow.github.io/"
+from common import SITE_URL  # 2026-12-20：canonical 换成 clmow.github.io，前缀与备用名跟着 SITE_URL 走，不再写死旧域名
+BREADCRUMB_PREFIX = SITE_URL
 
 # 站点名（Google SERP 的站点名）：只在根首页声明一个 WebSite 节点，@id 固定；其余页面只能引用。
 # 与 build_site.py 的 SITE_WEB_ID / SITE_WEB_NAME / SITE_WEB_ALT 保持一致，改动两边一起改。
 WEB_ID = BREADCRUMB_PREFIX + "#website"
-WEB_NAME = "BrickSub"
-WEB_ALT = ("羊毛情报局", "clmow.github.io")
+WEB_NAME = "CLMOW"
+WEB_ALT = ("CLMOW", "clmow.github.io")
 
 _LD_RE = re.compile(
     r'<script type="application/ld\+json">(.*?)</script>', re.S
@@ -321,7 +322,7 @@ def check_jsonld(
         for banned in ("Product", "Offer"):
             if banned in types and not rel.startswith(("d/", "en/d/")):
                 errors.append(f"{rel}：不应带 {banned} 结构化数据")
-        # 全站：BreadcrumbList 每一项的 item 必须是 https://clmow.github.io/ 开头的完整网址
+        # 全站：BreadcrumbList 每一项的 item 必须是 https://bricksub.com/ 开头的完整网址
         # （2026-12-05 GSC 面包屑报错：首页项曾是相对地址 "/" / "/en/"）。没有 item 的末项不查。
         for crumb in [n for node in objects for n in _walk_type(node, "BreadcrumbList")]:
             elems = crumb.get("itemListElement")
@@ -523,7 +524,7 @@ def main() -> None:
     print(
         f"JSON-LD 全部合法：{total} 个详情页（WebPage + Article + Breadcrumb，无 HowTo/Product/Offer）、{cats} 个分类目录页、"
         f"{guides} 个常青指南页（Article + Breadcrumb）、2 个指南汇总页（CollectionPage + ItemList）、"
-        f"2 个归档列表页、2 个首页（站点名 BrickSub（备用 羊毛情报局 / clmow.github.io） 由根域唯一 WebSite 节点承担）"
+        f"2 个归档列表页、2 个首页（站点名 CLMOW（备用 CLMOW / bricksub.com） 由根域唯一 WebSite 节点承担）"
     )
 
 

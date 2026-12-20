@@ -761,7 +761,7 @@ def render_country(country: dict, model: dict, content: dict, today: date,
 {B.security_meta()}
 <title>{E(seo_title)}</title>
 <meta name="description" content="{E(desc)}">
-<meta name="author" content="BrickSub">
+<meta name="author" content="CLMOW">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#FAF4EC">
 <link rel="canonical" href="{url}">
@@ -804,7 +804,7 @@ def render_country(country: dict, model: dict, content: dict, today: date,
 
 <header class="topbar">
   <div class="shell topbar-in">
-    <a class="brand" href="/en/" aria-label="BrickSub home">
+    <a class="brand" href="/en/" aria-label="CLMOW home">
       <img class="brand-mark" src="/assets/favicon-96.png" alt=""
            width="30" height="30" decoding="async">
       <span class="brand-text">
@@ -865,7 +865,7 @@ def render_country(country: dict, model: dict, content: dict, today: date,
 {unl_block(model["unl_long"], "Per day")}
 </section>
 
-{f'<section class="dp-sec"><h2>Live eSIM deals that stack</h2><p>Codes and free trials we track elsewhere on the site, checked today — these are what the price lists above do not show. We do not apply them to the prices above, because a code can stop working at any time.</p><div class="cmp-deals">{deals_html}</div><p class="cmp-note"><a href="/en/category/esim/">All eSIM deals on BrickSub ›</a></p></section>' if deals_n else ''}
+{f'<section class="dp-sec"><h2>Live eSIM deals that stack</h2><p>Codes and free trials we track elsewhere on the site, checked today — these are what the price lists above do not show. We do not apply them to the prices above, because a code can stop working at any time.</p><div class="cmp-deals">{deals_html}</div><p class="cmp-note"><a href="/en/category/esim/">All eSIM deals on CLMOW ›</a></p></section>' if deals_n else ''}
 
 <section class="dp-sec">
 <h2>How we priced this</h2>
@@ -1102,7 +1102,7 @@ def render_duration(country: dict, model: dict, days: int, today: date) -> tuple
 {B.vector_defs()}
 <header class="topbar">
   <div class="shell topbar-in">
-    <a class="brand" href="/en/" aria-label="BrickSub home">
+    <a class="brand" href="/en/" aria-label="CLMOW home">
       <img class="brand-mark" src="/assets/favicon-96.png" alt="" width="30" height="30" decoding="async">
       <span class="brand-text"><span class="brand-name">{B.ui('brand')}</span><span class="brand-sub">{B.ui('brand_sub')}</span></span>
     </a>
@@ -1252,7 +1252,7 @@ def render_hub(countries: list[dict], models: dict[str, dict], today: date) -> s
 {B.vector_defs()}
 <header class="topbar">
   <div class="shell topbar-in">
-    <a class="brand" href="/en/" aria-label="BrickSub home">
+    <a class="brand" href="/en/" aria-label="CLMOW home">
       <img class="brand-mark" src="/assets/favicon-96.png" alt="" width="30" height="30" decoding="async">
       <span class="brand-text">
         <span class="brand-name">{B.ui('brand')}</span>
@@ -1416,7 +1416,7 @@ def md_for_duration(country: dict, model: dict, days: int, dm: dict) -> str:
 def write_llms(entries: list[tuple[str, str, str]]) -> None:
     """根 /llms.txt：一页一行（URL + 一句话）。entries = [(url, title, summary)]。"""
     lines = [
-        "# BrickSub — eSIM prices",
+        "# CLMOW — eSIM prices",
         "",
         "> eSIM plan prices read from each provider's own page, per GB and per day calculated, "
         "with the date each price was read and the unlimited speed caps where the provider publishes them. "

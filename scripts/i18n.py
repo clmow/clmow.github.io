@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""羊毛情报局 — 界面文案（中英成对维护，构建时按页面语言取一侧）。
+"""CLMOW — 界面文案（中英成对维护，构建时按页面语言取一侧）。
 
 界面文案全部以 (中文, English) 成对存放，build_site.py 渲染 `/` 时只取中文、
 渲染 `/en/` 时只取英文（经 `bi()` / `ui()`），页面里只有一份 DOM，不再成对内联。
@@ -18,9 +18,9 @@ EN_DATA = ROOT / "data" / "deals_en.json"
 # 界面文案：key -> (中文, English)
 U: dict[str, tuple[str, str]] = {
     # 品牌 / 顶栏
-    "brand": ("羊毛情报局", "BrickSub"),
+    "brand": ("CLMOW", "CLMOW"),
     "brand_sub": ("全球优惠 · 每日核验", "Global deals · verified daily"),
-    "brand_aria": ("羊毛情报局 首页", "BrickSub home"),
+    "brand_aria": ("CLMOW 首页", "CLMOW home"),
     # 顶栏右上角：「实操指南 / Guides」胶囊（2026-12-03 换掉 Blogger 徽标与 Sendwave 挂件，
     # 文案与 aria 见文件下方 top_guides / top_guides_aria）
     "search_open": ("搜索优惠、可用地区、类别…", "Search deals, regions, categories…"),
@@ -38,7 +38,7 @@ U: dict[str, tuple[str, str]] = {
     "lang_switch": ("EN", "中文"),
     "lang_switch_aria": ("切换为英文版", "Switch to Chinese"),
     # 首屏
-    "hero_h1": ("羊毛情报局•全球免费资源与优惠情报", "BrickSub"),
+    "hero_h1": ("CLMOW•全球免费资源与优惠情报", "CLMOW"),
     "hero_tag": ("AI·云·eSIM·海外卡羊毛",
                  "AI, cloud, eSIM & card deals"),
     # 首屏行内的 Telegram 群徽标是纯 SVG 图形（无可见文字），文案只用在 aria-label / title 上
@@ -179,7 +179,7 @@ U: dict[str, tuple[str, str]] = {
     "hand_tested": ("本站实测", "Tested by us"),
     "f_what": ("优惠内容", "What you get"),
     "cf_full": ("全文", "Full"),
-    "cf_foot": ("羊毛情报局", "BrickSub"),
+    "cf_foot": ("CLMOW", "CLMOW"),
     "f_conditions": ("参与条件", "Conditions"),
     "f_regions": ("适用地区", "Regions"),
     "f_period": ("开始及截止时间", "Starts & ends"),
@@ -244,7 +244,7 @@ U: dict[str, tuple[str, str]] = {
     "idx_retry": ("重试", "Retry"),
     # 单条独立详情页（/d/<id>/ 与 /en/d/<id>/）
     "dp_back": ("首页", "Home"),
-    "dp_back_aria": ("返回羊毛情报局首页", "Back to the BrickSub home page"),
+    "dp_back_aria": ("返回CLMOW首页", "Back to the CLMOW home page"),
     "dp_crumb_aria": ("面包屑", "Breadcrumb"),
     "dp_crumb_home": ("首页", "Home"),
     "dp_switch_aria": ("查看这一条的英文版", "Read this deal in English"),
@@ -326,14 +326,14 @@ U: dict[str, tuple[str, str]] = {
     "gi_crumb": ("实操指南", "Guides"),
     "gi_kicker": ("常青指南 · 2026", "EVERGREEN GUIDES · 2026"),
     "gi_title": (
-        "实操指南与避坑攻略：AI 额度、云服务、eSIM 与返现怎么领 · 羊毛情报局",
-        "Verified Guides: AI Credits, Free Cloud Tiers, eSIM & Cashback | BrickSub",
+        "实操指南与避坑攻略：AI 额度、云服务、eSIM 与返现怎么领 · CLMOW",
+        "Verified Guides: AI Credits, Free Cloud Tiers, eSIM & Cashback | CLMOW",
     ),
     # 2026-12-05 用户：描述覆盖现有全部专题（AI、云与托管、eSIM 流量、汇款返现、软件限免）
     "gi_desc": (
-        "羊毛情报局的全部实操指南：AI 订阅与免费 API 额度、AWS 等云服务与终身免费托管、"
+        "CLMOW的全部实操指南：AI 订阅与免费 API 额度、AWS 等云服务与终身免费托管、"
         "免费 eSIM 与流量、汇款与充值返现、软件限免。每篇按官方页面核验，写清额度、门槛、失败原因与替代方案。",
-        "Every BrickSub playbook: AI subscriptions and free API credits, free cloud tiers and hosting, "
+        "Every CLMOW playbook: AI subscriptions and free API credits, free cloud tiers and hosting, "
         "free eSIM data, remittance and top-up cashback, and software giveaways, each checked against official pages.",
     ),
     "gi_h1": ("实操指南与避坑攻略", "Verified Guides & Playbooks"),
@@ -369,10 +369,10 @@ U: dict[str, tuple[str, str]] = {
     "archive_title": ("怀旧小屋·已结束活动：历史优惠、开户奖励与免费额度查档",
                       "Nostalgia Corner · Ended offers: past bonuses, credits and freebies"),
     "archive_desc": (
-        "羊毛情报局归档页：全部已结束的活动按截止时间倒序排列，含免费 AI 额度、Crypto 空投、"
+        "CLMOW归档页：全部已结束的活动按截止时间倒序排列，含免费 AI 额度、Crypto 空投、"
         "海外银行开户奖励、跨境汇款、免费 VPS 与 eSIM 流量。点进任意一条可看参与门槛、适用地区与"
         "领取步骤；每条都保留独立详情页，当年发出去的链接仍能打开，长期供查档。",
-        "Every ended offer on BrickSub, newest deadlines first: free AI credits, crypto airdrops, "
+        "Every ended offer on CLMOW, newest deadlines first: free AI credits, crypto airdrops, "
         "bank bonuses, VPS and eSIM data, each with its own detail page.",
     ),
     "archive_h1": ("怀旧小屋·已结束活动", "Nostalgia Corner · Ended offers"),
@@ -400,7 +400,7 @@ U: dict[str, tuple[str, str]] = {
     "dp_deadline_only": ("{d}截止", "Ends {d}"),
     "dp_deadline_ended": ("已于{d}结束", "Ended {d}"),
     # 页脚
-    "foot_brand": ("羊毛情报局©{y}", "BrickSub © {y}"),
+    "foot_brand": ("CLMOW©{y}", "CLMOW © {y}"),
     "foot_updated": ("更新 {t}", "Updated {t}"),
     "foot_top": ("回到顶部 ↑", "Back to top ↑"),
     # 页脚只加这三个词，不做免责长句（Jun 的偏好：页脚保持紧凑）
@@ -448,8 +448,8 @@ CAT_EN = {
 CATEGORY_PAGE: dict[str, dict[str, tuple[str, str]]] = {
     "ai": {
         "h1": ("AI 工具免费额度与优惠大全", "Free AI Credits and AI Tool Deals"),
-        "title": ("AI工具免费额度大全：{n}个在架优惠 · 羊毛情报局",
-                  "Free AI Credits & Tools: {n} Live Offers | BrickSub"),
+        "title": ("AI工具免费额度大全：{n}个在架优惠 · CLMOW",
+                  "Free AI Credits & Tools: {n} Live Offers | CLMOW"),
         "lead": (
             "AI 工具大全收录 ChatGPT、Gemini、Claude、Cursor、Copilot 等 AI 工具与智能代理的免费额度、学生优惠"
             "和限时折扣，逐条核验后收录，标清实际到手价值、可用地区与截止时间。",
@@ -467,11 +467,11 @@ CATEGORY_PAGE: dict[str, dict[str, tuple[str, str]]] = {
     "bank": {
         # 2026-12-03：bank 定成业务小节（2026-12-04 起 5 节：开户奖励（含券商）/ 钱包与支付 /
         # 跨境汇款 / 积分返现 / 更多），H1、title、lead、desc 里把「券商与投资」「数字钱包」
-        # 一起写进去；句式仍是「关键词 + · 羊毛情报局」，不再出现「优惠大全」。
+        # 一起写进去；句式仍是「关键词 + · CLMOW」，不再出现「优惠大全」。
         "h1": ("海外银行开户奖励、券商投资、数字钱包返现与跨境汇款",
                "Bank Bonuses, Brokerage, Digital Wallets and Card Cashback · Transfers"),
-        "title": ("海外银行开户奖励大全：{n}个在架优惠 · 羊毛情报局",
-                  "Bank Bonuses & Cashback: {n} Live Offers | BrickSub"),
+        "title": ("海外银行开户奖励大全：{n}个在架优惠 · CLMOW",
+                  "Bank Bonuses & Cashback: {n} Live Offers | CLMOW"),
         "lead": (
             "海外银行·U卡·跨境汇款收录开户奖励、券商与投资账户开户礼、数字钱包与虚拟卡（U 卡）返现、"
             "返利平台与信用卡开卡礼，以及 Wise、Remitly、Taptap Send、Sendwave 等汇款通道，"
@@ -492,8 +492,8 @@ CATEGORY_PAGE: dict[str, dict[str, tuple[str, str]]] = {
     "crypto": {
         "h1": ("Crypto 空投、交易所新人奖励与积分计划大全",
                "Crypto Airdrops, Exchange Bonuses and Points Programs"),
-        "title": ("Crypto 空投与交易所新人奖励大全：任务空投、积分计划、交易赛 · 羊毛情报局",
-                  "Crypto airdrops, exchange bonuses and points | BrickSub"),
+        "title": ("Crypto 空投与交易所新人奖励大全：任务空投、积分计划、交易赛 · CLMOW",
+                  "Crypto airdrops, exchange bonuses and points | CLMOW"),
         "lead": (
             "Crypto 空投与积分收录交易所新人奖励、任务空投与积分计划，含 KYC 门槛、交易量要求与代币解锁规则；"
             "奖励多为返佣券或代币，到手金额不等于现金。",
@@ -511,8 +511,8 @@ CATEGORY_PAGE: dict[str, dict[str, tuple[str, str]]] = {
     "cloud": {
         "h1": ("免费 VPS、永久免费云服务器与免费域名优惠大全",
                "Free VPS, Always-Free Cloud and Domain Deals"),
-        "title": ("免费VPS、云服务与免费域名：{n}个在架优惠 · 羊毛情报局",
-                  "Free VPS & Cloud Credits ({my}): {n} Offers | BrickSub"),
+        "title": ("免费VPS、云服务与免费域名：{n}个在架优惠 · CLMOW",
+                  "Free VPS & Cloud Credits ({my}): {n} Offers | CLMOW"),
         "lead": (
             "全球 VPS · 云 · 域名收录永久免费实例、新人体验金、VPS 与主机折扣、二手转让、免费域名与 DNS，覆盖 Oracle、"
             "AWS、GCP、Azure、Hetzner、Cloudflare、Cloudflare Registrar、Namecheap 等主流云、主机与域名商，"
@@ -531,8 +531,8 @@ CATEGORY_PAGE: dict[str, dict[str, tuple[str, str]]] = {
     "esim": {
         "h1": ("免费 eSIM 流量与首单折扣大全",
                "Free eSIM Data and First-Order Discounts"),
-        "title": ("免费eSIM流量与首单折扣：{n}个在架优惠 · 羊毛情报局",
-                  "Free eSIM Data & Trials: {n} Live Offers | BrickSub"),
+        "title": ("免费eSIM流量与首单折扣：{n}个在架优惠 · CLMOW",
+                  "Free eSIM Data & Trials: {n} Live Offers | CLMOW"),
         "lead": (
             "全球 eSIM 指南收录免费试用流量与首单折扣，覆盖 Airalo、Holafly、Nomad、Saily、Ubigi 等，"
             "逐条标出可用国家或地区、流量额度与注册限制。",
@@ -549,8 +549,8 @@ CATEGORY_PAGE: dict[str, dict[str, tuple[str, str]]] = {
     "software": {
         "h1": ("学生免费软件、开发者礼包与订阅折扣大全",
                "Student Software, Developer Packs and Subscription Deals"),
-        "title": ("学生免费软件与开发者礼包：{n}个在架优惠 · 羊毛情报局",
-                  "Student Software & Dev Packs: {n} Live Offers | BrickSub"),
+        "title": ("学生免费软件与开发者礼包：{n}个在架优惠 · CLMOW",
+                  "Student Software & Dev Packs: {n} Live Offers | CLMOW"),
         "lead": (
             "软件与数字服务收录学生免费计划、开发者礼包、订阅折扣与其他数字服务优惠，覆盖 JetBrains、"
             "Notion、Figma、GitHub 等常用工具，写清资格审核与续期方式。",
@@ -1245,19 +1245,19 @@ LEGAL_UPDATED = "2026-12-03"
 LEGAL_PAGES: dict[str, dict[str, dict]] = {
     "about": {
         "zh": {
-            "title": "关于羊毛情报局 · 人工核验的全球优惠情报",
+            "title": "关于CLMOW · 人工核验的全球优惠情报",
             "desc": (
-                "羊毛情报局是一个人工核验的全球优惠情报站，覆盖 AI 工具大全、Crypto 空投与积分、"
+                "CLMOW是一个人工核验的全球优惠情报站，覆盖 AI 工具大全、Crypto 空投与积分、"
                 "海外银行·U卡·跨境汇款、全球 VPS 与云资源、全球 eSIM 指南、软件与数字服务六大分区，"
                 "每条写明价值、门槛、地区与截止时间，主按钮直达官方活动页。"
                 "过期活动会留在归档页，方便对照往年力度。"
             ),
             "updated": "2026-12-07",
-            "h1": "关于羊毛情报局",
+            "h1": "关于CLMOW",
             "lead": "一个人工核验的全球优惠情报站：只收录能追到官方条款的活动。",
             "sections": [
                 ("这是什么", [
-                    "羊毛情报局是一个人工核验的全球优惠情报站，覆盖六大分区：AI 工具大全、Crypto 空投与积分、"
+                    "CLMOW是一个人工核验的全球优惠情报站，覆盖六大分区：AI 工具大全、Crypto 空投与积分、"
                     "海外银行·U卡·跨境汇款、全球 VPS 与云资源、全球 eSIM 指南、软件与数字服务。",
                     "每条都写明可预期到手价值、参与门槛、可用地区与截止时间，主按钮直接指向官方活动页；"
                     "有社区原帖作为最早情报来源时，另给一个「原文链接」指过去。",
@@ -1286,17 +1286,17 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
             ],
         },
         "en": {
-            "title": "About: verified global deals | BrickSub",
+            "title": "About: verified global deals | CLMOW",
             "desc": (
-                "BrickSub is a hand-checked directory of global deals, each with its value, requirements, "
+                "CLMOW is a hand-checked directory of global deals, each with its value, requirements, "
                 "region and deadline and a link to the official page."
             ),
             "updated": "2026-12-07",
-            "h1": "About BrickSub",
+            "h1": "About CLMOW",
             "lead": "A hand-checked directory of global deals: only offers we can trace to official terms.",
             "sections": [
                 ("What this is", [
-                    "BrickSub is a hand-checked directory of global deals in six sections: AI Tools & Credits, "
+                    "CLMOW is a hand-checked directory of global deals in six sections: AI Tools & Credits, "
                     "Crypto Airdrops & Points, Global Banks, Cards & Transfers, Global VPS & Cloud, Global eSIM "
                     "Guide, and Software & Digital Services.",
                     "Every entry lists the expected value, the requirements, the regions it works in and the "
@@ -1335,10 +1335,10 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
     },
     "privacy": {
         "zh": {
-            "title": "隐私政策 · 羊毛情报局",
+            "title": "隐私政策 · CLMOW",
             "updated": "2026-12-13",
             "desc": (
-                "羊毛情报局是纯静态站点，没有账号也没有后端数据库。本页说明本站使用的 Cookie 与本地存储、"
+                "CLMOW是纯静态站点，没有账号也没有后端数据库。本页说明本站使用的 Cookie 与本地存储、"
                 "Google Analytics 4 统计、Google AdSense 广告与同意方式、GDPR 与 CCPA/CPRA 权利，以及如何联系我们。"
             ),
             "h1": "隐私政策",
@@ -1346,7 +1346,7 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
                     "两者在欧洲经济区、英国与瑞士默认关闭个性化，其他地区默认开启，都可以在页脚「Cookie 设置」随时关掉。",
             "sections": [
                 ("本站不收集登录信息", [
-                    "羊毛情报局是纯静态站点：没有账号、没有登录，也没有后端数据库。所有页面在发布前就构建成 HTML，"
+                    "CLMOW是纯静态站点：没有账号、没有登录，也没有后端数据库。所有页面在发布前就构建成 HTML，"
                     "浏览本站不需要注册，也不需要提交任何个人信息。",
                 ]),
                 ("当前实际使用的存储", [
@@ -1472,7 +1472,7 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
                     "可随时在页脚「Cookie 设置」里关掉）；欧洲经济区、英国、瑞士与加拿大、土耳其、俄罗斯仍默认关闭。",
                 ]),
                 ("日本語：外部送信に関する告知（電気通信事業法 第27条の12）", [
-                    "当サイト（clmow.github.io／羊毛情報局・BrickSub）は、利用者のブラウザから、下記の外部事業者へ"
+                    "当サイト（bricksub.com／羊毛情報局・CLMOW）は、利用者のブラウザから、下記の外部事業者へ"
                     "利用者情報を送信しています。電気通信事業法第27条の12に基づき、送信される情報、送信先、利用目的を"
                     "次のとおり公表します。",
                     "① Google AdSense（広告の配信）：送信される情報は、Cookie などの識別子、閲覧したページの URL、"
@@ -1495,17 +1495,17 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
             ],
         },
         "en": {
-            "title": "Privacy policy | BrickSub",
+            "title": "Privacy policy | CLMOW",
             "updated": "2026-12-13",
             "desc": (
-                "BrickSub is a static site with no accounts. It covers cookies and storage, Google "
+                "CLMOW is a static site with no accounts. It covers cookies and storage, Google "
                 "Analytics 4, Google AdSense, GDPR and CCPA rights, and consent choices."
             ),
             "h1": "Privacy policy",
             "lead": "A static site with no accounts and no server-side storage. Analytics is Google Analytics 4 and ads are Google AdSense: off by default in the EEA, UK and Switzerland and on by default elsewhere, and both can be switched off at any time.",
             "sections": [
                 ("No sign-in data", [
-                    "BrickSub is a static site: there are no accounts, no sign-in and no backend database. Every page "
+                    "CLMOW is a static site: there are no accounts, no sign-in and no backend database. Every page "
                     "is built as plain HTML before publishing, so reading the site needs no sign-up and no personal details.",
                 ]),
                 ("What we actually store", [
@@ -1655,7 +1655,7 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
                     "States) and processed under Google's privacy policy.",
                     "Readers in Japan: the Japanese-language notice on external transmission of user information "
                     "(Act on Telecommunications Business) is in the Japanese privacy policy, at "
-                    "clmow.github.io/privacy/#ja-external-transmission.",
+                    "bricksub.com/privacy/#ja-external-transmission.",
                 ]),
                 ("External links", [
                     "Links here point to brand sites or community posts. Their privacy practices are their own; please "
@@ -1681,9 +1681,9 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
     },
     "disclosure": {
         "zh": {
-            "title": "链接与收录披露 · 羊毛情报局",
+            "title": "链接与收录披露 · CLMOW",
             "desc": (
-                "羊毛情报局的链接与收录规则：主链接指向官方活动页，部分活动或产品链接可能包含 aff/返佣链接，"
+                "CLMOW的链接与收录规则：主链接指向官方活动页，部分活动或产品链接可能包含 aff/返佣链接，"
                 "一律标注「aff」并加 rel=sponsored，不增加你的任何费用；未标注的链接没有报酬关系，"
                 "所有金额、资格、截止时间与发放条件都以品牌官网条款为准。"
             ),
@@ -1726,9 +1726,9 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
             ],
         },
         "en": {
-            "title": "Links and listing disclosure | BrickSub",
+            "title": "Links and listing disclosure | CLMOW",
             "desc": (
-                "How BrickSub links offers: the main link goes to the official page, affiliate links are "
+                "How CLMOW links offers: the main link goes to the official page, affiliate links are "
                 "labelled and marked sponsored, at no extra cost to you."
             ),
             "updated": "2026-12-07",
@@ -1788,9 +1788,9 @@ LINKS_UPDATED = "2026-12-10"
 
 LINKS_PAGE: dict[str, dict] = {
     "zh": {
-        "title": "友情链接 · 羊毛情报局",
+        "title": "友情链接 · CLMOW",
         "desc": (
-            "羊毛情报局的友情链接页：同赛道值得常看的优惠、eSIM、海外银行与跨境汇款站点，"
+            "CLMOW的友情链接页：同赛道值得常看的优惠、eSIM、海外银行与跨境汇款站点，"
             "互换友链要交的四项资料、我们自己的四项信息与申请方式都写在这一页。"
         ),
         "h1": "友情链接",
@@ -1805,9 +1805,9 @@ LINKS_PAGE: dict[str, dict] = {
             "收到后一周内回复；长期打不开的站会移出列表。",
         ),
         "own": (
-            ("名称", "羊毛情报局 BrickSub", ""),
-            ("网址", "https://clmow.github.io/", ""),
-            ("图标", "https://clmow.github.io/assets/apple-touch-icon.png", ""),
+            ("名称", "CLMOW CLMOW", ""),
+            ("网址", "https://bricksub.com/", ""),
+            ("图标", "https://bricksub.com/assets/apple-touch-icon.png", ""),
             ("简介", None, "fl-desc"),  # None：渲染时填首页 meta description（build_site.ZH_DESC）
         ),
         "apply_btn": "提交申请",
@@ -1837,9 +1837,9 @@ LINKS_PAGE: dict[str, dict] = {
         },
     },
     "en": {
-        "title": "Links | BrickSub",
+        "title": "Links | CLMOW",
         "desc": (
-            "Friends of BrickSub: hand-checked deal, eSIM, overseas bank and money-transfer sites worth "
+            "Friends of CLMOW: hand-checked deal, eSIM, overseas bank and money-transfer sites worth "
             "reading, plus the four details a link swap needs."
         ),
         "h1": "Links",
@@ -1855,9 +1855,9 @@ LINKS_PAGE: dict[str, dict] = {
             "We reply within a week; sites that stay down get removed.",
         ),
         "own": (
-            ("Name", "BrickSub", ""),
-            ("URL", "https://clmow.github.io/", ""),
-            ("Logo", "https://clmow.github.io/assets/apple-touch-icon.png", ""),
+            ("Name", "CLMOW", ""),
+            ("URL", "https://bricksub.com/", ""),
+            ("Logo", "https://bricksub.com/assets/apple-touch-icon.png", ""),
             ("Description", None, "fl-desc"),  # None：渲染时填首页 meta description（build_site.EN_DESC）
         ),
         "apply_btn": "Submit",
@@ -1921,21 +1921,21 @@ LINKBIO_TG_INVITE_EN = "https://t.me/+m8z2i0T1YE4xNGNh"
 
 LINKBIO_PAGE: dict[str, dict] = {
     "zh": {
-        # 2026-12-14 站长拍板：中文 <title> 与英文「Community Links | BrickSub」对齐——词在前、站名在后。
-        "title": "社群链接 · 羊毛情报局",
-        "desc": "羊毛情报局的全部入口：Telegram 群都在这里，点一下就到。",
-        "name": "羊毛情报局",
+        # 2026-12-14 站长拍板：中文 <title> 与英文「Community Links | CLMOW」对齐——词在前、站名在后。
+        "title": "社群链接 · CLMOW",
+        "desc": "CLMOW的全部入口：Telegram 群都在这里，点一下就到。",
+        "name": "CLMOW",
         "lead": "全球优惠与免费资源，核验之后每天更新。",
-        "logo_alt": "羊毛情报局 BrickSub",
+        "logo_alt": "CLMOW CLMOW",
     },
     "en": {
-        # 英文 <title> 不许带旧品牌「Deal Hunter」（check_brand_titles 会停构建），站名后缀用 BrickSub
-        # 2026-12-12：和 /en/links/（Links | BrickSub）撞标题，这页改叫 Community Links。
-        "title": "Community Links | BrickSub",
-        "desc": "Every BrickSub link in one place: our Telegram groups first, more to come.",
-        "name": "BrickSub",
+        # 英文 <title> 不许带旧品牌「Deal Hunter」（check_brand_titles 会停构建），站名后缀用 CLMOW
+        # 2026-12-12：和 /en/links/（Links | CLMOW）撞标题，这页改叫 Community Links。
+        "title": "Community Links | CLMOW",
+        "desc": "Every CLMOW link in one place: our Telegram groups first, more to come.",
+        "name": "CLMOW",
         "lead": "Global deals and freebies, checked and listed daily.",
-        "logo_alt": "BrickSub",
+        "logo_alt": "CLMOW",
     },
 }
 
