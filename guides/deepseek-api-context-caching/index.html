@@ -10,18 +10,18 @@
 <meta name="author" content="CLMOW">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#FAF4EC">
-<link rel="canonical" href="https://bricksub.com/guides/deepseek-api-context-caching/">
-<link rel="alternate" hreflang="zh" href="https://bricksub.com/guides/deepseek-api-context-caching/">
-<link rel="alternate" hreflang="en" href="https://bricksub.com/en/guides/deepseek-api-context-caching/">
-<link rel="alternate" hreflang="x-default" href="https://bricksub.com/en/guides/deepseek-api-context-caching/">
+<link rel="canonical" href="https://clmow.github.io/guides/deepseek-api-context-caching/">
+<link rel="alternate" hreflang="zh" href="https://clmow.github.io/guides/deepseek-api-context-caching/">
+<link rel="alternate" hreflang="en" href="https://clmow.github.io/en/guides/deepseek-api-context-caching/">
+<link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/guides/deepseek-api-context-caching/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="CLMOW">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="DeepSeek API 缓存省钱：前缀写法与峰谷算账 · CLMOW">
 <meta property="og:description" content="DeepSeek API 默认开启硬盘缓存，命中部分 deepseek-flash 只收未命中价的 2%。按官方文档写清固定前缀和变量怎么排、usage 里 hit 与 miss 两个字段怎么看、高峰与非高峰时段怎么算账，附一笔 1,000 次请求的示例，以及冷缓存、清理和短提示词的限制。">
-<meta property="og:url" content="https://bricksub.com/guides/deepseek-api-context-caching/">
-<meta property="og:image" content="https://bricksub.com/assets/og/guides/deepseek-api-context-caching.jpg?v=cee56667">
+<meta property="og:url" content="https://clmow.github.io/guides/deepseek-api-context-caching/">
+<meta property="og:image" content="https://clmow.github.io/assets/og/guides/deepseek-api-context-caching.jpg?v=cee56667">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/jpeg">
@@ -32,7 +32,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="DeepSeek API 缓存省钱：前缀写法与峰谷算账 · CLMOW">
 <meta name="twitter:description" content="DeepSeek API 默认开启硬盘缓存，命中部分 deepseek-flash 只收未命中价的 2%。按官方文档写清固定前缀和变量怎么排、usage 里 hit 与 miss 两个字段怎么看、高峰与非高峰时段怎么算账，附一笔 1,000 次请求的示例，以及冷缓存、清理和短提示词的限制。">
-<meta name="twitter:image" content="https://bricksub.com/assets/og/guides/deepseek-api-context-caching.jpg?v=cee56667">
+<meta name="twitter:image" content="https://clmow.github.io/assets/og/guides/deepseek-api-context-caching.jpg?v=cee56667">
 <meta name="twitter:image:alt" content="DeepSeek API 缓存省钱：前缀写法与峰谷算账 · CLMOW">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png">
@@ -60,7 +60,7 @@
 {
 "@context": "https://schema.org",
 "@type": "Article",
-"@id": "https://bricksub.com/guides/deepseek-api-context-caching/#article",
+"@id": "https://clmow.github.io/guides/deepseek-api-context-caching/#article",
 "headline": "DeepSeek API 缓存省钱：前缀写法与峰谷算账",
 "description": "DeepSeek API 默认开启硬盘缓存，命中部分 deepseek-flash 只收未命中价的 2%。按官方文档写清固定前缀和变量怎么排、usage 里 hit 与 miss 两个字段怎么看、高峰与非高峰时段怎么算账，附一笔 1,000 次请求的示例，以及冷缓存、清理和短提示词的限制。",
 "inLanguage": "zh-CN",
@@ -69,27 +69,27 @@
 "author": {
 "@type": "Person",
 "name": "Rob",
-"url": "https://bricksub.com/about/"
+"url": "https://clmow.github.io/about/"
 },
 "publisher": {
 "@type": "Organization",
 "name": "CLMOW",
-"url": "https://bricksub.com/",
+"url": "https://clmow.github.io/",
 "logo": {
 "@type": "ImageObject",
-"url": "https://bricksub.com/assets/favicon-192.png"
+"url": "https://clmow.github.io/assets/favicon-192.png"
 }
 },
 "image": [
-"https://bricksub.com/assets/og/guides/deepseek-api-context-caching.jpg"
+"https://clmow.github.io/assets/og/guides/deepseek-api-context-caching.jpg"
 ],
 "mainEntityOfPage": {
 "@type": "WebPage",
-"@id": "https://bricksub.com/guides/deepseek-api-context-caching/"
+"@id": "https://clmow.github.io/guides/deepseek-api-context-caching/"
 },
 "isPartOf": {
 "@type": "WebSite",
-"@id": "https://bricksub.com/#website"
+"@id": "https://clmow.github.io/#website"
 },
 "articleSection": "AI 工具大全",
 "about": {
@@ -100,25 +100,25 @@
 {
 "@context": "https://schema.org",
 "@type": "BreadcrumbList",
-"@id": "https://bricksub.com/guides/deepseek-api-context-caching/#breadcrumb",
+"@id": "https://clmow.github.io/guides/deepseek-api-context-caching/#breadcrumb",
 "itemListElement": [
 {
 "@type": "ListItem",
 "position": 1,
 "name": "首页",
-"item": "https://bricksub.com/"
+"item": "https://clmow.github.io/"
 },
 {
 "@type": "ListItem",
 "position": 2,
 "name": "实操指南",
-"item": "https://bricksub.com/guides/"
+"item": "https://clmow.github.io/guides/"
 },
 {
 "@type": "ListItem",
 "position": 3,
 "name": "DeepSeek API 缓存省钱：前缀写法与峰谷算账",
-"item": "https://bricksub.com/guides/deepseek-api-context-caching/"
+"item": "https://clmow.github.io/guides/deepseek-api-context-caching/"
 }
 ]
 }
