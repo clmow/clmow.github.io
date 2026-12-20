@@ -51,7 +51,7 @@ geo_restriction:
 - MT
 - MD
 - NL
-- NO
+- 'NO'
 - PL
 - PT
 - RO
