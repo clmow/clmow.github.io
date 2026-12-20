@@ -95,6 +95,11 @@ content:
         options:
           placeholder: 搜索或选择条目
           values:
+            - { value: "wiro-student-200-credits", label: "[全球]Wiro学生认证送最高$200额度：学校邮箱申请，12个月有效 · wiro-student-200-credits" }
+            - { value: "replit-pro-2-months-free", label: "[全球]Replit Pro免费2个月：企业邮箱注册即可，12-31 前 · replit-pro-2-months-free" }
+            - { value: "inferaft-5m-tokens-free-daily", label: "[全球]Inferaft每天免费500万token：DeepSeek V4.1 Flash，免… · inferaft-5m-tokens-free-daily" }
+            - { value: "openrouter-intellect-4-free", label: "[全球]OpenRouter免费跑INTELLECT-4：284B MoE、1M上下文的开源旗舰 · openrouter-intellect-4-free" }
+            - { value: "google-vids-25-free-videos", label: "[全球]Google Vids免费生成25条AI视频：个人号也能领，1月31日前 · google-vids-25-free-videos" }
             - { value: "xbox-bebok-invasion-free", label: "[全球]Xbox免费领Bebok Invasion：原价$4.49→$0（12-21 04:5… · xbox-bebok-invasion-free" }
             - { value: "steam-vampire-party-free", label: "[全球]Steam免费入库Vampire Party：100% off，原价$1.99→$0（… · steam-vampire-party-free" }
             - { value: "epic-1000xresist-free", label: "[全球]Epic免费领1000xRESIST：原价付费的叙事神作，12-21 00:00 前领 · epic-1000xresist-free" }
