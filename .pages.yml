@@ -95,6 +95,7 @@ content:
         options:
           placeholder: 搜索或选择条目
           values:
+            - { value: "tencent-lighthouse-10-08-year", label: "[全球]腾讯云国际站Lighthouse年付$10.08：2核2G，仅限首购 · tencent-lighthouse-10-08-year" }
             - { value: "wiro-student-200-credits", label: "[全球]Wiro学生认证送最高$200额度：学校邮箱申请，12个月有效 · wiro-student-200-credits" }
             - { value: "replit-pro-2-months-free", label: "[全球]Replit Pro免费2个月：企业邮箱注册即可，12-31 前 · replit-pro-2-months-free" }
             - { value: "inferaft-5m-tokens-free-daily", label: "[全球]Inferaft每天免费500万token：DeepSeek V4.1 Flash，免… · inferaft-5m-tokens-free-daily" }
