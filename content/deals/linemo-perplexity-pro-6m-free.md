@@ -1,5 +1,5 @@
 ---
-title: '[日区]LINEMO×Perplexity Pro：回线用户前6个月免费，每月省¥2,950'
+title: '[日区]LINEMO×Perplexity Pro：回线用户6个月免费，月省¥2,950'
 url: linemo-perplexity-pro-6m-free
 category: ai
 link: https://www.linemo.jp/service/perplexity-ai/

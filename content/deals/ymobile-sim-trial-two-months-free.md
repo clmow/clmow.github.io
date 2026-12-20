@@ -1,5 +1,5 @@
 ---
-title: '[日区]ワイモバイルSIM/eSIM免费试用2个月：30GB/月+事务手续费0円'
+title: '[日区]ワイモバイルSIM/eSIM试用2个月：30GB/月，手续费0円'
 url: ymobile-sim-trial-two-months-free
 category: esim
 link: https://www.ymobile.jp/store/sp/sim_trial_202610/

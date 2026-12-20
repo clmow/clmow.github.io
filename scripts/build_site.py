@@ -1275,8 +1275,24 @@ def _assert_consent_regions() -> None:
             raise SystemExit(f"_CONSENT_DENIED_ALL 缺关键码 {must}")
 
 
+ADSENSE_ENABLED = False  # 2026-12-20 站长「先把网站的广告关掉」：整站不再加载 AdSense，也不出广告位。
+                         # 改回 True 即恢复原来的 adsense_head() 与广告位脚本（代码保留，未删）。
+
+
 def adsense_head() -> str:
     denied = ",".join(f'"{c}"' for c in _CONSENT_DENIED_ALL)
+    if not ADSENSE_ENABLED:
+        # 只留 GA4 的 Consent Mode 默认值与 __dhNoGA 兼容位，广告 loader 与广告位一律不输出
+        return (
+            "<script>" + _NOGA_INLINE +
+            "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
+            "window.__dhConsentDefault=true;"
+            'gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",'
+            'ad_personalization:"denied",analytics_storage:"denied",wait_for_update:500,'
+            f'region:[{denied}]}});'
+            'gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",'
+            'ad_personalization:"denied",analytics_storage:"granted",wait_for_update:500});</script>\n'
+        )
     return (
         "<script>" + _NOGA_INLINE + _ADDEBUG_INLINE + _GAH_INLINE +
         "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
@@ -3205,6 +3221,8 @@ def ga_unit(ad: dict, is_en: bool) -> str:
     window.__dhGa 建 ins 并 push，避免「push 不带目标 → 填错格子」。外层 class 需带 ga-slot。"""
     # AdSense 展示位置政策：广告只能用「Advertisements」或「Sponsored Links」标注（中文「广告」对应前者）。
     # 2026-12-09 Hark 按政策原文挑刺：单数「Advertisement」也不在原文允许的两种写法里，改回复数 Advertisements。
+    if not ADSENSE_ENABLED:
+        return ""  # 2026-12-20 广告关闭：不出广告位、不出 push 脚本、不出「广告」标注
     label = "Advertisements" if is_en else "广告"
     # 舌头放在 .ga-box 外面（兄弟节点）：.ga-box 有 overflow: hidden，放在里面会被裁掉。
     # 位置由 CSS 定到框外顶边，JS 只认 .ga-box，不受影响。

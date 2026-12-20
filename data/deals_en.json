@@ -877,7 +877,7 @@
   "source": "Ant Bank (Macau) November new-customer campaign (official in-app page; terms reposted by several channels in 2026-11)"
  },
  "paypal-uk-25-invite": {
-  "title": "[UK] PayPal UK invite: new customer spends £10 and both get £25 (to 12/31)",
+  "title": "[UK] PayPal invite: spend £10, both sides get £25",
   "highlight": "New UK users sign up through the invite, link a card and verify their phone, then make one qualifying payment of £10+ within 30 days for £25 of checkout credit each",
   "regions": "[UK] UK residents with a UK personal PayPal account; the reward is a GBP checkout credit",
   "value": "£25 (about $33)",
@@ -3818,7 +3818,7 @@
   "source": "NodeSeek trade thread (posted 2026-11-16, checked 2026-11-20 23:03 for status and comments)"
  },
  "nodeseek-matrixidc-4837-1c2g-secondhand": {
-  "title": "[China] NodeSeek second-hand: MatrixIDC 4837 lite 1C2G/1.5T, ¥176.57 (remaining value ¥186.57 less ¥10)",
+  "title": "[China] NodeSeek: MatrixIDC 4837 1C2G/1.5T at ¥176.57",
   "highlight": "4837 lite plan with 1 core, 2GB and 1.5TB, renewing quarterly at ¥43.20 and already paid through 2027-12-17 (393 days left); VPS.ss values the remainder at ¥186.57 and the seller cut ¥10 to ¥176.57, handing over the NodeSeek mailbox with the box",
   "regions": "[CN] Mainland 4837 routing (China Telecom 163 backbone, Unicom and Mobile via international egress), on NodeSeek's board",
   "value": "¥176.57 (¥10 off a ¥186.57 remaining value)",
@@ -4259,7 +4259,7 @@
   "source": "Wealthify official Refer a Friend page (£50, ISA £1,000 / GIA and SIPP £5,000; checked 21 November 2026); original listing on My Side Gig"
  },
  "freetrade-free-share-10-100": {
-  "title": "[UK] Freetrade free share: £10-£100 random share for funding £50, cash out after 180 days",
+  "title": "[UK] Freetrade: £10-£100 random free share for funding £50",
   "highlight": "UK tax residents who open through a referral link, finish W-8BEN and fund £50 net get a random share worth £10-£100 within 30 days, usually at the £10 end",
   "regions": "[UK] UK tax residents only; new Freetrade customers, excluding US citizens and dual nationals",
   "value": "£10-£100 random share (≈$13-130)",
@@ -12716,7 +12716,7 @@
   "source": "Moontel How it works page and FAQ (moontel.net/how-it-works, read 2026-12-05: a matched survey unlocks a permanent eSIM, you may be screened out, 218 countries, allowance varies by destination)"
  },
  "cuniq-esim-new-user-hk3-500mb": {
-  "title": "[Global] CUniq eSIM new users: 500MB global multi-area trial for HK$3 (1 day, until 12/31)",
+  "title": "[Global] CUniq eSIM: 500MB multi-area trial for HK$3 (1 day)",
   "highlight": "China Unicom Hong Kong's CUniq eSIM welcome offer: new users get their first global multi-area eSIM (80+ areas) for HK$3, 500MB for 1 day",
   "regions": "[Global] 80+ countries and areas (not mainland China)",
   "value": "500MB / 1 day · HK$3",

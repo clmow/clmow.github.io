@@ -1,5 +1,5 @@
 ---
-title: '[阿联酋]ADCB Emirati Youth：AI订阅返现最高AED 400+迎新AED 300–700'
+title: '[阿联酋]ADCB Youth：AI订阅返现AED 400+迎新AED 300–700'
 url: adcb-emirati-youth-ai-cashback
 category: bank
 link: https://www.adcb.com/en/personal/adcb-for-you/emirati-youth-programme/

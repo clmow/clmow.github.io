@@ -1,5 +1,5 @@
 ---
-title: '[英区]IG分享结单推荐好友：新客随机拿£50–£1,000美股，邀请人£100现金'
+title: '[英区]IG推荐好友：新客随机拿£50–£1,000美股，邀请人£100现金'
 url: ig-uk-refer-free-share-1000
 category: bank
 link: https://www.ig.com/uk/about-us/refer-a-friend-terms-and-conditions-freeshare

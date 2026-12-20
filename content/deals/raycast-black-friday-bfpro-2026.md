@@ -1,5 +1,5 @@
 ---
-title: '[全球]Raycast码BFPRO：Pro年付7折$67.20、Pro+85折$163.20'
+title: '[全球]Raycast码BFPRO：Pro年付$67.20、Pro+年付$163.20'
 url: raycast-black-friday-bfpro-2026
 category: software
 link: https://www.raycast.com/pricing

@@ -1,5 +1,5 @@
 ---
-title: '[美区]Fifth Third开户奖励$450：$500直存得$300，再存$5,000加$150（至2027/3/31）'
+title: '[美区]Fifth Third开户$450：$500直存得$300，再存$5,000加$150'
 url: fifth-third-momentum-checking-450
 category: bank
 link: https://www.53.com/content/fifth-third/en/mkg/checking-offer.html

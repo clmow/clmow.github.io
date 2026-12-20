@@ -28,7 +28,7 @@ source: NodeSeek 交易版原帖（2026-11-19 发布，2026-11-20 23:03 复核�
 last_verified: '2026-11-20'
 verified: false
 draft: false
-title_en: '[China] NodeSeek second-hand: MatrixIDC 4837 lite 1C2G/1.5T, ¥176.57 (remaining value ¥186.57 less ¥10)'
+title_en: '[China] NodeSeek: MatrixIDC 4837 1C2G/1.5T at ¥176.57'
 value_en: ¥176.57 (¥10 off a ¥186.57 remaining value)
 highlight_en: 4837 lite plan with 1 core, 2GB and 1.5TB, renewing quarterly at ¥43.20 and already paid through 2027-12-17 (393 days left); VPS.ss values the remainder at ¥186.57 and the seller cut ¥10 to ¥176.57, handing over the NodeSeek mailbox with the box
 regions_en: '[CN] Mainland 4837 routing (China Telecom 163 backbone, Unicom and Mobile via international egress), on NodeSeek''s board'

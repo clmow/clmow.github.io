@@ -1627,7 +1627,7 @@
   "utility": 0,
   "id": "usbank-smartly-checking-450",
   "dedup_key": "usbank|bank|us|smartly-checking-450",
-  "title": "[美区]U.S. Bank Smartly Checking开户最高$450：90天2笔直存$8,000（2026-12-30 前）",
+  "title": "[美区]U.S. Bank Smartly开户最高$450：90天2笔直存$8,000",
   "brand": "U.S. Bank",
   "domain": "usbank.com",
   "category": "bank",
@@ -1663,7 +1663,7 @@
  {
   "id": "fifth-third-momentum-checking-450",
   "dedup_key": "fifth-third|bank|us|momentum-checking-450",
-  "title": "[美区]Fifth Third开户奖励$450：$500直存得$300，再存$5,000加$150（至2027/3/31）",
+  "title": "[美区]Fifth Third开户$450：$500直存得$300，再存$5,000加$150",
   "brand": "Fifth Third Bank",
   "domain": "53.com",
   "category": "bank",
@@ -1844,7 +1844,7 @@
  {
   "id": "adcb-emirati-youth-ai-cashback",
   "dedup_key": "adcb|bank|ae|emirati-youth-ai-cashback",
-  "title": "[阿联酋]ADCB Emirati Youth：AI订阅返现最高AED 400+迎新AED 300–700",
+  "title": "[阿联酋]ADCB Youth：AI订阅返现AED 400+迎新AED 300–700",
   "brand": "ADCB",
   "domain": "adcb.com",
   "category": "bank",
@@ -4353,7 +4353,7 @@
  {
   "id": "quilter-invest-isa-100",
   "dedup_key": "quilter|bank|gb|invest-isa-100",
-  "title": "[英区]Quilter Invest：开ISA存£1,000留4个月，TopCashback返£100（≈$130）",
+  "title": "[英区]Quilter Invest：开ISA存£1,000留4个月，返£100",
   "brand": "Quilter Invest",
   "domain": "quilter.com",
   "category": "bank",
@@ -4456,7 +4456,7 @@
  {
   "id": "ahamo-mnp-20000-points",
   "dedup_key": "ahamo|esim|jp|mnp-20000-points",
-  "title": "[日区]ahamo转网送2万d积分：只办SIM/eSIM，4,000pt×5个月（≈$130）",
+  "title": "[日区]ahamo转网送2万d积分：4,000pt×5个月（≈$130）",
   "brand": "ahamo",
   "domain": "ahamo.com",
   "category": "esim",
@@ -4987,7 +4987,7 @@
  {
   "id": "linemo-perplexity-pro-6m-free",
   "dedup_key": "linemo|ai|jp|perplexity-pro-6m-free",
-  "title": "[日区]LINEMO×Perplexity Pro：回线用户前6个月免费，每月省¥2,950",
+  "title": "[日区]LINEMO×Perplexity Pro：回线用户6个月免费，月省¥2,950",
   "brand": "LINEMO (SoftBank)",
   "domain": "linemo.jp",
   "category": "ai",
@@ -5385,7 +5385,7 @@
  {
   "id": "schwab-referral-brokerage-1000",
   "dedup_key": "schwab|bank|us|referral-brokerage-1000",
-  "title": "[美区]Charles Schwab推荐开户：净入金$25,000起送$100，最高$1,000",
+  "title": "[美区]Schwab推荐开户：净入金$25,000起，最高$1,000",
   "highlight": "用推荐码开券商账户、45 天内净入金 $25,000 起，按档送 $100–$1,000；净入金要在 Schwab 留存一年",
   "brand": "Charles Schwab",
   "domain": "schwab.com",
@@ -7884,7 +7884,7 @@
  {
   "id": "ig-uk-refer-free-share-1000",
   "dedup_key": "ig|bank|gb|refer-free-share-1000",
-  "title": "[英区]IG分享结单推荐好友：新客随机拿£50–£1,000美股，邀请人£100现金",
+  "title": "[英区]IG推荐好友：新客随机拿£50–£1,000美股，邀请人£100现金",
   "highlight": "投 £1,000 并持有 3 个月，抽一只 £50–£1,000 美股（七成只有 £50–£70），须交 W-8BEN；邀请人拿 £100",
   "brand": "IG",
   "domain": "ig.com",
@@ -9014,7 +9014,7 @@
  {
   "id": "ymobile-sim-trial-two-months-free",
   "dedup_key": "ymobile|esim|jp|sim-trial-two-months-free",
-  "title": "[日区]ワイモバイルSIM/eSIM免费试用2个月：30GB/月+事务手续费0円",
+  "title": "[日区]ワイモバイルSIM/eSIM试用2个月：30GB/月，手续费0円",
   "brand": "Y!mobile",
   "domain": "ymobile.jp",
   "category": "esim",
@@ -18735,7 +18735,7 @@
  {
   "id": "hahasim-hk-prepaid-number",
   "dedup_key": "haha-sim|esim|multi|prepaid-number",
-  "title": "[港区]haha SIM：HK$50开卡自带HK$50余额，0月租、每年充HK$10保号（实体卡）",
+  "title": "[港区]haha SIM：HK$50开卡自带HK$50余额，每年充HK$10保号",
   "brand": "haha SIM (3HK)",
   "domain": "fortress.com.hk",
   "category": "esim",
@@ -28372,7 +28372,7 @@
  {
   "id": "tencent-hunyuan-hy3d-3-6-free",
   "dedup_key": "tencent|ai|cn|hunyuan-hy3d-3-6-free",
-  "title": "[中国区]腾讯混元Hy3D 3.6：3D创作引擎每日免费生成5次，API新客100积分（限时8折）",
+  "title": "[中国区]腾讯混元Hy3D 3.6：每日免费生成5次，API新客100积分",
   "brand": "腾讯混元",
   "domain": "cloud.tencent.com",
   "category": "ai",
@@ -29619,7 +29619,7 @@
   "utility": 0,
   "id": "openrouter-flint-v1-1-free",
   "dedup_key": "openrouter|ai|global|flint-v1-1-free",
-  "title": "[全球]OpenRouter免费Flint 1.1编程模型：262K上下文、输入输出$0",
+  "title": "[全球]OpenRouter免费Flint 1.1：262K上下文，输入输出$0",
   "brand": "OpenRouter",
   "domain": "openrouter.ai",
   "category": "ai",
@@ -32697,7 +32697,7 @@
  {
   "id": "expressvpn-topcashback-130",
   "dedup_key": "expressvpn|software|us|topcashback-130",
-  "title": "[美区]ExpressVPN×TopCashback返130%：$195.72返约$254",
+  "title": "[美区]ExpressVPN×TopCashback返130%：$195.72返$254",
   "brand": "ExpressVPN",
   "domain": "topcashback.com",
   "category": "software",
@@ -33247,7 +33247,7 @@
  {
   "id": "tastytrade-sweetbonus-2000",
   "dedup_key": "tastytrade|bank|us|sweetbonus-2000",
-  "title": "[美区]tastytrade SWEETBONUS：入金$2,500起，最高$2,000现金（2026-11-30 前，锁12个月）",
+  "title": "[美区]tastytrade SWEETBONUS：入金$2,500送$2,000",
   "brand": "tastytrade",
   "domain": "tastytrade.com",
   "category": "bank",
@@ -33416,7 +33416,7 @@
  {
   "id": "longbridge-sg-singsaver-438",
   "dedup_key": "longbridge|bank|sg|singsaver-438",
-  "title": "[新加坡]Longbridge×SingSaver：入金S$10,000留90天选S$438现金（码SINGSAVE，11/23–11/30）",
+  "title": "[新加坡]Longbridge×SingSaver：入金S$10,000送S$438",
   "brand": "Longbridge SG",
   "domain": "singsaver.com.sg",
   "category": "bank",
@@ -33875,7 +33875,7 @@
  {
   "id": "hsbc-hk-red-welcome-850",
   "dedup_key": "hsbc|bank|multi|red-welcome-850",
-  "title": "[港区]滙豐Red信用卡迎新加碼：碼HSBCRED首60天簽HK$12,000，合共HK$850獎賞錢（2026-11-30 前）",
+  "title": "[港区]滙豐Red迎新：碼HSBCRED簽HK$12,000，共HK$850獎賞錢",
   "brand": "HSBC",
   "domain": "hsbc.com.hk",
   "category": "bank",
@@ -35013,7 +35013,7 @@
  {
   "id": "nodeseek-recloud-de-9929-2c2g-secondhand",
   "dedup_key": "recloud|cloud|de|9929-2c2g-secondhand",
-  "title": "[德区]NodeSeek二手：ReCloud德国9929 2C2G／4TB，¥120原邮（续费¥30/月，到期12/25）",
+  "title": "[德区]NodeSeek二手：ReCloud德国9929 2C2G，¥120原邮",
   "brand": "ReCloud",
   "domain": "nodeseek.com",
   "category": "cloud",
@@ -35209,7 +35209,7 @@
  {
   "id": "things3-black-friday-30",
   "dedup_key": "things|software|global|things3-black-friday-30",
-  "title": "[全球]Things 3黑五周：全系-30%，iPhone $6.99/Mac $34.99（11/23–11/30）",
+  "title": "[全球]Things 3黑五周：全系-30%，iPhone $6.99起",
   "brand": "Things 3",
   "domain": "culturedcode.com",
   "category": "software",
@@ -36261,7 +36261,7 @@
  {
   "id": "suno-black-friday-2026",
   "dedup_key": "suno|ai|global|black-friday-2026",
-  "title": "[全球]Suno黑五年付再减30%：Pro首年$67.20、Premier $201.60（至2026-12-01，免费档每日50 credits）",
+  "title": "[全球]Suno黑五年付减30%：Pro首年$67.20起",
   "brand": "Suno",
   "domain": "suno.com",
   "category": "ai",
@@ -36296,7 +36296,7 @@
  {
   "id": "raycast-black-friday-bfpro-2026",
   "dedup_key": "raycast|software|global|black-friday-bfpro-2026",
-  "title": "[全球]Raycast码BFPRO：Pro年付7折$67.20、Pro+85折$163.20",
+  "title": "[全球]Raycast码BFPRO：Pro年付$67.20、Pro+年付$163.20",
   "brand": "Raycast",
   "domain": "raycast.com",
   "category": "software",
@@ -37532,7 +37532,7 @@
  {
   "id": "porkbun-black-friday-2026",
   "dedup_key": "porkbun|cloud|global|black-friday-2026",
-  "title": "[全球]Porkbun黑五域名首年$1.03起：.asia $1.03、.xyz $1.29、.me $1.52，至2026-12-04 23:59 UTC",
+  "title": "[全球]Porkbun黑五：域名首年$1.03起（.asia/.xyz/.me）",
   "brand": "Porkbun",
   "domain": "porkbun.com",
   "category": "cloud",
@@ -38657,7 +38657,7 @@
  {
   "id": "cornerstone-community-fcu-250",
   "dedup_key": "cornerstone|bank|us|community-fcu-250",
-  "title": "[美区]Cornerstone Community FCU支票奖$250：两笔共$250直存（纽约州，至2026-12-09）",
+  "title": "[美区]Cornerstone FCU支票奖$250：两笔共$250直存",
   "brand": "Cornerstone Community Federal Credit Union",
   "domain": "cornerstonecommunityfcu.org",
   "category": "bank",
@@ -39333,7 +39333,7 @@
  {
   "id": "usmart-singsaver-s150",
   "dedup_key": "usmart|bank|sg|singsaver-s150",
-  "title": "[新加坡]uSMART×SingSaver：开户存S$1,000留30天，选S$150现金或9,000 Max Miles（12/1–12/13）",
+  "title": "[新加坡]uSMART×SingSaver：存S$1,000留30天，选S$150现金或9,000 Miles",
   "brand": "uSMART SG",
   "domain": "singsaver.com.sg",
   "category": "bank",

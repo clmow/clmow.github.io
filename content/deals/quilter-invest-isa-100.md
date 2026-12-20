@@ -1,5 +1,5 @@
 ---
-title: '[英区]Quilter Invest：开ISA存£1,000留4个月，TopCashback返£100（≈$130）'
+title: '[英区]Quilter Invest：开ISA存£1,000留4个月，返£100'
 url: quilter-invest-isa-100
 category: bank
 link: https://www.beermoneyuk.co.uk/offers/quilter-isa-cashback

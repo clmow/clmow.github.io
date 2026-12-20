@@ -1,5 +1,5 @@
 ---
-title: '[新加坡]uSMART×SingSaver：开户存S$1,000留30天，选S$150现金或9,000 Max Miles（12/1–12/13）'
+title: '[新加坡]uSMART×SingSaver：存S$1,000留30天，选S$150现金或9,000 Miles'
 url: usmart-singsaver-s150
 category: bank
 link: https://www.singsaver.com.sg/investment/products/usmart-sg

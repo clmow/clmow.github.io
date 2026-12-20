@@ -1,5 +1,5 @@
 ---
-title: '[美区]tastytrade SWEETBONUS：入金$2,500起，最高$2,000现金（2026-11-30 前，锁12个月）'
+title: '[美区]tastytrade SWEETBONUS：入金$2,500送$2,000'
 url: tastytrade-sweetbonus-2000
 category: bank
 link: https://tastytrade.com/sweet-bonus/

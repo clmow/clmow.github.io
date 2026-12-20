@@ -1,5 +1,5 @@
 ---
-title: '[新加坡]Longbridge×SingSaver：入金S$10,000留90天选S$438现金（码SINGSAVE，11/23–11/30）'
+title: '[新加坡]Longbridge×SingSaver：入金S$10,000送S$438'
 url: longbridge-sg-singsaver-438
 category: bank
 link: https://www.singsaver.com.sg/investment/provider/longbridge

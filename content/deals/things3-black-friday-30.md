@@ -1,5 +1,5 @@
 ---
-title: '[全球]Things 3黑五周：全系-30%，iPhone $6.99/Mac $34.99（11/23–11/30）'
+title: '[全球]Things 3黑五周：全系-30%，iPhone $6.99起'
 url: things3-black-friday-30
 category: software
 link: https://culturedcode.com/things/

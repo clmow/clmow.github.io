@@ -1,5 +1,5 @@
 ---
-title: '[全球]OpenRouter免费Flint 1.1编程模型：262K上下文、输入输出$0'
+title: '[全球]OpenRouter免费Flint 1.1：262K上下文，输入输出$0'
 url: openrouter-flint-v1-1-free
 category: ai
 link: https://openrouter.ai/recursive/flint-v1.1

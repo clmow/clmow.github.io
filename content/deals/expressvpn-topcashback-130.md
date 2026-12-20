@@ -1,5 +1,5 @@
 ---
-title: '[美区]ExpressVPN×TopCashback返130%：$195.72返约$254'
+title: '[美区]ExpressVPN×TopCashback返130%：$195.72返$254'
 url: expressvpn-topcashback-130
 category: software
 link: https://www.topcashback.com/expressvpn/

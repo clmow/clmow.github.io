@@ -32,7 +32,7 @@ source: PayPal UK 官方 Invite Friends 条款页（2026-11-19 读取）；2026-
 last_verified: '2026-11-26'
 verified: true
 draft: false
-title_en: '[UK] PayPal UK invite: new customer spends £10 and both get £25 (to 12/31)'
+title_en: '[UK] PayPal invite: spend £10, both sides get £25'
 value_en: £25 (about $33)
 highlight_en: New UK users sign up through the invite, link a card and verify their phone, then make one qualifying payment of £10+ within 30 days for £25 of checkout credit each
 regions_en: '[UK] UK residents with a UK personal PayPal account; the reward is a GBP checkout credit'

@@ -1,5 +1,5 @@
 ---
-title: '[日区]ahamo转网送2万d积分：只办SIM/eSIM，4,000pt×5个月（≈$130）'
+title: '[日区]ahamo转网送2万d积分：4,000pt×5个月（≈$130）'
 url: ahamo-mnp-20000-points
 category: esim
 link: https://naruhayanet.jp/ahamo-mnp-campaign/

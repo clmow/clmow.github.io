@@ -38,7 +38,7 @@ source: CUniq eSIM活动页条款（esim.cuniq.com，2026-12-05实读：新客�
 last_verified: '2026-12-05'
 verified: true
 draft: false
-title_en: '[Global] CUniq eSIM new users: 500MB global multi-area trial for HK$3 (1 day, until 12/31)'
+title_en: '[Global] CUniq eSIM: 500MB multi-area trial for HK$3 (1 day)'
 value_en: 500MB / 1 day · HK$3
 highlight_en: 'China Unicom Hong Kong''s CUniq eSIM welcome offer: new users get their first global multi-area eSIM (80+ areas) for HK$3, 500MB for 1 day'
 regions_en: '[Global] 80+ countries and areas (not mainland China)'

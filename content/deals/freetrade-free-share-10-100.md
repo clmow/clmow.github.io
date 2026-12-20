@@ -36,7 +36,7 @@ source: Freetrade 官方 Free Share 条款 v7 与 /free-share 活动页（2026-1
 last_verified: '2026-11-21'
 verified: true
 draft: false
-title_en: '[UK] Freetrade free share: £10-£100 random share for funding £50, cash out after 180 days'
+title_en: '[UK] Freetrade: £10-£100 random free share for funding £50'
 value_en: £10-£100 random share (≈$13-130)
 highlight_en: UK tax residents who open through a referral link, finish W-8BEN and fund £50 net get a random share worth £10-£100 within 30 days, usually at the £10 end
 regions_en: '[UK] UK tax residents only; new Freetrade customers, excluding US citizens and dual nationals'

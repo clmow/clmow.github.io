@@ -1,5 +1,5 @@
 ---
-title: '[美区]Charles Schwab推荐开户：净入金$25,000起送$100，最高$1,000'
+title: '[美区]Schwab推荐开户：净入金$25,000起，最高$1,000'
 url: schwab-referral-brokerage-1000
 category: bank
 link: https://www.schwab.com/referral

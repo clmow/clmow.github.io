@@ -1,5 +1,5 @@
 ---
-title: '[中国区]腾讯混元Hy3D 3.6：3D创作引擎每日免费生成5次，API新客100积分（限时8折）'
+title: '[中国区]腾讯混元Hy3D 3.6：每日免费生成5次，API新客100积分'
 url: tencent-hunyuan-hy3d-3-6-free
 category: ai
 link: https://cloud.tencent.com/act/pro/hy3d-3.6
