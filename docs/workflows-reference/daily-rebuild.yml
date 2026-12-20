@@ -1,0 +1,153 @@
+# 每日重建工作流（模板）
+#
+# 用途：每天按北京时间把数据重新过一遍状态（进行中 / 即将截止 / 已归档），
+#       重新生成 index.html、sitemap.xml，并把新收录域名的图标下载到 assets/fav/。
+#       内容采集本身由 Pickle 的定时任务完成，这里只做「日期滚动 + 页面重建」。
+#
+# 放置方式：复制到仓库的 .github/workflows/daily-rebuild.yml（通过 GitHub 网页
+#           上传或编辑，不要用缺 workflow 权限的 App 直接推），保存即生效。
+#
+# 注意：本文件只是模板，放在 docs/workflows-reference/ 下不会被 GitHub 执行。
+
+name: daily-rebuild
+
+on:
+  schedule:
+    # GitHub Actions 的 cron 用 UTC；22:10 UTC = 次日 06:10 北京时间
+    - cron: "10 22 * * *"
+  workflow_dispatch:
+  # 2026-12-05：手机上用 Pages CMS 写的文章（content/guides/*.md）与插图一保存就重建上线
+  # 2026-12-11 P1：与 .github/workflows/daily-rebuild.yml 同一改法（两份保持同步）：
+  # 把构建真正读到的输入都列进来，改脚本 / CSS / JS / .pages.yml 不再等最长 24 小时的定时班。
+  # 不用 paths-ignore（GitHub 不允许同一事件同时用 paths 与 paths-ignore）。不自循环完全靠「本工作流
+  # 自己的提交用 GITHUB_TOKEN 推，GitHub 不会用它再触发一次工作流」这一点：产物并不都在列表外——
+  # assets/fav（图标）在 assets/** 内，.pages.yml 也会被构建改写，两者都在列表里，但它们同样由本工作流
+  # 自己提交、走 GITHUB_TOKEN，所以仍然不会自循环。新增源码目录要加进这段。
+  push:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "scripts/**"
+      - "assets/**"
+      - "data/redirects.json"
+      - "data/esim/**"
+      - ".pages.yml"
+      - ".github/workflows/daily-rebuild.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-rebuild
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
+        with:
+          python-version: "3.12"
+
+      # 失败自动重试一次（2026-12-08 #12）：pip / 网络 / 临时 IO 抖动不该让当天重建整体不过。
+      # 三个脚本都是幂等的（md_deals 只按 md 覆盖、maintain 重算状态、build 走 staging 原子换入），重跑安全。
+      - name: Install Pillow (favicon / OG 图处理) + rjsmin (JS 压缩)
+        # 没有 rjsmin 时 build_site.py 会静默退回不压缩的 JS，这里必须装上
+        run: |
+          for i in 1 2 3; do
+            pip install --disable-pip-version-check pillow==13.0.0 rjsmin==1.3.0 pyyaml==6.0.3 && exit 0
+            echo "::warning::依赖安装第 ${i} 次失败，10 秒后重试"
+            sleep 10
+          done
+          exit 1
+
+      - name: 并入手机录入的条目（content/deals/*.md → data/deals.json）
+        run: |
+          for i in 1 2; do
+            python3 scripts/md_deals.py && exit 0
+            echo "::warning::md_deals.py 第 ${i} 次失败，10 秒后重试"
+            sleep 10
+          done
+          exit 1
+
+      - name: Maintain data (dedupe / status / archive / sitemap)
+        run: |
+          for i in 1 2; do
+            python3 scripts/maintain_deals.py && exit 0
+            echo "::warning::maintain_deals.py 第 ${i} 次失败，10 秒后重试"
+            sleep 10
+          done
+          exit 1
+
+      - name: Build site
+        run: |
+          for i in 1 2; do
+            python3 scripts/build_site.py && exit 0
+            echo "::warning::build_site.py 第 ${i} 次失败，10 秒后重试"
+            sleep 10
+          done
+          exit 1
+
+      - name: 刷新手机面板的「关联条目」下拉选项（.pages.yml）
+        run: python3 scripts/pages_cms_options.py
+
+      # 2026-12-15 P2：eSIM 比价专区接进每日班（顺序：build 之后才跑 pages，
+      # 否则根 sitemap.xml 会被 build_site 重写成没有 sitemap-esim 那一条）。
+      - name: 抓 eSIM 行情（Airalo 会 429，脚本自己退让重试）
+        continue-on-error: true
+        run: python3 scripts/esim_fetch.py
+
+      - name: 重渲 eSIM 比价页 + sitemap-esim.xml + llms.txt
+        continue-on-error: true
+        run: python3 scripts/esim_pages.py
+
+      - name: Commit changes
+        # 2026-12-05 审计两处修正：
+        # 1) 只有「最后更新时间」变了（data/meta.json 的 last_updated、首页 hero / 页脚时间）不算内容变化，
+        #    直接丢弃改动、不提交，免得每跑一次就多一个空提交；
+        # 2) 推送被拒（运行期间 main 有新提交）时，生成文件几乎必然和对方冲突，原样 rebase 重试只会再失败；
+        #    改成丢掉本次产物、对齐最新 main、整套重建一遍再提交推送，最多 3 轮。
+        run: |
+          rebuild() {
+            python3 scripts/md_deals.py
+            python3 scripts/maintain_deals.py
+            python3 scripts/build_site.py
+            python3 scripts/pages_cms_options.py
+            python3 scripts/esim_pages.py
+          }
+          only_timestamp() {
+            [ -z "$(git ls-files --others --exclude-standard)" ] || return 1
+            git diff --quiet \
+              -I '"last_updated' \
+              -I 'class="hm-long"' \
+              -I 'class="foot-up"'
+          }
+          git config user.name "deal-bot"
+          git config user.email "deal-bot@users.noreply.github.com"
+          for i in 1 2 3; do
+            if [ -z "$(git status --porcelain)" ]; then
+              echo "没有变化，跳过提交"
+              exit 0
+            fi
+            if only_timestamp; then
+              echo "只有更新时间变了，丢弃改动、跳过提交"
+              git checkout -- .
+              exit 0
+            fi
+            git add -A
+            git commit -q -m "chore: 每日重建（状态刷新 / 图标缓存 / index.html）"
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              exit 0
+            fi
+            echo "第 ${i} 次推送被拒：对齐最新 main 后整套重建"
+            sleep 10
+            git fetch origin "${GITHUB_REF_NAME}"
+            git reset --hard "origin/${GITHUB_REF_NAME}"
+            git clean -fdq
+            rebuild
+          done
+          exit 1
