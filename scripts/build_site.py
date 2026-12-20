@@ -5510,7 +5510,8 @@ def write_links_pages(today) -> int:
 # 注意：<style> 里的内容会被英文页中文兜底扫描当成可见文字，所以这段 CSS 不能写中文注释。
 
 LB_CSS = """<style>
-.lb-wrap{max-width:432px;margin:0 auto;padding:56px 0 48px;text-align:center}
+/* .dp .shell resets padding to 0, so use a higher-specificity selector for the top gap */
+.shell.lb-wrap{max-width:432px;margin:0 auto;padding-top:56px;padding-bottom:48px;text-align:center}
 .lb-logo{display:block;width:208px;height:auto;margin:0 auto 22px;transform:rotate(-2deg);filter:drop-shadow(0 6px 14px rgba(154,74,16,.14))}
 .lb-name{font-size:21px;line-height:1.3;margin:0;color:var(--ink);letter-spacing:-.01em}
 .lb-lead{margin:12px 0 34px;font-size:13.5px;line-height:1.7;color:var(--ink-2)}
@@ -5523,7 +5524,7 @@ a.lb-btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-2)}
 .lb-btn.is-soon{background:transparent;color:var(--ink-4);box-shadow:none;outline:1.5px dashed var(--line-2);outline-offset:-1.5px}
 /* desktop: centre this screen vertically so no large empty block remains below */
 @media (min-width:721px){
- .lb-wrap{min-height:calc(100vh - var(--topbar) - 96px);display:flex;flex-direction:column;justify-content:center;padding-top:48px;padding-bottom:64px}
+ .shell.lb-wrap{min-height:calc(100vh - var(--topbar) - 96px);display:flex;flex-direction:column;justify-content:center;padding-top:48px;padding-bottom:64px}
 }
 @media (max-width:520px){
  .lb-logo{width:176px;margin-bottom:18px}
