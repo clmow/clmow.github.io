@@ -95,6 +95,9 @@ content:
         options:
           placeholder: 搜索或选择条目
           values:
+            - { value: "xbox-bebok-invasion-free", label: "[全球]Xbox免费领Bebok Invasion：原价$4.49→$0（12-21 04:5… · xbox-bebok-invasion-free" }
+            - { value: "steam-vampire-party-free", label: "[全球]Steam免费入库Vampire Party：100% off，原价$1.99→$0（… · steam-vampire-party-free" }
+            - { value: "epic-1000xresist-free", label: "[全球]Epic免费领1000xRESIST：原价付费的叙事神作，12-21 00:00 前领 · epic-1000xresist-free" }
             - { value: "ninjawifi-free-500mb-esim", label: "[全球]NINJA WiFi免费500MB eSIM：赴日旅客专页领取，免绑卡、同一二维码可续用 · ninjawifi-free-500mb-esim" }
             - { value: "scottish-widows-25-app-cashback", label: "[英区]Scottish Widows开户送£25现金：注册App点开账户即得 · scottish-widows-25-app-cashback" }
             - { value: "edf-energy-75-switch", label: "[英区]EDF Energy 转户奖：新客拿 £75 电费抵扣，老用户每带一人再拿 £100 · edf-energy-75-switch" }
