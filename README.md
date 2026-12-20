@@ -5,8 +5,8 @@
 
 线上地址：
 
-- 中文：<https://clmow.github.io/>
-- English：<https://clmow.github.io/en/>（`https://clmow.github.io/?lang=en` 也可直接进英文版）
+- 中文：<https://bricksub.com/>
+- English：<https://bricksub.com/en/>（`https://bricksub.com/?lang=en` 也可直接进英文版）
 
 ## 结构
 
@@ -57,7 +57,7 @@ docs/workflows-reference/daily-rebuild.yml  # 每日重建工作流模板（2026
 data/redirects.json            # 改名 / 删除条目的旧 id → 去处（现存条目 id 或站内路径如 "/category/cloud/"）；构建时给旧地址写 noindex + canonical + meta refresh 跳转页，不进 sitemap
 .nojekyll                      # 关掉 GitHub Pages 的 Jekyll：/docs/*.md 等不再被渲染成可索引的 HTML 页面
 ads.txt                        # AdSense 发布商授权文件（pub-6092071115962598）
-robots.txt                     # Sitemap: https://clmow.github.io/sitemap.xml（索引）
+robots.txt                     # Sitemap: https://bricksub.com/sitemap.xml（索引）
 sitemap.xml                    # sitemap index，只列 sitemap-1.xml …（不进页面、由脚本生成）
 sitemap-N.xml                  # 分片（每片 ≤ 450 条 URL，中英两版同片，带 xhtml:link 与 lastmod）
 reports/sitemap-plain.xml  # 精简诊断版：同一批 URL，只有 loc + lastmod；只写本地 reports/（.gitignore + robots.txt），不上线
@@ -279,7 +279,7 @@ CLS **0**、零横向溢出、展开 / 复制 / 赞踩 / 浮层全部正常；�
   （`common.value_num_live()`），条目延期恢复进行中时价值自动回来。
 - **404**：只保留 noindex（去掉 canonical 与 hreflang）；`/en/…` 路径由页内一段小脚本把同一批元素换成英文。
 - **IndexNow**：`indexnow_submit.py` 默认只推 sitemap 里 lastmod 有变化的 URL（基线：`--since <git 版本>` →
-  `reports/indexnow-last.json` → git HEAD），`--all` 推全站；www / http 一律改写成 `https://clmow.github.io/`。
+  `reports/indexnow-last.json` → git HEAD），`--all` 推全站；www / http 一律改写成 `https://bricksub.com/`。
 - **中英一致性**：`validate()` 会对标题 / 价值 / 亮点里的金额、百分比、流量与优惠码做启发式比对，只警告不阻断
   （`python3 scripts/build_site.py --facts` 打印全部）。价值胶囊早已下线，2026-12-08 起「英文 ≤18 字符」与「中英 ≈$ 必须一致」
   两条旧硬校验也降为 warning（`::warning` 注解），不再停建。

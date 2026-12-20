@@ -101,7 +101,7 @@ Content-Type: text/plain;charset=utf-8
 
 投票只收「当前在架」的 id：
 
-- GAS 每天（定时器）从 `https://clmow.github.io/data/deal-ids.json` 拉一次 id 清单
+- GAS 每天（定时器）从 `https://bricksub.com/data/deal-ids.json` 拉一次 id 清单
   （构建产物，形如 `{"schema":1,"count":633,"generated_at":"…","ids":["aa-bb",…]}`），
   按块（每块 ≤ 8 KB）存进脚本属性 `ids_0…ids_n`，元信息存 `ids_meta`。
 - `deal-ids.json` 拉不到才退回 `data/deals.json`（完整条目，约 2.4 MB）。两处都拉不到 → 投票返回 `vote_paused`，

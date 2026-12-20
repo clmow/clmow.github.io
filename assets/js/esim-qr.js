@@ -302,7 +302,7 @@
     }
     ctx.fillStyle = 'rgba(154,74,16,.62)';
     ctx.font = '600 ' + brandFs + 'px ' + family;
-    ctx.fillText('clmow.github.io', W / 2, pad + labelH + qr + capH + brandH * 0.42);
+    ctx.fillText('CLMOW.com', W / 2, pad + labelH + qr + capH + brandH * 0.42);
     return { w: W, h: H };
   }
 
@@ -520,7 +520,7 @@
   function v2drawPlain(ctx, payload, opt) {
     var W = 1080, th = V2THEMES[opt.theme] || V2THEMES.brick;
     var cap = String(opt.caption || '').trim(), tag = String(opt.tag || '').trim();
-    var logo = opt.logo;   /* 宣传横幅（绵羊 + clmow.github.io），普通模式也带上 */
+    var logo = opt.logo;   /* 宣传横幅（绵羊 + CLMOW.com），普通模式也带上 */
     ctx.clearRect(0, 0, W, W);
     var gr = ctx.createLinearGradient(0, 0, 0, W);
     gr.addColorStop(0, th.top); gr.addColorStop(0.55, th.bg); gr.addColorStop(1, th.bg);
@@ -577,7 +577,7 @@
     } else {
       var my = cy + ch - 48;
       ctx.font = '800 26px ' + V2FONT;
-      var mk = 'clmow.github.io', mw = ctx.measureText(mk).width, mx = W / 2 - (mw + 22) / 2;
+      var mk = 'CLMOW.com', mw = ctx.measureText(mk).width, mx = W / 2 - (mw + 22) / 2;
       ctx.fillStyle = th.accent;
       ctx.beginPath(); ctx.arc(mx + 7, my, 7, 0, Math.PI * 2); ctx.fill();
       ctx.fillStyle = th.mute; ctx.textAlign = 'left';
@@ -980,7 +980,7 @@
       var rp = v2parsePlain(fval('pin'), fchk('pline'));
       return {
         type: 'plain',
-        item: rp.items[0] || { code: 'https://clmow.github.io/' },
+        item: rp.items[0] || { code: 'https://bricksub.com/' },
         caption: fval('pcap').trim(),
         tag: '',
         theme: theme
@@ -1195,7 +1195,7 @@
         var name = fname(rec, 0);
         var file = null;
         try { file = new File([b], name, { type: 'image/png' }); } catch (e) { file = null; }
-        var payload = { title: 'clmow.github.io', text: rec.item.code };
+        var payload = { title: 'CLMOW.com', text: rec.item.code };
         if (file && navigator.canShare && navigator.canShare({ files: [file] })) payload.files = [file];
         if (navigator.share) navigator.share(payload).catch(function () { dl(b, name); });
         else dl(b, name);
@@ -1687,7 +1687,7 @@
         var name = cur.mode === 'plain' ? 'bricksub-qr.png' : fileStem(cur.code, 0) + '.png';
         var file = null;
         try { file = new File([b], name, { type: 'image/png' }); } catch (e) { file = null; }
-        var payload = { title: 'clmow.github.io', text: payloadOf(cur) };
+        var payload = { title: 'CLMOW.com', text: payloadOf(cur) };
         if (file && navigator.canShare && navigator.canShare({ files: [file] })) payload.files = [file];
         if (navigator.share) navigator.share(payload).catch(function () { saveBlob(b, name); });
         else saveBlob(b, name);
@@ -1899,7 +1899,7 @@
         return canvasBlob(off).then(function (b) { return { name: rec.label + '.png', blob: b }; });
       });
       Promise.all(jobs).then(function (files) {
-        var txt = 'clmow.github.io — QR codes\n' + made.map(function (rec) {
+        var txt = 'CLMOW.com — QR codes\n' + made.map(function (rec) {
           return rec.label + '  ' + payloadOf(rec.item) + (rec.item.note ? '  # ' + rec.item.note : '');
         }).join('\n') + '\n';
         return ensureZip().then(function (hasZip) {
