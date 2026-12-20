@@ -25,33 +25,33 @@ body_en: |
 
   ## Who qualifies
 
-  Both offers are for UK domestic supply addresses, and both sides need to be customers of that supplier in the end: the friend switches in, the referrer is already a customer. EDF also lets its small business customers refer friends with homes.
+  Both offers are for UK domestic supply addresses, and both sides need to be customers of that supplier in the end: the friend switches in, the referrer is already a customer. EDF small business customers can refer too, but the referred property has to be residential, not a business.
 
   You need a UK bank account or card to pay the energy bill, and the supplier runs address and credit checks during the switch, so a virtual address or a friend's spare room will not pass.
 
   ## EDF: £75 for the friend, £100 for the referrer
 
-  An existing EDF domestic customer shares the personal referral link from their own EDF account. The friend uses it to pick a tariff and submit the switch before 5 January 2027, which is the end of a window that opened on 16 November 2026.
+  An existing EDF domestic customer shares the personal referral link from their own EDF account. The friend uses it to pick a tariff and submit the switch before 5 January 2027, which is the end of a window that opened on 16 November 2026; an address already supplied by EDF cannot be referred.
 
-  Both rewards are paid automatically once the switch completes and the friend has paid the first bill. There is no form and no call. One reward per friend, and no cap on how many friends a referrer brings.
+  Both rewards are paid automatically once the switch completes and the friend has paid the first bill, and EDF says the credit usually lands within about four weeks. There is no form and no call. One reward per friend, no cap on how many friends a referrer brings, and the referral is void if either account closes before the credit is applied.
 
   ## So Energy: £50 each, open-ended
 
-  A current So Energy customer shares their referral link. The friend must sign up through that link, because the code cannot be added afterwards, then the switch completes and supply starts.
+  A current So Energy customer shares their referral link. The friend has to be a UK resident aged 18 or over, must not already be supplied by So Energy, and must sign up through that link, because it cannot be added afterwards.
 
-  Once supply starts, £50 lands in each account. Referral numbers are not capped and the official page publishes no end date, so treat it as open until it is not.
+  Once the switch completes, supply starts and the friend has stayed on a qualifying product for at least 14 days, £50 lands in each account; the page says around 14 days after supply starts. Referral numbers are not capped and no end date is published, so treat it as open until it is not.
 
   ## The three traps
 
   - **It is bill credit, not cash.** Neither offer pays into your bank. If you close the account, the credit goes with it.
   - **The switch takes about five working days, and your old supplier may charge an exit fee.** Check your current contract before switching for a £50 or £75 reward.
-  - **A cheaper tariff beats a bigger bonus.** UK unit rates move with the Ofgem cap, and So Energy's own page notes the cap rising by £443 to £2,166 a year from 1 January 2027. Compare the annual cost, not the reward.
+  - **A cheaper tariff beats a bigger bonus.** UK unit rates move with the Ofgem price cap, and So Energy's own page notes the cap rising by £443 to £2,166 a year from 1 January 2027. That figure is for a typical dual-fuel household paying by direct debit, covers 1 January to 31 March 2027, and caps unit rates and standing charges on default variable tariffs only, so it varies by region and payment method and is not everyone's total bill. Compare the annual cost, not the reward.
 
   ## FAQ
 
   - **Can I claim both?** Not on the same property at the same time: you have one supply address and one supplier. You can take one now and the other at a later switch, if that supplier is still running its offer.
   - **Do I need to be the account holder?** Yes. The referral and the reward follow the account holder named on the bill.
-  - **How long until the money arrives?** EDF pays after the switch completes and the first bill is paid. So Energy pays once supply starts. Neither publishes an exact number of days.
+  - **How long until the money arrives?** EDF pays after the switch completes and the first bill is paid. So Energy pays once supply starts. EDF says about four weeks, So Energy about 14 days.
   - **What if the reward never appears?** Keep the referral link, the switch confirmation and the first bill, then contact the supplier with them; both offers say the payment is automatic, so a missing credit is a support case.
 
   ## Reminders and open questions
@@ -80,34 +80,34 @@ body_en: |
 
 ## 谁有资格
 
-两个活动都要求英国境内的住宅供能地址，而且最终双方都得是这家公司的客户：朋友转户进来，推荐人本来就是客户。EDF 还允许它的小企业客户推荐住住宅的朋友。
+两个活动都要求英国境内的住宅供能地址，而且最终双方都得是这家公司的客户：朋友转户进来，推荐人本来就是客户。EDF 的小企业客户也能推荐，但被推荐的必须是住宅地址，不能是小企业。
 
 付款要英国银行账户或卡，转户过程中供应商会做地址与信用核验，虚拟地址或借来的房间过不了。
 
 ## EDF：朋友 £75，推荐人 £100
 
-现役 EDF 住宅客户从自己的 EDF 账户里拿到专属推荐链接发给朋友。朋友通过链接选档、在 2027-01-05 前提交转户——这个窗口从 2026-11-16 开始。
+现役 EDF 住宅客户从自己的 EDF 账户里拿到专属推荐链接发给朋友。朋友通过链接选档、在 2027-01-05 前提交转户——这个窗口从 2026-11-16 开始；已经由 EDF 供电的地址不能再被推荐。
 
-转户完成、朋友付完第一期账单后，两笔奖励自动到账，不用填表也不用打电话。一个朋友算一次，推荐人数不设上限。
+转户完成、朋友付完第一期账单后，两笔奖励自动到账，不用填表也不用打电话；EDF 自己的说明是通常要四周左右才入账。一个朋友算一次，推荐人数不设上限，但两边账户在发放前关掉，推荐就作废。
 
 ## So Energy：双方各 £50，没有截止日
 
-现役 So Energy 客户分享自己的推荐链接。朋友必须通过这个链接注册，事后补链接一般不受理；然后完成转户、供电开始。
+现役 So Energy 客户分享自己的推荐链接。朋友必须是英国居民、满 18 岁、之前没用过 So Energy 供电，并且必须通过这个链接注册——事后补链接一般不受理。
 
-供电一开始，双方账户各进 £50。推荐人数不限，官方页面没有写截止日，所以在它明说结束之前，按还开着处理。
+转户完成、供电开始，并且在新套餐上待满 14 天后，双方账户各进 £50；官方写的是供电开始后约 14 天到账。推荐人数不限，官方页面没有写截止日，所以在它明说结束之前，按还开着处理。
 
 ## 三个坑
 
 - **是账单抵扣，不是现金**：两笔钱都不进银行卡。账户关掉，抵扣跟着没。
 - **转户大约要 5 个工作日，旧供应商可能收违约金**：为了 £50 或 £75 去违约，先看你现有合约。
-- **便宜的电价比更大的奖励值钱**：英国单价随 Ofgem 上限浮动，So Energy 自己的页面写着 2027-01-01 起上限上调 £443 到每年 £2,166。比年账单，不要只比奖励。
+- **便宜的电价比更大的奖励值钱**：英国单价随 Ofgem 价格上限浮动。So Energy 自己的页面写着 2027-01-01 起上限上调 £443，到每年 £2,166——这是「典型双燃料家庭、按月直扣」的数字，只约束默认浮动档的单价与日固定费，按地区与付款方式不同，不等于每户的总账单。比年账单，不要只比奖励。
 
 ## 常见问题
 
 - **能不能两个都拿？** 同一个住址、同一时间不行：你只有一个供能地址、一家供应商。可以先拿一家，之后再换到另一家——前提是那家的活动还在。
 - **要本人是账户持有人吗？** 要。推荐和奖励都跟着账单上的账户持有人走。
 - **多久到账？** EDF 是转户完成并付完第一期账单之后，So Energy 是供电开始之后；两家都没写具体天数。
-- **一直没到账怎么办？** 留好推荐链接、转户确认和第一期账单，带着这三样找客服；两家都写明自动发放，所以没到账属于客服个案。
+- **一直没到账怎么办？** 留好推荐链接、转户确认和第一期账单，带着这三样找客服；两家都写明自动发放（EDF 约四周、So Energy 约 14 天），所以超过这个时间还没到账就属于客服个案。
 
 ## 提醒与待核实
 
