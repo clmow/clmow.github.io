@@ -5,7 +5,6 @@ category: software
 link: https://store.steampowered.com/app/5711280/Vampire_Party/
 domain: store.steampowered.com
 brand: Steam
-dedup_key: steam|software|global|vampire-party-free
 value: 完整游戏（原价 $1.99，待核实）
 value_num: 1.99
 cost: 真正免费

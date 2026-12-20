@@ -5,7 +5,6 @@ category: ai
 link: https://replit.com/holiday-promo-2026
 domain: replit.com
 brand: Replit
-dedup_key: replit|ai|global|pro-2-months-free
 value: 2 个月 Replit Pro（约 $50）
 value_num: 50
 cost: 真正免费

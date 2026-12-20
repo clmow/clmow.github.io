@@ -5,7 +5,6 @@ category: software
 link: https://store.epicgames.com/p/1000xresist-fd0537
 domain: store.epicgames.com
 brand: Epic Games
-dedup_key: epic-games|software|global|1000xresist-free
 value: 完整游戏（原价待核实）
 value_num: 0
 cost: 真正免费

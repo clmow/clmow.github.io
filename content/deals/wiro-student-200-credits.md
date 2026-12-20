@@ -5,7 +5,6 @@ category: ai
 link: https://wiro.ai/student
 domain: wiro.ai
 brand: Wiro
-dedup_key: wiro|ai|global|student-200-credits
 value: 最高 $200 额度
 value_num: 200
 cost: 真正免费
@@ -15,7 +14,7 @@ backlogged: false
 highlight: Wiro 的学生计划：在读学生用学校邮箱申请，审核通过后拿到最高 $200 的 Wiro 额度，12 个月有效。额度不分学生版，和普通账号一样能跑全部 1000+ 图像、视频、音频、3D 与语言模型，一套 API、一个 key，也能接 OpenAI 兼容端点。
 regions: '[全球] 官方页面未写地区限制，以学校邮箱能否收到验证信为准'
 kyc_level: none
-identity_requirement: email
+identity_requirement: student
 funding_requirement: none
 platform_requirement:
 - web

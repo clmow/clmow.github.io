@@ -5,7 +5,6 @@ category: software
 link: https://www.xbox.com/en-US/games/store/bebok-invasion/9nmsm9fhgqx4
 domain: xbox.com
 brand: Xbox
-dedup_key: xbox|software|global|bebok-invasion-free
 value: 完整游戏（原价 $4.49）
 value_num: 4.49
 cost: 真正免费

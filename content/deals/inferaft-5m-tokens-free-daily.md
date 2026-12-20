@@ -5,7 +5,6 @@ category: ai
 link: https://inferaft.com/pricing
 domain: inferaft.com
 brand: Inferaft
-dedup_key: inferaft|ai|global|5m-tokens-daily-free
 value: 每天 500 万 token（至 2027-03-30）
 value_num: 10
 cost: 真正免费

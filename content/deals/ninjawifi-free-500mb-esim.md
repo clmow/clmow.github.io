@@ -5,7 +5,6 @@ category: esim
 link: https://ninjawifi.com/en/lp/free-trial
 domain: ninjawifi.com
 brand: NINJA WiFi
-dedup_key: ninja-wifi|esim|global|free-500mb-esim
 value: 500MB（≈$2）
 value_num: 2
 cost: 真正免费

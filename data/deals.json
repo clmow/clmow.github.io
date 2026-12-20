@@ -3717,7 +3717,7 @@
   "origin": "phone",
   "last_verified": "2026-12-20",
   "verified": true,
-  "identity_requirement": "email",
+  "identity_requirement": "student",
   "funding_requirement": "none",
   "value_tier": "mid",
   "utility": 1,

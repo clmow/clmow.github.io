@@ -5,7 +5,6 @@ category: ai
 link: https://openrouter.ai/prime-intellect/intellect-4:free
 domain: openrouter.ai
 brand: OpenRouter
-dedup_key: openrouter|ai|global|intellect-4-free
 value: 免费 API（INTELLECT-4，284B MoE）
 value_num: 5
 cost: 真正免费

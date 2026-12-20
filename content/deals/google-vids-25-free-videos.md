@@ -5,7 +5,6 @@ category: ai
 link: https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/
 domain: blog.google
 brand: Google Vids
-dedup_key: google-vids|ai|global|25-free-videos
 value: 25 条 AI 视频（平时每月 4 条）
 value_num: 3
 cost: 真正免费
