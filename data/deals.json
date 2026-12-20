@@ -8829,7 +8829,9 @@
   "added": "2026-12-20",
   "status": "active",
   "added_at": "2026-12-20T18:33:02+08:00",
-  "dedup_key": "tencent|cloud|global|lighthouse-10-08-year"
+  "dedup_key": "tencent|cloud|global|lighthouse-10-08-year",
+  "kyc_level": "none",
+  "funding_requirement": "purchase"
  },
  {
   "id": "verizon-free-trial-30d",

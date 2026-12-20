@@ -14,9 +14,9 @@ utility: true
 backlogged: false
 highlight: 腾讯云国际站 Lighthouse 首购活动：2 核 2G 的 Linux 轻量服务器年付 $10.08，官方写「up to 80% off your first Lighthouse instance」，只给从没买过 Lighthouse 的账号，每人限 1 台。适合跑博客、面板、小 Agent。
 regions: '[全球] 腾讯云国际站活动页；可选地域以购买页为准（页面未逐区列出，待核实）'
-kyc_level: card
+kyc_level: none
 identity_requirement: email
-funding_requirement: card
+funding_requirement: purchase
 platform_requirement:
 - web
 geo_restriction:
