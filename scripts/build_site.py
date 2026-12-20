@@ -1278,6 +1278,17 @@ def _assert_consent_regions() -> None:
 ADSENSE_ENABLED = False  # 2026-12-20 站长「先把网站的广告关掉」：整站不再加载 AdSense，也不出广告位。
                          # 改回 True 即恢复原来的 adsense_head() 与广告位脚本（代码保留，未删）。
 
+# 2026-12-20 站长「现在修」：重开广告时 AdSense 只允许在生产域名输出。
+# Hark 广告数据分析：2,976 次浏览只有 140 次展示，其中 754 次来自 127.0.0.1 的本地预览——
+# 本地构建出的 HTML 和线上一模一样，所以闸门必须放在运行时按 hostname 判断，不能只在构建期判断。
+# 广告代码本身（client / slot / push 逻辑）一字不改，这里只控制「什么时候输出」。
+ADSENSE_PROD_HOSTS = ("clmow.github.io",)
+ADSENSE_HOST_GATE_JS = (
+    "window.__dhAdHost=window.__dhAdHost||function(){try{var h=String(location.hostname||\"\").toLowerCase();"
+    "return " + "||".join(f'h==="{x}"' for x in ADSENSE_PROD_HOSTS) + ";"
+    "}catch(e){return false;}};"
+)
+
 
 def adsense_head() -> str:
     denied = ",".join(f'"{c}"' for c in _CONSENT_DENIED_ALL)
@@ -1302,7 +1313,8 @@ def adsense_head() -> str:
         f'region:[{denied}]}});'
         'gtag("consent","default",{ad_storage:"granted",ad_user_data:"granted",'
         'ad_personalization:"granted",analytics_storage:"granted",wait_for_update:500});</script>\n'
-        "<script>if(!window.__dhNoGA){var s=document.createElement(\"script\");s.async=true;"
+        "<script>" + ADSENSE_HOST_GATE_JS +
+        "if(!window.__dhNoGA&&window.__dhAdHost()){var s=document.createElement(\"script\");s.async=true;"
         "s.src=\"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6092071115962598\";"
         "s.crossOrigin=\"anonymous\";"
         # 2026-12-09 评审终审：loader 明确没加载成（拦截插件 / 网络）才立即收起格子；
@@ -3042,6 +3054,8 @@ _GA_PUSH_CALL_JS = (
 _GA_PUSH_JS = (
     "window.__dhGa=window.__dhGa||function(s){if(!s)return;"
     "if(window.__dhNoGA){s.parentNode&&s.parentNode.removeChild(s);return;}"
+    "/* 2026-12-20 域名闸门：非生产域名（127.0.0.1 / localhost / *.pages.dev / *.local / 任何 preview）整格摘掉，不 push */"
+    "if(!window.__dhAdHost||!window.__dhAdHost()){s.parentNode&&s.parentNode.removeChild(s);return;}"
     "/* ?addebug=1（2026-12-09）：关键事件与报错打 console，前缀 [addebug]；开关关着时是空函数 */"
     "var g=window.__dhAdDebug?function(){try{console.log.apply(console,[\"[addebug]\"].concat([].slice.call(arguments)));}catch(e){}}:function(){};"
     "var b=s.querySelector(\".ga-box\")||s,o=0;"
