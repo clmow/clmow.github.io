@@ -15,7 +15,7 @@
   "use strict";
 
   var KEY = "dh_consent_v1";
-  var GA_ID = "G-6VNXQT4Z4Y";   /* CLMOW 的 GA4 网页数据流衡量 ID（公开前端配置） */
+  var GA_ID = "G-QJ0YZR8S9P";   /* CLMOW 的 GA4 网页数据流衡量 ID（公开前端配置） */
   var root = document.documentElement;
   var LANG = root.getAttribute("data-lang") === "en" ? "en" : "zh";
   var REQUIRED = root.getAttribute("data-consent-required") === "1";
