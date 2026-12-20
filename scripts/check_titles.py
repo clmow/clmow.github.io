@@ -39,8 +39,20 @@ from PIL import ImageFont  # noqa: E402
 
 CUT = 600.0
 SIZE = 22
-FONT_LAT = "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"  # Arial 等宽替身
-FONT_CJK = "/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.otf"
+import os as _os
+
+FONT_LAT = _os.environ.get("CHECK_TITLES_FONT_LAT") or "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"  # Arial 等宽替身
+# 全角宽度用的中文字体：优先 Noto CJK，其次系统里任意可用的 CJK 回退（2026-12-20：原来只写死一条路径，
+# 换台机器就量不了宽度；现在按候选列表取第一个存在的，也可用环境变量覆盖）
+FONT_CJK = _os.environ.get("CHECK_TITLES_FONT_CJK") or next(
+    (p for p in (
+        "/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.otf",
+        "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+        "/usr/share/fonts/truetype/noto/NotoSansCJK-Regular.ttc",
+        "/usr/share/fonts/truetype/droid/DroidSansFallbackFull.ttf",
+    ) if _os.path.exists(p)),
+    "/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.otf",
+)
 SUFFIX = {"zh": " · CLMOW", "en": " | CLMOW"}
 
 _CUR = "$€£¥₩₹฿₫₱₪₺₽"
