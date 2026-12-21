@@ -218,7 +218,6 @@ content:
             - { value: "gcp-always-free-e2-micro", label: "[全球]Google Cloud永久免费：1台e2-micro+30GB标准盘（限3个美国区域） · gcp-always-free-e2-micro" }
             - { value: "vodafone-de-callya-classic-esim", label: "[德区]Vodafone德国CallYa Classic预付eSIM：0€开卡、0月租、+49… · vodafone-de-callya-classic-esim" }
             - { value: "devin-for-startups-15k-credits", label: "[全球]Devin for Startups：初创申请通过送$15,000额度，另有最高$50… · devin-for-startups-15k-credits" }
-            - { value: "winxdvd-christmas-giveaway-2026", label: "[全球]WinXDVD圣诞赠送2026：22款正版软件免费领（$1,029，两轮至2026-1… · winxdvd-christmas-giveaway-2026" }
             - { value: "wisecleaner-christmas-giveaway-2026", label: "[全球]WiseCleaner圣诞赠送2026：11款付费软件每3天送一款（$435.63，至… · wisecleaner-christmas-giveaway-2026" }
             - { value: "opencsg-newuser-30-token-voucher", label: "[中国区]OpenCSG传神社区：新用户实名送30元Token券+CSGLite月订阅，报名盐… · opencsg-newuser-30-token-voucher" }
             - { value: "cuniq-esim-new-user-hk3-500mb", label: "[全球]CUniq eSIM新用户HK$3买500MB全球多地体验卡（1天，至2026-12-… · cuniq-esim-new-user-hk3-500mb" }
@@ -226,6 +225,7 @@ content:
             - { value: "grok-builders-ultra", label: "[全球]xAI「Grok for Builders」：开发者与开源维护者申请，入选送Ultra… · grok-builders-ultra" }
             - { value: "moontel-survey-free-esim", label: "[全球]Moontel做问卷换免费流量：完成首份问卷解锁永久eSIM · moontel-survey-free-esim" }
             - { value: "wajo-og-fo-invite", label: "[全球]Wajo Fo AI代办助理：走OG Fo邀请链接免费解锁不限任务与通话 · wajo-og-fo-invite" }
+            - { value: "winxdvd-christmas-giveaway-2026", label: "[全球]WinXDVD圣诞赠送2026：22款正版软件免费领（$1,029，两轮至2026-1… · winxdvd-christmas-giveaway-2026" }
             - { value: "daytona-200-free-compute", label: "[全球]Daytona新号送$200沙盒额度：免绑卡、一次性 · daytona-200-free-compute" }
             - { value: "modelscope-notebook-free-cpu-gpu", label: "[中国区]魔搭Notebook免费算力：CPU长期免费＋GPU 36小时 · modelscope-notebook-free-cpu-gpu" }
             - { value: "krisp-developer-api-30-credit", label: "[全球]Krisp开发者API新号送$30：12个月有效 · krisp-developer-api-30-credit" }
@@ -299,9 +299,9 @@ content:
             - { value: "zhipu-glm-coding-trial-2000", label: "[中国区]智谱 GLM Coding Plan 7 天体验卡：2,000 积分免费领 · zhipu-glm-coding-trial-2000" }
             - { value: "hostdare-la-25-recurring-2026", label: "[美区]HostDare 洛杉矶 NVMe VPS：25% 循环码 XY604XMHXK，$1… · hostdare-la-25-recurring-2026" }
             - { value: "racknerd-shared-hosting-bf2026", label: "[美区]RackNerd 黑五共享主机：35GB/5 域名/5TB 流量 $9.49 年付（A… · racknerd-shared-hosting-bf2026" }
-            - { value: "chip-advent-calendar-2026", label: "[德区]CHIP 下载圣诞日历 2026：每天一款付费软件免费（12/1 是 HDR proj… · chip-advent-calendar-2026" }
             - { value: "baidu-miaoda-free-points", label: "[中国区]百度秒哒免费版：注册 300 + 首登 App 300 + 每日 100 秒点 · baidu-miaoda-free-points" }
             - { value: "drivermax-18-free-year", label: "[德区]DriverMax 18 一年完整版免费（Snapfrog 圣诞日历 2026） · drivermax-18-free-year" }
+            - { value: "chip-advent-calendar-2026", label: "[德区]CHIP 下载圣诞日历 2026：每天一款付费软件免费（12/1 是 HDR proj… · chip-advent-calendar-2026" }
             - { value: "firmable-dev-250-credit", label: "[全球]Firmable 开发者版：发布周注册送 $250 额度（1,000 credits） · firmable-dev-250-credit" }
             - { value: "deluxhost-deals-vps-from-5eur", label: "[荷区/德区]DeluxHost 网络星期一特价 VPS：€5/年起（1核512MB+10GB… · deluxhost-deals-vps-from-5eur" }
             - { value: "isaacus-100-api-credits", label: "[全球]Isaacus新用户$100 API额度：法律AI Kanon模型，需绑卡、2个月内用完 · isaacus-100-api-credits" }
@@ -324,7 +324,6 @@ content:
             - { value: "dots-studio-dots3-note-free-api", label: "[中国区]小红书Dots开放平台：dots3-note-prev模型免费调用（512K上下文，… · dots-studio-dots3-note-free-api" }
             - { value: "intern-inkstone-modian-monthly", label: "[中国区]书生·端砚「墨点计划」：每月免费10墨点，3款自研模型0墨点调用+5000算力点 · intern-inkstone-modian-monthly" }
             - { value: "asus-google-ai-pro-3m", label: "[全球]华硕ASUS指定笔记本×Google：免费3个月AI Pro（5TB）／AI Plus… · asus-google-ai-pro-3m" }
-            - { value: "qoder-research-program-20000", label: "[全球]Qoder科研支持计划：硕博与科研人员免费领20,000额度（11/25–12/20） · qoder-research-program-20000" }
             - { value: "xai-grok-startups", label: "[全球]xAI「Grok for Startups」：初创免费领6–12个月额度（含Grok … · xai-grok-startups" }
             - { value: "bforbank-bforzen-330-2026", label: "[法区]BforBank BforZEN新户最高€280：15笔刷卡送€80＋转户送€200电… · bforbank-bforzen-330-2026" }
             - { value: "columbia-bank-business-checking-500", label: "[美区]Columbia Bank商业支票$500：存$1万留90天（加州网点） · columbia-bank-business-checking-500" }
@@ -483,7 +482,6 @@ content:
             - { value: "norma-connect-start-esim", label: "[德区]NORMA connect Start eSIM：0月租、2.99€开卡送10€话费（… · norma-connect-start-esim" }
             - { value: "genixnode-kvm-nvme-14-loc", label: "[全球]GenixNode KVM NVMe VPS：4G内存月付$2.99起（14地、独立I… · genixnode-kvm-nvme-14-loc" }
             - { value: "vodafone-samoa-ding-tuesday-data", label: "[萨摩亚]Vodafone Samoa×Ding：每周二充值$10+送5–25GB流量（11/… · vodafone-samoa-ding-tuesday-data" }
-            - { value: "razer-gold-8th-anniversary-bonus", label: "[多区]Razer Gold 8周年：钱包支付按档返Bonus Gold，最高¥3,412/$… · razer-gold-8th-anniversary-bonus" }
             - { value: "omio-kolet-free-1gb", label: "[全球]Omio×Kolet：每笔交通订单免费1GB全球eSIM · omio-kolet-free-1gb" }
             - { value: "agoda-vip-diamond-free-esim", label: "[全球]Agoda VIP Diamond会员：免费1GB/7天全球eSIM · agoda-vip-diamond-free-esim" }
             - { value: "trip-com-member-free-esim", label: "[全球]Trip.com白金及以上会员：免费全球eSIM（1GB/3天起，最高8×3GB） · trip-com-member-free-esim" }
@@ -686,7 +684,6 @@ content:
             - { value: "paypal-uk-25-invite", label: "[英区]PayPal UK邀好友：新客消费£10双方各得£25（至2026-12-31） · paypal-uk-25-invite" }
             - { value: "cricket-free-trial-14d", label: "[美区]Cricket 14天免费试用：3GB+无限通话短信（eSIM，免信用卡） · cricket-free-trial-14d" }
             - { value: "firsty-free-esim-global", label: "[全球]Firsty免费eSIM：看广告换流量，每天最高360MB（12/4起中国内地等26地… · firsty-free-esim-global" }
-            - { value: "citizens-bank-400-checking", label: "[美区]Citizens Bank首个支票账户：单笔直存$1,000得$400（至2026-1… · citizens-bank-400-checking" }
             - { value: "modelscope-amd-100h-gpu", label: "[中国区]魔搭×AMD开发者计划：100小时MI300X（192GB显存）免费算力 · modelscope-amd-100h-gpu" }
             - { value: "hoody-free-cloud-computers", label: "[全球]Hoody免费3台Linux云电脑：不绑卡、不过期（含root） · hoody-free-cloud-computers" }
             - { value: "att-us-free-trial-30d", label: "[美区]AT&T 30天免费试用：100GB+25GB热点（eSIM，无需信用卡） · att-us-free-trial-30d" }
@@ -812,6 +809,7 @@ content:
             - { value: "zi-free", label: "[已归档] [全球]Epic免费领Zi：原价$9.99的坦克射击＋地图编辑器（2026-12-14 前） · zi-free" }
             - { value: "julai-free", label: "[已归档] [全球]Epic免费领Julai：原价$9.99的太空射击小品（2026-12-14 前） · julai-free" }
             - { value: "skull-and-bones-deluxe-edition", label: "[已归档] [全球]Epic免费领Skull and Bones豪华版：原价$39.99的海战RPG（20… · skull-and-bones-deluxe-edition" }
+            - { value: "citizens-bank-400-checking", label: "[已归档] [美区]Citizens Bank首个支票账户：单笔直存$1,000得$400（至2026-1… · citizens-bank-400-checking" }
       # <<< deal-options
       - name: deals
         label: 更多关联条目（可选，多选；出现在文末「站内相关」，这些条目的详情页也会链回本文）
