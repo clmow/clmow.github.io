@@ -256,7 +256,7 @@ CLS **0**、零横向溢出、展开 / 复制 / 赞踩 / 浮层全部正常；�
   选择存在 `localStorage["dh_consent_v1"]`（`necessary / analytics / ads / ts`），并暴露 `window.__dhConsent`
   （`get / has / allows / set / open`）与 `dh:consent-changed` 事件。以后接 GA4 / AdSense 时按
   `__dhConsent.allows("analytics")` / `allows("ads")` 加载即可。
-- 2026-12-03 起站内接入 GA4（衡量 ID `G-6VNXQT4Z4Y`，写在 `assets/js/consent.js`），零广告脚本；
+- 2026-12-03 起站内接入 GA4（衡量 ID `G-QJ0YZR8S9P`，写在 `assets/js/consent.js`），零广告脚本；
   `scripts/build_site.py` 的 `CONSENT_REQUIRED = "1"`：未做过选择的 EU/EEA/UK/CH 访客（按浏览器时区粗略判断，
   含 Europe/* 以及亚速尔、马德拉、加那利、休达、塞浦路斯、法国海外省与法属圣马丁）首访自动弹出面板、
   不加载 GA4，等明确同意；其余地区未做选择时默认加载 GA4，随时可在「Cookie 设置」里关掉。
