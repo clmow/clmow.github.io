@@ -14,10 +14,6 @@ backlogged: false
 highlight: 一个账号每天 1 亿 tokens 免费额度，只算 DeepSeek V4.1 Flash（200K 上下文）；把 base URL 换成 api.megaseek.dev/v1 就能接 Cline、Cursor、OpenCode、Aider，免绑卡
 regions: '[全球] 邮箱注册即可，无需付款信息'
 kyc_level: none
-identity_requirement: email
-funding_requirement: none
-geo_restriction:
-- GLOBAL
 start: ''
 end: ''
 conditions: 免费额度只覆盖 deepseek-v4.1-flash 这一个模型（prompt 与 completion 都计入）；每天 00:00 UTC 重置，不累积；限速 10 RPM、同时 3 个请求；一个邮箱一个账号，注册要过人机验证；要更高额度只能另买加密货币支付的 pass。
@@ -38,12 +34,12 @@ highlight_en: One account gets 100M free tokens a day for DeepSeek V4.1 Flash (2
 regions_en: '[Global] Sign up with an email address; no payment details needed'
 conditions_en: The free allowance covers only deepseek-v4.1-flash, with prompts and completions both counted. It resets at 00:00 UTC and does not roll over. Rate limits are 10 requests per minute and 3 concurrent requests. One account per inbox, and sign-up requires passing a human check. More headroom only comes from a crypto-paid pass.
 risk_en: Multiple accounts get banned, so do not treat this as a production API. At 10 RPM and 3 concurrent requests, batch jobs will hit 429 often. Paid passes only raise limits and are settled in crypto. There is no free fallback model once the daily allowance is spent.
+body_en: 'MegaSeek hands every account 100 million free tokens a day for one model, deepseek-v4.1-flash, which takes a 200K context. Prompts and completions draw from the same daily pool, it resets at 00:00 UTC, and nothing carries over. The endpoint at api.megaseek.dev/v1 speaks the OpenAI API, so swapping the base URL is enough for Cline, Cursor, OpenCode, Aider or the official SDKs. There is no card and no payment step. Limits are 10 requests per minute and 3 concurrent requests, and one account per inbox is enforced, with a human check at sign-up. Anyone needing more buys a crypto-settled pass, which only raises limits.'
 steps_en:
 - Sign up at megaseek.dev with an email address and pass the human check (one account per inbox)
 - Create an API key in the console (looks like ms-live-...)
 - Set the base URL to https://api.megaseek.dev/v1, use deepseek-v4.1-flash as the model, and keep your existing OpenAI SDK code
 - The allowance resets at 00:00 UTC; the console shows what is left for the day
 source_en: MegaSeek official homepage, checked 2026-12-21 (headline "100M tokens a day. Free.", base URL, 10 RPM / 3 concurrent, "$0 no card", 00:00 UTC reset) + community X post (2026-12-21)
-body_en: 'MegaSeek hands every account 100 million free tokens a day for one model, deepseek-v4.1-flash, which takes a 200K context. Prompts and completions draw from the same daily pool, it resets at 00:00 UTC, and nothing carries over. The endpoint at api.megaseek.dev/v1 speaks the OpenAI API, so swapping the base URL is enough for Cline, Cursor, OpenCode, Aider or the official SDKs. There is no card and no payment step. Limits are 10 requests per minute and 3 concurrent requests, and one account per inbox is enforced, with a human check at sign-up. Anyone needing more buys a crypto-settled pass, which only raises limits.'
 ---
 MegaSeek 给每个账号每天 1 亿免费 tokens，只覆盖 deepseek-v4.1-flash 一个模型，200K 上下文；prompt 与 completion 从同一个每日池子里扣，00:00 UTC 重置、不累积。接口 api.megaseek.dev/v1 说的是 OpenAI 协议，把 base URL 换掉就能接 Cline、Cursor、OpenCode、Aider 或官方 SDK，全程不要卡、不要付款方式。限速 10 RPM、同时 3 个请求，一个邮箱只能开一个账号，注册要过人机验证。想要更高额度只能买加密货币结算的 pass，而 pass 只提高限速与额度。
