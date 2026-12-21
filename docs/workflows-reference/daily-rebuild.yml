@@ -90,19 +90,13 @@ jobs:
       - name: Build site
         run: python3 scripts/build_site.py
 
-      - name: 产物静态检查（schema / 旧品牌）
+      # 2026-12-21：raycast 那条标题改短后，--strict 已全绿（金额被切 0 条），
+      # 恢复成失败即停：以后谁把金额写到 600px 截断点上，每日构建直接红。
+      - name: 产物静态检查（schema / 标题 / 旧品牌）
         run: |
           python3 scripts/check_schema.py
+          python3 scripts/check_titles.py --strict
           python3 scripts/check_brand_titles.py
-
-      # 2026-12-21：check_titles --strict 现在真的会红——它在 d/raycast-black-friday-bfpro-2026 上
-      # 量出金额被 600px 截断点切开（可见「$163.2」，丢掉「0」），这正是它该拦的东西。
-      # 修法是把那条标题改短，属于线上内容改动，要 Jun 拍板后才能动；在那之前先用
-      # continue-on-error 让它只出注解、不拦每日重建（否则每天一封失败邮件，且新内容进不去）。
-      # Jun 拍板改完标题后，把 continue-on-error 删掉，它就变成失败即停。
-      - name: 标题宽度复测（check_titles --strict，暂不阻断，等标题改短）
-        continue-on-error: true
-        run: python3 scripts/check_titles.py --strict
 
       - name: 刷新手机面板的「关联条目」下拉选项（.pages.yml）
         run: python3 scripts/pages_cms_options.py
@@ -121,8 +115,8 @@ jobs:
             python3 scripts/dedup_audit.py
             python3 scripts/build_site.py
             python3 scripts/check_schema.py
+            python3 scripts/check_titles.py --strict
             python3 scripts/check_brand_titles.py
-            python3 scripts/check_titles.py --strict || echo "::warning::check_titles --strict 未通过（暂不阻断，见上方步骤注释）"
             python3 scripts/pages_cms_options.py
           }
           only_timestamp() {
