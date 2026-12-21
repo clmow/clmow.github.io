@@ -153,7 +153,7 @@ FAV_FAIL_TTL_HOURS = 24 * 7
 # 各大 favicon 服务也镜像了这张图，装上就是把别人的牌子挂到我们卡片上。
 FAV_SKIP = {"nodaroo.com"}
 
-# Cookie 同意开关：2026-12-03 起站内接入 GA4（Google Analytics 4，衡量 ID G-6VNXQT4Z4Y），
+# Cookie 同意开关：2026-12-03 起站内接入 GA4（Google Analytics 4，衡量 ID G-QJ0YZR8S9P），
 # 所以改成 "1"：consent.js / consent.min.css 跟着每一页走，页脚出现「Cookie 设置」入口，
 # 欧洲（EU/EEA/UK/CH）首次来访的访客先看到面板；已同意 / 已拒绝的访客不会再被重复打扰。
 # 非同意地区（含中国大陆、北美等）默认加载 GA4，做了选择的访客一律按选择办。
