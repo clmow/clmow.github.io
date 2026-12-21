@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://clmow.github.io/d/chip-uk-referral-50/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/chip-uk-referral-50/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/chip-uk-referral-50/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/chip-uk-referral-50/"/>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/chip-uk-referral-50/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/chip-uk-referral-50/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/chip-uk-referral-50/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/chip-uk-referral-50/"/>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://clmow.github.io/d/wealthify-referral-50/</loc>
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/wealthify-referral-50/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/wealthify-referral-50/"/>
@@ -4030,24 +4048,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/ccode-free-10-monthly-credits/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/ccode-free-10-monthly-credits/"/>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/d/huggingface-free-tier-spaces/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/huggingface-free-tier-spaces/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/huggingface-free-tier-spaces/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/huggingface-free-tier-spaces/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/huggingface-free-tier-spaces/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/huggingface-free-tier-spaces/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/huggingface-free-tier-spaces/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/huggingface-free-tier-spaces/"/>
-    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
