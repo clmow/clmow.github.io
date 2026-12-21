@@ -15218,5 +15218,37 @@
    "Install it within 30 days; the 7 days start once you connect to a network in that country"
   ],
   "source": "GlobalPass official free eSIM page (read 21 December 2026: \"All free eSIMs for this month have been given out. The next 200 start on the 1st of next month.\", \"Your first eSIM is free\", \"Data for 7 days in one of 96 countries: 100 MB or 1 GB, depending on the country. No payment and no card.\", \"for people who have not bought an eSIM from us yet and sign in with a Google account\", \"One gift per person and per Google account\", \"The number of gifts is limited\", \"Install the eSIM within 30 days\", \"Version of the rules: 2026-12-17\")"
+ },
+ "megaseek-100m-tokens-daily": {
+  "title": "[Global] MegaSeek: 100M free tokens every day, OpenAI-compatible, no card (DeepSeek V4.1 Flash)",
+  "highlight": "One account gets 100M free tokens a day for DeepSeek V4.1 Flash (200K context); point the base URL at api.megaseek.dev/v1 and Cline, Cursor, OpenCode or Aider work unchanged, with no card.",
+  "value": "100M tokens a day, input plus output from one pool, reset at 00:00 UTC",
+  "conditions": "The free allowance covers only deepseek-v4.1-flash, with prompts and completions both counted. It resets at 00:00 UTC and does not roll over. Rate limits are 10 requests per minute and 3 concurrent requests. One account per inbox, and sign-up requires passing a human check. More headroom only comes from a crypto-paid pass.",
+  "regions": "[Global] Sign up with an email address; no payment details needed",
+  "risk": "Multiple accounts get banned, so do not treat this as a production API. At 10 RPM and 3 concurrent requests, batch jobs will hit 429 often. Paid passes only raise limits and are settled in crypto. There is no free fallback model once the daily allowance is spent.",
+  "content": "MegaSeek hands every account 100 million free tokens a day for one model, deepseek-v4.1-flash, which takes a 200K context. Prompts and completions draw from the same daily pool, it resets at 00:00 UTC, and nothing carries over. The endpoint at api.megaseek.dev/v1 speaks the OpenAI API, so swapping the base URL is enough for Cline, Cursor, OpenCode, Aider or the official SDKs. There is no card and no payment step. Limits are 10 requests per minute and 3 concurrent requests, and one account per inbox is enforced, with a human check at sign-up. Anyone needing more buys a crypto-settled pass, which only raises limits.",
+  "steps": [
+   "Sign up at megaseek.dev with an email address and pass the human check (one account per inbox)",
+   "Create an API key in the console (looks like ms-live-...)",
+   "Set the base URL to https://api.megaseek.dev/v1, use deepseek-v4.1-flash as the model, and keep your existing OpenAI SDK code",
+   "The allowance resets at 00:00 UTC; the console shows what is left for the day"
+  ],
+  "source": "MegaSeek official homepage, checked 2026-12-21 (headline \"100M tokens a day. Free.\", base URL, 10 RPM / 3 concurrent, \"$0 no card\", 00:00 UTC reset) + community X post (2026-12-21)"
+ },
+ "pc-place-free-100h-cloud-pc": {
+  "title": "[Global] PC Place free cloud PC: 100 running hours a month, 1 GB RAM, no card (GitHub sign-in)",
+  "highlight": "Sign in with GitHub and get a real Linux PC with root, SSH and a desktop, plus 100 running hours a month; it sleeps after 15 idle minutes with memory kept, costs nothing while asleep, and works as a sandbox through the E2B, Daytona, Vercel or Modal SDKs.",
+  "value": "100 running hours a month on a 1 GB RAM / 10 GB disk Linux PC",
+  "conditions": "100 running hours a month, billed by the minute and only while running, resetting on the 1st of each month (UTC). One PC per person, GitHub sign-in required. It sleeps after 15 idle minutes with memory kept and usually wakes in under a second. Queues apply when capacity is full, and staying always-on or going bigger needs a card (the 1 GB tier starts at $2 a month).",
+  "regions": "[Global] Sign in with a GitHub account; no payment details needed",
+  "risk": "With 1 GB of RAM, heavy builds will struggle. A sleeping PC takes no work, so long jobs need their own keep-alive or a paid tier. The free tier is one PC per person, and idle or flagged accounts may be reclaimed. The page does not state any minimum GitHub account age, so sign-up gating depends on actual capacity.",
+  "content": "PC Place gives you a real Linux virtual machine of your own for nothing: 1 GB of RAM, 10 GB of disk, root access, SSH and a desktop with Chrome in the browser. Hours are billed by the minute and only while the machine runs, 100 of them a month, resetting on the 1st of each month UTC. After 15 idle minutes it sleeps with its memory kept and usually wakes in under a second, so a short daily session never runs out. Sign-in is through GitHub and no card is involved, one PC per person. It is reachable over SSH, the API, the pc CLI, MCP, or the E2B, Daytona, Vercel Sandbox and Modal SDKs, which makes it a usable sandbox for agents. Staying on all month or going bigger needs the paid tier, which starts at $2 a month for the same 1 GB machine.",
+  "steps": [
+   "Open pc.place/free and sign in with GitHub (no payment method needed)",
+   "The PC is created on the spot; its name and API token are shown once, so save them",
+   "Connect over SSH (pc@<name>.on.pc.place), through the browser desktop, or via the API, pc CLI, MCP, or the E2B, Daytona, Vercel Sandbox and Modal SDKs",
+   "After 15 idle minutes it sleeps, using no hours, and wakes on the next connection"
+  ],
+  "source": "PC Place official free-tier page, checked 2026-12-21 (1 GB RAM, 10 GB disk, 100 running hours a month, no card, GitHub sign-in, 15-minute idle sleep, reset on the 1st of each month UTC) + changelog entry dated 2026-12-20"
  }
 }
