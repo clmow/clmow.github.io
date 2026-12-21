@@ -68,8 +68,25 @@ jobs:
       - name: Maintain data (dedupe / status / archive / sitemap)
         run: python3 scripts/maintain_deals.py
 
+      # 2026-12-21 规则十七：把静态检查接进每日构建，任一失败即停（fail-fast），
+      # 不让「内容混入 / 标题违禁 / JSON-LD 坏 / 重复条目」在无人看的时候悄悄上线。
+      # 分两段是因为读的东西不同：
+      #   内容段（下面这段）只读 content/** 与 data/deals.json，构建前就能拦；
+      #   产物段（build_site 之后）读 d/、en/d/、guides/ 里生成好的 HTML，必须等构建完才有新结果。
+      - name: 内容静态检查（分离 / 重复）
+        run: |
+          python3 scripts/check_content_separation.py
+          python3 scripts/dedup_audit.py
+
       - name: Build site
         run: python3 scripts/build_site.py
+
+      - name: 产物静态检查（schema / 标题 / 旧品牌）
+        run: |
+          python3 scripts/check_schema.py
+          python3 scripts/check_titles.py --strict
+          python3 scripts/check_brand_titles.py
+
 
       - name: 刷新手机面板的「关联条目」下拉选项（.pages.yml）
         run: python3 scripts/pages_cms_options.py
@@ -84,7 +101,12 @@ jobs:
           rebuild() {
             python3 scripts/md_deals.py
             python3 scripts/maintain_deals.py
+            python3 scripts/check_content_separation.py
+            python3 scripts/dedup_audit.py
             python3 scripts/build_site.py
+            python3 scripts/check_schema.py
+            python3 scripts/check_titles.py --strict
+            python3 scripts/check_brand_titles.py
             python3 scripts/pages_cms_options.py
           }
           only_timestamp() {
