@@ -991,13 +991,27 @@ def load_one(path: Path, deals: dict[str, dict]) -> dict | None:
     mod = _s(meta.get("modified"))[:10]  # 可选：只做删改、没重新核验事实时填（2026-12-07）
     deal_id = _s(meta.get("deal"))
     if deal_id and deal_id not in deals:
-        print(f"  ! {path.name}：关联条目 {deal_id} 不存在，已忽略")
-        deal_id = ""
+        # 2026-12-21 规则十七：攻略指向不存在的条目 = 构建报错，不再「打印一句就清空」。
+        # 以前这里只 print 到 stdout、把 deal_id 置空，关联悄悄消失而构建照样 EXIT 0，
+        # 规则十七写的「机制会拦住」根本不成立（对账记录见 site-specs/build_site-codemap-v3.md）。
+        raise FrontMatterError(
+            f"content/guides/{path.name}",
+            f"关联条目 deal: {deal_id} 在 deals 数据里不存在，本次构建停止"
+            "（改成现有条目的 id，或删掉这一行）",
+            front_key_lines(text).get("deal"),
+        )
     # 更多关联条目 / 关联文章（2026-12-08 进表单，多选）：并进「站内相关」节；文章互链在 load_md_guides 里补反向
     extra_deals = []
-    for x in _str_list(meta.get("deals")):
+    deals_lines = key_item_lines(text, "deals")
+    for _i, x in enumerate(_str_list(meta.get("deals"))):
         if x not in deals:
-            print(f"  ! {path.name}：更多关联条目 {x} 不存在，已忽略")
+            # 同上（2026-12-21 规则十七）：多选里的死链一样停构建。
+            raise FrontMatterError(
+                f"content/guides/{path.name}",
+                f"更多关联条目 deals 里的 {x} 在 deals 数据里不存在，本次构建停止"
+                "（改成现有条目的 id，或从列表里删掉它）",
+                deals_lines[_i] if _i < len(deals_lines) else None,
+            )
         elif x != deal_id and x not in extra_deals:
             extra_deals.append(x)
     rel_guides = [x for x in dict.fromkeys(_str_list(meta.get("related_guides"))) if x != slug]
