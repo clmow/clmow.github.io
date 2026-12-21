@@ -1350,7 +1350,7 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
                     "浏览本站不需要注册，也不需要提交任何个人信息。",
                 ]),
                 ("当前实际使用的存储", [
-                    "截至本页标注的更新日期，本站加载两类第三方脚本：Google Analytics 4（统计，衡量 ID G-6VNXQT4Z4Y）"
+                    "截至本页标注的更新日期，本站加载两类第三方脚本：Google Analytics 4（统计，衡量 ID G-QJ0YZR8S9P）"
                     "与 Google AdSense（广告，发布商 ID ca-pub-6092071115962598）。两者都由 Google 提供；AdSense 的 "
                     "loader 在每页 <head> 异步加载，页面会在它之前先按访客所在地区把 Consent Mode v2 的默认值定好："
                     "欧洲经济区、英国、瑞士以及加拿大、土耳其、俄罗斯默认全部 denied（ad_storage、ad_user_data、"
@@ -1379,10 +1379,10 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
                     "具体方式见下文「你在 GDPR 下的权利」与「联系」两节，行使权利不收费。",
                 ]),
                 ("统计：Google Analytics 4", [
-                    "本站用 Google Analytics 4（衡量 ID G-6VNXQT4Z4Y，由 Google LLC 提供）了解有多少人读站、"
+                    "本站用 Google Analytics 4（衡量 ID G-QJ0YZR8S9P，由 Google LLC 提供）了解有多少人读站、"
                     "哪些活动与页面真的有人点。它记录页面浏览、滚动深度、站内搜索这类事件；你点开官方活动外链或"
                     "分类导航时，另外上报一个点击事件，带上该条优惠的编号、所属分类和链接地址（不含姓名、邮箱或任何账号信息）。",
-                    "GA4 会在你的浏览器里写入 _ga 与 _ga_6VNXQT4Z4Y 两份 Cookie（默认保留最长两年），用来区分新老访客与来源渠道；"
+                    "GA4 会在你的浏览器里写入 _ga 与 _ga_QJ0YZR8S9P 两份 Cookie（默认保留最长两年），用来区分新老访客与来源渠道；"
                     "它不记录完整 IP 地址，只用于粗略地区统计。这些数据由 Google 按其隐私政策处理，"
                     "详见 policies.google.com/privacy。",
                     "欧盟、欧洲经济区、英国与瑞士的访客，统计默认关闭：在页脚「Cookie 设置」里允许「统计」、"
@@ -1510,7 +1510,7 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
                 ]),
                 ("What we actually store", [
                     "As of the update date shown on this page, the site loads two third-party scripts: Google "
-                    "Analytics 4 (measurement ID G-6VNXQT4Z4Y) and Google AdSense (publisher ID "
+                    "Analytics 4 (measurement ID G-QJ0YZR8S9P) and Google AdSense (publisher ID "
                     "ca-pub-6092071115962598). Both come from Google. The AdSense loader is loaded asynchronously in "
                     "every page head, but before it runs the page sets the Consent Mode v2 defaults for where the "
                     "visitor is: nothing granted in the EEA, UK, Switzerland, Canada, Turkey and Russia; everything "
@@ -1548,12 +1548,12 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
                     "\"Contact\" below. Exercising these rights is free.",
                 ]),
                 ("Analytics: Google Analytics 4", [
-                    "The site uses Google Analytics 4 (measurement ID G-6VNXQT4Z4Y, provided by Google LLC) to see how "
+                    "The site uses Google Analytics 4 (measurement ID G-QJ0YZR8S9P, provided by Google LLC) to see how "
                     "many people read the site and which offers and pages actually get opened. It records anonymous "
                     "events such as page views, scroll depth and site search; when you open an official offer link or a "
                     "category link, a click event is sent with that deal's ID, its category and the link address, and "
                     "nothing else: no name, email or account details.",
-                    "GA4 writes two cookies in your browser, _ga and _ga_6VNXQT4Z4Y (kept for up to two years "
+                    "GA4 writes two cookies in your browser, _ga and _ga_QJ0YZR8S9P (kept for up to two years "
                     "by default), to tell new visitors from returning ones and show which channel brought them. It does not record "
                     "your full IP address, which is used only for rough region statistics. Google processes this data "
                     "under its own privacy policy, see policies.google.com/privacy.",
