@@ -1,13 +1,12 @@
-# 每日重建工作流（模板）
+# 每日重建工作流（CLMOW / clmow.github.io，2026-12-20 经网页后台提交启用）
 #
 # 用途：每天按北京时间把数据重新过一遍状态（进行中 / 即将截止 / 已归档），
 #       重新生成 index.html、sitemap.xml，并把新收录域名的图标下载到 assets/fav/。
 #       内容采集本身由 Pickle 的定时任务完成，这里只做「日期滚动 + 页面重建」。
 #
-# 放置方式：复制到仓库的 .github/workflows/daily-rebuild.yml（通过 GitHub 网页
-#           上传或编辑，不要用缺 workflow 权限的 App 直接推），保存即生效。
-#
-# 注意：本文件只是模板，放在 docs/workflows-reference/ 下不会被 GitHub 执行。
+# 推送注意：改动 .github/workflows/ 需要带 workflow 权限的凭据（PAT 需勾 workflow scope，
+#           GitHub App 需 workflows: write），否则 push 会被拒；也可以在 GitHub 网页上直接提交。
+# 模板副本保留在 docs/workflows-reference/daily-rebuild.yml，两份改动请保持一致。
 
 name: daily-rebuild
 
@@ -17,12 +16,19 @@ on:
     - cron: "10 22 * * *"
   workflow_dispatch:
   # 2026-12-05：手机上用 Pages CMS 写的文章（content/guides/*.md）与插图一保存就重建上线
-  # 2026-12-11 P1：与 .github/workflows/daily-rebuild.yml 同一改法（两份保持同步）：
-  # 把构建真正读到的输入都列进来，改脚本 / CSS / JS / .pages.yml 不再等最长 24 小时的定时班。
-  # 不用 paths-ignore（GitHub 不允许同一事件同时用 paths 与 paths-ignore）。不自循环完全靠「本工作流
-  # 自己的提交用 GITHUB_TOKEN 推，GitHub 不会用它再触发一次工作流」这一点：产物并不都在列表外——
-  # assets/fav（图标）在 assets/** 内，.pages.yml 也会被构建改写，两者都在列表里，但它们同样由本工作流
-  # 自己提交、走 GITHUB_TOKEN，所以仍然不会自循环。新增源码目录要加进这段。
+  # 2026-12-11 P1：原来只认 content/** 与 assets/guides/uploads/**，改脚本 / CSS / JS / .pages.yml
+  # 后要等下一个定时班（最长 24 小时）才生效，提交记录却像「已修好」。现在把构建真正读到的输入都列进来：
+  #   content/**  条目、指南、content/settings/*.yml（首页广告、排序权重、分类广告）
+  #   scripts/**  构建脚本本身
+  #   assets/**   CSS / JS / 图片 / 上传插图
+  #   data/redirects.json  旧 id 跳转表（手写输入；其余 data/*.json 是构建产物）
+  #   .pages.yml  手机后台表单
+  # 不改成全量、也不用 paths-ignore（GitHub 不允许同一事件同时用 paths 与 paths-ignore）。
+  # 不自循环完全靠「本工作流自己的提交用 GITHUB_TOKEN 推，GitHub 不会用它再触发一次工作流」这一点：
+  # 产物并不都在列表外——assets/fav（新收录域名的图标）在 assets/** 内，.pages.yml 也会被构建改写，
+  # 两者都在列表里；但它们同样由本工作流自己提交、走 GITHUB_TOKEN，所以仍然不会自循环。
+  # 其余产物（index.html、404.html、d/、en/、guides/、archive/、data/*.json、sitemap*）确实不在列表里。
+  # 以后新增源码目录必须加进这段，否则又会出现「改了代码线上不动」。
   push:
     branches: [main]
     paths:
@@ -30,7 +36,6 @@ on:
       - "scripts/**"
       - "assets/**"
       - "data/redirects.json"
-      - "data/esim/**"
       - ".pages.yml"
       - ".github/workflows/daily-rebuild.yml"
 
@@ -53,57 +58,37 @@ jobs:
         with:
           python-version: "3.12"
 
-      # 失败自动重试一次（2026-12-08 #12）：pip / 网络 / 临时 IO 抖动不该让当天重建整体不过。
-      # 三个脚本都是幂等的（md_deals 只按 md 覆盖、maintain 重算状态、build 走 staging 原子换入），重跑安全。
       - name: Install Pillow (favicon / OG 图处理) + rjsmin (JS 压缩)
         # 没有 rjsmin 时 build_site.py 会静默退回不压缩的 JS，这里必须装上
-        run: |
-          for i in 1 2 3; do
-            pip install --disable-pip-version-check pillow==13.0.0 rjsmin==1.3.0 pyyaml==6.0.3 && exit 0
-            echo "::warning::依赖安装第 ${i} 次失败，10 秒后重试"
-            sleep 10
-          done
-          exit 1
+        run: pip install --disable-pip-version-check pillow==13.0.0 rjsmin==1.3.0 pyyaml==6.0.3
 
       - name: 并入手机录入的条目（content/deals/*.md → data/deals.json）
-        run: |
-          for i in 1 2; do
-            python3 scripts/md_deals.py && exit 0
-            echo "::warning::md_deals.py 第 ${i} 次失败，10 秒后重试"
-            sleep 10
-          done
-          exit 1
+        run: python3 scripts/md_deals.py
 
       - name: Maintain data (dedupe / status / archive / sitemap)
+        run: python3 scripts/maintain_deals.py
+
+      # 2026-12-21 规则十七：把静态检查接进每日构建，任一失败即停（fail-fast），
+      # 不让「内容混入 / 标题违禁 / JSON-LD 坏 / 重复条目」在无人看的时候悄悄上线。
+      # 分两段是因为读的东西不同：
+      #   内容段（下面这段）只读 content/** 与 data/deals.json，构建前就能拦；
+      #   产物段（build_site 之后）读 d/、en/d/、guides/ 里生成好的 HTML，必须等构建完才有新结果。
+      - name: 内容静态检查（分离 / 重复）
         run: |
-          for i in 1 2; do
-            python3 scripts/maintain_deals.py && exit 0
-            echo "::warning::maintain_deals.py 第 ${i} 次失败，10 秒后重试"
-            sleep 10
-          done
-          exit 1
+          python3 scripts/check_content_separation.py
+          python3 scripts/dedup_audit.py
 
       - name: Build site
+        run: python3 scripts/build_site.py
+
+      - name: 产物静态检查（schema / 标题 / 旧品牌）
         run: |
-          for i in 1 2; do
-            python3 scripts/build_site.py && exit 0
-            echo "::warning::build_site.py 第 ${i} 次失败，10 秒后重试"
-            sleep 10
-          done
-          exit 1
+          python3 scripts/check_schema.py
+          python3 scripts/check_titles.py --strict
+          python3 scripts/check_brand_titles.py
 
       - name: 刷新手机面板的「关联条目」下拉选项（.pages.yml）
         run: python3 scripts/pages_cms_options.py
-
-      # 2026-12-15 P2：eSIM 比价专区接进每日班（顺序：build 之后才跑 pages，
-      # 否则根 sitemap.xml 会被 build_site 重写成没有 sitemap-esim 那一条）。
-      - name: 抓 eSIM 行情（Airalo 会 429，脚本自己退让重试）
-        continue-on-error: true
-        run: python3 scripts/esim_fetch.py
-
-      - name: 重渲 eSIM 比价页 + sitemap-esim.xml + llms.txt
-        continue-on-error: true
-        run: python3 scripts/esim_pages.py
 
       - name: Commit changes
         # 2026-12-05 审计两处修正：
@@ -115,9 +100,13 @@ jobs:
           rebuild() {
             python3 scripts/md_deals.py
             python3 scripts/maintain_deals.py
+            python3 scripts/check_content_separation.py
+            python3 scripts/dedup_audit.py
             python3 scripts/build_site.py
+            python3 scripts/check_schema.py
+            python3 scripts/check_titles.py --strict
+            python3 scripts/check_brand_titles.py
             python3 scripts/pages_cms_options.py
-            python3 scripts/esim_pages.py
           }
           only_timestamp() {
             [ -z "$(git ls-files --others --exclude-standard)" ] || return 1
