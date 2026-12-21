@@ -41178,6 +41178,55 @@
   "dedup_key": "ategig|software|global|brimstone-brawlers-free-keep"
  },
  {
+  "id": "globalpass-free-first-esim",
+  "title": "[全球]GlobalPass首张eSIM免费：96国任选一国，7天100MB或1GB（已归档）",
+  "brand": "GlobalPass",
+  "domain": "globalpass.pl",
+  "category": "esim",
+  "value": "7 天 100MB 或 1GB（按国家）",
+  "value_num": 1,
+  "cost": "真正免费",
+  "highlight": "GlobalPass 官方「Your first eSIM is free」：从页面 96 个国家里选一国，按国家给 7 天 100MB 或 1GB 流量，不用付款、不用绑卡；用 Google 账号登录且从没在它家买过 eSIM 的人可领一张，每人每个 Google 账号一次。",
+  "regions": "[全球] 页面列出 96 个国家/地区，各国额度不同（100MB 或 1GB），领取前按国家列表确认",
+  "start": "",
+  "end": "2026-12-20",
+  "content": "GlobalPass 官方「首张 eSIM 免费」：从页面 96 个国家里选一国，按国家给 7 天 100MB 或 1GB，不付款不绑卡。要用 Google 账号登录、且没在它家买过 eSIM，每人每个 Google 账号一份，数量有限送完为止。eSIM 几分钟内以 PDF 票据邮件发出，同时进账号的 eSIM 列表；收到后 30 天内要装上，否则取消，7 天从第一次连上所选国家网络开始算。规则版本 2026-12-17，官方保留随时结束活动的权利。本条目按编辑要求归档，归档不代表官方已结束。",
+  "conditions": "要用 Google 账号登录，且该账号没在 GlobalPass 买过 eSIM；每人每个 Google 账号一份，数量有限、送完页面会写明；eSIM 以 PDF 邮件发出（几分钟内），同时进账号里的 eSIM 列表；收到后 30 天内必须安装，否则取消；7 天从第一次连上所选国家的网络开始算；手机要支持 eSIM 且不能有运营商锁；官方保留随时结束活动的权利，已发出的照发。",
+  "steps": [
+   "打开 globalpass.pl/en/free-esim，在 96 国列表里选一个国家，看清该国是 100MB 还是 1GB",
+   "用 Google 账号登录，按页面提示领取",
+   "邮件收到 PDF 票据（含二维码），同时可在账号 eSIM 列表里看到激活码与剩余流量",
+   "收到后 30 天内装上，落地连网后 7 天开始倒计时"
+  ],
+  "url": "https://globalpass.pl/en/free-esim",
+  "aff_url": "",
+  "affiliate": false,
+  "source_url": "https://globalpass.pl/en/free-esim",
+  "source": "GlobalPass 官方免费 eSIM 页（2026-12-21 实读：「Your first eSIM is free」「Data for 7 days in one of 96 countries: 100 MB or 1 GB, depending on the country. No payment and no card.」「for people who have not bought an eSIM from us yet and sign in with a Google account」「One gift per person and per Google account」「The number of gifts is limited」「Install the eSIM within 30 days」「Version of the rules: 2026-12-17」）",
+  "risk": "本条目按编辑要求归档（2026-12-21），归档不代表官方已结束——2026-12-21 实读页面仍显示可领、规则版本 2026-12-17，GlobalPass 可随时结束活动；免费额度只有 100MB 或 1GB，只够落地查地图叫车；纯流量无号码；未安装的 eSIM 30 天后会被取消；每人每个 Google 账号限一次，数量有限送完为止。",
+  "origin": "phone",
+  "last_verified": "2026-12-21",
+  "verified": true,
+  "kyc_level": "none",
+  "identity_requirement": "email",
+  "residency_requirement": "none",
+  "phone_requirement": "none",
+  "funding_requirement": "none",
+  "value_tier": "low",
+  "utility": 0,
+  "backlogged": false,
+  "platform_requirement": [
+   "web"
+  ],
+  "geo_restriction": [
+   "GLOBAL"
+  ],
+  "added": "2026-12-21",
+  "status": "expired",
+  "added_at": "2026-12-21T11:05:42+08:00",
+  "dedup_key": "globalpass|esim|global|free-first-esim"
+ },
+ {
   "id": "citizens-bank-400-checking",
   "dedup_key": "citizens|bank|us|400-checking",
   "title": "[美区]Citizens Bank首个支票账户：单笔直存$1,000得$400（至2026-12-20）",

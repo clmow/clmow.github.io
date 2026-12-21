@@ -15202,5 +15202,21 @@
    "Decide about renewal at the regular price before it expires"
   ],
   "source": "Tencent Cloud international Lighthouse campaign page (read 20 December 2026: \"Get up to 80% off your first Lighthouse instance. ONLY $10.08/year.\", \"Enjoy discounts starting from 80% off if you've never purchased Lighthouse before. Limited to 1 instance per user.\", \"2vCPUs 2GB packages\")"
+ },
+ "globalpass-free-first-esim": {
+  "title": "[Global] GlobalPass first eSIM free: one of 96 countries, 7 days, 100 MB or 1 GB (archived)",
+  "highlight": "GlobalPass's official page says your first eSIM is free: pick one of the 96 countries listed, and the plan is 7 days of 100 MB or 1 GB depending on the country, with no payment and no card. It is for people who sign in with a Google account and have never bought an eSIM from GlobalPass, one per person and per Google account.",
+  "value": "7 days of 100 MB or 1 GB, depending on the country",
+  "conditions": "A Google account that has never bought an eSIM from GlobalPass is required; one gift per person and per Google account, the number of gifts is limited and the page says when they run out; the eSIM arrives by email as a PDF within minutes and also appears in the account''s eSIM list; it must be installed within 30 days or the gift is cancelled; the 7 days start at the first connection to a network in the chosen country; the phone must support eSIM and must not be carrier-locked; GlobalPass may end the offer at any time and gifts already taken are still sent.",
+  "regions": "[Global] The page lists 96 countries and territories with different allowances (100 MB or 1 GB); check the list before claiming",
+  "risk": "This entry is archived at the owner's request on 21 December 2026, which does not mean the offer has ended: the page still showed the gift as available when read on 21 December 2026 with rules versioned 17 December 2026, and GlobalPass may end it at any time; the allowance is only 100 MB or 1 GB, enough for maps and ride-hailing on arrival; data only, no number; an uninstalled eSIM is cancelled after 30 days; one per Google account and stock is limited.",
+  "content": "GlobalPass gives first-time users one free eSIM: pick a country from the 96 on the page, and the plan runs 7 days with 100 MB or 1 GB depending on the country, with no payment and no card. It requires a Google account that has never bought an eSIM from GlobalPass, and the limit is one per person and per Google account while stock lasts. The eSIM arrives by email as a PDF ticket within minutes and also appears in the account list; it must be installed within 30 days or the gift is cancelled, and the 7 days start at the first network connection in the chosen country. The page carries rules versioned 17 December 2026 and says the offer can end at any time.",
+  "steps": [
+   "Open globalpass.pl/en/free-esim, pick a country from the 96 and check whether it gives 100 MB or 1 GB",
+   "Sign in with a Google account and claim it",
+   "The PDF ticket with the QR code arrives by email and the eSIM also shows in the account list with its activation code and remaining data",
+   "Install it within 30 days; the 7 days start once you connect to a network in that country"
+  ],
+  "source": "GlobalPass official free eSIM page (read 21 December 2026: \"Your first eSIM is free\", \"Data for 7 days in one of 96 countries: 100 MB or 1 GB, depending on the country. No payment and no card.\", \"for people who have not bought an eSIM from us yet and sign in with a Google account\", \"One gift per person and per Google account\", \"The number of gifts is limited\", \"Install the eSIM within 30 days\", \"Version of the rules: 2026-12-17\")"
  }
 }
