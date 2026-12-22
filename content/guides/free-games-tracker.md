@@ -39,7 +39,7 @@ body_en: |
 
   ### 22 December
 
-  - [**Demonic Mahjong** ↗](https://store.epicgames.com/p/demonic-mahjong-b2778d): day 6 of Epic's 15-day holiday run, a mahjong deckbuilding roguelike that sells for $16.99 on Steam; $0 checkout with Get and no card, kept for good, closing 00:00 Beijing on 23 December before the next Mystery Game takes over. → [details](/en/d/epic-demonic-mahjong-free/)
+  - [**Demonic Mahjong** ↗](https://store.epicgames.com/p/demonic-mahjong-b2778d): day 6 of Epic's holiday run: a mahjong roguelike, $16.99 on Steam, free to keep with no card, until 00:00 Beijing on 23 December. → [details](/en/d/epic-demonic-mahjong-free/)
   - [**Bunnyhop** ↗](https://store.epicgames.com/p/bunnyhop-a179fb): a gentle side-scrolling adventure, $4.99 normally, kept for good once claimed, open until 1 January 2027. → [details](/en/d/epic-bunnyhop-free/)
 
   ### 13 December
@@ -52,9 +52,9 @@ body_en: |
   - [**DAVE THE DIVER – Godzilla Content Pack** ↗](https://store.playstation.com/en-us/product/UP8236-PPSA19115_00-0215443120330132): a time-limited free DLC on the PS Store, free until 31 Dec and kept once claimed; the base game is needed to play. → [details](/en/d/dave-the-diver-godzilla-dlc-free/)
   ## Ended
 
-  - [**1000xRESIST** ↗](https://store.epicgames.com/p/1000xresist-fd0537): Epic giveaway ended 00:00 Beijing on 21 December; day 4 of the holiday run.
-  - [**Vampire Party** ↗](https://store.steampowered.com/app/5711280/Vampire_Party/): the Steam 100% discount ended 00:00 Beijing on 21 December.
-  - [**Bebok Invasion** ↗](https://www.xbox.com/en-US/games/store/bebok-invasion/9nmsm9fhgqx4): the Xbox giveaway ended 04:59 Beijing on 21 December.
+  - [**1000xRESIST** ↗](https://store.epicgames.com/p/1000xresist-fd0537): Epic giveaway ended 00:00 Beijing on 21 December; day 4 of the holiday run. → [details](/en/d/epic-1000xresist-free/)
+  - [**Vampire Party** ↗](https://store.steampowered.com/app/5711280/Vampire_Party/): the Steam 100% discount ended 00:00 Beijing on 21 December. → [details](/en/d/steam-vampire-party-free/)
+  - [**Bebok Invasion** ↗](https://www.xbox.com/en-US/games/store/bebok-invasion/9nmsm9fhgqx4): the Xbox giveaway ended 04:59 Beijing on 21 December. → [details](/en/d/xbox-bebok-invasion-free/)
   - [**Skull and Bones Deluxe** ↗](https://store.epicgames.com/p/skull-and-bones--deluxe-edition): Epic giveaway ended 18 December; the $39.99 naval RPG that needed a Ubisoft account. → [details](/en/d/skull-and-bones-deluxe-edition/)
 
   - [**Julai** ↗](https://store.epicgames.com/p/julai-03ca17): Epic giveaway ended 15 Dec; the $9.99 space shooter. → [details](/en/d/julai-free/)
@@ -97,7 +97,7 @@ tool: game-toc
 
 ### 12 月 22 日
 
-- [**Demonic Mahjong** ↗](https://store.epicgames.com/p/demonic-mahjong-b2778d)：Epic 假日 15 连送第 6 款，麻将牌组构筑肉鸽，Steam 原价 $16.99；点 Get 走 $0 结账即永久入库、不绑卡，北京时间 12-23 00:00 截止，过后换下一款 Mystery Game。→ [详情](/d/epic-demonic-mahjong-free/)
+- [**Demonic Mahjong** ↗](https://store.epicgames.com/p/demonic-mahjong-b2778d)：Epic 假日 15 连送第 6 款：麻将肉鸽，原价 $16.99，永久入库、不绑卡，12-23 00:00 截止。→ [详情](/d/epic-demonic-mahjong-free/)
 - [**Bunnyhop** ↗](https://store.epicgames.com/p/bunnyhop-a179fb)：Epic 免费领的治愈系横版冒险，原价 $4.99，领了永久保留，开放到 2027-01-01。→ [详情](/d/epic-bunnyhop-free/)
 
 ### 12 月 13 日
