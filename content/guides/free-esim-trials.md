@@ -1,15 +1,15 @@
 ---
 title: "2026 免费 eSIM 盘点：24 家额度与大陆可用"
 url: free-esim-trials
-description: "24 档免费 eSIM 还在线：500MB 砍到 250MB、Firsty 停掉 26 个目的地这类变动都记着，逐家写清额度、要不要绑卡和大陆能不能用。"
+description: "24 档免费 eSIM 还在线：Eskimo 回到 500MB、Firsty 停掉 26 个目的地这类变动都记着，逐家写清额度、要不要绑卡和大陆能不能用。"
 category: esim
 date: 2026-12-03
-verified: 2026-12-07
+verified: 2026-12-22
 draft: false
 read_note: "官方页面与本站核验记录；同品牌只列最值得领的一档。"
 title_en: "Free eSIM Trials 2026: 24 Live Offers Compared"
-description_en: "24 free eSIM offers that still work in Dec 2026: what each gives, which need a card, and where the rules moved — 500MB cut to 250MB, 26 destinations lost."
-answer_en: "24 free eSIM offers still worked in December 2026, and the conditions matter more than the gigabytes: Roamless, Nomad, Eskimo, GigSky and POVNOMAD skip the card, Firsty, Instabridge, Roam, Airnova and CodSIM take check-ins or ads instead of money, and Visa, Mastercard and membership tiers turn into 1GB–100GB without extra spend. The rules have moved — Firsty has stopped in 26 destinations and Eskimo cut its trial from 500MB to 250MB. Checked 7 December 2026."
+description_en: "24 free eSIM offers that still work in Dec 2026: what each gives, which need a card, and where the rules moved — Eskimo back to 500MB, 26 destinations lost."
+answer_en: "24 free eSIM offers still worked in December 2026, and the conditions matter more than the gigabytes: Roamless, Nomad, Eskimo, GigSky and POVNOMAD skip the card, Firsty, Instabridge, Roam, Airnova and CodSIM take check-ins or ads instead of money, and Visa, Mastercard and membership tiers turn into 1GB–100GB without extra spend. The rules have moved — Firsty has stopped in 26 destinations, while Eskimo is back to 500MB with no code. Checked 22 December 2026."
 read_note_en: "Official pages and our own checks; where a brand has several tiers, only the most useful one is listed."
 related_guides_en:
   - povnomad-advent-calendar
@@ -26,7 +26,7 @@ body_en: |
   - **No card wanted**: Roamless, Nomad, Eskimo, GigSky and POVNOMAD all skip the card, and most need only an email address or an in-app claim. See New-user trials with no strings.
   - **Willing to check in daily**: Firsty, Instabridge, Roam, Airnova and CodSIM trade ads or check-ins for allowance: no cost, but small caps and throttling. See Ads and check-ins instead of money.
   - **You already hold a card or a membership**: Visa, Mastercard and membership tiers convert into 1GB–100GB of data without extra spend. See Bundled with a card, a ticket or a membership.
-  - **Worried the rules will move**: read Special rules and recent changes first — Firsty has stopped in 26 destinations and Eskimo cut 500MB to 250MB.
+  - **Worried the rules will move**: read Special rules and recent changes first — Firsty has stopped in 26 destinations, while Eskimo is back to 500MB.
 
   ## The full comparison: 23 offers, allowances and mainland access
 
@@ -36,7 +36,7 @@ body_en: |
 
   - **[Roamless](/en/d/roamless-free-trial-500mb/)**: Allowance: $1.25 = 500MB; Strings attached: Credits on activation, no card; Mainland: CN OK; Validity: No expiry
   - **[Nomad](/en/d/nomad-trial-esim/)**: Allowance: 1GB; Strings attached: No card, hotspot; Mainland: CN OK; Validity: 3 days
-  - **[Eskimo](/en/d/eskimo-free-esim/)**: Allowance: 250MB; Strings attached: Code FREE250MB; Mainland: CN OK; Validity: No expiry
+  - **[Eskimo](/en/d/eskimo-free-esim/)**: Allowance: 500MB; Strings attached: No card, no code; Mainland: CN OK; Validity: No expiry
   - **[GigSky](/en/d/gigsky-free-esim/)**: Allowance: 100MB; Strings attached: No card, once; Mainland: CN OK; Validity: 7 days
   - **[POVNOMAD](/en/d/povnomad-free-try-esim/)**: Allowance: 100MB; Strings attached: Email only, includes China; Mainland: CN OK; Validity: 7 days
   - **[Red Bull MOBILE](/en/d/redbull-mobile-free-esim/)**: Allowance: 1.1GB; Strings attached: Code TRAVELDEALZ; Mainland: CN OK; Validity: About a year
@@ -64,7 +64,7 @@ body_en: |
 
   - **[Roamless](/en/d/roamless-free-trial-500mb/)**: $1.25 = 500MB, Credit on activation, no card; 500MB is the best case.
   - **[Nomad](/en/d/nomad-trial-esim/)**: 1GB / 3 days, 76 destinations, no card, hotspot; no first-purchase discount.
-  - **[Eskimo](/en/d/eskimo-free-esim/)**: 250MB, no expiry, Code FREE250MB at sign-up; now 250MB, not 500MB.
+  - **[Eskimo](/en/d/eskimo-free-esim/)**: 500MB, no expiry, no code at sign-up; back to 500MB as of 22 Dec.
   - **[GigSky](/en/d/gigsky-free-esim/)**: 100MB / 7 days, 125 countries, no card; 100MB only proves the line works.
   - **[POVNOMAD](/en/d/povnomad-free-try-esim/)**: 100MB / 7 days, Email only, EUR 0, mainland China; EUR 1.49 from 1 Jan 2027.
   - **[Red Bull MOBILE](/en/d/redbull-mobile-free-esim/)**: 1.1GB, about a year, 100MB sign-up plus TRAVELDEALZ; code may expire.
@@ -108,7 +108,7 @@ body_en: |
   - **[2026-12-01 Changed](/en/d/redbull-mobile-free-esim/)**: Red Bull MOBILE is now data-only with no Austrian number, so it cannot receive any verification code.
   - **[2026-12-01 Downgraded](/en/d/gigsky-usbank-altitude/)**: The GigSky x Visa tier for U.S. Bank Altitude Connect fell from 5GB for 15 days back to the standard 1GB for 15 days.
   - **[2026-12-09 Upgraded](/en/d/gigsky-visa-complimentary-data/)**: Visa and GigSky replaced the tiers: Visa Infinite now gets 25GB for 365 days, Infinite Privilege 50GB and Infinite Private 100GB, each with Travel Essentials for 365 days, while Signature 3GB/15 days, Platinum 1GB/15 days and Gold/Classic 1GB/7 days sit below them.
-  - **[2026-11-26 Downgraded](/en/d/eskimo-free-esim/)**: Eskimo cut its official free allowance from 500MB to 250MB and removed the old FREE500MB code from its page.
+  - **[2026-12-22 Upgraded](/en/d/eskimo-free-esim/)**: Eskimo now lists 500MB across 111+ countries with no code needed, up from the 250MB shown in late November.
 
   ## Limited time: the 2026 Christmas eSIM draw
 
@@ -124,7 +124,7 @@ body_en: |
 
   ## FAQ
 
-  - **Are there free eSIMs left that need no card?**: Yes, but the allowances keep shrinking: Eskimo's 250MB needs no card and does not expire, GigSky gives 100MB for 7 days, and POVNOMAD only asks for an email. The no-card tier is all small data, enough to prove the line works on arrival.
+  - **Are there free eSIMs left that need no card?**: Yes, but the allowances keep shrinking: Eskimo's 500MB needs no card and does not expire, GigSky gives 100MB for 7 days, and POVNOMAD only asks for an email. The no-card tier is all small data, enough to prove the line works on arrival.
   - **Do free eSIMs work in mainland China?**: It depends on the provider: POVNOMAD's 100MB trial lists mainland China, while Firsty and others have dropped it or cut destinations. Each row marks mainland availability, and the rules change often, so re-check the official page before you travel.
   - **Does claiming a free trial cost me the first-purchase discount?**: Usually yes. With Nomad and Airalo, a claimed trial means you no longer count as a new customer, so the first-purchase discount is gone. Free tiers also change without notice — Firsty dropping 26 destinations is the latest example.
 
@@ -141,14 +141,14 @@ body_en: |
 all_deals_in:
   - esim
 ---
-免费 eSIM 越送越少、规则越改越勤：有人把 500MB 砍到 250MB，有人直接停掉 26 个目的地。这一页只收还在线的常青免费档，逐家写清能领多少、要付出什么、什么时候会变。
+免费 eSIM 越送越少、规则越改越勤：有人把额度砍半，有人又调回去，还有人直接停掉 26 个目的地。这一页只收还在线的常青免费档，逐家写清能领多少、要付出什么、什么时候会变。
 
 ## 先说结论：先看门槛，再比流量
 
 - **不想绑卡**：Roamless、Nomad、Eskimo、GigSky、POVNOMAD 这几档不绑卡，多数只要一个邮箱或 App 内领取。见「新人零门槛试用」。
 - **愿意每天回来打卡**：Firsty、Instabridge、Roam、Airnova、CodSIM 靠看广告或签到攒额度，零成本但额度小、限速。见「看广告与签到换流量」。
 - **手里已有卡或会员**：Visa、Mastercard 与会员等级能直接换 1GB–100GB 流量，不用额外花钱。见「会员与银行卡捆绑权益」。
-- **最怕领到一半规则变了**：先看「特殊规则与近期变动」，Firsty 已停 26 个目的地、Eskimo 从 500MB 砍到 250MB。
+- **最怕领到一半规则变了**：先看「特殊规则与近期变动」，Firsty 已停 26 个目的地、Eskimo 已回到 500MB。
 
 ## 完整对照：23 档的额度、门槛与大陆可用性
 
@@ -158,7 +158,7 @@ all_deals_in:
 
 - **[Roamless](/d/roamless-free-trial-500mb/)**：额度：$1.25≈500MB；门槛 / 代价：激活即到账，不绑卡；大陆：可用；有效期：不过期
 - **[Nomad](/d/nomad-trial-esim/)**：额度：1GB；门槛 / 代价：免绑卡，可热点；大陆：可用；有效期：3 天
-- **[Eskimo](/d/eskimo-free-esim/)**：额度：250MB；门槛 / 代价：填码 FREE250MB；大陆：可用；有效期：不过期
+- **[Eskimo](/d/eskimo-free-esim/)**：额度：500MB；门槛 / 代价：注册即领，不绑卡；大陆：可用；有效期：不过期
 - **[GigSky](/d/gigsky-free-esim/)**：额度：100MB；门槛 / 代价：免绑卡，一人一次；大陆：可用；有效期：7 天
 - **[POVNOMAD](/d/povnomad-free-try-esim/)**：额度：100MB；门槛 / 代价：只填邮箱，含中国内地；大陆：可用；有效期：7 天
 - **[Red Bull MOBILE](/d/redbull-mobile-free-esim/)**：额度：1.1GB；门槛 / 代价：社区码 TRAVELDEALZ；大陆：可用；有效期：约 1 年
@@ -186,7 +186,7 @@ all_deals_in:
 
 - **[Roamless](/d/roamless-free-trial-500mb/)**：$1.25 ≈ 500MB，装卡激活即到账，不绑卡、不过期；500MB 按目的地单价折算。
 - **[Nomad](/d/nomad-trial-esim/)**：1GB / 3 天，76 国免绑卡、可开热点，能提前 15 天装；领了就没首购折扣。
-- **[Eskimo](/d/eskimo-free-esim/)**：250MB · 不过期，注册时填码 FREE250MB，126 国通用；额度已从 500MB 砍到 250MB。
+- **[Eskimo](/d/eskimo-free-esim/)**：500MB · 不过期，注册即领、不绑卡，111+ 国通用；官方页已不列旧码 FREE250MB。
 - **[GigSky](/d/gigsky-free-esim/)**：100MB / 7 天，125 国免绑卡，一人一次；100MB 只够验证能不能联网。
 - **[POVNOMAD](/d/povnomad-free-try-esim/)**：100MB / 7 天，只填邮箱 €0 领，含中国内地；2027-01-01 起改收 €1.49。
 - **[Red Bull MOBILE](/d/redbull-mobile-free-esim/)**：1.1GB · 约 1 年，注册送 100MB，再填 TRAVELDEALZ 领 1GB；码随时可能失效。
@@ -230,7 +230,7 @@ all_deals_in:
 - **[2026-12-01 口径变](/d/redbull-mobile-free-esim/)**：Red Bull MOBILE 改为纯数据产品，不再配奥地利号段，收不到任何验证码。
 - **[2026-12-01 降档](/d/gigsky-usbank-altitude/)**：GigSky×Visa 的 U.S. Bank Altitude Connect 档从 5GB/15 天降回通用 1GB/15 天。
 - **[2026-12-09 升级](/d/gigsky-visa-complimentary-data/)**：GigSky×Visa 改档，Visa Infinite 给 25GB/365 天、Infinite Privilege 50GB、Infinite Private 100GB，三档都带 Travel Essentials 365 天；下面是 Signature 3GB/15 天、Platinum 1GB/15 天、Gold/Classic 1GB/7 天。
-- **[2026-11-26 降档](/d/eskimo-free-esim/)**：Eskimo 官方免费档从 500MB 降到 250MB，旧码 FREE500MB 已从官方页撤下。
+- **[2026-12-22 调回](/d/eskimo-free-esim/)**：Eskimo 官方免费档现列 500MB／111+ 国、无需填码（11 月底页面上曾写 250MB）。
 
 ## 限时：2026 圣诞的 eSIM 抽奖
 
@@ -246,7 +246,7 @@ all_deals_in:
 
 ## 常见问题
 
-- **2026 年还有真正免绑卡的免费 eSIM 吗？**：有，但额度都在缩：Eskimo 的 250MB 不用绑卡、不过期，GigSky 给 100MB/7 天，POVNOMAD 只填邮箱就能领 100MB。免绑卡那一档全是小额度，够落地验证能不能联网。
+- **2026 年还有真正免绑卡的免费 eSIM 吗？**：有，但额度都在缩：Eskimo 的 500MB 不用绑卡、不过期，GigSky 给 100MB/7 天，POVNOMAD 只填邮箱就能领 100MB。免绑卡那一档全是小额度，够落地验证能不能联网。
 - **免费 eSIM 在中国大陆能用吗？**：看具体一家：POVNOMAD 的 100MB 试用写明含中国内地，Firsty 等多家已停掉内地或部分目的地。清单里每一档都标了大陆可用性，出发前回官网再核一次。
 - **领了免费试用会不会影响以后的首购优惠？**：多数会。Nomad、Airalo 这类领了试用就不再算新客，首购折扣没了；免费档本身也可能随时改名单，Firsty 停 26 地就是最近的例子。
 
