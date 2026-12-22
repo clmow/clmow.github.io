@@ -733,8 +733,8 @@ content:
             - { value: "airtel-postpaid-free-roaming", label: "[印度区]Airtel后付费：每年1次免费国际漫游（5GB/5天） · airtel-postpaid-free-roaming" }
             - { value: "etisalat-wasel-flexi-10gb-esim", label: "[阿联酋]e&（etisalat）eSIM新开Wasel Flexi送10GB本地流量 · etisalat-wasel-flexi-10gb-esim" }
             - { value: "pelago-krisflyer-esim", label: "[全球]Pelago×KrisFlyer：免费2GB全球eSIM（118国/3天） · pelago-krisflyer-esim" }
+            - { value: "eskimo-free-esim", label: "[全球]Eskimo免费eSIM：新用户500MB全球流量（111+国/不过期） · eskimo-free-esim" }
             - { value: "1free-eu-host-vps", label: "[全球]1free.eu永久免费虚拟主机：1GB空间/无广告/含SSL（VPS已改付费） · 1free-eu-host-vps" }
-            - { value: "eskimo-free-esim", label: "[全球]Eskimo免费eSIM：新用户250MB全球流量（126国/不过期） · eskimo-free-esim" }
             - { value: "coinbase-new-user-bonus", label: "[美区]Coinbase新用户首购随机BTC奖励 · coinbase-new-user-bonus" }
             - { value: "bybit-referral-tasks", label: "[全球]Bybit推荐任务：双方各得最高250USDT · bybit-referral-tasks" }
             - { value: "oracle-always-free", label: "[全球]Oracle Cloud永久免费：2核ARM+200GB · oracle-always-free" }

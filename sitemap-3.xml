@@ -2072,6 +2072,24 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://clmow.github.io/d/eskimo-free-esim/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/eskimo-free-esim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/eskimo-free-esim/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/eskimo-free-esim/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/eskimo-free-esim/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/eskimo-free-esim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/eskimo-free-esim/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/eskimo-free-esim/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://clmow.github.io/d/scnet-maas-new-user-tokens/</loc>
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/scnet-maas-new-user-tokens/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/scnet-maas-new-user-tokens/"/>
@@ -2590,24 +2608,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/heinemann-free-200mb-esim/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/heinemann-free-200mb-esim/"/>
     <lastmod>2026-12-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/d/eskimo-free-esim/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/eskimo-free-esim/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/eskimo-free-esim/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/eskimo-free-esim/"/>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/eskimo-free-esim/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/eskimo-free-esim/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/eskimo-free-esim/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/eskimo-free-esim/"/>
-    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
