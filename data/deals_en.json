@@ -16,7 +16,7 @@
   "source": "KV331 Audio news read 2026-12-07 (SynthMaster 2 Win Mac iOS FREE until December 14); product page read the same day: Regular Price $49.00 → $0.00, Universal App Price FREE, 2,000 factory presets, VST/AAX (Win/Mac), AU (Mac)"
  },
  "coinbase-new-user-bonus": {
-  "title": "[US] Coinbase: random BTC reward on your first buy",
+  "title": "[US] Coinbase: random BTC reward on your first buy (archived)",
   "highlight": "Buy $50+ of crypto after signing up and get a random $3–$2,000 BTC reward, about $25 on average",
   "regions": "[US] US and other countries Coinbase onboards (check the signup page)",
   "value": "Up to $2,000",
@@ -1850,11 +1850,11 @@
   "source": "Eskimo official invite page and home page (the home page says new users get 250MB free in 111+ countries with no expiry); the referral mechanic as shared by Arabic X accounts @TawfeerStation and @KSAoffers0 (2026-10-22); third-party referral sites giverefer and getquids list 500MB each with a 15GB cap"
  },
  "roamless-free-trial-500mb": {
-  "title": "[Global] Roamless: 500MB free for new users ($1.25 of credit / no expiry / 200+ destinations)",
-  "highlight": "Install one global eSIM for $1.25 of credit — about 500MB — with no card and no expiry",
+  "title": "[Global] Roamless: 500MB free for new users ($1.25 of credit / valid 30 days / 200+ destinations)",
+  "highlight": "Install one global eSIM for $1.25 of credit — about 500MB — with no card; the credit is valid for 30 days from receipt and expires if unused",
   "regions": "[Global] One global eSIM across 200+ countries; a few destinations have free credit switched off",
   "value": "500MB ($1.25)",
-  "content": "Roamless works as one global eSIM with pay-as-you-go: a new user installs and activates it and $1.25 of credit lands automatically, about 500MB at destination rates (more in cheaper countries), with no card, no top-up needed and no expiry, after which the same card bills across 200+ destinations. Paid rates start near $1.95 a GB, and fixed data packs near $0.58 a GB. A partner code, TRAVELZD5, adds another $3.75 inside the app on top of the automatic $1.25 for $5 in total, about 2-2.5GB at destination rates (reported by travel-dealz on 2026-12-01, not published by Roamless).",
+  "content": "Roamless works as one global eSIM with pay-as-you-go: a new user installs and activates it and $1.25 of credit lands automatically, about 500MB at destination rates (more in cheaper countries), with no card, no top-up needed and valid for 30 days, after which the same card bills across 200+ destinations. Paid rates start near $1.95 a GB, and fixed data packs near $0.58 a GB. A partner code, TRAVELZD5, adds another $3.75 inside the app on top of the automatic $1.25 for $5 in total, about 2-2.5GB at destination rates (reported by travel-dealz on 2026-12-01, not published by Roamless).",
   "conditions": "New Roamless users, once per account and device; download the app, register and install the eSIM; the free credit arrives on activation; a few destinations exclude it.",
   "steps": [
    "Download Roamless from the App Store or Google Play and register (email or Google / Apple / Facebook)",
@@ -9403,7 +9403,7 @@
   "source": "Walutomat official announcement (2026-10-16: promotion extended to 30 November, 1GB for one grosz, 16 countries), the official promotion rules (from 2026-08-18, 50 packs per country, one per account, 0.01 PLN nominal) and the press release (2026-08-24: delivered by Nomad eSIM)"
  },
  "roameogo-free-1gb": {
-  "title": "[GLOBAL] RoameoGo free 1GB/7-day eSIM: no card, sent after review",
+  "title": "[GLOBAL] RoameoGo free 1GB/7-day eSIM: no card, sent after review (archived)",
   "highlight": "Apply with an email and a six-digit code only, no card or PayPal; the eSIM details arrive after a 12–24 hour review",
   "regions": "[GLOBAL] Selected destinations, one free starter per customer",
   "value": "1GB for 7 days (about $5)",
@@ -11457,20 +11457,21 @@
   "source": "Google Colab official FAQ"
  },
  "lightning-ai-free-gpu-hours": {
-  "title": "[Global] Lightning AI free tier: 5 credits on signup plus 25 with a card, up to about 50 GPU hours",
-  "highlight": "The free tier gives 5 credits, plus 25 more for adding a card (about USD 30), roughly 50 GPU hours on interruptible machines, plus one 24/7 CPU Studio. T4 costs USD 0.55 per hour.",
-  "regions": "[Global] Browser Studios; phone verification required, unavailable in some regions",
-  "value": "Up to 50 GPU hrs",
-  "content": "The pricing page and FAQ state that signup gives 5 Lightning credits (1 credit is about USD 1) and adding a bank card gives 25 more, up to 30 in total, roughly 50 GPU hours on interruptible machines. Unused credits expire after 12 months. The free tier runs one 24/7 CPU Studio that must restart every 4 hours, with at most 2 concurrent GPUs and 1 GPU per Studio. GPUs bill by the second: T4 16GB USD 0.55/hour, L4 24GB USD 0.79, A100 40GB USD 2.19 and H100 80GB USD 5.45. Phone verification is an anti-abuse measure.",
-  "conditions": "The free GPU hours need only an email and a phone number with no card, and a card only appears for the 25 extra credits on upgrade or overage; credits expire after 12 months; free tier allows 1 GPU per Studio and at most 2 concurrent GPUs; A100/H100 sessions are capped at 4 hours; unavailable in some regions.",
+  "title": "[Global] Lightning AI free tier: one free CPU Studio, 50GB storage, 4-hour restarts",
+  "highlight": "The free tier gives one CPU Studio with VS Code and JupyterLab in the browser plus 50GB of persistent storage and no card; the free Studio restarts every 4 hours, so it suits short sessions rather than an always-on server",
+  "regions": "[Global] Runs in the browser; GPUs are not part of the free tier",
+  "value": "One free CPU Studio (50GB persistent storage)",
+  "content": "Lightning AI is a browser-based development platform: a Studio is a container with VS Code or JupyterLab attached. The free tier gives one CPU Studio with 50GB of persistent storage and needs no card, which is enough for small scripts, notebooks and course work. The catch is the 4-hour restart: the free Studio is recycled every four hours, so anything long-running has to checkpoint and the environment resets. GPUs are billed hourly and are not part of the free tier, so treat this as a free dev box, not free GPU hours.",
+  "conditions": "No card for the free tier, one CPU Studio per account with 50GB of persistent storage; the free Studio restarts every 4 hours; GPU instances are billed hourly and are not free; more compute needs a card and a paid plan.",
   "steps": [
-   "Sign up at lightning.ai and verify your phone to get the first 5 credits",
-   "Add a card to claim the extra 25 credits",
-   "Create a Studio, install dependencies first and switch to GPU only when ready",
-   "Stop the Studio when finished so it stops billing"
+   "Sign up at lightning.ai with an email, no card needed",
+   "Create a Studio on a CPU instance",
+   "Work in the browser VS Code or JupyterLab; files persist in the 50GB storage",
+   "Remember the free Studio restarts every 4 hours, so checkpoint long jobs",
+   "GPUs need a card and a paid plan; the free tier has none"
   ],
-  "risk": "The free credits are a one-time grant, not a monthly refill. The extra 25 credits require a card, so it is easy to keep spending after the credits run out. The 50-hour estimate assumes interruptible machines and varies with GPU type and price. Free Studios restart every 4 hours, so checkpoint long jobs.",
-  "source": "Lightning AI official pricing page"
+  "risk": "The free Studio restarts every 4 hours and long jobs get cut, so checkpoint your work; 50GB is the persistent storage cap; GPUs are always billed, so this is not free GPU hours; the environment resets on restart, so keep dependencies in a setup script.",
+  "source": "Lightning AI official pricing page (rechecked 22 December 2026: one free CPU Studio, 50GB persistent storage, restarts every 4 hours, no card; GPUs billed hourly). The earlier \"5 credits on signup plus 25 with a card, about 50 GPU hours\" wording could not be found on the official page and has been replaced."
  },
  "modal-starter-30-free-compute": {
   "title": "[Global] Modal Starter: $30 of free compute every month, GPUs billed by the second",

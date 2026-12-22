@@ -1,52 +1,52 @@
 ---
-title: '[全球]Lightning AI免费档：注册送5 credits、绑卡再25，最多约50 GPU小时'
+title: '[全球]Lightning AI免费档：1个免费CPU Studio（50GB存储，每4小时重启）'
 url: lightning-ai-free-gpu-hours
 category: ai
 link: https://lightning.ai/pricing
 domain: lightning.ai
 brand: Lightning AI
-value: 最多约 50 GPU 小时
-value_num: 30
+value: 1 个免费 CPU Studio（50GB 持久存储）
+value_num: 0
 cost: 真正免费
 value_tier: mid
 utility: false
 backlogged: false
-highlight: 免费档送 5 credits，绑卡再加 25（共约 $30），在可中断机器上约 50 GPU 小时；另送 1 个 24/7 CPU Studio，T4 $0.55/小时
-regions: '[全球] 浏览器 Studio；需手机号验证，部分地区不可用'
+highlight: 免费档给 1 个 CPU Studio，浏览器里跑 VS Code / JupyterLab，含 50GB 持久存储，免绑卡；免费 Studio 每 4 小时要重启一次，适合临时开发，不是常开 VPS
+regions: '[全球] 浏览器里直接用；GPU 不在免费档内'
 kyc_level: none
-identity_requirement: none
-residency_requirement: none
-phone_requirement: any_number
-funding_requirement: none
+identity_requirement: email
 platform_requirement:
 - web
 geo_restriction:
 - GLOBAL
 start: ''
 end: ''
-conditions: 免费 GPU 时长只需邮箱注册＋手机号验证，不用绑卡，升级或超量用到 25 credits 才要卡；credits 12 个月过期；免费档单 Studio 1 张 GPU、最多 2 张并发；A100／H100 单次会话限 4 小时；部分地区不支持。
+conditions: 免费档免绑卡，注册即可开 1 个 CPU Studio；含 50GB 持久存储；免费 Studio 每 4 小时重启一次；GPU 实例按小时计费，不在免费范围；需要更多算力要绑卡并转付费。
 steps:
-- 打开 lightning.ai 注册并完成手机号验证，先拿 5 credits
-- 需要更多就绑卡领 25 credits
-- 新建 Studio，先装依赖再切 GPU，省额度
-- 用完把 Studio 停掉，防止继续计费
-risk: 免费额度是一次性发放，不再每月重置；25 credits 需绑卡，容易忘记解绑后继续用；约 50 小时是按可中断机器估算，实际随卡型与价格浮动；免费 Studio 每 4 小时重启，长任务要 checkpoint。
-source: Lightning AI 官方定价页
-last_verified: '2026-12-03'
+- 打开 lightning.ai 注册（邮箱即可，不用绑卡）
+- 新建一个 Studio，选 CPU 实例
+- 在浏览器里的 VS Code / JupyterLab 写代码，文件存在 50GB 持久存储里
+- 注意每 4 小时会重启一次，长任务先存 checkpoint
+- 要 GPU 就得绑卡转付费，免费档不含 GPU
+risk: 免费档每 4 小时强制重启，长任务会被打断，必须自己存进度；50GB 是持久存储上限，超出要付费；GPU 一律收费，不要把这条当成免费 GPU 时数；重启后环境会重置，依赖要重装或写进 setup 脚本。
+source_url: https://lightning.ai/pricing
+source: Lightning AI 官方定价页（2026-12-22 复核：免费档 1 个 CPU Studio、50GB 持久存储、每 4 小时重启、免绑卡；GPU 按小时计费）。此前条目写的「注册送 5 credits、绑卡再 25、约 50 GPU 小时」在官方页查无实据，已按官方口径重写。
+last_verified: '2026-12-22'
 verified: true
 draft: false
-title_en: '[Global] Lightning AI free tier: 5 credits on signup plus 25 with a card, up to about 50 GPU hours'
-value_en: Up to 50 GPU hrs
-highlight_en: The free tier gives 5 credits, plus 25 more for adding a card (about USD 30), roughly 50 GPU hours on interruptible machines, plus one 24/7 CPU Studio. T4 costs USD 0.55 per hour.
-regions_en: '[Global] Browser Studios; phone verification required, unavailable in some regions'
-conditions_en: The free GPU hours need only an email and a phone number with no card, and a card only appears for the 25 extra credits on upgrade or overage; credits expire after 12 months; free tier allows 1 GPU per Studio and at most 2 concurrent GPUs; A100/H100 sessions are capped at 4 hours; unavailable in some regions.
-risk_en: The free credits are a one-time grant, not a monthly refill. The extra 25 credits require a card, so it is easy to keep spending after the credits run out. The 50-hour estimate assumes interruptible machines and varies with GPU type and price. Free Studios restart every 4 hours, so checkpoint long jobs.
-body_en: 'The pricing page and FAQ state that signup gives 5 Lightning credits (1 credit is about USD 1) and adding a bank card gives 25 more, up to 30 in total, roughly 50 GPU hours on interruptible machines. Unused credits expire after 12 months. The free tier runs one 24/7 CPU Studio that must restart every 4 hours, with at most 2 concurrent GPUs and 1 GPU per Studio. GPUs bill by the second: T4 16GB USD 0.55/hour, L4 24GB USD 0.79, A100 40GB USD 2.19 and H100 80GB USD 5.45. Phone verification is an anti-abuse measure.'
+title_en: '[Global] Lightning AI free tier: one free CPU Studio, 50GB storage, 4-hour restarts'
+value_en: One free CPU Studio (50GB persistent storage)
+highlight_en: The free tier gives one CPU Studio with VS Code and JupyterLab in the browser plus 50GB of persistent storage and no card; the free Studio restarts every 4 hours, so it suits short sessions rather than an always-on server
+regions_en: '[Global] Runs in the browser; GPUs are not part of the free tier'
+conditions_en: No card for the free tier, one CPU Studio per account with 50GB of persistent storage; the free Studio restarts every 4 hours; GPU instances are billed hourly and are not free; more compute needs a card and a paid plan.
+risk_en: The free Studio restarts every 4 hours and long jobs get cut, so checkpoint your work; 50GB is the persistent storage cap; GPUs are always billed, so this is not free GPU hours; the environment resets on restart, so keep dependencies in a setup script.
+body_en: 'Lightning AI is a browser-based development platform: a Studio is a container with VS Code or JupyterLab attached. The free tier gives one CPU Studio with 50GB of persistent storage and needs no card, which is enough for small scripts, notebooks and course work. The catch is the 4-hour restart: the free Studio is recycled every four hours, so anything long-running has to checkpoint and the environment resets. GPUs are billed hourly and are not part of the free tier, so treat this as a free dev box, not free GPU hours.'
 steps_en:
-- Sign up at lightning.ai and verify your phone to get the first 5 credits
-- Add a card to claim the extra 25 credits
-- Create a Studio, install dependencies first and switch to GPU only when ready
-- Stop the Studio when finished so it stops billing
-source_en: Lightning AI official pricing page
+- Sign up at lightning.ai with an email, no card needed
+- Create a Studio on a CPU instance
+- Work in the browser VS Code or JupyterLab; files persist in the 50GB storage
+- Remember the free Studio restarts every 4 hours, so checkpoint long jobs
+- GPUs need a card and a paid plan; the free tier has none
+source_en: 'Lightning AI official pricing page (rechecked 22 December 2026: one free CPU Studio, 50GB persistent storage, restarts every 4 hours, no card; GPUs billed hourly). The earlier "5 credits on signup plus 25 with a card, about 50 GPU hours" wording could not be found on the official page and has been replaced.'
 ---
-官方定价页与 FAQ 写明：注册送 5 个 Lightning credits（1 credit≈$1），绑定银行卡再送 25 个，合计最多 30 个，在可中断机器上约等于 50 GPU 小时；未用 credits 12 个月过期。免费档可开 1 个 24/7 CPU Studio（每 4 小时需重启），最多 2 张并发 GPU、单 Studio 1 张。GPU 按秒计费：T4 16GB $0.55/小时、L4 24GB $0.79、A100 40GB $2.19、H100 80GB $5.45。手机号验证用于防滥用。
+Lightning AI 是浏览器里的开发平台：一个 Studio 就是一个带 VS Code 或 JupyterLab 的容器。免费档给 1 个 CPU Studio 和 50GB 持久存储，不用绑卡，写小脚本、跑 notebook、做课程作业都够用。真正的限制是每 4 小时重启一次：免费 Studio 到点会被回收，长任务要自己存 checkpoint，环境也会重置。GPU 按小时计费，不在免费档内，所以这条是「免费开发机」，不是「免费 GPU 时数」。

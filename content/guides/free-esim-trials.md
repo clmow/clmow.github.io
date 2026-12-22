@@ -34,7 +34,7 @@ body_en: |
 
   Ordered from the easiest claim to the most conditional; the Mainland tag follows our rule: online activation allowed and mainland China in the roaming list.
 
-  - **[Roamless](/en/d/roamless-free-trial-500mb/)**: Allowance: $1.25 = 500MB; Strings attached: Credits on activation, no card; Mainland: CN OK; Validity: No expiry
+  - **[Roamless](/en/d/roamless-free-trial-500mb/)**: Allowance: $1.25 = 500MB; Strings attached: Credits on activation, no card; Mainland: CN OK; Validity: 30 days
   - **[Nomad](/en/d/nomad-trial-esim/)**: Allowance: 1GB; Strings attached: No card, hotspot; Mainland: CN OK; Validity: 3 days
   - **[Eskimo](/en/d/eskimo-free-esim/)**: Allowance: 500MB; Strings attached: No card, no code; Mainland: CN OK; Validity: No expiry
   - **[GigSky](/en/d/gigsky-free-esim/)**: Allowance: 100MB; Strings attached: No card, once; Mainland: CN OK; Validity: 7 days
@@ -62,7 +62,7 @@ body_en: |
 
   No card and nothing to buy first, usually just an email address. The cost is a small allowance, one claim per user, and the pull to top up once it runs out.
 
-  - **[Roamless](/en/d/roamless-free-trial-500mb/)**: $1.25 = 500MB, Credit on activation, no card; 500MB is the best case.
+  - **[Roamless](/en/d/roamless-free-trial-500mb/)**: $1.25 = 500MB, credit on activation, no card, valid 30 days; 500MB is the best case.
   - **[Nomad](/en/d/nomad-trial-esim/)**: 1GB / 3 days, 76 destinations, no card, hotspot; no first-purchase discount.
   - **[Eskimo](/en/d/eskimo-free-esim/)**: 500MB, no expiry, no code at sign-up; back to 500MB as of 22 Dec.
   - **[GigSky](/en/d/gigsky-free-esim/)**: 100MB / 7 days, 125 countries, no card; 100MB only proves the line works.
@@ -156,7 +156,7 @@ all_deals_in:
 
 按门槛从易到难排；「大陆」一项按站内判据：允许在线开卡且漫游清单含中国内地。
 
-- **[Roamless](/d/roamless-free-trial-500mb/)**：额度：$1.25≈500MB；门槛 / 代价：激活即到账，不绑卡；大陆：可用；有效期：不过期
+- **[Roamless](/d/roamless-free-trial-500mb/)**：额度：$1.25≈500MB；门槛 / 代价：激活即到账，不绑卡；大陆：可用；有效期：30 天
 - **[Nomad](/d/nomad-trial-esim/)**：额度：1GB；门槛 / 代价：免绑卡，可热点；大陆：可用；有效期：3 天
 - **[Eskimo](/d/eskimo-free-esim/)**：额度：500MB；门槛 / 代价：注册即领，不绑卡；大陆：可用；有效期：不过期
 - **[GigSky](/d/gigsky-free-esim/)**：额度：100MB；门槛 / 代价：免绑卡，一人一次；大陆：可用；有效期：7 天
@@ -184,7 +184,7 @@ all_deals_in:
 
 不用绑卡、不用先买东西，多数只要一个邮箱。代价是额度小、限一次，以及用完就想充钱的惯性。
 
-- **[Roamless](/d/roamless-free-trial-500mb/)**：$1.25 ≈ 500MB，装卡激活即到账，不绑卡、不过期；500MB 按目的地单价折算。
+- **[Roamless](/d/roamless-free-trial-500mb/)**：$1.25 ≈ 500MB，装卡激活即到账，不绑卡、到账后 30 天有效；500MB 按目的地单价折算。
 - **[Nomad](/d/nomad-trial-esim/)**：1GB / 3 天，76 国免绑卡、可开热点，能提前 15 天装；领了就没首购折扣。
 - **[Eskimo](/d/eskimo-free-esim/)**：500MB · 不过期，注册即领、不绑卡，111+ 国通用；官方页已不列旧码 FREE250MB。
 - **[GigSky](/d/gigsky-free-esim/)**：100MB / 7 天，125 国免绑卡，一人一次；100MB 只够验证能不能联网。
