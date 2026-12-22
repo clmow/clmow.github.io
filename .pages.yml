@@ -95,6 +95,9 @@ content:
         options:
           placeholder: 搜索或选择条目
           values:
+            - { value: "fusemobile-uk-free-trial-esim", label: "[英区]Fuse Mobile免费eSIM试用：500MB/7天、四大网络自动切换 · fusemobile-uk-free-trial-esim" }
+            - { value: "render-free-tier", label: "[全球]Render免费档：512MB Web Service，每月750实例小时 · render-free-tier" }
+            - { value: "koyeb-free-instance", label: "[全球]Koyeb免费实例：512MB/0.1vCPU（需绑卡，注册扣Pro折算） · koyeb-free-instance" }
             - { value: "hive-codes-20-free-credits", label: "[全球]Hive早期访问送$20额度：Google/GitHub登录即得，免绑卡不过期（只抵G… · hive-codes-20-free-credits" }
             - { value: "epic-demonic-mahjong-free", label: "[全球]Epic免费领Demonic Mahjong：麻将版肉鸽，原价$16.99→$0（12… · epic-demonic-mahjong-free" }
             - { value: "megaseek-100m-tokens-daily", label: "[全球]MegaSeek每天1亿免费tokens：OpenAI兼容、免绑卡（DeepSeek … · megaseek-100m-tokens-daily" }
