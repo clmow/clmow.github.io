@@ -194,16 +194,19 @@ button{ font-family: inherit; }
   filter: drop-shadow(0 2px 6px rgba(180,83,9,.20));
 }
 /* 2026-12-22：顶栏站标换成宽幅字标（Jun 指定）：透明底 PNG + WebP 回退，
-   桌面 36px 高、手机 32px 高，宽度按原图比例自适应，不拉伸、不顶高顶栏。 */
+   高度取满顶栏（桌面 60px = --topbar、手机 54px），宽度按原图比例自适应，不拉伸；
+   顶栏高度由 --topbar 固定，不随字标变化。 */
 .brand-pic{ display: block; flex: none; line-height: 0; }
 .brand-logo{
   display: block;
-  height: 40px;
+  height: 60px;
   width: auto;
   max-width: 100%;
 }
 @media (max-width: 760px){
-  .brand-logo{ height: 34px; }
+  .brand-logo{ height: 54px; }
+  /* 手机上顶栏内边距是 0/4px：-4px 下外边距让字标贴满 54px 顶栏，顶部不被裁 */
+  .brand-pic{ margin-bottom: -4px; }
 }
 .brand-text{ display: block; min-width: 0; }
 .brand-name{

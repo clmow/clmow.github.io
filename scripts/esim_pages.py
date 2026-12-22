@@ -807,9 +807,9 @@ def render_country(country: dict, model: dict, content: dict, today: date,
   <div class="shell topbar-in">
     <a class="brand" href="/en/" aria-label="CLMOW home">
       <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-8f4013e3.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-090235d5.png" alt="CLMOW"
-             width="233" height="114" decoding="async">
+        <source srcset="/assets/brand/wordmark-8544e783.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-2fb5d7b5.png" alt="CLMOW"
+             width="333" height="156" decoding="async">
       </picture>
     </a>
     <div class="dp-top">
@@ -1106,9 +1106,9 @@ def render_duration(country: dict, model: dict, days: int, today: date) -> tuple
   <div class="shell topbar-in">
     <a class="brand" href="/en/" aria-label="CLMOW home">
       <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-8f4013e3.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-090235d5.png" alt="CLMOW"
-             width="233" height="114" decoding="async">
+        <source srcset="/assets/brand/wordmark-8544e783.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-2fb5d7b5.png" alt="CLMOW"
+             width="333" height="156" decoding="async">
       </picture>
     </a>
     <div class="dp-top">{B.dp_guides_pill()}</div>
@@ -1261,9 +1261,9 @@ def render_hub(countries: list[dict], models: dict[str, dict], today: date) -> s
   <div class="shell topbar-in">
     <a class="brand" href="/en/" aria-label="CLMOW home">
       <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-8f4013e3.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-090235d5.png" alt="CLMOW"
-             width="233" height="114" decoding="async">
+        <source srcset="/assets/brand/wordmark-8544e783.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-2fb5d7b5.png" alt="CLMOW"
+             width="333" height="156" decoding="async">
       </picture>
     </a>
     <div class="dp-top">{B.dp_guides_pill()}</div>

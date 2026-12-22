@@ -4347,9 +4347,9 @@ def render_deal_page(deal: dict, en: dict, lang: str, today, en_map: dict, relat
   <div class="shell topbar-in">
     <a class="brand" href="{home}" {al(*U['brand_aria'])}>
       <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-8f4013e3.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-090235d5.png" alt="CLMOW"
-             width="233" height="114" decoding="async">
+        <source srcset="/assets/brand/wordmark-8544e783.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-2fb5d7b5.png" alt="CLMOW"
+             width="333" height="156" decoding="async">
       </picture>
     </a>
     <div class="dp-top">
@@ -5039,9 +5039,9 @@ def render_legal_page(kind: str, lang: str, today) -> str:
   <div class="shell topbar-in">
     <a class="brand" href="{home}" {al(*U['brand_aria'])}>
       <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-8f4013e3.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-090235d5.png" alt="CLMOW"
-             width="233" height="114" decoding="async">
+        <source srcset="/assets/brand/wordmark-8544e783.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-2fb5d7b5.png" alt="CLMOW"
+             width="333" height="156" decoding="async">
       </picture>
     </a>
     <div class="dp-top">
@@ -5421,9 +5421,9 @@ def render_links_page(lang: str, today) -> str:
   <div class="shell topbar-in">
     <a class="brand" href="{home}" {al(*U['brand_aria'])}>
       <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-8f4013e3.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-090235d5.png" alt="CLMOW"
-             width="233" height="114" decoding="async">
+        <source srcset="/assets/brand/wordmark-8544e783.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-2fb5d7b5.png" alt="CLMOW"
+             width="333" height="156" decoding="async">
       </picture>
     </a>
     <div class="dp-top">
@@ -5662,9 +5662,9 @@ def render_linkbio_page(lang: str, today) -> str:
   <div class="shell topbar-in">
     <a class="brand" href="{home}" {al(*U['brand_aria'])}>
       <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-8f4013e3.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-090235d5.png" alt="CLMOW"
-             width="233" height="114" decoding="async">
+        <source srcset="/assets/brand/wordmark-8544e783.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-2fb5d7b5.png" alt="CLMOW"
+             width="333" height="156" decoding="async">
       </picture>
     </a>
     <div class="dp-top">
@@ -8306,9 +8306,9 @@ def render_category_page(
   <div class="shell topbar-in">
     <a class="brand" href="{home}" {al(*U['brand_aria'])}>
       <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-8f4013e3.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-090235d5.png" alt="CLMOW"
-             width="233" height="114" decoding="async">
+        <source srcset="/assets/brand/wordmark-8544e783.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-2fb5d7b5.png" alt="CLMOW"
+             width="333" height="156" decoding="async">
       </picture>
     </a>
   </div>
@@ -10655,9 +10655,9 @@ def render_prose_guide_page(guide: dict, deals_by_id: dict, en_map: dict, today,
   <div class="shell topbar-in">
     <a class="brand" href="{home}" {al(*U['brand_aria'])}>
       <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-8f4013e3.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-090235d5.png" alt="CLMOW"
-             width="233" height="114" decoding="async">
+        <source srcset="/assets/brand/wordmark-8544e783.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-2fb5d7b5.png" alt="CLMOW"
+             width="333" height="156" decoding="async">
       </picture>
     </a>
   </div>
@@ -10936,9 +10936,9 @@ def render_guides_index_page(today, lang: str, deals_by_id: dict | None = None, 
   <div class="shell topbar-in">
     <a class="brand" href="{home}" {al(*U['brand_aria'])}>
       <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-8f4013e3.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-090235d5.png" alt="CLMOW"
-             width="233" height="114" decoding="async">
+        <source srcset="/assets/brand/wordmark-8544e783.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-2fb5d7b5.png" alt="CLMOW"
+             width="333" height="156" decoding="async">
       </picture>
     </a>
   </div>
@@ -11298,9 +11298,9 @@ def render_archive_page(archived: list[dict], en_map: dict, today, lang: str,
   <div class="shell topbar-in">
     <a class="brand" href="{home}" {al(*U['brand_aria'])}>
       <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-8f4013e3.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-090235d5.png" alt="CLMOW"
-             width="233" height="114" decoding="async">
+        <source srcset="/assets/brand/wordmark-8544e783.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-2fb5d7b5.png" alt="CLMOW"
+             width="333" height="156" decoding="async">
       </picture>
     </a>
     <div class="dp-top">
@@ -12886,9 +12886,9 @@ html:not(.js) .module:not(.hot-strip) .pager-bar{{ display: none; }}</style></no
   <div class="shell topbar-in">
     <a class="brand" href="{home}" {al(*U['brand_aria'])}>
       <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-8f4013e3.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-090235d5.png" alt="CLMOW"
-             width="233" height="114" decoding="async">
+        <source srcset="/assets/brand/wordmark-8544e783.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-2fb5d7b5.png" alt="CLMOW"
+             width="333" height="156" decoding="async">
       </picture>
     </a>
   </div>
@@ -13391,9 +13391,9 @@ def render_404_page(today) -> str:
   <div class="shell topbar-in">
     <a class="brand" href="/" data-en-href="/en/" data-en-aria="{e(en_brand_aria)}" {al(*U['brand_aria'])}>
       <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-8f4013e3.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-090235d5.png" alt="CLMOW"
-             width="233" height="114" decoding="async">
+        <source srcset="/assets/brand/wordmark-8544e783.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-2fb5d7b5.png" alt="CLMOW"
+             width="333" height="156" decoding="async">
       </picture>
     </a>
     <div class="dp-top">
