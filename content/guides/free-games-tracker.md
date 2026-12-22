@@ -81,6 +81,7 @@ body_en: |
   - [Dying Light – Hellraid on the Epic Games Store](https://store.epicgames.com/p/dying-light--hellraid): the Free, was $9.99 price group ending 12 December 6:00 PM EST, the Add-On label, Techland, 40GB and cooperative play for up to four.
   - [Skull and Bones Deluxe Edition on the Epic Games Store](https://store.epicgames.com/p/skull-and-bones--deluxe-edition): the price group, the Get button, the Deluxe contents, ESRB Mature 17+, the Ubisoft login requirement and the Windows requirements.
   - [Epic Games Store free games](https://store.epicgames.com/en-US/free-games): the live giveaway with its "Free Now - Dec 17 at 11:00 AM" label and the Mystery Game countdown.
+  - [Epic's free games endpoint](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US&country=US&allowCountries=US): read on 22 December 2026, Demonic Mahjong is `holidaysale-mysterygame6-2026` with a window of 2026-12-21T16:00Z to 2026-12-22T16:00Z, and `holidaysale-mysterygame7-2026` unlocks at 12-22T16:00Z.
   - [Ruins To Fortress on Steam](https://store.steampowered.com/app/2585860/): Add to Library, Early Access since 13 December 2024, Windows and Linux.
   - [Ruins To Fortress announcements](https://store.steampowered.com/news/app/2585860): the "Free until 13 December 2026" wording, the 1.0 date and price, and the two-person studio line.
   - [Ruins To Fortress: Survivor's Pack](https://store.steampowered.com/app/3103100/): the $4.99 price and the looks-only description.
@@ -138,6 +139,7 @@ tool: game-toc
 - [Dying Light – Hellraid 的 Epic 商店页](https://store.epicgames.com/p/dying-light--hellraid)：Free, was $9.99、12/12 6:00 PM EST 截止、Add-On、Techland、40GB、最多 4 人联机。
 - [Epic Skull and Bones 豪华版商店页](https://store.epicgames.com/p/skull-and-bones--deluxe-edition)：价组、Get 按钮、豪华版内容、ESRB Mature 17+、Ubisoft 账号要求与 Windows 配置。
 - [Epic 免费游戏页](https://store.epicgames.com/en-US/free-games)：在架的免费档与「Free Now - Dec 17 at 11:00 AM」、下一档 Mystery Game 倒计时。
+- [Epic 官方免费游戏接口](https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US&country=US&allowCountries=US)：2026-12-22 实读，Demonic Mahjong 为 `holidaysale-mysterygame6-2026`，窗口 2026-12-21T16:00Z 至 12-22T16:00Z；下一款 `holidaysale-mysterygame7-2026` 于 12-22T16:00Z 解锁。
 - [Steam Ruins To Fortress 商店页](https://store.steampowered.com/app/2585860/)：Add to Library、2024-12-13 起抢先体验、Windows 与 Linux。
 - [Ruins To Fortress 公告](https://store.steampowered.com/news/app/2585860)：「Free until 13 December 2026」原文、1.0 的日期与价格、两人团队的自述。
 - [Ruins To Fortress: Survivor's Pack](https://store.steampowered.com/app/3103100/)：$4.99 定价与「looks only」的说明。
