@@ -203,8 +203,9 @@
   padding: 0 18px;
   border: 1px solid transparent;
   border-radius: 999px;
-  background: var(--accent-strong, #9A4A10);
-  color: #FFFDFB;
+  background: var(--card, #FFFDFB);   /* 2026-12-22 Jun 降噪：实底橙改白底描边，全站只留绿色一个强调色 */
+  border-color: var(--line-2, #E3D4C4);
+  color: var(--ink, #29231F);
   font-size: 14px;
   font-weight: 600;
   cursor: pointer;
