@@ -15282,5 +15282,56 @@
    "The credits do not expire, but the caps are $5 a day and five new sessions a week; the page shows a line like \"$14.20 of $20 left · 3 of 5 free sessions left this week\""
   ],
   "source": "Hive's official Usage and billing docs, read 2026-12-22 ($20 starter credits, no card, no API key, credits never expire, at most $5 of model use a day, five new worker sessions a week, free during early access then $20 a month)"
+ },
+ "fusemobile-uk-free-trial-esim": {
+  "title": "[UK] Fuse Mobile free eSIM trial: 500MB for 7 days on all four UK networks",
+  "highlight": "A 7-day free trial with 500MB on one eSIM that uses EE, Three, Vodafone and O2 and switches to the strongest signal; a payment method is set up at signup for a £0 card check, and if you do not cancel before day 7 the chosen plan is charged on day 8 (Spark from £5.99 a month)",
+  "value": "500MB for 7 days (£0 card check; from £5.99 a month on day 8)",
+  "conditions": "Needs an unlocked eSIM phone (iPhone XS or newer, Galaxy S20 or newer, Pixel 3 or newer); a payment method is set up at signup for a £0 card check, not a charge; cancel before day 7 and you pay nothing, otherwise the trial rolls into your chosen monthly plan on day 8 (Spark 5GB £5.99, Pulse 10GB, Surge 15GB, roaming tiers cost more); UK only, data only; no contract, cancel any time.",
+  "regions": "[UK] United Kingdom only; data-only eSIM with no UK number, so your own SIM keeps your number and calls",
+  "risk": "This is a card-on-file trial: the payment method is set up at signup and the first month is charged on day 8 (from £5.99), so cancelling is on you; the trial page itself does not state the data allowance, and the 500MB figure comes from Fuse's own resource pages, so it could drift after a redesign; data only with no number, so you cannot receive SMS codes.",
+  "content": "Fuse Mobile is a UK data-only eSIM that keeps all four UK networks (EE, Three, Vodafone and O2) on one profile and switches to whichever signal is strongest. The free trial runs 7 days with 500MB of data: you install by QR code, test it on your own phone, and nothing is charged during the trial. A payment method is collected at signup for a £0 card check, and if you do not cancel before day 7 the trial converts to your chosen plan, from Spark at £5.99 a month for 5GB, with Pulse and Surge adding data and roaming. There is no contract, so cancelling before day 7 leaves you paying nothing.",
+  "steps": [
+   "Start the free trial at fusemobile.co.uk and sign up",
+   "Enter a payment method during signup (£0 card check, nothing charged)",
+   "Scan the QR code from the email in your phone's camera or eSIM settings",
+   "Use it for the full 7 days to test coverage, and cancel in the app before day 7 if you do not want to continue",
+   "Do nothing to keep it: the plan is charged from day 8"
+  ],
+  "source": "Fuse Mobile official trial page (read 22 December 2026: 7-day free eSIM trial, EE/Three/Vodafone/O2, no charge during the trial, cancel before day 7 and you pay nothing, payment method set up during sign-up, rolls into a plan from £5.99 a month on day 8); the 500MB allowance comes from Fuse's own pages /resources/blog/data-only-sim-uk-complete-guide and /resources/blog/sim-only-deals-with-roaming-included (\"Fuse offers a 7-day free trial with 500MB of data\", \"a £0 card check, not a charge\")"
+ },
+ "koyeb-free-instance": {
+  "title": "[Global] Koyeb free instance: 512MB / 0.1 vCPU, but a card and a pro-rated Pro charge",
+  "highlight": "One free web service per organization with 512MB RAM, 0.1 vCPU and 2GB SSD in Frankfurt or Washington, D.C.; a card is required, signup charges the pro-rated Pro amount for the rest of the month, the $29 is only a pre-authorization hold that is cancelled, and the free instance itself is never charged",
+  "value": "One free web service (512MB / 0.1 vCPU / 2GB SSD)",
+  "conditions": "A valid credit card is required (anti-abuse); signup places a $29 pre-authorization that is immediately cancelled (the hold clears in 0–21 days depending on the issuer) and then charges the pro-rated amount for the selected Pro plan for the rest of the month, which you can downgrade to Starter in Usage and billing; one free instance per organization, no Worker services, no volumes, no custom scaling, and it scales to zero after an hour without traffic; the free Postgres is limited to 5 active hours and 1GB.",
+  "regions": "[Global] The free instance runs only in Frankfurt or Washington, D.C.",
+  "risk": "This is not a no-card freebie: without a card you cannot start, signup charges the pro-rated Pro amount (more than just the $29 hold), and forgetting to downgrade keeps the monthly charge; the $29 hold can take 7–21 days to clear; the free instance cannot run workers, cannot attach persistent volumes and scales to zero after an hour, so it suits demos and previews only.",
+  "content": "Koyeb is a PaaS for web services and jobs. Each organization gets one free instance with 512MB of RAM, 0.1 vCPU and 2GB of SSD, deployable only in Frankfurt or Washington, D.C., with no Worker services, no volumes and no custom scaling; it scales to zero after an hour without traffic. The catch is billing: a credit card is mandatory, signup places a $29 pre-authorization hold that is immediately cancelled and then charges the pro-rated amount for the plan selected at signup, which is Pro at $29 a month, so you pay for the remaining days of the current month unless you downgrade to Starter in Usage and billing. Koyeb states the free web service itself is never charged.",
+  "steps": [
+   "Sign up at koyeb.com and add a credit card",
+   "Check the plan selected at signup: Pro at $29 a month is the default and is charged pro-rated for the rest of the month",
+   "Create a Web Service on the Free instance type (512MB / 0.1 vCPU / 2GB SSD) in Frankfurt or Washington, D.C.",
+   "Downgrade to Starter in Usage and billing so you stop paying for Pro",
+   "Expect the instance to scale to zero after an hour without traffic"
+  ],
+  "source": "Koyeb official docs (read 22 December 2026): docs/reference/instances — \"Each Free Instance provides 512MB of RAM, 0.1 vCPU, and 2GB of SSD. Each organization is limited to one Free Instance\", Frankfurt or Washington D.C. only, no Worker services, no volumes, no custom scaling, scales to zero after an hour without traffic; docs/faqs/pricing — \"We require a credit card … placing a $29 pre-authorization hold and immediately canceling it\", \"Am I charged when I enter my credit card? Yes … we also charge you the pro-rated amount for the plan you select. For instance, when signing up, the selected plan is Pro\", \"You will never be charged when using the free web Service\", free Postgres limited to 5 active hours and 1GB"
+ },
+ "render-free-tier": {
+  "title": "[Global] Render free tier: a 512MB web service and 750 instance hours a month",
+  "highlight": "A free web service with 512MB RAM and 0.1 CPU at $0/month; each workspace gets 750 free instance hours per calendar month, enough for one always-on service, and a spun-down service does not consume them",
+  "value": "512MB web service ($0/month) plus 750 instance hours a month",
+  "conditions": "No card needed for the free tier; the 750 hours are per workspace, per calendar month and do not roll over; a free web service spins down after 15 minutes without inbound traffic and wakes in about a minute; only one free Postgres per workspace and it expires 30 days after creation; free Key Value is 25MB; free services share the monthly outbound bandwidth allowance.",
+  "regions": "[Global] Free web service regions depend on the dashboard; free static sites are not region-bound",
+  "risk": "The 750 hours are per workspace per calendar month and do not roll over, so one always-on service uses them all and a second one can exhaust the month early and suspend every free web service until the 1st; a free Postgres is deleted after 30 days, so it cannot hold real data; free services sleep after 15 minutes idle with about a minute of cold start, which rules out gateways and cron hosts.",
+  "content": "Render is a PaaS: you deploy a web service, a static site, a Postgres database or a Key Value store from a repo or a Docker image. The free tier costs $0 and needs no card. A free web service gets 512MB of RAM and 0.1 CPU, and each workspace gets 750 free instance hours per calendar month, which is exactly one service running non-stop; spun-down services do not consume the hours, and once they run out every free web service is suspended until the start of the next month. A free service spins down after 15 minutes without inbound traffic and wakes on the next request. Static sites are free without limits on hours. Free Postgres is capped at one per workspace and expires 30 days after creation; free Key Value is 25MB.",
+  "steps": [
+   "Sign up at render.com with GitHub, GitLab or email",
+   "New → Web Service (or Static Site) and pick the Free plan at $0/month",
+   "Connect a repo or deploy a Docker image; the free plan gives 512MB and 0.1 CPU",
+   "Watch Free instance hours in Billing: spun-down time is free, so do not let an always-on service burn the 750",
+   "If you need a database, create a Free Postgres and remember it is deleted after 30 days"
+  ],
+  "source": "Render official Free docs (read 22 December 2026: 750 Free instance hours per workspace per calendar month, spun-down services do not consume them, services are suspended until the next month when they run out, no rollover, a free web service spins down after 15 minutes without inbound traffic, free Postgres expires 30 days after creation, one free Postgres per workspace, static sites free) plus the pricing page free plan at 512MB and $0/month"
  }
 }
