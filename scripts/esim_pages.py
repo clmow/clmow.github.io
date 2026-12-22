@@ -807,8 +807,8 @@ def render_country(country: dict, model: dict, content: dict, today: date,
   <div class="shell topbar-in">
     <a class="brand" href="/en/" aria-label="CLMOW home">
       <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-ae9105d8.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-5e9c27c4.png" alt="CLMOW"
+        <source srcset="/assets/brand/wordmark-8f4013e3.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-090235d5.png" alt="CLMOW"
              width="233" height="114" decoding="async">
       </picture>
     </a>
@@ -1106,8 +1106,8 @@ def render_duration(country: dict, model: dict, days: int, today: date) -> tuple
   <div class="shell topbar-in">
     <a class="brand" href="/en/" aria-label="CLMOW home">
       <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-ae9105d8.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-5e9c27c4.png" alt="CLMOW"
+        <source srcset="/assets/brand/wordmark-8f4013e3.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-090235d5.png" alt="CLMOW"
              width="233" height="114" decoding="async">
       </picture>
     </a>
@@ -1261,8 +1261,8 @@ def render_hub(countries: list[dict], models: dict[str, dict], today: date) -> s
   <div class="shell topbar-in">
     <a class="brand" href="/en/" aria-label="CLMOW home">
       <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-ae9105d8.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-5e9c27c4.png" alt="CLMOW"
+        <source srcset="/assets/brand/wordmark-8f4013e3.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-090235d5.png" alt="CLMOW"
              width="233" height="114" decoding="async">
       </picture>
     </a>
