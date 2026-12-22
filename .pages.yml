@@ -95,6 +95,8 @@ content:
         options:
           placeholder: 搜索或选择条目
           values:
+            - { value: "hive-codes-20-free-credits", label: "[全球]Hive早期访问送$20额度：Google/GitHub登录即得，免绑卡不过期（只抵G… · hive-codes-20-free-credits" }
+            - { value: "epic-demonic-mahjong-free", label: "[全球]Epic免费领Demonic Mahjong：麻将版肉鸽，原价$16.99→$0（12… · epic-demonic-mahjong-free" }
             - { value: "megaseek-100m-tokens-daily", label: "[全球]MegaSeek每天1亿免费tokens：OpenAI兼容、免绑卡（DeepSeek … · megaseek-100m-tokens-daily" }
             - { value: "pc-place-free-100h-cloud-pc", label: "[全球]PC Place免费云电脑：每月100运行小时、1GB内存（免绑卡，GitHub登录） · pc-place-free-100h-cloud-pc" }
             - { value: "tencent-lighthouse-10-08-year", label: "[全球]腾讯云国际站Lighthouse年付$10.08：2核2G，仅限首购 · tencent-lighthouse-10-08-year" }
