@@ -4214,7 +4214,7 @@ def render_deal_page(deal: dict, en: dict, lang: str, today, en_map: dict, relat
                 "@type": "Organization",
                 "name": site_name,
                 "url": SITE_URL,
-                "logo": {"@type": "ImageObject", "url": SITE_URL + "assets/favicon-192.png"},
+                "logo": {"@type": "ImageObject", "url": SITE_URL + "assets/icon-512.png", "width": 512, "height": 512},
             },
             "image": [og_image],
             "mainEntityOfPage": {"@type": "WebPage", "@id": canon},
@@ -4321,11 +4321,12 @@ def render_deal_page(deal: dict, en: dict, lang: str, today, en_map: dict, relat
 <meta name="twitter:image" content="{og_image}?v={OG_IMAGE_VER}">
 <meta name="twitter:image:alt" content="{e(seo_title)}">
 
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/fav-96-b82880a8.png">
-<link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/fav-192-22ed5003.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-f8bfb10a.png">
-<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/manifest.webmanifest?v=2">
 <link rel="stylesheet" href="/assets/css/style.min.css?v={asset_ver('assets/css/style.min.css')}">
 <link rel="stylesheet" href="/assets/css/detail.min.css?v={asset_ver('assets/css/detail.min.css')}">
 {consent_css_link()}
@@ -4345,12 +4346,11 @@ def render_deal_page(deal: dict, en: dict, lang: str, today, en_map: dict, relat
 <header class="topbar">
   <div class="shell topbar-in">
     <a class="brand" href="{home}" {al(*U['brand_aria'])}>
-      <img class="brand-mark" src="/assets/brand/logo-c33d0f77.png" alt=""
-           width="30" height="30" decoding="async">
-      <span class="brand-text">
-        <span class="brand-name">{ui('brand')}</span>
-        <span class="brand-sub">{ui('brand_sub')}</span>
-      </span>
+      <picture class="brand-pic">
+        <source srcset="/assets/brand/wordmark-ae9105d8.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-5e9c27c4.png" alt="CLMOW"
+             width="233" height="114" decoding="async">
+      </picture>
     </a>
     <div class="dp-top">
       {top_tg_html()}{dp_guides_pill()}
@@ -5015,11 +5015,12 @@ def render_legal_page(kind: str, lang: str, today) -> str:
 <meta name="twitter:image" content="{og_image}?v={OG_IMAGE_VER}">
 <meta name="twitter:image:alt" content="{e(page["title"])}">
 
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/fav-96-b82880a8.png">
-<link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/fav-192-22ed5003.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-f8bfb10a.png">
-<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/manifest.webmanifest?v=2">
 <link rel="stylesheet" href="/assets/css/style.min.css?v={asset_ver('assets/css/style.min.css')}">
 <link rel="stylesheet" href="/assets/css/detail.min.css?v={asset_ver('assets/css/detail.min.css')}">
 {consent_css_link()}
@@ -5037,12 +5038,11 @@ def render_legal_page(kind: str, lang: str, today) -> str:
 <header class="topbar">
   <div class="shell topbar-in">
     <a class="brand" href="{home}" {al(*U['brand_aria'])}>
-      <img class="brand-mark" src="/assets/brand/logo-c33d0f77.png" alt=""
-           width="30" height="30" decoding="async">
-      <span class="brand-text">
-        <span class="brand-name">{ui('brand')}</span>
-        <span class="brand-sub">{ui('brand_sub')}</span>
-      </span>
+      <picture class="brand-pic">
+        <source srcset="/assets/brand/wordmark-ae9105d8.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-5e9c27c4.png" alt="CLMOW"
+             width="233" height="114" decoding="async">
+      </picture>
     </a>
     <div class="dp-top">
       {dp_guides_pill()}
@@ -5394,11 +5394,12 @@ def render_links_page(lang: str, today) -> str:
 <meta name="twitter:image" content="{og_image}?v={OG_IMAGE_VER}">
 <meta name="twitter:image:alt" content="{e(page["title"])}">
 
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/fav-96-b82880a8.png">
-<link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/fav-192-22ed5003.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-f8bfb10a.png">
-<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/manifest.webmanifest?v=2">
 <link rel="stylesheet" href="/assets/css/style.min.css?v={asset_ver('assets/css/style.min.css')}">
 <link rel="stylesheet" href="/assets/css/detail.min.css?v={asset_ver('assets/css/detail.min.css')}">
 {consent_css_link()}
@@ -5419,12 +5420,11 @@ def render_links_page(lang: str, today) -> str:
 <header class="topbar">
   <div class="shell topbar-in">
     <a class="brand" href="{home}" {al(*U['brand_aria'])}>
-      <img class="brand-mark" src="/assets/brand/logo-c33d0f77.png" alt=""
-           width="30" height="30" decoding="async">
-      <span class="brand-text">
-        <span class="brand-name">{ui('brand')}</span>
-        <span class="brand-sub">{ui('brand_sub')}</span>
-      </span>
+      <picture class="brand-pic">
+        <source srcset="/assets/brand/wordmark-ae9105d8.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-5e9c27c4.png" alt="CLMOW"
+             width="233" height="114" decoding="async">
+      </picture>
     </a>
     <div class="dp-top">
       {dp_guides_pill()}
@@ -5637,11 +5637,12 @@ def render_linkbio_page(lang: str, today) -> str:
 <meta name="twitter:image" content="{og_image}?v={OG_IMAGE_VER}">
 <meta name="twitter:image:alt" content="{e(page["title"])}">
 
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/fav-96-b82880a8.png">
-<link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/fav-192-22ed5003.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-f8bfb10a.png">
-<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/manifest.webmanifest?v=2">
 <link rel="stylesheet" href="/assets/css/style.min.css?v={asset_ver('assets/css/style.min.css')}">
 <link rel="stylesheet" href="/assets/css/detail.min.css?v={asset_ver('assets/css/detail.min.css')}">
 {consent_css_link()}
@@ -5660,12 +5661,11 @@ def render_linkbio_page(lang: str, today) -> str:
 <header class="topbar">
   <div class="shell topbar-in">
     <a class="brand" href="{home}" {al(*U['brand_aria'])}>
-      <img class="brand-mark" src="/assets/brand/logo-c33d0f77.png" alt=""
-           width="30" height="30" decoding="async">
-      <span class="brand-text">
-        <span class="brand-name">{ui('brand')}</span>
-        <span class="brand-sub">{ui('brand_sub')}</span>
-      </span>
+      <picture class="brand-pic">
+        <source srcset="/assets/brand/wordmark-ae9105d8.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-5e9c27c4.png" alt="CLMOW"
+             width="233" height="114" decoding="async">
+      </picture>
     </a>
     <div class="dp-top">
       {dp_guides_pill()}
@@ -8282,11 +8282,12 @@ def render_category_page(
 <meta name="twitter:image" content="{og_image}?v={OG_IMAGE_VER}">
 <meta name="twitter:image:alt" content="{e(seo_title)}">
 
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/fav-96-b82880a8.png">
-<link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/fav-192-22ed5003.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-f8bfb10a.png">
-<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/manifest.webmanifest?v=2">
 <link rel="stylesheet" href="/assets/css/style.min.css?v={asset_ver('assets/css/style.min.css')}">
 <link rel="stylesheet" href="/assets/css/detail.min.css?v={asset_ver('assets/css/detail.min.css')}">
 {consent_css_link()}
@@ -8304,12 +8305,11 @@ def render_category_page(
 <header class="topbar">
   <div class="shell topbar-in">
     <a class="brand" href="{home}" {al(*U['brand_aria'])}>
-      <img class="brand-mark" src="/assets/brand/logo-c33d0f77.png" alt=""
-           width="30" height="30" decoding="async">
-      <span class="brand-text">
-        <span class="brand-name">{ui('brand')}</span>
-        <span class="brand-sub">{ui('brand_sub')}</span>
-      </span>
+      <picture class="brand-pic">
+        <source srcset="/assets/brand/wordmark-ae9105d8.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-5e9c27c4.png" alt="CLMOW"
+             width="233" height="114" decoding="async">
+      </picture>
     </a>
   </div>
   <div class="top-right">{top_tg_html()}{cs_btn}{dp_guides_pill()}</div>
@@ -10556,7 +10556,7 @@ def render_prose_guide_page(guide: dict, deals_by_id: dict, en_map: dict, today,
                     "@type": "Organization",
                     "name": site_name,
                     "url": SITE_URL,
-                    "logo": {"@type": "ImageObject", "url": SITE_URL + "assets/favicon-192.png"},
+                    "logo": {"@type": "ImageObject", "url": SITE_URL + "assets/icon-512.png", "width": 512, "height": 512},
                 },
                 "image": [og_image],
                 "mainEntityOfPage": {"@type": "WebPage", "@id": canon},
@@ -10628,11 +10628,12 @@ def render_prose_guide_page(guide: dict, deals_by_id: dict, en_map: dict, today,
 <meta name="twitter:image" content="{og_image}?v={og_ver}">
 <meta name="twitter:image:alt" content="{e(seo_title)}">
 
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/fav-96-b82880a8.png">
-<link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/fav-192-22ed5003.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-f8bfb10a.png">
-<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/manifest.webmanifest?v=2">
 <link rel="stylesheet" href="/assets/css/style.min.css?v={asset_ver('assets/css/style.min.css')}">
 <link rel="stylesheet" href="/assets/css/detail.min.css?v={asset_ver('assets/css/detail.min.css')}">
 {consent_css_link()}
@@ -10653,12 +10654,11 @@ def render_prose_guide_page(guide: dict, deals_by_id: dict, en_map: dict, today,
 <header class="topbar">
   <div class="shell topbar-in">
     <a class="brand" href="{home}" {al(*U['brand_aria'])}>
-      <img class="brand-mark" src="/assets/brand/logo-c33d0f77.png" alt=""
-           width="30" height="30" decoding="async">
-      <span class="brand-text">
-        <span class="brand-name">{ui('brand')}</span>
-        <span class="brand-sub">{ui('brand_sub')}</span>
-      </span>
+      <picture class="brand-pic">
+        <source srcset="/assets/brand/wordmark-ae9105d8.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-5e9c27c4.png" alt="CLMOW"
+             width="233" height="114" decoding="async">
+      </picture>
     </a>
   </div>
   <div class="top-right">{top_tg_html()}{gf_btn}{dp_guides_pill()}</div>
@@ -10912,11 +10912,12 @@ def render_guides_index_page(today, lang: str, deals_by_id: dict | None = None, 
 <meta name="twitter:image" content="{og_image}?v={OG_IMAGE_VER}">
 <meta name="twitter:image:alt" content="{e(seo_title)}">
 
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/fav-96-b82880a8.png">
-<link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/fav-192-22ed5003.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-f8bfb10a.png">
-<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/manifest.webmanifest?v=2">
 <link rel="stylesheet" href="/assets/css/style.min.css?v={asset_ver('assets/css/style.min.css')}">
 <link rel="stylesheet" href="/assets/css/detail.min.css?v={asset_ver('assets/css/detail.min.css')}">
 {consent_css_link()}
@@ -10934,12 +10935,11 @@ def render_guides_index_page(today, lang: str, deals_by_id: dict | None = None, 
 <header class="topbar">
   <div class="shell topbar-in">
     <a class="brand" href="{home}" {al(*U['brand_aria'])}>
-      <img class="brand-mark" src="/assets/brand/logo-c33d0f77.png" alt=""
-           width="30" height="30" decoding="async">
-      <span class="brand-text">
-        <span class="brand-name">{ui('brand')}</span>
-        <span class="brand-sub">{ui('brand_sub')}</span>
-      </span>
+      <picture class="brand-pic">
+        <source srcset="/assets/brand/wordmark-ae9105d8.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-5e9c27c4.png" alt="CLMOW"
+             width="233" height="114" decoding="async">
+      </picture>
     </a>
   </div>
   <div class="top-right">{top_tg_html()}{gi_btn}{top_home_html(lang)}</div>
@@ -11274,11 +11274,12 @@ def render_archive_page(archived: list[dict], en_map: dict, today, lang: str,
 <meta name="twitter:image" content="{og_image}?v={OG_IMAGE_VER}">
 <meta name="twitter:image:alt" content="{e(seo_title)}">
 
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/fav-96-b82880a8.png">
-<link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/fav-192-22ed5003.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-f8bfb10a.png">
-<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/manifest.webmanifest?v=2">
 <link rel="stylesheet" href="/assets/css/style.min.css?v={asset_ver('assets/css/style.min.css')}">
 <link rel="stylesheet" href="/assets/css/detail.min.css?v={asset_ver('assets/css/detail.min.css')}">
 {consent_css_link()}
@@ -11296,12 +11297,11 @@ def render_archive_page(archived: list[dict], en_map: dict, today, lang: str,
 <header class="topbar">
   <div class="shell topbar-in">
     <a class="brand" href="{home}" {al(*U['brand_aria'])}>
-      <img class="brand-mark" src="/assets/brand/logo-c33d0f77.png" alt=""
-           width="30" height="30" decoding="async">
-      <span class="brand-text">
-        <span class="brand-name">{ui('brand')}</span>
-        <span class="brand-sub">{ui('brand_sub')}</span>
-      </span>
+      <picture class="brand-pic">
+        <source srcset="/assets/brand/wordmark-ae9105d8.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-5e9c27c4.png" alt="CLMOW"
+             width="233" height="114" decoding="async">
+      </picture>
     </a>
     <div class="dp-top">
       {top_tg_html()}{dp_guides_pill()}
@@ -12858,11 +12858,12 @@ def main() -> None:
 <meta name="twitter:image" content="{og_image}?v={OG_IMAGE_VER}">
 <meta name="twitter:image:alt" content="{e(og_title)}">
 
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/fav-96-b82880a8.png">
-<link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/fav-192-22ed5003.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-f8bfb10a.png">
-<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/manifest.webmanifest?v=2">
 <link rel="stylesheet" href="/assets/css/style.min.css?v={asset_ver('assets/css/style.min.css')}">
 {consent_css_link()}
 <meta name="dh-votes-base" content="{SUBMIT_ENDPOINT}">
@@ -12884,12 +12885,11 @@ html:not(.js) .module:not(.hot-strip) .pager-bar{{ display: none; }}</style></no
 <header class="topbar">
   <div class="shell topbar-in">
     <a class="brand" href="{home}" {al(*U['brand_aria'])}>
-      <img class="brand-mark" src="/assets/brand/logo-c33d0f77.png" alt=""
-           width="30" height="30" decoding="async">
-      <span class="brand-text">
-        <span class="brand-name">{ui('brand')}</span>
-        <span class="brand-sub">{ui('brand_sub')}</span>
-      </span>
+      <picture class="brand-pic">
+        <source srcset="/assets/brand/wordmark-ae9105d8.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-5e9c27c4.png" alt="CLMOW"
+             width="233" height="114" decoding="async">
+      </picture>
     </a>
   </div>
   <div class="top-right">{top_tg_html()}<button class="search-btn top-search" id="open-search" type="button" aria-haspopup="dialog"
@@ -13371,11 +13371,12 @@ def render_404_page(today) -> str:
 <meta name="twitter:description" content="{e("这个页面不存在：链接可能已过期或活动已下架。回到CLMOW首页、站内搜索、分类目录或怀旧小屋继续找在架的免费资源与优惠。")}">
 <meta name="twitter:image" content="{OG_IMAGE}?v={OG_IMAGE_VER}">
 
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/fav-96-b82880a8.png">
-<link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/fav-192-22ed5003.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-f8bfb10a.png">
-<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/manifest.webmanifest?v=2">
 <link rel="stylesheet" href="/assets/css/style.min.css?v={asset_ver('assets/css/style.min.css')}">
 <link rel="stylesheet" href="/assets/css/detail.min.css?v={asset_ver('assets/css/detail.min.css')}">
 {consent_css_link()}
@@ -13389,12 +13390,11 @@ def render_404_page(today) -> str:
 <header class="topbar">
   <div class="shell topbar-in">
     <a class="brand" href="/" data-en-href="/en/" data-en-aria="{e(en_brand_aria)}" {al(*U['brand_aria'])}>
-      <img class="brand-mark" src="/assets/brand/logo-c33d0f77.png" alt=""
-           width="30" height="30" decoding="async">
-      <span class="brand-text">
-        <span class="brand-name" data-en="{e(en_ui['brand'])}">{ui('brand')}</span>
-        <span class="brand-sub" data-en="{e(en_ui['brand_sub'])}">{ui('brand_sub')}</span>
-      </span>
+      <picture class="brand-pic">
+        <source srcset="/assets/brand/wordmark-ae9105d8.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-5e9c27c4.png" alt="CLMOW"
+             width="233" height="114" decoding="async">
+      </picture>
     </a>
     <div class="dp-top">
       <a class="dp-back" href="/" data-en-href="/en/">{icon('chevron', 'dp-back-i')}<span data-en="{e(en_ui['dp_back'])}">{ui('dp_back')}</span></a>

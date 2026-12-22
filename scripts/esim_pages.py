@@ -782,11 +782,12 @@ def render_country(country: dict, model: dict, content: dict, today: date,
 <meta name="twitter:description" content="{E(desc)}">
 <meta name="twitter:image" content="{C.OG_IMAGE_EN}?v={B.OG_IMAGE_VER}">
 
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png">
-<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
-<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/manifest.webmanifest?v=2">
 <link rel="stylesheet" href="/assets/css/style.min.css?v={B.asset_ver('assets/css/style.min.css')}">
 <link rel="stylesheet" href="/assets/css/detail.min.css?v={B.asset_ver('assets/css/detail.min.css')}">
 <link rel="stylesheet" href="/assets/css/esim-cmp.css?v={B.asset_ver('assets/css/esim-cmp.css')}">
@@ -805,12 +806,11 @@ def render_country(country: dict, model: dict, content: dict, today: date,
 <header class="topbar">
   <div class="shell topbar-in">
     <a class="brand" href="/en/" aria-label="CLMOW home">
-      <img class="brand-mark" src="/assets/favicon-96.png" alt=""
-           width="30" height="30" decoding="async">
-      <span class="brand-text">
-        <span class="brand-name">{B.ui('brand')}</span>
-        <span class="brand-sub">{B.ui('brand_sub')}</span>
-      </span>
+      <picture class="brand-pic">
+        <source srcset="/assets/brand/wordmark-ae9105d8.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-5e9c27c4.png" alt="CLMOW"
+             width="233" height="114" decoding="async">
+      </picture>
     </a>
     <div class="dp-top">
       {B.dp_guides_pill()}
@@ -1084,10 +1084,12 @@ def render_duration(country: dict, model: dict, days: int, today: date) -> tuple
 <meta property="og:title" content="{E(seo_title)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{url}">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
-<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/manifest.webmanifest?v=2">
 <link rel="stylesheet" href="/assets/css/style.min.css?v={B.asset_ver('assets/css/style.min.css')}">
 <link rel="stylesheet" href="/assets/css/detail.min.css?v={B.asset_ver('assets/css/detail.min.css')}">
 <link rel="stylesheet" href="/assets/css/esim-cmp.css?v={B.asset_ver('assets/css/esim-cmp.css')}">
@@ -1103,8 +1105,11 @@ def render_duration(country: dict, model: dict, days: int, today: date) -> tuple
 <header class="topbar">
   <div class="shell topbar-in">
     <a class="brand" href="/en/" aria-label="CLMOW home">
-      <img class="brand-mark" src="/assets/favicon-96.png" alt="" width="30" height="30" decoding="async">
-      <span class="brand-text"><span class="brand-name">{B.ui('brand')}</span><span class="brand-sub">{B.ui('brand_sub')}</span></span>
+      <picture class="brand-pic">
+        <source srcset="/assets/brand/wordmark-ae9105d8.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-5e9c27c4.png" alt="CLMOW"
+             width="233" height="114" decoding="async">
+      </picture>
     </a>
     <div class="dp-top">{B.dp_guides_pill()}</div>
   </div>
@@ -1234,10 +1239,12 @@ def render_hub(countries: list[dict], models: dict[str, dict], today: date) -> s
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{url}">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
-<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/manifest.webmanifest?v=2">
 <link rel="stylesheet" href="/assets/css/style.min.css?v={B.asset_ver('assets/css/style.min.css')}">
 <link rel="stylesheet" href="/assets/css/detail.min.css?v={B.asset_ver('assets/css/detail.min.css')}">
 <link rel="stylesheet" href="/assets/css/esim-cmp.css?v={B.asset_ver('assets/css/esim-cmp.css')}">
@@ -1253,11 +1260,11 @@ def render_hub(countries: list[dict], models: dict[str, dict], today: date) -> s
 <header class="topbar">
   <div class="shell topbar-in">
     <a class="brand" href="/en/" aria-label="CLMOW home">
-      <img class="brand-mark" src="/assets/favicon-96.png" alt="" width="30" height="30" decoding="async">
-      <span class="brand-text">
-        <span class="brand-name">{B.ui('brand')}</span>
-        <span class="brand-sub">{B.ui('brand_sub')}</span>
-      </span>
+      <picture class="brand-pic">
+        <source srcset="/assets/brand/wordmark-ae9105d8.webp" type="image/webp">
+        <img class="brand-logo" src="/assets/brand/wordmark-5e9c27c4.png" alt="CLMOW"
+             width="233" height="114" decoding="async">
+      </picture>
     </a>
     <div class="dp-top">{B.dp_guides_pill()}</div>
   </div>

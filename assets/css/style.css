@@ -193,6 +193,18 @@ button{ font-family: inherit; }
   flex: none;
   filter: drop-shadow(0 2px 6px rgba(180,83,9,.20));
 }
+/* 2026-12-22：顶栏站标换成宽幅字标（Jun 指定）：透明底 PNG + WebP 回退，
+   桌面 36px 高、手机 32px 高，宽度按原图比例自适应，不拉伸、不顶高顶栏。 */
+.brand-pic{ display: block; flex: none; line-height: 0; }
+.brand-logo{
+  display: block;
+  height: 40px;
+  width: auto;
+  max-width: 100%;
+}
+@media (max-width: 760px){
+  .brand-logo{ height: 34px; }
+}
 .brand-text{ display: block; min-width: 0; }
 .brand-name{
   display: block;
