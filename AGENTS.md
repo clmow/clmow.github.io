@@ -1,7 +1,7 @@
 # AGENTS.md — CLMOW（公开接手入口）
 
 本仓库是「CLMOW」的全部源码与已发布产物：中文站 <https://clmow.github.io/>，英文站 `/en/`。
-纯静态、零后端，`main` 分支直接由 GitHub Pages 发布。
+纯静态、零后端，`main` 分支经 GitHub Actions 构建（Python 数据 + Astro 页面）后发布到 GitHub Pages。
 
 ## 红线（Jun 2026-12-20 交办，每次更新必守）
 
@@ -50,15 +50,23 @@ assets/                             css / js / 本地品牌图标（48×48 WebP�
 ## 构建与发布
 
 ```bash
+npm ci                              # 一次即可：Astro 7（Node ≥ 22）
 python3 scripts/md_deals.py         # content/deals/*.md → deals.json / deals_en.json（先跑）
 python3 scripts/maintain_deals.py   # 去重、补 added_at、标状态、归档、写 meta 与 sitemap
-python3 scripts/build_site.py       # 生成全部页面；任一校验不过就构建失败
+python3 scripts/build_site.py       # 生成全部页面（五类页面经 Astro 出 HTML）；任一校验不过就构建失败
+python3 scripts/assemble_site.py    # 收集到 dist/（CI 用它部署 GitHub Pages）
 python3 scripts/indexnow_submit.py # 按 sitemap 分片推 IndexNow（自动排除 /404.html 与临时文件）
 ```
 
+- **Astro 页面层（2026-12-23 起）**：首页、分类页、详情页、指南合集页、指南文章页（中英）的 HTML 版式在 `src/templates/*.astro`，
+  路由在 `src/pages/`；`build_site.py` 只算页面模型（`render_*` → `_page_model`，`emit_page()` 写 `build/astro/models/`），
+  再由 `render_astro_pages()` 调 `astro build` 出页并写回原路径，后续校验不变。改这五类页面的外壳改 `.astro`；改卡片 / 数据 / 文案仍改 Python 与 i18n。
+  模板里的 `<script>` / `<style>` 一律原样输出（`set:html` / `is:inline`，`compressHTML: false`），不许让 Astro 打包或改写站内脚本。
+  其余页面（归档、合规、/links/、/i/、404、跳转占位页）、sitemap 与 JSON 仍由 Python 直接写。
+
 - `build_site.py` 内含 `validate()`、`check_en_pages()`（英文页不许残留中日文）、`check_descriptions()`（详情页 meta description：中文 60–85 字、英文 120–156 字，不合格的那一条本次不发布，不再拖停整站）与结构化数据体检；数据硬伤先由 `hold_back_broken()` 单条暂停，`validate()` 只做最后一道闸。已下线（2026-12-08）：价值胶囊「英文 ≤18 字符」与「中英 ≈$ 必须一致」两条硬校验，现只打 warning。
 - **推送前必须在本地完整跑通一遍构建**：`md_deals.py` → `maintain_deals.py` → `build_site.py` 全部 exit 0 才许 `git push`；构建不过不许推（2026-12-14 教训：一个英文撇号弄坏 YAML，失败提交 e30861f 直接触发全站失败告警邮件）。写 `body_en` 等含撇号的英文 YAML 字段时用双引号包整串或改用 `>` 块标量。
-- 产物（`index.html`、`en/`、`d/`、`en/d/`、`category/`、`en/category/`、`archive/`、`en/archive/`、合规页、`data/meta.json`、`data/search-index.zh.json`、`data/search-index.en.json`、`data/details/<lang>-<cat>.json`（首页卡片详情，展开时按需 fetch）、`data/guides.<lang>.json`（指南搜索 / 专题筛选数据）、`sitemap.xml`、`sitemap-N.xml`）都提交进仓库，`main` 推送即上线。搜索索引这两份 JSON 是首页搜索弹窗按需 fetch 的数据源（首页只挂 `/data/search-index.<lang>.json?v=<内容哈希>`），漏提交会让页面请求到旧索引。
+- 产物（`index.html`、`en/`、`d/`、`en/d/`、`category/`、`en/category/`、`archive/`、`en/archive/`、`guides/`、合规页、`data/search-index.zh.json`、`data/search-index.en.json`、`data/details/<lang>-<cat>.json`（首页卡片详情，展开时按需 fetch）、`data/guides.<lang>.json`（指南搜索 / 专题筛选数据）、`data/deal-ids.json`、`sitemap.xml`、`sitemap-N.xml`）**2026-12-23 起不再提交**（见 `.gitignore`）：`main` 推送触发工作流现建，`scripts/assemble_site.py` 收集到 `dist/` 后用 GitHub Actions 部署（仓库 Pages 来源须为「GitHub Actions」）。`data/meta.json`、`data/guides-published.json`（已上线指南基线）照旧提交。搜索索引这两份 JSON 是首页搜索弹窗按需 fetch 的数据源（首页只挂 `/data/search-index.<lang>.json?v=<内容哈希>`），漏提交会让页面请求到旧索引。
 - 巡检取本轮计划：`python3 scripts/plan_round.py --json`；结束时用 `--mark-hit` / `--mark-done` / `--mark-zero` 回写 `data/sources.json`（该文件不进公开仓库，回写后同步到私有库 `deals-kb`；本地副本缺失时 `plan_round.py` 会自动回退读 `../deals-kb/data/sources.json`）。
 - **不要删除**根目录 `googleb403ab28aa8c2b3e.html`（Google Search Console 验证）与 `e4ecde03aa1a475c932d455016e9b95b.txt`（IndexNow key）。
 - 不要提交 `reports/`（内部回测表）与 `scripts/__pycache__/`。

@@ -6,6 +6,7 @@ maintain_deals.py 与 build_site.py 共用，避免两处口径不一致。
 """
 from __future__ import annotations
 
+import os
 import re
 import sys
 from datetime import date, datetime
@@ -458,13 +459,21 @@ def has_banned(text: object) -> bool:
     return any(w in str(text or "") for w in BANNED_WORDS)
 
 
-def today_local() -> date:
-    """北京时间下的“今天”。"""
-    return datetime.now(TZ).date()
-
-
 def now_local() -> datetime:
+    """北京时间的「现在」。CLMOW_NOW=ISO 时刻（如 2026-12-23T06:00:00+08:00）可钉死构建时刻，
+    供 Python 参考构建与 Astro 构建逐文件对比用；正常构建不设。"""
+    pinned = os.environ.get("CLMOW_NOW", "").strip()
+    if pinned:
+        stamp = datetime.fromisoformat(pinned)
+        if stamp.tzinfo is None:
+            stamp = stamp.replace(tzinfo=TZ)
+        return stamp.astimezone(TZ)
     return datetime.now(TZ)
+
+
+def today_local() -> date:
+    """北京时间下的“今天”（随 CLMOW_NOW 钉死）。"""
+    return now_local().date()
 
 
 def parse_date(value: str | None) -> date | None:

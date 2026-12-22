@@ -3532,7 +3532,9 @@ _DETAIL_TPL_RE = re.compile(
 )
 
 
-def split_home_details(page_html: str, lang: str) -> str:
+def split_home_details(model: dict, lang: str) -> dict:
+    """首页卡片的详情 <template> 切到 data/details/<lang>-<cat>.json（模型版：逐个 HTML 片段切），
+    body 的 data-details 写进模型 body_details。"""
     chunks: dict[str, dict[str, str]] = {}
     pre = "/en/d/" if lang == "en" else "/d/"
     label = "Full details →" if lang == "en" else "查看详情页 →"
@@ -3546,9 +3548,10 @@ def split_home_details(page_html: str, lang: str) -> str:
             f'<div class="detail" id="detail-{deal_id}"><div class="detail-in">'
         )
 
-    out = _DETAIL_TPL_RE.sub(cut, page_html)
-    if "template class=\"d-tpl\"" in out:
-        raise SystemExit("✗ 首页还有没切出去的详情 <template>（卡片结构变了，更新 _DETAIL_TPL_RE）")
+    for key in _html_keys(model):
+        model["m"][key] = _DETAIL_TPL_RE.sub(cut, model["m"][key])
+        if "template class=\"d-tpl\"" in model["m"][key]:
+            raise SystemExit("✗ 首页还有没切出去的详情 <template>（卡片结构变了，更新 _DETAIL_TPL_RE）")
     DETAILS_DIR.mkdir(parents=True, exist_ok=True)
     urls: dict[str, str] = {}
     for cat, items in sorted(chunks.items()):
@@ -3560,10 +3563,8 @@ def split_home_details(page_html: str, lang: str) -> str:
     for old in DETAILS_DIR.glob(f"{lang}-*.json"):
         if old.stem.split("-", 1)[1] not in chunks:
             old.unlink()
-    attr = html.escape(json.dumps(urls, separators=(",", ":")), quote=True)
-    if "<body>" not in out:
-        raise SystemExit("✗ 首页找不到 <body>，无法挂 data-details")
-    return out.replace("<body>", f'<body data-details="{attr}">', 1)
+    model["m"]["body_details"] = _AttrStr(json.dumps(urls, separators=(",", ":")))
+    return model
 
 
 def compact_html(page: str) -> str:
@@ -3572,6 +3573,112 @@ def compact_html(page: str) -> str:
     page = dedupe_ga_push(page)
     page = re.sub(r"\n[ \t]+", "\n", page)
     return re.sub(r"\n{2,}", "\n", page)
+
+
+
+# ------------------------------------------------------- Astro 页面模型（2026-12-23 迁移）
+# 首页 / 分类页 / 详情页 / 指南合集页 / 指南文章页这五类页面的版式在 src/templates/*.astro；
+# 这里只算「页面模型」：模板里每个 {…} 位置的值（文字位置是已转义的 HTML 片段，属性位置是
+# 解码后的属性值，标签里的整串属性拆成 {名: 值}）。模型写到 build/astro/models/，
+# 全部页面写完后 render_astro_pages() 跑一次 astro build，再把产物按原路径落回站点目录，
+# 之后的 check_en_pages / check_page_descriptions / check_jsonld 等校验照旧读这些文件。
+ASTRO_DIR = ROOT / "build" / "astro"
+ASTRO_MODELS = ASTRO_DIR / "models"
+ASTRO_OUT = ASTRO_DIR / "dist"
+_ASTRO_PAGES: list[dict] = []
+_ENTITY_RE = re.compile(r"&(#[0-9]+|#[xX][0-9a-fA-F]+|[A-Za-z][A-Za-z0-9]*);")
+_ATTR_RE = re.compile(r"""([^\s=/>"']+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'))?""")
+
+
+class _AttrStr(str):
+    """属性位置的值（已解码；Astro 输出时再按属性规则转义）。"""
+
+
+def _av(*parts: str) -> str:
+    return _AttrStr(_ENTITY_RE.sub(lambda m: html.unescape(m.group(0)), "".join(parts)))
+
+
+def _attrs(raw: str) -> dict[str, str]:
+    """标签里整串属性（如 al() 的 aria-label="…" lang="…"）→ 有序 {名: 值}，给 Astro {...spread}。"""
+    out: dict[str, str] = {}
+    for m in _ATTR_RE.finditer(raw):
+        val = m.group(2) if m.group(2) is not None else (m.group(3) or "")
+        out[m.group(1)] = _av(val)
+    return out
+
+
+def _html(*parts: str) -> str:
+    return "".join(parts)
+
+
+def _page_model(kind: str, m: dict) -> dict:
+    return {"kind": kind, "m": m}
+
+
+def _html_keys(model: dict) -> list[str]:
+    return [k for k, v in model["m"].items() if isinstance(v, str) and not isinstance(v, _AttrStr)]
+
+
+def finalize_model(model: dict) -> dict:
+    """模型版 compact_html：补 sprite、去重广告 push、去缩进 / 空行（逐片段做，片段之间按原文顺序）。"""
+    keys = _html_keys(model)
+    joined = "\x00".join(model["m"][k] for k in keys)
+    joined = dedupe_ga_push(ensure_sprite(joined))
+    for k, v in zip(keys, joined.split("\x00")):
+        v = re.sub(r"\n[ \t]+", "\n", v)
+        model["m"][k] = re.sub(r"\n{2,}", "\n", v)
+    return model
+
+
+def emit_page(out: Path, model: dict) -> None:
+    """登记一页：模型写 JSON，等 render_astro_pages() 统一交给 Astro 出 HTML。"""
+    rel = out.relative_to(ROOT).as_posix()
+    assert rel == "index.html" or rel.endswith("/index.html"), rel
+    route = rel[: -len("index.html")].rstrip("/")
+    ASTRO_MODELS.mkdir(parents=True, exist_ok=True)
+    name = f"{len(_ASTRO_PAGES):05d}.json"
+    (ASTRO_MODELS / name).write_text(
+        json.dumps({"kind": model["kind"], "m": model["m"]}, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
+    _ASTRO_PAGES.append({"route": route, "kind": model["kind"], "file": name})
+    if out.exists():
+        out.unlink()  # 旧产物先删：Astro 渲染失败时不会留下上一轮的页面冒充新页
+
+
+def render_astro_pages() -> int:
+    """跑 astro build（src/templates/*.astro + 上面登记的模型），产物按原路径写回 ROOT。"""
+    if not _ASTRO_PAGES:
+        return 0
+    (ASTRO_MODELS / "manifest.json").write_text(
+        json.dumps(_ASTRO_PAGES, ensure_ascii=False, indent=0), encoding="utf-8"
+    )
+    if ASTRO_OUT.exists():
+        shutil.rmtree(ASTRO_OUT)
+    node_modules = ROOT / "node_modules"
+    src_root = Path(os.environ.get("CLMOW_SRC_ROOT") or ROOT)
+    if not node_modules.exists() and (src_root / "node_modules").exists():
+        node_modules.symlink_to(src_root / "node_modules")
+    astro_bin = node_modules / "astro" / "bin" / "astro.mjs"
+    if not astro_bin.exists():
+        raise SystemExit("✗ 找不到 node_modules/astro：先在仓库根目录跑 npm ci")
+    env = dict(os.environ, CLMOW_ASTRO_MODELS=str(ASTRO_MODELS), CLMOW_ASTRO_OUT=str(ASTRO_OUT),
+               ASTRO_TELEMETRY_DISABLED="1")
+    proc = subprocess.run(["node", str(astro_bin), "build", "--silent"], cwd=ROOT, env=env)
+    if proc.returncode != 0:
+        raise SystemExit("✗ astro build 失败，本次不发布")
+    for page in _ASTRO_PAGES:
+        rel = (page["route"] + "/index.html") if page["route"] else "index.html"
+        src = ASTRO_OUT / rel
+        if not src.exists():
+            raise SystemExit(f"✗ astro build 没有产出 {rel}")
+        text = src.read_text(encoding="utf-8")
+        text = re.sub(r"\n[ \t]+", "\n", text)
+        text = re.sub(r"\n{2,}", "\n", text)
+        dst = ROOT / rel
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        dst.write_text(text, encoding="utf-8")
+    return len(_ASTRO_PAGES)
 
 
 # ------------------------------------------------------- 单条独立详情页 /d/<id>/
@@ -4287,153 +4394,81 @@ def render_deal_page(deal: dict, en: dict, lang: str, today, en_map: dict, relat
         "" if deal.get("status") == "expired" or deal_id in _EN_HELD
         else f'<div class="dp-vote">{vote_bar(deal_id)}</div>'
     )
-    return f"""<!DOCTYPE html>
-<html lang="{'en' if is_en else 'zh-CN'}" data-lang="{'en' if is_en else 'zh'}" data-today="{today.isoformat()}" data-consent-required="{CONSENT_REQUIRED}">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-{security_meta()}
-<title>{e(seo_title)}</title>
-<meta name="description" content="{e(desc)}">
-<meta name="author" content="{site_name}">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#FAF4EC">
-<link rel="canonical" href="{canon}">
-<link rel="alternate" hreflang="{HREFLANG_ZH}" href="{deal_url(deal_id, 'zh')}">
-{'' if en_held else f'<link rel="alternate" hreflang="en" href="{deal_url(deal_id, "en")}">'}
-<link rel="alternate" hreflang="x-default" href="{deal_url(deal_id, 'zh') if en_held else deal_url(deal_id, 'en')}">
-
-<meta property="og:type" content="article">
-<meta property="og:site_name" content="{SITE_WEB_NAME}">
-<meta property="og:locale" content="{og_locale}">
-<meta property="og:locale:alternate" content="{og_locale_alt}">
-<meta property="og:title" content="{e(seo_title)}">
-<meta property="og:description" content="{e(desc)}">
-<meta property="og:url" content="{canon}">
-<meta property="og:image" content="{og_image}?v={OG_IMAGE_VER}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:alt" content="{e(seo_title)}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{e(seo_title)}">
-<meta name="twitter:description" content="{e(desc)}">
-<meta name="twitter:image" content="{og_image}?v={OG_IMAGE_VER}">
-<meta name="twitter:image:alt" content="{e(seo_title)}">
-
-<link rel="icon" href="/favicon.ico?v=2" sizes="any">
-<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=2">
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=2">
-<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png?v=2">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
-<link rel="manifest" href="/manifest.webmanifest?v=2">
-<link rel="stylesheet" href="/assets/css/style.min.css?v={asset_ver('assets/css/style.min.css')}">
-<link rel="stylesheet" href="/assets/css/detail.min.css?v={asset_ver('assets/css/detail.min.css')}">
-{consent_css_link()}
-{esimqr_head() if cat == "esim" and esimqr_guide(lang) else ""}
-<meta name="dh-votes-base" content="{SUBMIT_ENDPOINT}">
-
-<script type="application/ld+json">
-{jsonld}
-</script>
-{adsense_head()}
-</head>
-<body class="dp">
-
-{sprite_svg(dp_icon_keys)}
-{vector_defs()}
-
-<header class="topbar">
-  <div class="shell topbar-in">
-    <a class="brand" href="{home}" {al(*U['brand_aria'])}>
-      <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-8544e783.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-2fb5d7b5.png" alt="CLMOW"
-             width="333" height="156" decoding="async">
-      </picture>
-    </a>
-    <div class="dp-top">
-      {top_tg_html()}{dp_guides_pill()}
-    </div>
-  </div>
-</header>
-{dp_float_html(switch_href, switch_lang, switch_aria)}
-
-<main id="top">
-  <div class="shell dp-wrap">
-    <nav class="dp-crumbs" {al(*U['dp_crumb_aria'])}>
-      <a href="{home}">{ui('dp_crumb_home')}</a>
-      <span class="dp-sep" aria-hidden="true">/</span>
-      {cat_crumb_html}
-    </nav>
-
-    {archive_html}
-
-    {alt_slot}
-
-    <article class="dp-card" data-key="{e(deal_id)}" data-cat="{e(cat)}">
-      <div class="dp-head">
-        <div class="dp-ico-col">{fav_html(deal, 44, en)}{dp_days_html(deal, today)}</div>
-        <div class="dp-hgroup">
-          <h1 class="dp-title">{title_tag} {e(title_text)}</h1>
-          <div class="dp-badges">
-            <span class="dtag cat">{icon(cat_icon, 'dp-cat-i')}{cat_label}</span>
-            <span class="dp-st {st_cls}">{st_label}</span>
-            {verify_badge_html}
-            {hand_tested_html}
-            {aff_badge_html}
-            {caut_html(deal, "dtag caution")}
-          </div>
-        </div>
-      </div>
-
-      <ul class="dp-facts">
-        {''.join(facts)}
-      </ul>
-      {facts2_html}
-
-      <div class="dp-actions">
-        {''.join(acts)}
-        {vote_html}
-        {aff_note_html}
-      </div>
-      {url_copy_html}
-    </article>
-
-    {''.join(secs)}
-
-    {detail_ads_html(cat, lang)}
-
-    <section class="dp-sec dp-meta-sec">
-      <h2>{ui('dp_source_block')}</h2>
-      <p class="dp-meta">{meta_html}</p>
-    </section>
-
-    {guide_back_html}
-
-    {alt_html}
-
-    {rel_html}
-
-  </div>
-</main>
-
-<footer>
-  <div class="shell foot-line">
-    <span class="foot-brand">{ui('foot_brand', y=today.year)}</span>
-    <span class="foot-up">{ui('f_last_verified')} {e(deal.get('last_verified') or added_day(deal, today))}</span>
-    {legal_footer(lang)}
-    {icp_footer()}
-  </div>
-</footer>
-
-{DP_FAV_JS}
-{consent_js()}
-<script src="/assets/js/votes.min.js?v={asset_ver('assets/js/votes.min.js')}" defer></script>
-{esimqr_scripts() if cat == "esim" and esimqr_guide(lang) else ""}
-</body>
-</html>
-"""
+    return _page_model('DealPage', {
+        'html_lang': _av(format('en' if is_en else 'zh-CN')),
+        'data_lang': _av(format('en' if is_en else 'zh')),
+        'today': _av(format(today.isoformat())),
+        'consent_required': _av(format(CONSENT_REQUIRED)),
+        'security_meta': format(security_meta()),
+        'seo_title': format(e(seo_title)),
+        'description': _av(format(e(desc))),
+        'author': _av(format(site_name)),
+        'canonical': _av(format(canon)),
+        'hreflang_zh': _av(format(HREFLANG_ZH)),
+        'zh_href': _av(format(deal_url(deal_id, 'zh'))),
+        'en_alt_href': _av('' if en_held else deal_url(deal_id, "en")),
+        'x_default_href': _av(format(deal_url(deal_id, 'zh') if en_held else deal_url(deal_id, 'en'))),
+        'og_site_name': _av(format(SITE_WEB_NAME)),
+        'og_locale': _av(format(og_locale)),
+        'og_locale_alt': _av(format(og_locale_alt)),
+        'seo_title_attr': _av(format(e(seo_title))),
+        'og_image': _av(format(og_image), '?v=', format(OG_IMAGE_VER)),
+        'style_css': _av('/assets/css/style.min.css?v=', format(asset_ver('assets/css/style.min.css'))),
+        'detail_css': _av('/assets/css/detail.min.css?v=', format(asset_ver('assets/css/detail.min.css'))),
+        'consent_css_link': format(consent_css_link()),
+        'esimqr_head': format(esimqr_head() if cat == "esim" and esimqr_guide(lang) else ""),
+        'votes_base': _av(format(SUBMIT_ENDPOINT)),
+        'jsonld': _html('\n', format(jsonld), '\n'),
+        'adsense_head': format(adsense_head()),
+        'sprite_svg': format(sprite_svg(dp_icon_keys)),
+        'vector_defs': format(vector_defs()),
+        'href_home': _av(format(home)),
+        'brand_attrs': _attrs(format(al(*U['brand_aria']))),
+        'top_tg_html': format(top_tg_html()),
+        'dp_guides_pill': format(dp_guides_pill()),
+        'float_html': format(dp_float_html(switch_href, switch_lang, switch_aria)),
+        'crumb_attrs': _attrs(format(al(*U['dp_crumb_aria']))),
+        'ui_dp_crumb_home': format(ui('dp_crumb_home')),
+        'cat_crumb_html': format(cat_crumb_html),
+        'archive_html': format(archive_html),
+        'alt_slot': format(alt_slot),
+        'data_key_e_deal_id': _av(format(e(deal_id))),
+        'data_cat_e_cat': _av(format(e(cat))),
+        'fav_html': format(fav_html(deal, 44, en)),
+        'days_html': format(dp_days_html(deal, today)),
+        'title_tag': format(title_tag),
+        'title_text': format(e(title_text)),
+        'cat_icon': format(icon(cat_icon, 'dp-cat-i')),
+        'cat_label': format(cat_label),
+        'class_st_cls': _av('dp-st ', format(st_cls)),
+        'st_label': format(st_label),
+        'verify_badge_html': format(verify_badge_html),
+        'hand_tested_html': format(hand_tested_html),
+        'aff_badge_html': format(aff_badge_html),
+        'caution_html': format(caut_html(deal, "dtag caution")),
+        'join_facts': format(''.join(facts)),
+        'facts2_html': format(facts2_html),
+        'join_acts': format(''.join(acts)),
+        'vote_html': format(vote_html),
+        'aff_note_html': format(aff_note_html),
+        'url_copy_html': format(url_copy_html),
+        'join_secs': format(''.join(secs)),
+        'detail_ads_html': format(detail_ads_html(cat, lang)),
+        'ui_dp_source_block': format(ui('dp_source_block')),
+        'meta_html': format(meta_html),
+        'guide_back_html': format(guide_back_html),
+        'alt_html': format(alt_html),
+        'rel_html': format(rel_html),
+        'ui_foot_brand': format(ui('foot_brand', y=today.year)),
+        'ui_f_last_verified': format(ui('f_last_verified')),
+        'last_verified': format(e(deal.get('last_verified') or added_day(deal, today))),
+        'legal_footer': format(legal_footer(lang)),
+        'icp_footer': format(icp_footer()),
+        'DP_FAV_JS': format(DP_FAV_JS),
+        'consent_js': format(consent_js()),
+        'votes_js': _av('/assets/js/votes.min.js?v=', format(asset_ver('assets/js/votes.min.js'))),
+        'esimqr_scripts': format(esimqr_scripts() if cat == "esim" and esimqr_guide(lang) else ""),
+    })
 
 
 # SEO 描述：整句收尾，120–156 字。切句只认句末标点，整句放不下才退到逗号 / 分号边界，
@@ -6121,12 +6156,9 @@ def write_deal_pages(deals: list[dict], en_map: dict, today, zh_only: list[dict]
             if lang == "en" and deal["id"] in _EN_HELD:
                 out.write_text(redirect_stub(deal_url(deal["id"], "zh"), "en"), encoding="utf-8")
             else:
-                out.write_text(
-                    compact_html(render_deal_page(
-                        deal, en, lang, today, en_map, related_zh if lang == "zh" else related_en, alternatives
-                    )),
-                    encoding="utf-8",
-                )
+                emit_page(out, finalize_model(render_deal_page(
+                    deal, en, lang, today, en_map, related_zh if lang == "zh" else related_en, alternatives
+                )))
             count += 1
     write_redirect_stubs({d["id"] for d in deals + zh_only}, today)
     return count
@@ -8247,117 +8279,62 @@ def render_category_page(
         else ""
     )
 
-    return f"""<!DOCTYPE html>
-<html lang="{'en' if is_en else 'zh-CN'}" data-lang="{'en' if is_en else 'zh'}" data-today="{today.isoformat()}" data-consent-required="{CONSENT_REQUIRED}">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-{security_meta()}
-{JS_CLASS_JS}
-<title>{e(seo_title)}</title>
-<meta name="description" content="{e(desc)}">
-<meta name="author" content="{site_name}">
-<meta name="robots" content="{robots}">
-<meta name="theme-color" content="#FAF4EC">
-<link rel="canonical" href="{canon}">
-<link rel="alternate" hreflang="{HREFLANG_ZH}" href="{cat_url(slug, 'zh')}">
-<link rel="alternate" hreflang="en" href="{cat_url(slug, 'en')}">
-<link rel="alternate" hreflang="x-default" href="{cat_url(slug, 'en')}">
-
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="{SITE_WEB_NAME}">
-<meta property="og:locale" content="{og_locale}">
-<meta property="og:locale:alternate" content="{og_locale_alt}">
-<meta property="og:title" content="{e(seo_title)}">
-<meta property="og:description" content="{e(desc)}">
-<meta property="og:url" content="{canon}">
-<meta property="og:image" content="{og_image}?v={OG_IMAGE_VER}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:alt" content="{e(h1)}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{e(seo_title)}">
-<meta name="twitter:description" content="{e(desc)}">
-<meta name="twitter:image" content="{og_image}?v={OG_IMAGE_VER}">
-<meta name="twitter:image:alt" content="{e(seo_title)}">
-
-<link rel="icon" href="/favicon.ico?v=2" sizes="any">
-<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=2">
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=2">
-<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png?v=2">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
-<link rel="manifest" href="/manifest.webmanifest?v=2">
-<link rel="stylesheet" href="/assets/css/style.min.css?v={asset_ver('assets/css/style.min.css')}">
-<link rel="stylesheet" href="/assets/css/detail.min.css?v={asset_ver('assets/css/detail.min.css')}">
-{consent_css_link()}
-<meta name="dh-votes-base" content="{SUBMIT_ENDPOINT}">
-
-<script type="application/ld+json">
-{ld}
-</script>
-{adsense_head()}
-</head>
-<body class="dp cat">
-
-{sprite_svg(CAT_PAGE_ICONS)}
-
-<header class="topbar">
-  <div class="shell topbar-in">
-    <a class="brand" href="{home}" {al(*U['brand_aria'])}>
-      <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-8544e783.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-2fb5d7b5.png" alt="CLMOW"
-             width="333" height="156" decoding="async">
-      </picture>
-    </a>
-  </div>
-  <div class="top-right">{top_tg_html()}{cs_btn}{dp_guides_pill()}</div>
-</header>
-{dp_float_html(switch_href, switch_lang, switch_aria)}
-
-<main id="top">
-  <div class="shell dp-wrap">
-    <nav class="dp-crumbs" {al(*U['dp_crumb_aria'])}>
-      <a href="{home}">{ui('dp_crumb_home')}</a>
-      <span class="dp-sep" aria-hidden="true">/</span>
-      <span class="dp-cur">{e(cat_short)}</span>
-    </nav>
-
-    <header class="cat-head">
-      <h1 class="cat-h1"><span class="cat-h1-i" aria-hidden="true">{icon(cat_icon)}</span>{e(h1)}</h1>
-      <p class="cat-meta"><span class="cat-count">{ui('cat_count', n=len(cat_deals))}</span></p>
-    </header>
-
-    {jump_html}
-    {''.join(sections_html)}
-
-    {tail_html}
-
-    <nav class="cat-switch" aria-label="{e(ui('cat_aria'))}">
-      <h2>{ui('cat_other')}</h2>
-      <div class="cat-chips">{''.join(chips)}</div>
-      <a class="cat-home" href="{home}">{ui('cat_all_home')}<span class="cta-arr" aria-hidden="true">→</span></a>
-    </nav>
-  </div>
-</main>
-
-<footer>
-  <div class="shell foot-line">
-    <span class="foot-brand">{ui('foot_brand', y=today.year)}</span>
-    {legal_footer(lang)}
-    {icp_footer()}
-  </div>
-</footer>
-
-{DP_FAV_JS}
-{jump_js}
-{consent_js()}
-<script src="/assets/js/votes.min.js?v={asset_ver('assets/js/votes.min.js')}" defer></script>
-{cs_modal}
-</body>
-</html>
-"""
+    return _page_model('CategoryPage', {
+        'html_lang': _av(format('en' if is_en else 'zh-CN')),
+        'data_lang': _av(format('en' if is_en else 'zh')),
+        'today': _av(format(today.isoformat())),
+        'consent_required': _av(format(CONSENT_REQUIRED)),
+        'security_meta': format(security_meta()),
+        'JS_CLASS_JS': format(JS_CLASS_JS),
+        'seo_title': format(e(seo_title)),
+        'description': _av(format(e(desc))),
+        'author': _av(format(site_name)),
+        'content_robots': _av(format(robots)),
+        'canonical': _av(format(canon)),
+        'hreflang_zh': _av(format(HREFLANG_ZH)),
+        'zh_href': _av(format(cat_url(slug, 'zh'))),
+        'en_href': _av(format(cat_url(slug, 'en'))),
+        'og_site_name': _av(format(SITE_WEB_NAME)),
+        'og_locale': _av(format(og_locale)),
+        'og_locale_alt': _av(format(og_locale_alt)),
+        'seo_title_attr': _av(format(e(seo_title))),
+        'og_image': _av(format(og_image), '?v=', format(OG_IMAGE_VER)),
+        'content_e_h1': _av(format(e(h1))),
+        'style_css': _av('/assets/css/style.min.css?v=', format(asset_ver('assets/css/style.min.css'))),
+        'detail_css': _av('/assets/css/detail.min.css?v=', format(asset_ver('assets/css/detail.min.css'))),
+        'consent_css_link': format(consent_css_link()),
+        'votes_base': _av(format(SUBMIT_ENDPOINT)),
+        'jsonld': _html('\n', format(ld), '\n'),
+        'adsense_head': format(adsense_head()),
+        'sprite_svg': format(sprite_svg(CAT_PAGE_ICONS)),
+        'href_home': _av(format(home)),
+        'brand_attrs': _attrs(format(al(*U['brand_aria']))),
+        'top_tg_html': format(top_tg_html()),
+        'cs_btn': format(cs_btn),
+        'dp_guides_pill': format(dp_guides_pill()),
+        'float_html': format(dp_float_html(switch_href, switch_lang, switch_aria)),
+        'crumb_attrs': _attrs(format(al(*U['dp_crumb_aria']))),
+        'ui_dp_crumb_home': format(ui('dp_crumb_home')),
+        'cat_short': format(e(cat_short)),
+        'icon_cat_icon': format(icon(cat_icon)),
+        'h1': format(e(h1)),
+        'ui_cat_count': format(ui('cat_count', n=len(cat_deals))),
+        'jump_html': format(jump_html),
+        'join_sections_html': format(''.join(sections_html)),
+        'tail_html': format(tail_html),
+        'aria_label_e_ui_cat_aria': _av(format(e(ui('cat_aria')))),
+        'ui_cat_other': format(ui('cat_other')),
+        'join_chips': format(''.join(chips)),
+        'ui_cat_all_home': format(ui('cat_all_home')),
+        'ui_foot_brand': format(ui('foot_brand', y=today.year)),
+        'legal_footer': format(legal_footer(lang)),
+        'icp_footer': format(icp_footer()),
+        'DP_FAV_JS': format(DP_FAV_JS),
+        'jump_js': format(jump_js),
+        'consent_js': format(consent_js()),
+        'votes_js': _av('/assets/js/votes.min.js?v=', format(asset_ver('assets/js/votes.min.js'))),
+        'cs_modal': format(cs_modal),
+    })
 
 
 def write_category_pages(deals: list[dict], en_map: dict, today, zh_only: list[dict] | None = None) -> int:
@@ -8391,13 +8368,10 @@ def write_category_pages(deals: list[dict], en_map: dict, today, zh_only: list[d
         for lang, base in (("zh", CATEGORY_DIR), ("en", CATEGORY_DIR_EN)):
             out = base / slug / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_text(
-                compact_html(render_category_page(
-                    slug, cat_zh if lang == "zh" else cat_en, expired_n, en_map, today, lang,
-                    live_slugs=live_zh if lang == "zh" else live_en,
-                )),
-                encoding="utf-8",
-            )
+            emit_page(out, finalize_model(render_category_page(
+                slug, cat_zh if lang == "zh" else cat_en, expired_n, en_map, today, lang,
+                live_slugs=live_zh if lang == "zh" else live_en,
+            )))
             count += 1
     return count
 
@@ -10591,125 +10565,69 @@ def render_prose_guide_page(guide: dict, deals_by_id: dict, en_map: dict, today,
 
     # 2026-12-05 用户：文章页顶栏补上合集页同款「只搜指南」按钮
 
-    return f"""<!DOCTYPE html>
-<html lang="{'en' if is_en else 'zh-CN'}" data-lang="{'en' if is_en else 'zh'}" data-today="{today.isoformat()}" data-consent-required="{CONSENT_REQUIRED}">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-{security_meta()}
-<title>{e(seo_title)}</title>
-<meta name="description" content="{e(desc)}">
-<meta name="author" content="{site_name}">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#FAF4EC">
-<link rel="canonical" href="{canon}">
-{f'<link rel="alternate" hreflang="{HREFLANG_ZH}" href="{guide_url(slug, "zh")}">' if has_zh else ''}
-{f'<link rel="alternate" hreflang="en" href="{guide_url(slug, "en")}">' if has_en else ''}
-<link rel="alternate" hreflang="x-default" href="{guide_url(slug, 'en') if has_en else guide_url(slug, 'zh')}">
-
-<meta property="og:type" content="article">
-<meta property="og:site_name" content="{SITE_WEB_NAME}">
-<meta property="og:locale" content="{og_locale}">
-<meta property="og:locale:alternate" content="{og_locale_alt}">
-<meta property="og:title" content="{e(seo_title)}">
-<meta property="og:description" content="{e(desc)}">
-<meta property="og:url" content="{canon}">
-<meta property="og:image" content="{og_image}?v={og_ver}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:alt" content="{e(h1)}">
-<meta property="article:published_time" content="{published}">
-<meta property="article:modified_time" content="{modified}">
-<meta property="article:section" content="{e(cat_label)}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{e(seo_title)}">
-<meta name="twitter:description" content="{e(desc)}">
-<meta name="twitter:image" content="{og_image}?v={og_ver}">
-<meta name="twitter:image:alt" content="{e(seo_title)}">
-
-<link rel="icon" href="/favicon.ico?v=2" sizes="any">
-<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=2">
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=2">
-<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png?v=2">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
-<link rel="manifest" href="/manifest.webmanifest?v=2">
-<link rel="stylesheet" href="/assets/css/style.min.css?v={asset_ver('assets/css/style.min.css')}">
-<link rel="stylesheet" href="/assets/css/detail.min.css?v={asset_ver('assets/css/detail.min.css')}">
-{consent_css_link()}
-{esimqr_head() if has_tool else ""}
-{GAMETOC_CSS if has_game_toc else ""}
-{FAQ_ACC_CSS if has_faq_acc else ""}
-{gd_toc_head()}
-
-<script type="application/ld+json">
-{ld}
-</script>
-{adsense_head()}
-</head>
-<body class="dp cat gd">
-
-{sprite_svg(GUIDE_ICONS + ("search",))}
-
-<header class="topbar">
-  <div class="shell topbar-in">
-    <a class="brand" href="{home}" {al(*U['brand_aria'])}>
-      <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-8544e783.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-2fb5d7b5.png" alt="CLMOW"
-             width="333" height="156" decoding="async">
-      </picture>
-    </a>
-  </div>
-  <div class="top-right">{top_tg_html()}{gf_btn}{dp_guides_pill()}</div>
-</header>
-{dp_float_html(switch_href, switch_lang, switch_aria)}
-
-<main id="top">
-  <div class="shell dp-wrap">
-    <nav class="dp-crumbs" {al(*U['dp_crumb_aria'])}>
-      <a href="{home}">{ui('dp_crumb_home')}</a>
-      <span class="dp-sep" aria-hidden="true">/</span>
-      <a href="/{e(guides_index_path(lang))}">{ui('gi_crumb')}</a>
-      <span class="dp-sep" aria-hidden="true">/</span>
-      <span class="dp-cur">{e(crumb)}</span>
-    </nav>
-
-    <header class="gd-head">
-      <h1 class="gd-h1">{e(h1)}</h1>
-      {gd_meta_html(published, _gd(guide['topic'], is_en), verified, is_en)}
-      {quick_html}
-      {_gd_ps(lead, "gd-lead")}
-    </header>
-
-    {jump_html}
-    {ended_html}
-    {''.join(sections_html)}
-    {caveats_block}
-
-    <div class="gd-end">
-      {endnote_html}
-      {cta_nav_html}
-    </div>
-  </div>
-</main>
-
-<footer>
-  <div class="shell foot-line">
-    <span class="foot-brand">{ui('foot_brand', y=today.year)}</span>
-    {legal_footer(lang)}
-    {icp_footer()}
-  </div>
-</footer>
-
-{DP_FAV_JS}
-{jump_js}
-{consent_js()}
-{esimqr_scripts() if has_tool else ""}
-{gf_bar}
-</body>
-</html>
-"""
+    return _page_model('GuidePage', {
+        'html_lang': _av(format('en' if is_en else 'zh-CN')),
+        'data_lang': _av(format('en' if is_en else 'zh')),
+        'today': _av(format(today.isoformat())),
+        'consent_required': _av(format(CONSENT_REQUIRED)),
+        'security_meta': format(security_meta()),
+        'seo_title': format(e(seo_title)),
+        'description': _av(format(e(desc))),
+        'author': _av(format(site_name)),
+        'canonical': _av(format(canon)),
+        'hreflang_zh': _av(HREFLANG_ZH),
+        'zh_alt_href': _av(guide_url(slug, "zh") if has_zh else ''),
+        'en_alt_href': _av(guide_url(slug, "en") if has_en else ''),
+        'x_default_href': _av(format(guide_url(slug, 'en') if has_en else guide_url(slug, 'zh'))),
+        'og_site_name': _av(format(SITE_WEB_NAME)),
+        'og_locale': _av(format(og_locale)),
+        'og_locale_alt': _av(format(og_locale_alt)),
+        'seo_title_attr': _av(format(e(seo_title))),
+        'og_image': _av(format(og_image), '?v=', format(og_ver)),
+        'content_e_h1': _av(format(e(h1))),
+        'content_published': _av(format(published)),
+        'content_modified': _av(format(modified)),
+        'content_e_cat_label': _av(format(e(cat_label))),
+        'style_css': _av('/assets/css/style.min.css?v=', format(asset_ver('assets/css/style.min.css'))),
+        'detail_css': _av('/assets/css/detail.min.css?v=', format(asset_ver('assets/css/detail.min.css'))),
+        'consent_css_link': format(consent_css_link()),
+        'esimqr_head': format(esimqr_head() if has_tool else ""),
+        'gametoc_css': format(GAMETOC_CSS if has_game_toc else ""),
+        'faq_acc_css': format(FAQ_ACC_CSS if has_faq_acc else ""),
+        'gd_toc_head': format(gd_toc_head()),
+        'jsonld': _html('\n', format(ld), '\n'),
+        'adsense_head': format(adsense_head()),
+        'sprite_svg': format(sprite_svg(GUIDE_ICONS + ("search",))),
+        'href_home': _av(format(home)),
+        'brand_attrs': _attrs(format(al(*U['brand_aria']))),
+        'top_tg_html': format(top_tg_html()),
+        'gf_btn': format(gf_btn),
+        'dp_guides_pill': format(dp_guides_pill()),
+        'float_html': format(dp_float_html(switch_href, switch_lang, switch_aria)),
+        'crumb_attrs': _attrs(format(al(*U['dp_crumb_aria']))),
+        'ui_dp_crumb_home': format(ui('dp_crumb_home')),
+        'guides_href': _av('/', format(e(guides_index_path(lang)))),
+        'ui_gi_crumb': format(ui('gi_crumb')),
+        'crumb': format(e(crumb)),
+        'h1': format(e(h1)),
+        'gd_meta_html': format(gd_meta_html(published, _gd(guide['topic'], is_en), verified, is_en)),
+        'quick_html': format(quick_html),
+        'lead_html': format(_gd_ps(lead, "gd-lead")),
+        'jump_html': format(jump_html),
+        'ended_html': format(ended_html),
+        'join_sections_html': format(''.join(sections_html)),
+        'caveats_block': format(caveats_block),
+        'endnote_html': format(endnote_html),
+        'cta_nav_html': format(cta_nav_html),
+        'ui_foot_brand': format(ui('foot_brand', y=today.year)),
+        'legal_footer': format(legal_footer(lang)),
+        'icp_footer': format(icp_footer()),
+        'DP_FAV_JS': format(DP_FAV_JS),
+        'jump_js': format(jump_js),
+        'consent_js': format(consent_js()),
+        'esimqr_scripts': format(esimqr_scripts() if has_tool else ""),
+        'gf_bar': format(gf_bar),
+    })
 
 
 GI_PER_PAGE = GUIDES_PER_PAGE  # common.GUIDES_PER_PAGE = 9（2026-12-08 Jun 改为 9）； 2026-12-05 用户：指南合集页一页 8 条（曾短暂改为 10），底部博客式翻页
@@ -10880,112 +10798,57 @@ def render_guides_index_page(today, lang: str, deals_by_id: dict | None = None, 
         indent=2,
     )
 
-    return f"""<!DOCTYPE html>
-<html lang="{'en' if is_en else 'zh-CN'}" data-lang="{'en' if is_en else 'zh'}" data-today="{today.isoformat()}" data-consent-required="{CONSENT_REQUIRED}">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-{security_meta()}
-{JS_CLASS_JS}
-<title>{e(seo_title)}</title>
-<meta name="description" content="{e(desc)}">
-<meta name="author" content="{site_name}">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#FAF4EC">
-<link rel="canonical" href="{canon}">
-{gi_alt_links}
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="{SITE_WEB_NAME}">
-<meta property="og:locale" content="{og_locale}">
-<meta property="og:locale:alternate" content="{og_locale_alt}">
-<meta property="og:title" content="{e(seo_title)}">
-<meta property="og:description" content="{e(desc)}">
-<meta property="og:url" content="{canon}">
-<meta property="og:image" content="{og_image}?v={OG_IMAGE_VER}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:alt" content="{e(h1)}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{e(seo_title)}">
-<meta name="twitter:description" content="{e(desc)}">
-<meta name="twitter:image" content="{og_image}?v={OG_IMAGE_VER}">
-<meta name="twitter:image:alt" content="{e(seo_title)}">
-
-<link rel="icon" href="/favicon.ico?v=2" sizes="any">
-<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=2">
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=2">
-<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png?v=2">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
-<link rel="manifest" href="/manifest.webmanifest?v=2">
-<link rel="stylesheet" href="/assets/css/style.min.css?v={asset_ver('assets/css/style.min.css')}">
-<link rel="stylesheet" href="/assets/css/detail.min.css?v={asset_ver('assets/css/detail.min.css')}">
-{consent_css_link()}
-<noscript><style>.gi-filter{{display:none}}</style></noscript>
-
-<script type="application/ld+json">
-{ld}
-</script>
-{adsense_head()}
-</head>
-<body class="dp cat gd gd-ix">
-
-{sprite_svg(GUIDE_ICONS + ("search",))}
-
-<header class="topbar">
-  <div class="shell topbar-in">
-    <a class="brand" href="{home}" {al(*U['brand_aria'])}>
-      <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-8544e783.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-2fb5d7b5.png" alt="CLMOW"
-             width="333" height="156" decoding="async">
-      </picture>
-    </a>
-  </div>
-  <div class="top-right">{top_tg_html()}{gi_btn}{top_home_html(lang)}</div>
-</header>
-{dp_float_html(switch_href, switch_lang, switch_aria)}
-
-<main id="top">
-  <div class="shell dp-wrap">
-    <nav class="dp-crumbs" {al(*U['dp_crumb_aria'])}>
-      <a href="{home}">{ui('dp_crumb_home')}</a>
-      <span class="dp-sep" aria-hidden="true">/</span>
-      <span class="dp-cur">{ui('gi_crumb')}</span>
-    </nav>
-
-    <header class="gd-head gd-ix-head">
-      <h1 class="gd-h1">{e(h1)}</h1>
-      <p class="gd-lead">{e(lead)}</p>
-      {gi_filter}
-    </header>
-
-    <ul class="gd-ix-list" id="gi-list" {al(*U['gi_aria'])}>
-      {''.join(gi_cards_with_ads(cards, lang, page))}
-    </ul>
-    <ul class="gd-ix-list" id="gi-flt" {al(*U['gi_aria'])} hidden></ul>{gi_ads_tpl(lang)}
-    {pager}
-
-    <nav class="gd-cta" aria-label="{e(ui('cat_aria'))}">
-      <a href="/{e(archive_path(lang))}">{icon('archive', 'gd-cta-i is-arc')}{ui('gi_cta_archive')}</a>
-    </nav>
-  </div>
-</main>
-
-<footer>
-  <div class="shell foot-line">
-    <span class="foot-brand">{ui('foot_brand', y=today.year)}</span>
-    {legal_footer(lang)}
-    {icp_footer()}
-  </div>
-</footer>
-
-{gi_modal}
-{gi_filter_js}
-{consent_js()}
-</body>
-</html>
-"""
+    return _page_model('GuidesIndexPage', {
+        'html_lang': _av(format('en' if is_en else 'zh-CN')),
+        'data_lang': _av(format('en' if is_en else 'zh')),
+        'today': _av(format(today.isoformat())),
+        'consent_required': _av(format(CONSENT_REQUIRED)),
+        'security_meta': format(security_meta()),
+        'JS_CLASS_JS': format(JS_CLASS_JS),
+        'seo_title': format(e(seo_title)),
+        'description': _av(format(e(desc))),
+        'author': _av(format(site_name)),
+        'canonical': _av(format(canon)),
+        'gi_alt_links': format(gi_alt_links),
+        'og_site_name': _av(format(SITE_WEB_NAME)),
+        'og_locale': _av(format(og_locale)),
+        'og_locale_alt': _av(format(og_locale_alt)),
+        'seo_title_attr': _av(format(e(seo_title))),
+        'og_image': _av(format(og_image), '?v=', format(OG_IMAGE_VER)),
+        'content_e_h1': _av(format(e(h1))),
+        'style_css': _av('/assets/css/style.min.css?v=', format(asset_ver('assets/css/style.min.css'))),
+        'detail_css': _av('/assets/css/detail.min.css?v=', format(asset_ver('assets/css/detail.min.css'))),
+        'consent_css_link': format(consent_css_link()),
+        'jsonld': _html('\n', format(ld), '\n'),
+        'adsense_head': format(adsense_head()),
+        'sprite_svg': format(sprite_svg(GUIDE_ICONS + ("search",))),
+        'href_home': _av(format(home)),
+        'brand_attrs': _attrs(format(al(*U['brand_aria']))),
+        'top_tg_html': format(top_tg_html()),
+        'gi_btn': format(gi_btn),
+        'top_home_html': format(top_home_html(lang)),
+        'float_html': format(dp_float_html(switch_href, switch_lang, switch_aria)),
+        'crumb_attrs': _attrs(format(al(*U['dp_crumb_aria']))),
+        'ui_dp_crumb_home': format(ui('dp_crumb_home')),
+        'ui_gi_crumb': format(ui('gi_crumb')),
+        'h1': format(e(h1)),
+        'lead': format(e(lead)),
+        'gi_filter': format(gi_filter),
+        'attrs_al_U_gi_aria': _attrs(format(al(*U['gi_aria']))),
+        'cards_html': format(''.join(gi_cards_with_ads(cards, lang, page))),
+        'gi_ads_tpl': format(gi_ads_tpl(lang)),
+        'pager': format(pager),
+        'aria_label_e_ui_cat_aria': _av(format(e(ui('cat_aria')))),
+        'archive_href': _av('/', format(e(archive_path(lang)))),
+        'archive_icon': format(icon('archive', 'gd-cta-i is-arc')),
+        'ui_gi_cta_archive': format(ui('gi_cta_archive')),
+        'ui_foot_brand': format(ui('foot_brand', y=today.year)),
+        'legal_footer': format(legal_footer(lang)),
+        'icp_footer': format(icp_footer()),
+        'gi_modal': format(gi_modal),
+        'gi_filter_js': format(gi_filter_js),
+        'consent_js': format(consent_js()),
+    })
 
 
 GUIDE_STUB_MARK = 'http-equiv="refresh"'  # redirect_stub 的标记：旧网址的跳转占位页不是真页
@@ -10994,8 +10857,18 @@ GUIDE_STUB_MARK = 'http-equiv="refresh"'  # redirect_stub 的标记：旧网址�
 GUIDE_RETIRED_FILE = ROOT / "content" / "guides" / "_retired.txt"
 
 
+GUIDES_PUBLISHED = ROOT / "data" / "guides-published.json"
+
+
 def published_guide_pages() -> dict[str, set[str]]:
-    """仓库里现有指南产物：slug → 已发布成真页的语言（跳转占位页不算）。"""
+    """已上线的指南：slug → 已发布成真页的语言（跳转占位页不算）。
+
+    2026-12-23 起生成的 HTML 不再提交进仓库（CI 每次现建），上一轮发布了什么改记在
+    data/guides-published.json（每次构建通过后随 data/ 一起回写）；没有这份清单时
+    才按老办法扫目录里现有的指南产物。"""
+    if GUIDES_PUBLISHED.exists():
+        raw = json.loads(GUIDES_PUBLISHED.read_text(encoding="utf-8"))
+        return {str(k): set(v) for k, v in raw.items()}
     out: dict[str, set[str]] = {}
     for lang, base in (("zh", GUIDES_DIR), ("en", GUIDES_DIR_EN)):
         if not base.is_dir():
@@ -11101,10 +10974,7 @@ def write_guide_pages(deals: list[dict], en_map: dict, today) -> int:
                 continue
             out = base / slug / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_text(
-                compact_html(render(guide, deals_by_id, en_map, today, lang)),
-                encoding="utf-8",
-            )
+            emit_page(out, finalize_model(render(guide, deals_by_id, en_map, today, lang)))
             count += 1
     # 改了发布语言后旧网址不再生成：给缺的那一版写跳转占位页（2026-12-08 #6）。
     # 例：指南改成「只中文」后 /en/guides/<slug>/ 原本直接 404，旧链接（可能已被收录 / 分享过）断掉；
@@ -11123,18 +10993,20 @@ def write_guide_pages(deals: list[dict], en_map: dict, today) -> int:
             out = base / slug / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(redirect_stub(target, lang), encoding="utf-8")
+    # 本次发布的指南清单：下次构建 guard_published_guides() 的基线（见 published_guide_pages）
+    GUIDES_PUBLISHED.write_text(json.dumps(
+        {slug: [lang for lang in ("zh", "en") if guide_in(slug, lang)]
+         for slug in GUIDE_SLUGS if slug in GUIDES and any(guide_in(slug, lang) for lang in ("zh", "en"))},
+        ensure_ascii=False, indent=1, sort_keys=True,
+    ) + "\n", encoding="utf-8")
     # 指南汇总页：/guides/ 与 /en/guides/（各一份，最后写，保证子页已在）
     for lang, base in (("zh", GUIDES_DIR), ("en", GUIDES_DIR_EN)):
-        (base / "index.html").write_text(
-            compact_html(render_guides_index_page(today, lang, deals_by_id)), encoding="utf-8"
-        )
+        emit_page(base / "index.html", finalize_model(render_guides_index_page(today, lang, deals_by_id)))
         # 第 2 页起：guides/page/<n>/（2026-12-05 每页 8 条）
         for n in range(2, gi_total_pages(lang) + 1):
             out = base / "page" / str(n) / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_text(
-                compact_html(render_guides_index_page(today, lang, deals_by_id, page=n)), encoding="utf-8"
-            )
+            emit_page(out, finalize_model(render_guides_index_page(today, lang, deals_by_id, page=n)))
     return count
 
 
@@ -11880,7 +11752,7 @@ _STAGE_FILES = (
     "assets/js/qrcode.min.js", "assets/js/esim-qr.min.js",
     "data/search-index.zh.json", "data/search-index.en.json",
     "data/deal-ids.json", "data/meta.json",
-    "data/guides.zh.json", "data/guides.en.json", "data/deals.json",
+    "data/guides.zh.json", "data/guides.en.json", "data/deals.json", "data/guides-published.json",
 )
 
 
@@ -11950,9 +11822,11 @@ def _staged_build_locked() -> int:
     _STAGE_DIR.parent.mkdir(parents=True, exist_ok=True)
     shutil.copytree(
         ROOT, _STAGE_DIR,
-        ignore=shutil.ignore_patterns(".git", "build", "reports", "__pycache__", "*.pyc", "tmp"),
+        ignore=shutil.ignore_patterns(".git", "build", "reports", "__pycache__", "*.pyc", "tmp",
+                                      "node_modules", "dist", ".astro"),
     )
-    env = dict(os.environ, BRICKSUB_BUILD_STAGE="1")
+    # node_modules 不拷进 staging：render_astro_pages() 从 CLMOW_SRC_ROOT 软链过去
+    env = dict(os.environ, BRICKSUB_BUILD_STAGE="1", CLMOW_SRC_ROOT=str(ROOT))
     proc = subprocess.run(
         [sys.executable, str(_STAGE_DIR / "scripts" / "build_site.py"), *sys.argv[1:]],
         cwd=_STAGE_DIR, env=env,
@@ -12823,332 +12697,158 @@ def main() -> None:
         switch_hreflang = "zh-CN" if is_en else "en"
 
 
-        head = f"""<!DOCTYPE html>
-<html lang="{'en' if is_en else 'zh-CN'}" data-lang="{'en' if is_en else 'zh'}" data-today="{today.isoformat()}" data-consent-required="{CONSENT_REQUIRED}">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-{security_meta()}
-{LANG_BOOT}
-<title>{title}</title>
-<meta name="description" content="{desc}">
-<meta name="author" content="{site_name}">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#FAF4EC">
-<link rel="canonical" href="{canonical}">
-<link rel="alternate" hreflang="{HREFLANG_ZH}" href="{SITE_URL}">
-<link rel="alternate" hreflang="en" href="{SITE_URL}en/">
-<link rel="alternate" hreflang="x-default" href="{SITE_URL}en/">
-
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="{SITE_WEB_NAME}">
-<meta property="og:locale" content="{og_locale}">
-<meta property="og:locale:alternate" content="{og_locale_alt}">
-<meta property="og:title" content="{og_title}">
-<meta property="og:description" content="{og_desc}">
-<meta property="og:url" content="{canonical}">
-<meta property="og:image" content="{og_image}?v={OG_IMAGE_VER}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:alt" content="{site_name} · {'verified global deals' if is_en else '每日核验的全球优惠情报'}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{og_title}">
-<meta name="twitter:description" content="{og_desc}">
-<meta name="twitter:image" content="{og_image}?v={OG_IMAGE_VER}">
-<meta name="twitter:image:alt" content="{e(og_title)}">
-
-<link rel="icon" href="/favicon.ico?v=2" sizes="any">
-<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=2">
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=2">
-<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png?v=2">
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
-<link rel="manifest" href="/manifest.webmanifest?v=2">
-<link rel="stylesheet" href="/assets/css/style.min.css?v={asset_ver('assets/css/style.min.css')}">
-{consent_css_link()}
-<meta name="dh-votes-base" content="{SUBMIT_ENDPOINT}">
-<meta name="dh-copy" content="{e(ui('copy_done'))}|{e(ui('copy_manual'))}">
-<script src="/assets/js/copy.min.js?v={asset_ver('assets/js/copy.min.js')}" defer></script>
-<noscript><style>.module:not(.hot-strip) .track > .card:nth-child(n + 6){{ display: block; }}
-html:not(.js) .module:not(.hot-strip) .pager-bar{{ display: none; }}</style></noscript>
-
-<script type="application/ld+json">
-{jsonld}
-</script>
-{adsense_head()}
-</head>
-<body>
-
-{sprite_svg()}
-{vector_defs()}
-
-<header class="topbar">
-  <div class="shell topbar-in">
-    <a class="brand" href="{home}" {al(*U['brand_aria'])}>
-      <picture class="brand-pic">
-        <source srcset="/assets/brand/wordmark-8544e783.webp" type="image/webp">
-        <img class="brand-logo" src="/assets/brand/wordmark-2fb5d7b5.png" alt="CLMOW"
-             width="333" height="156" decoding="async">
-      </picture>
-    </a>
-  </div>
-  <div class="top-right">{top_tg_html()}<button class="search-btn top-search" id="open-search" type="button" aria-haspopup="dialog"
-            {al(*U['search_open_aria'])}><span class="sb-q">{icon('search')}<span class="sb-text">{ui('search_open')}</span></span><kbd>⌘K</kbd></button>{dp_guides_pill()}</div>
-</header>
-
-<main id="top">
-  <div class="shell">
-    <section class="hero">
-      <h1>{ui('hero_h1')}</h1>
-      <div class="topbar-stats">
-        <div class="topbar-pills">
-          <span class="stats-pill mint" {tt(*upair('stat_active_hint', d=EXPIRING_DAYS, n=counts['expiring']))}>{ui('stat_active')} <b>{counts['active']}</b></span>
-          <span class="stats-pill amber">{icon3d('hourglass', 'hg-i')}{ui('stat_expiring')} <b>{counts['expiring']}</b></span>
-          <span class="stats-pill stone">{ui('stat_archived')} <b>{counts['expired']}</b></span>
-        </div>
-      </div>
-      <p class="hero-meta"><span class="dot" aria-hidden="true"></span><span class="hm-long">{ui('updated', t=e(beijing_time))}</span><span class="hm-short">{ui('updated_short', t=e(beijing_short))}</span></p>
-    </section>
-
-    <div class="ad-slot" data-ad="top" aria-hidden="true"><!-- AdSense：顶部 / 桌面横幅 --></div>
-  </div>
-
-  <div class="shell">{hot_board}{modules}</div>
-
-  <div class="shell">
-    <div class="ad-slot" data-ad="bottom" aria-hidden="true"><!-- AdSense：底部 --></div>
-  </div>
-</main>
-
-<div class="rail-dock">
-  <a class="rail-submit" id="open-submit" href="{TG_GROUP_URL}" target="_blank" rel="noopener"
-     {al(*U['nav_submit_aria'])}>
-    {icon('send')}
-    <span>{ui('nav_submit')}</span>
-  </a>
-  <nav class="rail" {al(*U['nav_aria'])}>
-  {rail}
-  </nav>
-</div>
-
-<!-- 语言徽标：lang 只挂在内部可见文字的 <span> 上，<a> 本身不声明 lang，
-     否则读屏会把整条链接按目标语言念（例如中文页把「EN」念成英文单词）。 -->
-<a class="lang-switch" id="lang-switch" href="{switch_href}" hreflang="{switch_hreflang}" {al(*U['lang_switch_aria'])}><span lang="{switch_hreflang}">{ui('lang_switch')}</span></a>
-{totop_html()}
-
-<!-- 「即将截止」口径吐司：点 tab 上那颗迷你日历显示，3.5 秒自动消失，点空白 / 再点一次也关。
-     固定定位 + JS 量位置，不占文档流，手机 375px 下也不会挤出横向滚动条。 -->
-<div class="closing-toast" id="closing-toast" role="status" aria-live="polite" hidden>{ui('closing_info', d=EXPIRING_DAYS, n=CLOSING_SLOTS, w=window_days)}</div>
-
-<div class="modal" id="search-modal" role="dialog" aria-modal="true" aria-hidden="true"
-     data-search-index="{index_url}"
-     {al(*U['modal_aria'])}>
-  <div class="modal-bg" data-close></div>
-  <div class="sheet">
-    <div class="sheet-top">
-      <h2>{ui('modal_title')}</h2>
-      <button class="sheet-close" type="button" data-close {al('关闭', 'Close')}>✕</button>
-    </div>
-    <div class="input-wrap">
-      {icon('search')}
-      <input id="q" type="search" {al(*U['search_field_aria'])} placeholder="{pht('search_ph')}" autocomplete="off" spellcheck="false">
-    </div>
-    <p class="idx-fail" id="idx-fail" hidden>
-      <span>{ui('idx_fail')}</span>
-      <button class="idx-retry" type="button" data-idx-retry>{ui('idx_retry')}</button>
-    </p>
-
-    <div class="sheet-filters">
-    <div class="filter-row">
-      <div class="filter-label">{ui('f_time')}</div>
-      <div class="chips" data-group="time">
-        <button class="chip on" type="button" data-value="all">{ui('time_all')}</button>
-        <button class="chip" type="button" data-value="24h">{ui('time_24h')}</button>
-        <button class="chip" type="button" data-value="48h">{ui('time_48h')}</button>
-        <button class="chip" type="button" data-value="7d">{ui('time_7d')}</button>
-        <button class="chip" type="button" data-value="past">{ui('time_past')}</button>
-      </div>
-    </div>
-
-    <div class="filter-row">
-      <div class="filter-label">{ui('f_sort')}</div>
-      <div class="chips" data-group="sort">
-        <button class="chip on" type="button" data-value="rank">{ui('sort_rank')}</button>
-        <button class="chip" type="button" data-value="value">{ui('sort_value')}</button>
-        <button class="chip" type="button" data-value="new">{ui('sort_new')}</button>
-        <button class="chip" type="button" data-value="end">{icon3d('hourglass', 'hg-i')}{ui('sort_end')}</button>
-      </div>
-    </div>
-
-    <div class="filter-row">
-      <div class="filter-label">{ui('f_cat')}</div>
-      <div class="chips" data-group="cat">
-        <button class="chip on" type="button" data-value="all">{ui('all')}</button>
-        <button class="chip" type="button" data-value="ai">{ui('cat_ai')}</button>
-        <button class="chip" type="button" data-value="bank">{ui('cat_bank')}</button>
-        <button class="chip" type="button" data-value="cloud">{ui('cat_cloud')}</button>
-        <button class="chip" type="button" data-value="esim">{ui('cat_esim')}</button>
-        <button class="chip" type="button" data-value="software">{ui('cat_software')}</button>
-      </div>
-    </div>
-
-    <div class="filter-row">
-      <div class="filter-label">{ui('f_cost')}</div>
-      <div class="chips" data-group="cost">
-        <button class="chip on" type="button" data-value="all">{ui('all')}</button>
-        <button class="chip" type="button" data-value="free">{bi('免费', 'Free')}</button>
-        <button class="chip" type="button" data-value="trial">{bi('试用', 'Trial')}</button>
-        <button class="chip" type="button" data-value="deposit">{bi('充值', 'Deposit')}</button>
-        <button class="chip" type="button" data-value="volume">{bi('交易量', 'Volume')}</button>
-        <button class="chip" type="button" data-value="invite">{bi('邀请', 'Invite')}</button>
-      </div>
-    </div>
-
-    <div class="filter-row">
-      <div class="filter-label">{ui('f_verify')}</div>
-      <div class="chips" data-group="verify">
-        <button class="chip on" type="button" data-value="all">{ui('all')}</button>
-        <button class="chip" type="button" data-value="1">{icon3d('verified-shield', 'vs-i')}{bi('已核验', 'Verified')}</button>
-        <button class="chip" type="button" data-value="0">{bi('待核实', 'Unverified')}</button>
-      </div>
-    </div>
-    </div>
-
-    <div class="sheet-foot">
-      <span class="result-count">{'<b data-result>0</b> matching' if is_en else '匹配 <b data-result>0</b> 条'}</span>
-      <span class="grow"></span>
-      <button class="link-btn" type="button" data-reset>{ui('reset')}</button>
-      <button class="solid-btn" type="button" data-close>{ui('done')}</button>
-    </div>
-  </div>
-</div>
-
-<dialog class="submit-dialog" id="submit-dialog" data-endpoint="{SUBMIT_ENDPOINT}"
-        tabindex="-1"
-        aria-labelledby="submit-title"
-        data-msg-name="{e(U['submit_need_name'][1] if is_en else U['submit_need_name'][0])}"
-        data-msg-link="{e(U['submit_need_link'][1] if is_en else U['submit_need_link'][0])}"
-        data-msg-name-report="{e(U['submit_need_name_report'][1] if is_en else U['submit_need_name_report'][0])}"
-        data-msg-link-report="{e(U['submit_need_link_report'][1] if is_en else U['submit_need_link_report'][0])}"
-        data-done-submit="{e(U['submit_success'][1] if is_en else U['submit_success'][0])}"
-        data-done-report="{e(U['submit_success_report'][1] if is_en else U['submit_success_report'][0])}"
-        data-msg-failed="{e(U['submit_failed'][1] if is_en else U['submit_failed'][0])}"
-        data-msg-wait="{e(U['submit_wait'][1] if is_en else U['submit_wait'][0])}">
-  <!-- 故意不用 <form>：安卓 Chrome 的 Autofill 启发式会忽略 autocomplete="off"，只要看到 <form>
-       加带 name / region 之类关键词的输入框，就在键盘上方弹出钥匙 / 银行卡 / 地址填充条。
-       这里用 <div> 承载，发送由 app.js 的按钮点击 + Enter 键驱动，校验 / 冷却 / 蜜罐逻辑一模一样。 -->
-  <div class="sd-form" id="submit-form" role="group"
-       aria-labelledby="submit-title"
-       autocomplete="nope" autocorrect="off" autocapitalize="off"
-       data-lpignore="true" data-1p-ignore data-bwignore data-form-type="other">
-    <!-- 蜜罐：机器人才会填的陷阱字段。视觉上移出屏幕（不是 display:none，否则部分脚本会跳过），
-         读屏与 Tab 键都碰不到；一旦有值，app.js 静默丢弃这次提交，不发请求。 -->
-    <div class="sd-hp" aria-hidden="true">
-      <!-- 不设 name 属性（没有 <form> 可提交，JS 直接读 .value）；也不用 website / email 这类名字，
-           免得密码管理器把蜜罐填上、把真人误判成机器人。 -->
-      <!-- 用 textarea 而不是 input type="text"：<dialog>.showModal() 打开时 Chrome 会扫到弹窗里
-           唯一的文本 input 并聚焦它，于是键盘上方闪出 🔑💳📍 填充辅助栏；换成 textarea 就不会。 -->
-      <textarea id="sd-hp" rows="1" tabindex="-1" autocomplete="off" spellcheck="false"
-                data-lpignore="true" data-1p-ignore data-bwignore data-form-type="other"></textarea>
-    </div>
-    <div class="sd-top">
-      <button class="sd-back" type="button" data-submit-close
-              {al(*U['close'])}>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12h-15"/><path d="m11.5 19-7-7 7-7"/></svg>
-      </button>
-      <h2 id="submit-title">{ui('submit_title')}</h2>
-      <!-- 二选一开关（圆点单选）：◉ 投稿 / ○ 反馈。与「交流群」胶囊排在同一行右侧，不另占一行高度；
-           弄成原生 <input type="radio"> + <label>，点圆点或点文字都能切；
-           每次打开弹窗 / 提交成功 / 「再投一条」都回到默认「投稿」。 -->
-      <div class="sd-seg" id="sd-seg" role="radiogroup" {al(*U['submit_mode_aria'])}>
-        <label class="sd-opt on"><input class="sd-opt-r" type="radio" name="sd-mode" value="submit" checked><span>{ui('submit_mode_submit')}</span></label>
-        <label class="sd-opt"><input class="sd-opt-r" type="radio" name="sd-mode" value="report"><span>{ui('submit_mode_report')}</span></label>
-      </div>
-      <a class="sd-tg" href="{TG_GROUP_URL}" target="_blank" rel="noopener"
-         {al(*U['submit_tg_aria'])}>
-        {telegram_svg('sd-tg-i')}<span>{ui('submit_tg')}</span>
-      </a>
-      <button class="sd-send" type="button"
-              {al(*U['submit_send'])}>
-        {send_badge()}
-      </button>
-    </div>
-
-    <!-- 单行字段一律用 <textarea rows="1"> 而不是 input type="text"：真机实测（安卓 Chrome）只有 textarea
-         不弹键盘上方那条 🔑💳📍 填充辅助栏——它不看 autocomplete / name / id，只按控件类型判断，
-         所以改标签是唯一稳的办法。单行外观、Enter 发送、粘贴多行折成一行由 style.css 的
-         .sd-field-single 与 app.js 的 beforeinput / input 拦截负责。 -->
-    <label class="sd-row">
-      <span class="sd-label">{ui('submit_name')}<i class="req" aria-hidden="true">*</i></span>
-      <textarea class="sd-input sd-field-single" id="sd-f1" rows="1" wrap="off" maxlength="80" autocomplete="nope" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore data-bwignore data-form-type="other" enterkeyhint="send" aria-required="true"
-                data-ph-submit="{pht('submit_ph_name')}" data-ph-report="{pht('submit_ph_name_report')}"
-                placeholder="{pht('submit_ph_name')}"></textarea>
-    </label>
-    <label class="sd-row">
-      <span class="sd-label">{ui('submit_link')}<i class="req" aria-hidden="true">*</i></span>
-      <textarea class="sd-input sd-field-single" id="sd-f2" rows="1" wrap="off" maxlength="500" autocomplete="nope" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore data-bwignore data-form-type="other" enterkeyhint="send" aria-required="true"
-                data-ph-submit="{pht('submit_ph_link')}" data-ph-report="{pht('submit_ph_link_report')}"
-                placeholder="{pht('submit_ph_link')}"></textarea>
-    </label>
-    <label class="sd-row">
-      <span class="sd-label">{ui('submit_region')}</span>
-      <textarea class="sd-input sd-field-single" id="sd-f3" rows="1" wrap="off" maxlength="60" autocomplete="nope" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore data-bwignore data-form-type="other" enterkeyhint="send"
-                placeholder="{pht('submit_ph_region')}"></textarea>
-    </label>
-    <label class="sd-notes">
-      <textarea class="sd-textarea" id="sd-f4" rows="3" maxlength="800" autocomplete="nope" autocorrect="off" autocapitalize="off" data-lpignore="true" data-1p-ignore data-bwignore data-form-type="other"
-                data-al-submit="{e(U['submit_notes_aria'][1] if is_en else U['submit_notes_aria'][0])}"
-                data-al-report="{e(U['submit_notes_aria_report'][1] if is_en else U['submit_notes_aria_report'][0])}"
-                {al(*U['submit_notes_aria'])}
-                data-ph-submit="{pht('submit_ph_notes')}" data-ph-report="{pht('submit_ph_notes_report')}"
-                placeholder="{pht('submit_ph_notes')}"></textarea>
-    </label>
-    <p class="sd-err" id="sd-err" role="alert" hidden></p>
-  </div>
-
-  <div class="sd-done" id="sd-done" hidden>
-    <span class="sd-done-mark" aria-hidden="true">
-      <svg viewBox="0 0 48 48">
-        <defs>
-          <linearGradient id="sdDoneGrad" x1="0" y1="0" x2="0.5" y2="1">
-            <stop offset="0" stop-color="#F6821F"/><stop offset="1" stop-color="#E06D0E"/>
-          </linearGradient>
-        </defs>
-        <circle cx="24" cy="24" r="22" fill="url(#sdDoneGrad)"/>
-        <path d="m14.4 24.6 6.6 6.6 12.6-13.2" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </span>
-    <p class="sd-done-t" id="sd-done-t">{ui('submit_success')}</p>
-    <div class="sd-actions">
-      <button class="sd-btn sd-btn-ghost" type="button" data-submit-close>{ui('close')}</button>
-      <button class="sd-btn sd-btn-mint" type="button" data-submit-again>{ui('submit_again')}</button>
-    </div>
-  </div>
-</dialog>
-
-<footer>
-  <div class="shell foot-line">
-    <span class="foot-brand">{ui('foot_brand', y=today.year)}</span>
-    <span class="foot-up">{ui('foot_updated', t=e(last_updated))}</span>
-    {legal_footer(lang)}
-    {icp_footer()}
-  </div>
-</footer>
-
-<script src="/assets/js/app.min.js?v={asset_ver('assets/js/app.min.js')}" defer></script>
-{consent_js()}
-<script src="/assets/js/votes.min.js?v={asset_ver('assets/js/votes.min.js')}" defer></script>
-</body>
-</html>
-"""
-        return compact_html(head), index_name, index_bytes
+        head = _page_model('HomePage', {
+            'html_lang': _av(format('en' if is_en else 'zh-CN')),
+            'data_lang': _av(format('en' if is_en else 'zh')),
+            'today': _av(format(today.isoformat())),
+            'consent_required': _av(format(CONSENT_REQUIRED)),
+            'security_meta': format(security_meta()),
+            'LANG_BOOT': format(LANG_BOOT),
+            'title': format(title),
+            'description': _av(format(desc)),
+            'author': _av(format(site_name)),
+            'canonical': _av(format(canonical)),
+            'hreflang_zh': _av(format(HREFLANG_ZH)),
+            'zh_href': _av(format(SITE_URL)),
+            'en_href': _av(format(SITE_URL), 'en/'),
+            'og_site_name': _av(format(SITE_WEB_NAME)),
+            'og_locale': _av(format(og_locale)),
+            'og_locale_alt': _av(format(og_locale_alt)),
+            'content_og_title': _av(format(og_title)),
+            'content_og_desc': _av(format(og_desc)),
+            'og_image': _av(format(og_image), '?v=', format(OG_IMAGE_VER)),
+            'og_image_alt': _av(format(site_name), ' · ', format('verified global deals' if is_en else '每日核验的全球优惠情报')),
+            'content_e_og_title': _av(format(e(og_title))),
+            'style_css': _av('/assets/css/style.min.css?v=', format(asset_ver('assets/css/style.min.css'))),
+            'consent_css_link': format(consent_css_link()),
+            'votes_base': _av(format(SUBMIT_ENDPOINT)),
+            'copy_msgs': _av(format(e(ui('copy_done'))), '|', format(e(ui('copy_manual')))),
+            'copy_js': _av('/assets/js/copy.min.js?v=', format(asset_ver('assets/js/copy.min.js'))),
+            'jsonld': _html('\n', format(jsonld), '\n'),
+            'adsense_head': format(adsense_head()),
+            'sprite_svg': format(sprite_svg()),
+            'vector_defs': format(vector_defs()),
+            'href_home': _av(format(home)),
+            'brand_attrs': _attrs(format(al(*U['brand_aria']))),
+            'top_tg_html': format(top_tg_html()),
+            'attrs_al_U_search_open_aria': _attrs(format(al(*U['search_open_aria']))),
+            'icon_search': format(icon('search')),
+            'ui_search_open': format(ui('search_open')),
+            'dp_guides_pill': format(dp_guides_pill()),
+            'ui_hero_h1': format(ui('hero_h1')),
+            'stat_active_tip': _attrs(format(tt(*upair('stat_active_hint', d=EXPIRING_DAYS, n=counts['expiring'])))),
+            'ui_stat_active': format(ui('stat_active')),
+            'counts_active': format(counts['active']),
+            'icon3d_hourglass_hg_i': format(icon3d('hourglass', 'hg-i')),
+            'ui_stat_expiring': format(ui('stat_expiring')),
+            'counts_expiring': format(counts['expiring']),
+            'ui_stat_archived': format(ui('stat_archived')),
+            'counts_expired': format(counts['expired']),
+            'ui_updated': format(ui('updated', t=e(beijing_time))),
+            'ui_updated_short': format(ui('updated_short', t=e(beijing_short))),
+            'hot_board': format(hot_board),
+            'modules': format(modules),
+            'href_TG_GROUP_URL': _av(format(TG_GROUP_URL)),
+            'attrs_al_U_nav_submit_aria': _attrs(format(al(*U['nav_submit_aria']))),
+            'icon_send': format(icon('send')),
+            'ui_nav_submit': format(ui('nav_submit')),
+            'attrs_al_U_nav_aria': _attrs(format(al(*U['nav_aria']))),
+            'rail': format(rail),
+            'href_switch_href': _av(format(switch_href)),
+            'hreflang_switch_hreflang': _av(format(switch_hreflang)),
+            'attrs_al_U_lang_switch_aria': _attrs(format(al(*U['lang_switch_aria']))),
+            'ui_lang_switch': format(ui('lang_switch')),
+            'totop_html': format(totop_html()),
+            'ui_closing_info': format(ui('closing_info', d=EXPIRING_DAYS, n=CLOSING_SLOTS, w=window_days)),
+            'search_index_url': _av(format(index_url)),
+            'attrs_al_U_modal_aria': _attrs(format(al(*U['modal_aria']))),
+            'ui_modal_title': format(ui('modal_title')),
+            'attrs_al_Close': _attrs(format(al('关闭', 'Close'))),
+            'attrs_al_U_search_field_aria': _attrs(format(al(*U['search_field_aria']))),
+            'placeholder_pht_search_ph': _av(format(pht('search_ph'))),
+            'ui_idx_fail': format(ui('idx_fail')),
+            'ui_idx_retry': format(ui('idx_retry')),
+            'ui_f_time': format(ui('f_time')),
+            'ui_time_all': format(ui('time_all')),
+            'ui_time_24h': format(ui('time_24h')),
+            'ui_time_48h': format(ui('time_48h')),
+            'ui_time_7d': format(ui('time_7d')),
+            'ui_time_past': format(ui('time_past')),
+            'ui_f_sort': format(ui('f_sort')),
+            'ui_sort_rank': format(ui('sort_rank')),
+            'ui_sort_value': format(ui('sort_value')),
+            'ui_sort_new': format(ui('sort_new')),
+            'ui_sort_end': format(ui('sort_end')),
+            'ui_f_cat': format(ui('f_cat')),
+            'ui_all': format(ui('all')),
+            'ui_cat_ai': format(ui('cat_ai')),
+            'ui_cat_bank': format(ui('cat_bank')),
+            'ui_cat_cloud': format(ui('cat_cloud')),
+            'ui_cat_esim': format(ui('cat_esim')),
+            'ui_cat_software': format(ui('cat_software')),
+            'ui_f_cost': format(ui('f_cost')),
+            'bi_Free': format(bi('免费', 'Free')),
+            'bi_Trial': format(bi('试用', 'Trial')),
+            'bi_Deposit': format(bi('充值', 'Deposit')),
+            'bi_Volume': format(bi('交易量', 'Volume')),
+            'bi_Invite': format(bi('邀请', 'Invite')),
+            'ui_f_verify': format(ui('f_verify')),
+            'icon3d_verified_shield_vs_i': format(icon3d('verified-shield', 'vs-i')),
+            'bi_Verified': format(bi('已核验', 'Verified')),
+            'bi_Unverified': format(bi('待核实', 'Unverified')),
+            'result_count': format('<b data-result>0</b> matching' if is_en else '匹配 <b data-result>0</b> 条'),
+            'ui_reset': format(ui('reset')),
+            'ui_done': format(ui('done')),
+            'data_msg_name_e_U_submit_need_name_1_if_': _av(format(e(U['submit_need_name'][1] if is_en else U['submit_need_name'][0]))),
+            'data_msg_link_e_U_submit_need_link_1_if_': _av(format(e(U['submit_need_link'][1] if is_en else U['submit_need_link'][0]))),
+            'data_msg_name_report_e_U_submit_need_nam': _av(format(e(U['submit_need_name_report'][1] if is_en else U['submit_need_name_report'][0]))),
+            'data_msg_link_report_e_U_submit_need_lin': _av(format(e(U['submit_need_link_report'][1] if is_en else U['submit_need_link_report'][0]))),
+            'data_done_submit_e_U_submit_success_1_if': _av(format(e(U['submit_success'][1] if is_en else U['submit_success'][0]))),
+            'data_done_report_e_U_submit_success_repo': _av(format(e(U['submit_success_report'][1] if is_en else U['submit_success_report'][0]))),
+            'data_msg_failed_e_U_submit_failed_1_if_i': _av(format(e(U['submit_failed'][1] if is_en else U['submit_failed'][0]))),
+            'data_msg_wait_e_U_submit_wait_1_if_is_en': _av(format(e(U['submit_wait'][1] if is_en else U['submit_wait'][0]))),
+            'attrs_al_U_close': _attrs(format(al(*U['close']))),
+            'ui_submit_title': format(ui('submit_title')),
+            'attrs_al_U_submit_mode_aria': _attrs(format(al(*U['submit_mode_aria']))),
+            'ui_submit_mode_submit': format(ui('submit_mode_submit')),
+            'ui_submit_mode_report': format(ui('submit_mode_report')),
+            'attrs_al_U_submit_tg_aria': _attrs(format(al(*U['submit_tg_aria']))),
+            'telegram_svg_sd_tg_i': format(telegram_svg('sd-tg-i')),
+            'ui_submit_tg': format(ui('submit_tg')),
+            'attrs_al_U_submit_send': _attrs(format(al(*U['submit_send']))),
+            'send_badge': format(send_badge()),
+            'ui_submit_name': format(ui('submit_name')),
+            'data_ph_submit_pht_submit_ph_name': _av(format(pht('submit_ph_name'))),
+            'data_ph_report_pht_submit_ph_name_report': _av(format(pht('submit_ph_name_report'))),
+            'ui_submit_link': format(ui('submit_link')),
+            'data_ph_submit_pht_submit_ph_link': _av(format(pht('submit_ph_link'))),
+            'data_ph_report_pht_submit_ph_link_report': _av(format(pht('submit_ph_link_report'))),
+            'ui_submit_region': format(ui('submit_region')),
+            'placeholder_pht_submit_ph_region': _av(format(pht('submit_ph_region'))),
+            'data_al_submit_e_U_submit_notes_aria_1_i': _av(format(e(U['submit_notes_aria'][1] if is_en else U['submit_notes_aria'][0]))),
+            'data_al_report_e_U_submit_notes_aria_rep': _av(format(e(U['submit_notes_aria_report'][1] if is_en else U['submit_notes_aria_report'][0]))),
+            'attrs_al_U_submit_notes_aria': _attrs(format(al(*U['submit_notes_aria']))),
+            'data_ph_submit_pht_submit_ph_notes': _av(format(pht('submit_ph_notes'))),
+            'data_ph_report_pht_submit_ph_notes_repor': _av(format(pht('submit_ph_notes_report'))),
+            'ui_submit_success': format(ui('submit_success')),
+            'ui_close': format(ui('close')),
+            'ui_submit_again': format(ui('submit_again')),
+            'ui_foot_brand': format(ui('foot_brand', y=today.year)),
+            'ui_foot_updated': format(ui('foot_updated', t=e(last_updated))),
+            'legal_footer': format(legal_footer(lang)),
+            'icp_footer': format(icp_footer()),
+            'app_js': _av('/assets/js/app.min.js?v=', format(asset_ver('assets/js/app.min.js'))),
+            'consent_js': format(consent_js()),
+            'votes_js': _av('/assets/js/votes.min.js?v=', format(asset_ver('assets/js/votes.min.js'))),
+        })
+        return finalize_model(head), index_name, index_bytes
 
     for lang in ("zh", "en"):
-        page_html, index_name, index_bytes = render_page(lang)
-        page_html = split_home_details(page_html, lang)
+        page_model, index_name, index_bytes = render_page(lang)
+        page_model = split_home_details(page_model, lang)
         target = OUT if lang == "zh" else EN_OUT
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(page_html, encoding="utf-8")
+        emit_page(target, page_model)
         # 搜索索引：首页只留地址，真正的数据落在这里（要提交，GitHub Pages 才发得出去）
         (ROOT / "data" / index_name).write_bytes(index_bytes)
 
@@ -13196,6 +12896,9 @@ html:not(.js) .module:not(.hot-strip) .pager-bar{{ display: none; }}</style></no
     arch_pages = write_archive_pages(deals, en_map, today)
     # 自定义 404（GitHub Pages 自动接管未知路径）
     nf_pages = write_404_page(today)
+    # 五类页面（首页 / 分类 / 详情 / 指南合集 / 指南文章）交给 Astro 出 HTML，落回原路径后再跑下面的校验
+    astro_pages = render_astro_pages()
+    print(f"  Astro 渲染：{astro_pages} 页（首页 / 分类 / 详情 / 指南合集 / 指南文章）")
     # 英文首页的卡片详情已切到 data/details/en-*.json：拼成一份临时 HTML（reports/，不上线）一起过英文冒烟
     en_det = ROOT / "reports" / "en-home-details.html"
     en_det.parent.mkdir(parents=True, exist_ok=True)

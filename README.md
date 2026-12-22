@@ -41,7 +41,10 @@ data/votes_snapshot.json # 赞 / 踩票数快照（GAS 定时导出；build_site
 scripts/common.py          # 共用常量与函数（北京时间、类别、状态、value_expected）
 scripts/i18n.py            # 界面文案的中英对照表、类别 / 门槛英文标签、英文日期格式
 scripts/maintain_deals.py  # 去重、状态标记、归档、meta 与 sitemap（索引 + 分片，含 /en/ 与 hreflang）
-scripts/build_site.py      # 由 deals.json + deals_en.json 生成中英两个 index.html、全部 /d/<id>/ 与 /en/d/<id>/ 详情页、12 个分类目录页，并重建 sitemap.xml（索引）+ sitemap-N.xml（分片），精简诊断版 sitemap-plain.xml 只写 reports/
+scripts/build_site.py      # 由 deals.json + deals_en.json 算出首页 / 详情页 / 分类页 / 指南页的页面模型并调用 Astro 出页（src/templates/），其余页面直接生成，并重建 sitemap.xml（索引）+ sitemap-N.xml（分片），精简诊断版 sitemap-plain.xml 只写 reports/
+src/templates/*.astro      # 五类页面的 Astro 模板（2026-12-23 起）；src/pages/ 是路由，src/lib/models.ts 读 build/astro/models/
+scripts/assemble_site.py   # 构建后把站点收集到 dist/（GitHub Actions 部署用）
+scripts/compare_builds.py  # 两次构建逐文件对比（HTML token 级 / JSON 结构 / 其余字节）
 scripts/check_schema.py    # 结构化数据体检：每段 ld+json 必须合法 JSON，Offer（价格 / 币种 / 日期格式、validFrom ≤ priceValidUntil）/ HowTo 字段齐全（构建时自动跑，也可单独跑）
 scripts/check_brand_titles.py # 英文页 <title> 不许出现旧品牌「Deal Hunter」（应为「| CLMOW」）：构建时自动跑，命中即停；也可单独跑
 scripts/make_og_cover.py   # 生成中英两张分享封面（`python3 scripts/make_og_cover.py` 全出，加 `en` 只出英文）
@@ -53,7 +56,7 @@ docs/dedup-key.md           # 去重键 dedup_key 的四段格式与生成规则
 docs/eligibility-fields.md  # 参与资格 6 个字段的口径、页面渲染与 kyc_level 的对应关系
 docs/votes-api.md           # 赞 / 踩接口契约（schema 1，GAS Web App）
 docs/workflows-reference/daily-rebuild.yml  # 每日重建工作流模板（2026-12-03 起已复制到 .github/workflows/daily-rebuild.yml 启用，含 pip install rjsmin）
-.github/workflows/daily-rebuild.yml         # 每日 06:10（北京时间）跑 maintain_deals + build_site 并提交（推送需要带 workflow 权限的凭据）
+.github/workflows/daily-rebuild.yml         # 每日 06:10（北京时间）跑 md_deals + maintain_deals + build_site（含 astro build），回写数据并用 GitHub Actions 部署 dist/（推送需要带 workflow 权限的凭据）
 data/redirects.json            # 改名 / 删除条目的旧 id → 去处（现存条目 id 或站内路径如 "/category/cloud/"）；构建时给旧地址写 noindex + canonical + meta refresh 跳转页，不进 sitemap
 .nojekyll                      # 关掉 GitHub Pages 的 Jekyll：/docs/*.md 等不再被渲染成可索引的 HTML 页面
 ads.txt                        # AdSense 发布商授权文件（pub-6092071115962598）
@@ -301,6 +304,35 @@ python3 scripts/build_site.py       # 再生成中英两个页面（会顺便把
 
 去重默认只报告、不删除；确认清单后加 `--dedupe` 才会删，并同时写 `data/redirects.json`、清 `data/deals_en.json` 里对应的 id。
 `build_site.py` 先复制到 `build/stage/` 构建，全部校验通过才把产物换入根目录；失败时线上产物不动。
+
+### Astro 页面层（2026-12-23 起）
+
+- **五类页面的版式在 Astro 里**：首页（`/`、`/en/`）、分类页（`/category/<slug>/`）、详情页（`/d/<id>/`）、
+  指南合集页（`/guides/` 及 `/guides/page/<n>/`）、指南文章页（`/guides/<slug>/`），中英各一套，
+  模板是 `src/templates/{HomePage,CategoryPage,DealPage,GuidesIndexPage,GuidePage}.astro`，路由在 `src/pages/`（`getStaticPaths` 批量出页）。
+- **Python 只算数据**：`build_site.py` 的 `render_*` 返回「页面模型」（模板里每个 `{m.xxx}` 位置的值：排序、打分、相关推荐、
+  JSON-LD、带 `?v=` 内容哈希的资源地址、hreflang、分页、卡片片段等），`emit_page()` 写到 `build/astro/models/`；
+  全部页面登记完后 `render_astro_pages()` 跑一次 `astro build`，把 HTML 按原路径写回，之后 `check_en_pages` /
+  `check_descriptions` / `check_page_descriptions` / JSON-LD 体检 / `check_schema.py` / `check_titles.py` / `check_brand_titles.py` 照旧读这些文件，失败照旧不换入。
+- 其余页面（归档、合规页、/links/、/i/、404、跳转占位页）、sitemap、搜索索引、`data/details/`、`data/guides.<lang>.json` 仍由 Python 直接写出。
+- 模板里所有 `<script>` / `<style>` 都按原文 `set:html` / `is:inline` 输出，`compressHTML: false`，Astro 不打包、不改写站内脚本；
+  广告屏蔽守卫与 Cookie 同意逻辑与以前逐字相同（AdSense 仍关闭）。
+- **生成物不再提交**：页面、sitemap*.xml（esim 分片除外）、搜索索引、`data/details/`、`data/guides.*.json`、`data/deal-ids.json` 都在 `.gitignore`，
+  由 CI 现建；`scripts/assemble_site.py` 把站点收集到 `dist/`，工作流用 GitHub Actions 部署（Pages 来源须设为「GitHub Actions」）。
+  已发布指南的基线改记 `data/guides-published.json`（`guard_published_guides()` 用，随数据回写）。
+
+本地完整构建：
+
+```bash
+npm ci                               # 一次即可（Node ≥ 22，astro 7.5.3）
+python3 scripts/md_deals.py
+python3 scripts/maintain_deals.py
+python3 scripts/build_site.py        # 内含 astro build；产物写回仓库根目录（已 gitignore）
+python3 scripts/assemble_site.py     # 收集到 dist/（与线上目录一致）
+```
+
+对比两次构建（迁移验收用）：`CLMOW_NOW=2026-12-23T06:00:00+08:00` 钉死构建时刻（`common.now_local()` / `today_local()`），
+分别构建后跑 `python3 scripts/compare_builds.py <参考目录> <新目录>`（HTML 按标签 / 属性 / 文本逐 token 比，JSON 按结构比，其余按字节）。
 
 新增一条优惠：在 `content/deals/` 新建 `<网址名>.md`（手机走 Pages CMS「条目」，字段说明见 `content/deals/README.md`），
 中英字段一次写全；跑 `md_deals.py → maintain_deals.py → build_site.py` 三步即可。英文字段没写齐的条目不并入（构建日志会打 `::warning`）。

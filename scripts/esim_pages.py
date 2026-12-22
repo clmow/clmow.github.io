@@ -163,6 +163,12 @@ def load_plans(country: str) -> list[dict]:
     return out
 
 
+def _today_iso() -> str:
+    """今天（北京时间，随 CLMOW_NOW 钉死）。"""
+    from common import today_local
+    return today_local().isoformat()
+
+
 def checked_day(rows: list[dict]) -> str:
     stamps = []
     for row in rows:
@@ -170,7 +176,7 @@ def checked_day(rows: list[dict]) -> str:
         m = re.match(r"^(\d{4})-(\d{2})-(\d{2})", raw)
         if m:
             stamps.append(date(int(m.group(1)), int(m.group(2)), int(m.group(3))))
-    return max(stamps).isoformat() if stamps else date.today().isoformat()
+    return max(stamps).isoformat() if stamps else _today_iso()
 
 
 def span_days(rows: list[dict]) -> tuple[str, str]:
@@ -181,7 +187,7 @@ def span_days(rows: list[dict]) -> tuple[str, str]:
         if m:
             days.append(date(int(m.group(1)), int(m.group(2)), int(m.group(3))))
     if not days:
-        return (date.today().isoformat(), date.today().isoformat())
+        return (_today_iso(), _today_iso())
     return (min(days).isoformat(), max(days).isoformat())
 
 
@@ -1480,7 +1486,7 @@ def write_sitemap(pages: list[tuple[str, str]]) -> None:
     loc = C.SITE_URL + "sitemap-esim.xml"
     if loc in text:
         return
-    lastmod = max((lm for _, lm in pages), default=date.today().isoformat())
+    lastmod = max((lm for _, lm in pages), default=_today_iso())
     add = f"  <sitemap>\n    <loc>{loc}</loc>\n    <lastmod>{lastmod}</lastmod>\n  </sitemap>\n"
     text = text.replace("</sitemapindex>", add + "</sitemapindex>")
     index.write_text(text, encoding="utf-8")
