@@ -30,3 +30,30 @@ data/sources.json
 
 # 抓取 / 复核时下载的原始页面与素材（只留本地，不进公开仓库）
 _fetch/
+
+# ---------------------------------------------------------------- 构建产物（2026-12-23 Astro 迁移起不再提交）
+# CI（.github/workflows/daily-rebuild.yml）每次现建并用 GitHub Actions 部署 dist/；本地构建也会写在这些路径。
+# 不在这里的输出（assets/css|js/*.min.*、assets/fav/、sitemap-esim.xml、llms.txt、data/meta.json 等）照旧提交。
+node_modules/
+dist/
+.astro/
+/index.html
+/404.html
+/d/
+/en/
+/category/
+/archive/
+/guides/
+/about/
+/privacy/
+/disclosure/
+/links/
+/i/
+/sitemap.xml
+/sitemap-[0-9]*.xml
+/data/search-index.zh.json
+/data/search-index.en.json
+/data/details/
+/data/guides.zh.json
+/data/guides.en.json
+/data/deal-ids.json
