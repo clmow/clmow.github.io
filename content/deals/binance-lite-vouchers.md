@@ -1,47 +1,47 @@
 ---
-title: '[全球]Binance新手任务：最高$1,100手续费券'
+title: '[全球]Binance新手任务：最高$100手续费券'
 url: binance-lite-vouchers
 category: bank
-link: https://www.binance.com/en/support/faq/detail/6233094e540b4ea4ac50387d1518911b
+link: https://www.binance.com/en/support/faq/detail/cfb6e84202c54687b1b639228b56f59e
 domain: binance.com
 brand: Binance
-value: $1,100
-value_num: 1100
+value: 最高 $100
+value_num: 100
 cost: 需要交易量
-value_tier: high
+value_tier: mid
 utility: false
 backlogged: false
 reputation: disputed
-highlight: 首笔 $50 法币/卡/P2P 买入 + $100 现货交易量，换两档返佣券
+highlight: 完成三个新手任务，最多换 $100 现货手续费返还券（任务与券面按地区不同）
 regions: '[全球站] Binance全球站支持地区（各地实体条款不同）'
 kyc_level: foreign_only
 geo_restriction:
 - GLOBAL
 start: '2026-01-01'
 end: ''
-conditions: 仅限通过推荐新注册的账户；法币/卡/P2P买入计入首笔任务，链上充币不算；券需7天内激活、激活后14天内用完。
+conditions: 需完成 Rewards Hub 里的新手任务（通常含实名、首笔买入与一定现货交易量），具体任务与门槛按地区不同；券需在有效期内激活并使用，过期作废。
 steps:
-- 使用推荐链接注册并完成 KYC
-- 用信用卡/银行卡/P2P 买入 $50 以上加密货币
-- 完成 $100 现货或 Convert 交易量
-- 到「奖励」里激活返佣券并在 14 天内使用
-risk: 返佣券只抵扣现货手续费，不交易就等于 0 价值；「最高」金额并非人人可得，需以券面实际数值为准。
-source: Binance 官方推荐计划说明 + 第三方条款核对（2026-09）
-last_verified: '2026-11-19'
+- 注册并完成 KYC
+- 打开 Rewards Hub 查看本地区的新手任务
+- 按任务卡完成首笔买入与所需交易量
+- 兑换手续费返还券，并在有效期内用掉
+risk: 返佣券只抵扣现货手续费，不交易就等于 0 价值；官方 FAQ 只写「最高 100 USD」，任务与券面按地区和用户不同，以 Rewards Hub 里实际发出的券为准。
+source: Binance 官方 FAQ「How to Get Welcome Rewards?」（2026-04-01 更新）；2026-12-23 实读，原条目引用的推荐计划页已不再提任何金额
+last_verified: '2026-12-23'
 verified: true
 draft: false
-title_en: '[Global] Binance new-user tasks: up to $1,100 in fee vouchers'
-value_en: $1,100
-highlight_en: A first $50 fiat/card/P2P buy plus $100 of spot volume unlock two fee-rebate vouchers
+title_en: '[Global] Binance new-user tasks: up to $100 in fee vouchers'
+value_en: Up to $100
+highlight_en: Three beginner tasks unlock up to $100 of spot fee-rebate vouchers (tasks and face values vary by region)
 regions_en: '[Global] Countries served by Binance''s global site (entity terms differ by region)'
-conditions_en: New accounts registered through a referral only; fiat, card and P2P purchases count toward the first task but on-chain deposits do not; activate each voucher within seven days and spend it within 14 days of activation.
-risk_en: The vouchers only offset spot trading fees, so they are worth $0 if you don't trade; the "up to" amounts aren't guaranteed — what the issued voucher says is all you get.
-body_en: 'Register through a referral link (Lite mode) and new users get two fee-rebate vouchers: one of up to $100 for a first fiat, card or P2P purchase of $50+, and one of up to $1,000 for $100 in combined spot or Convert volume. Binance sets each voucher''s face value when it is issued.'
+conditions_en: New users must complete the beginner tasks shown in the Rewards Hub (usually KYC, a first purchase and some spot volume); the exact tasks and thresholds vary by region, and a voucher is void once it expires.
 steps_en:
-- Sign up with the referral link and complete KYC
-- Buy $50 or more of crypto with a credit/debit card or P2P
-- Complete $100 of spot or Convert volume
-- Activate the fee vouchers under Rewards and use them within 14 days
-source_en: Binance official referral programme page + third-party terms check (2026-09)
+- Register and complete KYC
+- Open the Rewards Hub to see the beginner tasks for your region
+- Finish the first purchase and the required trading volume
+- Redeem the fee-rebate voucher and spend it before it expires
+risk_en: The vouchers only offset spot trading fees, so they are worth $0 if you don't trade; the "up to" amounts aren't guaranteed — what the issued voucher says is all you get.
+body_en: 'After registering and completing the three beginner tasks in the Rewards Hub, new users can redeem up to 100 USD of trading fee rebate vouchers: each voucher refunds spot trading fees at a set trade-back percentage and only while it is valid. Binance states that the tasks vary by region, and the face value is whatever the issued voucher says.'
+source_en: Binance official FAQ "How to Get Welcome Rewards?" (updated 2026-04-01), read 2026-12-23; the referral page this entry used to cite no longer mentions any amount
 ---
-通过推荐链接注册（Lite模式）后领两张手续费返佣券：首笔$50以上法币/信用卡/P2P买入对应最高$100，累计现货或Convert交易量满$100对应最高$1,000；券面值由Binance发放时决定。
+注册并完成 Rewards Hub 里的三个新手任务后，可兑换最高 100 USD 的现货手续费返还券：券按成交额比例返还现货手续费，只在有效期内可用。官方写明任务按地区不同，券面值以实际发出的券为准。

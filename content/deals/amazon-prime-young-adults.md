@@ -5,8 +5,8 @@ category: software
 link: https://amazon.com/joinstudent
 domain: amazon.com
 brand: Amazon
-value: 6 个月免费（≈$90）
-value_num: 90
+value: 6 个月免费（按月费 $7.49 折算 ≈$45）
+value_num: 45
 cost: 免费试用
 value_tier: mid
 utility: false
@@ -24,11 +24,11 @@ steps:
 - 不想续费时在到期前取消
 risk: 6 个月后自动续费 $7.49/月，需自己设提醒取消；仅美国站，需美国支付方式与地址；学生身份到期后会转普通 Prime。
 source: Amazon 官方 Prime for Young Adults 页面与帮助中心
-last_verified: '2026-11-19'
+last_verified: '2026-12-23'
 verified: true
 draft: false
 title_en: '[US] Amazon Prime for Young Adults: 6 months free for 18–24s and students'
-value_en: 6 months free (≈$90)
+value_en: 6 months free (≈$45 at $7.49/mo)
 highlight_en: 18–24s or enrolled students get 6 months of Prime for $0, with Prime Video, free delivery and exclusive discounts; $7.49/mo after
 regions_en: '[US] Amazon.com US site; ages 18-24 or students at two- or four-year colleges'
 conditions_en: New US-site members only; 18-24 or enrolled at a two- or four-year college; age or student verification required; after six months billing starts at $7.49 a month, so cancel in advance to avoid it.
@@ -41,4 +41,4 @@ steps_en:
 - Cancel before it ends if you don't want to continue
 source_en: Amazon official Prime for Young Adults page and help centre
 ---
-18–24岁用户或高校在读学生可先享6个月$0试用，之后按$7.49/月或$69/年续费（约普通Prime一半），含免运费、Prime Video、Amazon Music Prime、Prime Gaming、照片无限存储等，部分品类5%返现。年龄用驾照/护照/身份证验证，学生可用.edu邮箱；满25岁或学业结束后自动转为普通Prime。
+18–24岁用户或高校在读学生可先享6个月$0试用，之后按$7.49/月或$69/年续费（约普通Prime一半）。这6个月的价值按 $7.49/月折算约 $45，不是按普通 Prime 价折算，含免运费、Prime Video、Amazon Music Prime、Prime Gaming、照片无限存储等，部分品类5%返现。年龄用驾照/护照/身份证验证，学生可用.edu邮箱；满25岁或学业结束后自动转为普通Prime。

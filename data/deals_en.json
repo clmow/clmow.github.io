@@ -47,20 +47,20 @@
   "source": "U.S. Bank official Business Checking Bonus page (rechecked 2026-12-05: $1,200 for $25,000, $400 for $5,000, code Q4DIG26, to 2027-01-13)"
  },
  "binance-lite-vouchers": {
-  "title": "[Global] Binance new-user tasks: up to $1,100 in fee vouchers",
-  "highlight": "A first $50 fiat/card/P2P buy plus $100 of spot volume unlock two fee-rebate vouchers",
+  "title": "[Global] Binance new-user tasks: up to $100 in fee vouchers",
+  "highlight": "Three beginner tasks unlock up to $100 of spot fee-rebate vouchers (tasks and face values vary by region)",
   "regions": "[Global] Countries served by Binance's global site (entity terms differ by region)",
-  "value": "$1,100",
-  "content": "Register through a referral link (Lite mode) and new users get two fee-rebate vouchers: one of up to $100 for a first fiat, card or P2P purchase of $50+, and one of up to $1,000 for $100 in combined spot or Convert volume. Binance sets each voucher's face value when it is issued.",
-  "conditions": "New accounts registered through a referral only; fiat, card and P2P purchases count toward the first task but on-chain deposits do not; activate each voucher within seven days and spend it within 14 days of activation.",
+  "value": "Up to $100",
+  "content": "After registering and completing the three beginner tasks in the Rewards Hub, new users can redeem up to 100 USD of trading fee rebate vouchers: each voucher refunds spot trading fees at a set trade-back percentage and only while it is valid. Binance states that the tasks vary by region, and the face value is whatever the issued voucher says.",
+  "conditions": "New users must complete the beginner tasks shown in the Rewards Hub (usually KYC, a first purchase and some spot volume); the exact tasks and thresholds vary by region, and a voucher is void once it expires.",
   "steps": [
-   "Sign up with the referral link and complete KYC",
-   "Buy $50 or more of crypto with a credit/debit card or P2P",
-   "Complete $100 of spot or Convert volume",
-   "Activate the fee vouchers under Rewards and use them within 14 days"
+   "Register and complete KYC",
+   "Open the Rewards Hub to see the beginner tasks for your region",
+   "Finish the first purchase and the required trading volume",
+   "Redeem the fee-rebate voucher and spend it before it expires"
   ],
   "risk": "The vouchers only offset spot trading fees, so they are worth $0 if you don't trade; the \"up to\" amounts aren't guaranteed — what the issued voucher says is all you get.",
-  "source": "Binance official referral programme page + third-party terms check (2026-09)"
+  "source": "Binance official FAQ \"How to Get Welcome Rewards?\" (updated 2026-04-01), read 2026-12-23; the referral page this entry used to cite no longer mentions any amount"
  },
  "jetbrains-student-pack": {
   "title": "[Global] JetBrains student pack: every IDE free",
@@ -111,9 +111,9 @@
  "okx-new-user-bonus": {
   "title": "[EEA] OKX new-user pack (tiered tasks)",
   "highlight": "Verify, deposit €100 and trade through the tiers; vouchers by task, and the amounts vary a lot by region",
-  "regions": "[EEA] Example is EUR 400 in the EEA; other regions differ",
-  "value": "Up to €400",
-  "content": "Register with OKX through a designated promotion channel and Rewards then Welcome Rewards shows a personal task card: the European example pays EUR 50 for identity verification, EUR 50 for a EUR 100 deposit and X-Perps vouchers for trading volume at EUR 1, EUR 1,000, EUR 10,000 and EUR 50,000, up to EUR 400 in total. Tasks and amounts vary by region, campaign period and user tier.",
+  "regions": "[EEA] Governed by the EEA terms page; tasks and amounts vary by region, campaign period and user tier",
+  "value": "Task-based vouchers (amount varies per user)",
+  "content": "Register with OKX through a designated promotion channel and Rewards then Welcome Rewards shows a personal task card: identity verification, a deposit and tiered trading volumes each pay crypto or X-Perps vouchers. The terms state that the amount varies for each user and that only the task card in the app shows what you will actually receive; tasks and amounts also vary by region and campaign period.",
   "conditions": "Sign up through the designated invitation link or official campaign page, as ordinary signups cannot be retrofitted; deposits are counted net; trading tasks must be finished within 14 days of registering.",
   "steps": [
    "Sign up with the campaign link and complete KYC",
@@ -121,8 +121,8 @@
    "Complete the matching trading volume",
    "Claim in Rewards → My Rewards and watch the lock-up period"
   ],
-  "risk": "Crypto rewards can be locked for up to 45 days and can't be withdrawn; rewards are futures/perpetual vouchers, not cash; sign-ups outside the designated channel are void.",
-  "source": "OKX official new-user reward terms (updated 2026-09-09)"
+  "risk": "The terms publish no fixed amount — what you get is whatever the task card in the app shows, so don't plan around a headline figure; crypto rewards can be locked for up to 45 days and can't be withdrawn; rewards are futures/perpetual vouchers, not cash; sign-ups outside the designated channel are void.",
+  "source": "OKX official new-user reward terms (updated 2026-09-09), read 2026-12-23: the terms say amounts vary per user and point to Rewards → Welcome Rewards; no EUR 400 appears"
  },
  "citizens-bank-400-checking": {
   "title": "[US] Citizens Bank: $400 for $1,000 direct deposit",
@@ -431,11 +431,11 @@
   "source": "GitHub Education official page (checked 2026-10)"
  },
  "rakuten-alliant-checking-200": {
-  "title": "[US] Rakuten × Alliant: $200 for a checking account",
+  "title": "[US] Rakuten × Alliant: $100 for a checking account",
   "highlight": "Open an Alliant checking account via the Rakuten link: deposit $500, take $500 of employer/government direct deposits within 30 days and make 5 × $10 debit purchases within 45 days, with $1,000 still in the account on day 45",
   "regions": "[US] New Alliant members only, US residents or US persons 18+; no Illinois residency needed",
-  "value": "$200 (or 20,000 points)",
-  "content": "Open a new Alliant high-yield checking account (with its high-yield savings account) from Rakuten's Alliant page and complete the steps for $200 cashback paid by Rakuten, not the bank, or 20,000 Amex Membership Rewards or Bilt points if your account is set up for it. It usually posts within 45 days of qualifying, though Rakuten warns it can take months. The steps: deposit $500+ at opening, take one $500+ employer or government direct deposit within 30 days of the click, make five $10+ debit card purchases within 45 days and keep $1,000+ in the account on day 45.",
+  "value": "$100 (or the equivalent in points)",
+  "content": "Open a new Alliant high-yield checking account (with its high-yield savings account) from Rakuten's Alliant page and complete the steps for $100 cashback paid by Rakuten, not the bank, or the equivalent in Amex Membership Rewards or Bilt points if your account is set up for it. It usually posts within 45 days of qualifying, though Rakuten warns it can take months. The steps: deposit $500+ at opening, take one $500+ employer or government direct deposit within 30 days of the click, make five $10+ debit card purchases within 45 days and keep $1,000+ in the account on day 45.",
   "conditions": "New Alliant members only (anyone who held an account or closed one within 180 days is out), once per person; deposit $500+ at opening; a $500+ employer or government direct deposit within 30 days (PayPal, Venmo, bank ACH and tax refunds do not count); five $10+ debit purchases within 45 days; a $1,000+ balance on day 45, savings alone not counting; closing within 90 days costs $10.",
   "steps": [
    "Sign up or log in to Rakuten, open the Alliant Credit Union page and click \"Shop now\"",
@@ -445,7 +445,7 @@
    "Keep $1,000+ in checking on day 45 and wait for Rakuten to pay"
   ],
   "risk": "The real requirements are a genuine direct deposit and $1,000 still there on day 45 — if you can't do that, don't open it; the cashback relies on Rakuten tracking, so enter through its link and keep a screenshot, because missing-payment claims are painful; this is a limited-time offer with no fixed end date published.",
-  "source": "Rakuten official Alliant offer terms ($200, was $100) + StackTheDeal's check of the bank page, 2026-11-17"
+  "source": "Rakuten's own Alliant page (read 2026-12-23: $100 Cash Back, previously $200) + StackTheDeal's check of the bank page, 2026-11-17"
  },
  "deepgram-200-free-credit": {
   "title": "[Global] Deepgram $200 free credit: no card, never expires (about 700 hours of transcription)",
@@ -583,7 +583,7 @@
   "title": "[US] Amazon Prime for Young Adults: 6 months free for 18–24s and students",
   "highlight": "18–24s or enrolled students get 6 months of Prime for $0, with Prime Video, free delivery and exclusive discounts; $7.49/mo after",
   "regions": "[US] Amazon.com US site; ages 18-24 or students at two- or four-year colleges",
-  "value": "6 months free (≈$90)",
+  "value": "6 months free (≈$45 at $7.49/mo)",
   "content": "People aged 18-24 or enrolled college students get six months free, then $7.49 a month or $69 a year, about half of regular Prime, with free delivery, Prime Video, Amazon Music Prime, Prime Gaming, unlimited photo storage and 5% back in some categories. Age is verified with a licence, passport or ID and students can use a .edu email; turning 25 or finishing study switches the account to regular Prime.",
   "conditions": "New US-site members only; 18-24 or enrolled at a two- or four-year college; age or student verification required; after six months billing starts at $7.49 a month, so cancel in advance to avoid it.",
   "steps": [

@@ -692,8 +692,8 @@ content:
             - { value: "cloady-free-tier", label: "[全球]Cloady免费容器云：0.5vCPU/1GB内存/5GB SSD，免绑卡 · cloady-free-tier" }
             - { value: "deepgram-200-free-credit", label: "[全球]Deepgram$200免费额度：免绑卡、不过期（约700小时转写） · deepgram-200-free-credit" }
             - { value: "td-bank-checking-300", label: "[美区]TD Bank新支票账户：$300/$200直存奖励（至2027/1/30） · td-bank-checking-300" }
-            - { value: "rakuten-alliant-checking-200", label: "[美区]Rakuten×Alliant高息支票账户：$200返现（或2万Amex/Bilt积分） · rakuten-alliant-checking-200" }
             - { value: "bybit-eu-card-welcome-120", label: "[欧区]Bybit EU卡新客：€120返现+订阅实付返还最高€50 · bybit-eu-card-welcome-120" }
+            - { value: "rakuten-alliant-checking-200", label: "[美区]Rakuten×Alliant高息支票账户：$100返现 · rakuten-alliant-checking-200" }
             - { value: "xiaomi-india-google-ai-pro-3m", label: "[印度区]Xiaomi用户3个月Google AI Pro免费：印度小米/红米设备可领 · xiaomi-india-google-ai-pro-3m" }
             - { value: "unicom-cloud-free-ai-desktop", label: "[中国区]联通云新客：0元用1个月AI云桌面（4核8G+千问办公） · unicom-cloud-free-ai-desktop" }
             - { value: "openrouter-qwen4-max-free", label: "[全球]OpenRouter免费旗舰模型：Qwen4-Max/Hy4 Flash（100万上下… · openrouter-qwen4-max-free" }
@@ -745,9 +745,9 @@ content:
             - { value: "aws-free-tier-200-credits", label: "[全球]AWS Free Tier新客最高$200额度：Google/GitHub登入，多数免… · aws-free-tier-200-credits" }
             - { value: "azure-free-account-200", label: "[全球]Azure免费账号：$200额度30天+12个月免费虚拟机+65项永久免费（卡验证不扣… · azure-free-account-200" }
             - { value: "simhub-esim-reader-vowifi", label: "[全球]SIMHub：读卡器管理eSIM、打VoWiFi电话收短信，iOS/macOS/And… · simhub-esim-reader-vowifi" }
-            - { value: "binance-lite-vouchers", label: "[全球]Binance新手任务：最高$1,100手续费券 · binance-lite-vouchers" }
             - { value: "jetbrains-student-pack", label: "[全球]JetBrains学生包：全家桶免费 · jetbrains-student-pack" }
             - { value: "chase-total-checking-400", label: "[美区]Chase Total Checking$400开户奖励 · chase-total-checking-400" }
+            - { value: "binance-lite-vouchers", label: "[全球]Binance新手任务：最高$100手续费券 · binance-lite-vouchers" }
             - { value: "perplexity-nvidia-rtx", label: "[美区]Perplexity Pro×NVIDIA：2个月+3,000积分 · perplexity-nvidia-rtx" }
             - { value: "gcp-300-credit", label: "[全球]Google Cloud新客$300/90天 · gcp-300-credit" }
             - { value: "google-ai-student", label: "[美区/多区]Google AI学生计划：12个月免费 · google-ai-student" }
@@ -760,9 +760,9 @@ content:
             - { value: "taptap-send-referral", label: "[多区]Taptap Send新客$10抵扣+邀请返$20 · taptap-send-referral" }
             - { value: "ubigi-welcome", label: "[多区]Ubigi首单10%+邀请20%off · ubigi-welcome" }
             - { value: "cursor-free-plan", label: "[全球]Cursor免费版（含Grok/Composer模型） · cursor-free-plan" }
-            - { value: "okx-new-user-bonus", label: "[EEA欧区]OKX新用户礼包（分档任务制） · okx-new-user-bonus" }
             - { value: "vultr-credit", label: "[全球]Vultr新客最高$300体验金 · vultr-credit" }
             - { value: "notion-education", label: "[全球]Notion教育计划：Plus版免费 · notion-education" }
+            - { value: "okx-new-user-bonus", label: "[EEA欧区]OKX新用户礼包（分档任务制） · okx-new-user-bonus" }
             - { value: "wise-invite", label: "[英区/欧区]Wise邀请：免费实体卡或£500免手续费 · wise-invite" }
             - { value: "saily-referral", label: "[全球]Saily eSIM推荐：$5/Ultra档$10 · saily-referral" }
             - { value: "revolut-referral", label: "[多区]Revolut邀请好友（金额因地区浮动） · revolut-referral" }
