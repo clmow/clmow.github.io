@@ -15399,5 +15399,22 @@
    "Use the month within its 30 days; no action is needed to avoid renewal"
   ],
   "source": "The official Qoder forum announcement, read 2026-12-23: \"buy a new CMLink SIM on the official website during the promo period and get a free Qoder Lite monthly membership (worth US$10)\", \"Now through January 18, 2027\", \"activated automatically from Jan 20, 2027\""
+ },
+ "recoveryfox-wonderfox-christmas-2026": {
+  "title": "RecoveryFox x WonderFox Christmas: five one-year software licences worth over $200 (activate by 4 Jan)",
+  "highlight": "Enter an email and claim one-year licences for five titles: RecoveryFox AI ($89.95/yr), HD Video Converter Factory Pro ($29.95) and Video Watermark Pro are open now, DVD Ripper Pro ($29.95) and Photo Watermark from 28 December; no payment and no card",
+  "value": "Five one-year licences, over $200 in list price",
+  "conditions": "Two rounds: round one runs 18 to 27 December 2026 (RecoveryFox AI all campaign long, HD Video Converter Factory Pro, Video Watermark Pro) and round two 28 December 2026 to 4 January 2027 (WonderFox DVD Ripper Pro, Photo Watermark); each gift asks for an email and mails you a code; every licence must be activated by 4 January 2027; the year includes free updates but no technical support.",
+  "regions": "[Global] Online claim with a valid email for the activation code; the builds are for Windows",
+  "risk": "The same page also sells lifetime licences with $5, $15 and $75 discounts, so be careful which button you press: the free item is the one-year licence and costs nothing; the year covers updates only, with no technical support (write to support@wonderfoxrecovery.com for that); the gifts arrive in two rounds, so the round-one three may not still be listed after 27 December; activate the codes before 4 January 2027.",
+  "content": "RecoveryFox and WonderFox are running a Christmas giveaway of five Windows titles, each with a one-year licence, advertised at more than $200 in total list price. Round one, 18 to 27 December 2026, covers RecoveryFox AI at $89.95 a year (data recovery, and available for the whole campaign), HD Video Converter Factory Pro at $29.95 (converting, downloading, recording, compressing) and Video Watermark Pro for batch video watermarking. Round two, 28 December 2026 to 4 January 2027, adds WonderFox DVD Ripper Pro at $29.95 and Photo Watermark. Claiming is one email per title: press Get License, enter the address and the code arrives by mail, then activate it before 4 January 2027. The licence includes free updates for the year and excludes technical support.",
+  "steps": [
+   "Open wonderfoxrecovery.com/christmas/ (with the bsb2612 parameter)",
+   "In round one, claim what is live now: RecoveryFox AI, HD Video Converter Factory Pro, Video Watermark Pro",
+   "Enter a valid email and take the activation code and download link from the mail",
+   "Come back from 28 December for round two: DVD Ripper Pro and Photo Watermark",
+   "Activate every code you claimed before 4 January 2027"
+  ],
+  "source": "The official RecoveryFox Christmas page, read 2026-12-24 in full: \"giving away 5 FREE software gifts worth over $200 in total\", \"Round 1: Dec 18–27, 2026\", \"Round 2: Dec 28, 2026 – Jan 4, 2027\", \"RecoveryFox AI … 1-Year license: $89.95 FREE\", \"HD Video Converter Factory Pro … 1-Year license: $29.95 FREE\", \"WonderFox DVD Ripper Pro … Coming in Round 2\", \"1-Year license: FREE\", \"Free updates throughout the 1-year license term. No technical support included.\", \"Activate your free license by Jan 4, 2027.\""
  }
 }
