@@ -1,5 +1,5 @@
 ---
-title: '[全球]Epic免费领Demonic Mahjong：麻将版肉鸽，原价$16.99→$0（12-23 00:00 前）'
+title: '[全球]Epic免费领Demonic Mahjong，原价$16.99→$0'
 url: epic-demonic-mahjong-free
 category: software
 link: https://store.epicgames.com/p/demonic-mahjong-b2778d
