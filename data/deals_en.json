@@ -11622,8 +11622,8 @@
   "highlight": "Add one remote MCP server to Claude, ChatGPT, Claude Code, Codex or Cursor and your AI can drive a 4 vCPU/8GB cloud Linux desktop: open a browser, click, read the screen and run commands. Signup gives 3,000 credits plus 2,000 after the first AI call, USD 5 in total.",
   "regions": "[Global] Cloud Linux desktop; the MCP endpoint works worldwide with a Simular account",
   "value": "$5 (~25 hours)",
-  "content": "box hands your AI a real computer. Add the remote MCP server https://mcp.box.simular.ai/mcp to Claude, ChatGPT, Claude Code, Codex, Cursor, OpenCode, Hermes, OpenClaw, VS Code or DeepSeek Harness and sign in with a Simular account via OAuth on first connect, with no key to paste; apps that cannot sign in can use a cb_ key from /access. Each account gets one 4 vCPU/8GB cloud desktop that sleeps when idle and wakes on connect, with SSH support. Billing is per awake second at 200 credits an hour (about USD 0.20), with 1,000 credits equal to USD 1. New users get 5,000 credits in total (3,000 at signup plus 2,000 after the first AI call, each valid 90 days), about 25 free hours. A box asleep for 14 days in a row is deleted (30 days if the account has paid, never on a plan), with email warnings 7 days and 1 day before.",
-  "conditions": "A Simular account is required; the free credits come in two parts, each valid 90 days; only one 4 vCPU/8GB Free box; residential IP and box model calls cost extra credits; a free box asleep 14 days in a row is deleted with its files; your AI still uses its own subscription or quota.",
+  "content": "box hands your AI a real computer. Add the remote MCP server https://mcp.box.simular.ai/mcp to Claude, ChatGPT, Claude Code, Codex, Cursor, OpenCode, Hermes, OpenClaw, VS Code or DeepSeek Harness and sign in with a Simular account via OAuth on first connect, with no key to paste; apps that cannot sign in can use a cb_ key from /access. Each account gets one 4 vCPU/8GB cloud desktop that sleeps when idle and wakes on connect, with SSH support. Billing is per awake second at 200 credits an hour (about USD 0.20), with 1,000 credits equal to USD 1. New users get 5,000 credits in total (3,000 at signup plus 2,000 after the first AI call), about 25 free hours; each part is valid 30 days, or 90 days if it was granted before 2026-12-26 08:00 UTC. A box asleep for 14 days in a row is deleted (30 days if the account has paid, never on a plan), with email warnings 7 days and 1 day before.",
+  "conditions": "A Simular account is required; the free credits come in two parts (3,000 + 2,000), normally valid 30 days each, with 90 days only if granted before 2026-12-26 08:00 UTC; only one 4 vCPU/8GB Free box; residential IP and box model calls cost extra credits; a free box asleep 14 days in a row is deleted with its files; your AI still uses its own subscription or quota.",
   "steps": [
    "Sign in at box.simular.ai with a Simular account and claim the first 3,000 credits",
    "Add https://mcp.box.simular.ai/mcp as a remote MCP server, or run npx @simular-ai/box connect on your computer to configure it",
@@ -11631,7 +11631,7 @@
    "Let it sleep when done, and wake it at least every 14 days to keep the desktop"
   ],
   "risk": "Credits burn per awake second, so an AI that leaves the window open keeps billing. The free tier is a single 4C8G box and is not enough for heavy work. A free box asleep 14 days is deleted with its files. Residential IP and box model calls cost extra. You are giving an AI a computer that can click and run commands, so watch it around accounts and payments.",
-  "source": "box by Simular official site and pricing docs; rechecked 12 December 2026: 5,000 free credits in two parts (3,000 + 2,000, 90 days each), one 4 vCPU/8GB Free box billed at 200 credits an hour (so 5,000 credits is about 25 hours), S $19 a month and M $39 a month (M never sleeps)"
+  "source": "box by Simular official site and pricing docs; the page read 2026-12-23 says \"Free: 5,000 credits once, in two parts (3,000 and 2,000…), each valid 30 days (90 days if granted before 2026-12-26 08:00 UTC)\"; rechecked 12 December 2026: 5,000 free credits in two parts (3,000 + 2,000), one 4 vCPU/8GB Free box billed at 200 credits an hour (so 5,000 credits is about 25 hours), S $19 a month and M $39 a month (M never sleeps)"
  },
  "airtap-invite-only-assistant": {
   "title": "[Global] Airtap personal AI assistant (ended): text it a task and it acts, but invites are almost impossible to get",
@@ -12799,10 +12799,10 @@
  "devin-for-startups-15k-credits": {
   "title": "[Global] Devin for Startups: $15,000 in credits when approved, plus up to $50,000 in 1:1 matching",
   "value": "$15,000 credits + up to $50,000 match",
-  "highlight": "Startups that apply to Devin for Startups get $15,000 in Devin credits the day they are approved, with no expiry; Teams top-ups are matched 1:1 up to $50,000",
+  "highlight": "Startups that apply to Devin for Startups get $15,000 in Devin credits the day they are approved, with no expiry; Teams top-ups are matched 1:1 up to $50,000, and since 22 December there are holiday extras: $1,000 of work Bot credits, $1,000 of personal Bot credits and a free month of personal Devin Max, through 3 January",
   "regions": "[Global] Online application; no region limit stated, aimed at startups and early-stage teams",
   "content": "Cognition's AI coding agent Devin has a startup program: approved teams get $15,000 in Devin credits the same day, and the credits never expire. After that, every dollar you buy on the Teams plan (top-up or auto-reload) is matched 1:1, up to $50,000, for a total of up to $65,000. Accepted startups are also invited to founder meetups and office hours; attending office hours in SF or NYC adds $1,000 in DoorDash credit.",
-  "conditions": "The form asks for company details, website, funding stage and location; no minimum funding or team size is published. Credits can only be claimed by an account signed in with the application email, so apply with the email of whoever will set up Devin for the team. Reviews are rolling and answered by email.",
+  "conditions": "The form asks for company details, website, funding stage and location; the FAQ states eligibility as \"Early-stage VC-backed startups, or bootstrapped startups with significant market traction\"; the holiday extras (two $1,000 Bot credits and a month of personal Devin Max) run through 3 January 2027, and the page does not say whether already-approved startups get them automatically. Credits can only be claimed by an account signed in with the application email, so apply with the email of whoever will set up Devin for the team. Reviews are rolling and answered by email.",
   "steps": [
    "Open devin.ai/startups and tap Apply now",
    "Fill in your company, website and funding stage, using the email of the person who will set up Devin",
@@ -12810,8 +12810,8 @@
    "Once approved, sign in with that email; the $15,000 lands the same day",
    "Top up on the Teams plan when you need more, and Devin matches it 1:1"
   ],
-  "risk": "Application-only, so individuals and projects without a company will likely be turned down; the match only applies to money you pay in first; no deadline or review criteria are published.",
-  "source": "Official Devin for Startups page, read 2026-12-05: $15K credits on approval, no expiry; 1:1 Teams match up to $50K; rolling review"
+  "risk": "Application-only, so individuals and projects without a company will likely be turned down; the match only applies to money you pay in first; the holiday extras only say \"Through Jan 3\", with no year, no timezone and no word on whether that deadline governs applying or claiming, and the page never says whether the free month of Devin Max renews; no review criteria are published.",
+  "source": "Official Devin for Startups page, read 2026-12-23: $15K credits on approval, no expiry; 1:1 Teams match up to $50K; holiday wording \"Holiday Bots for Startups: $1,000 in Bot credits at work, plus a free month of personal Devin Max and another $1,000 in Bot credits at home. Through Jan 3.\"; eligibility FAQ \"Early-stage VC-backed startups, or bootstrapped startups with significant market traction.\"; rolling review"
  },
  "grok-builders-ultra": {
   "title": "[Global] xAI Grok for Builders: developers and open source maintainers can apply for a free Ultra subscription",
@@ -15334,5 +15334,70 @@
    "If you need a database, create a Free Postgres and remember it is deleted after 30 days"
   ],
   "source": "Render official Free docs (read 22 December 2026: 750 Free instance hours per workspace per calendar month, spun-down services do not consume them, services are suspended until the next month when they run out, no rollover, a free web service spins down after 15 minutes without inbound traffic, free Postgres expires 30 days after creation, one free Postgres per workspace, static sites free) plus the pricing page free plan at 512MB and $0/month"
+ },
+ "antdigital-dtmaas-free-credits": {
+  "title": "[China] Ant Digital DTMaaS: a free tier of 1,000 credits across 20+ models",
+  "highlight": "The official pricing page gives the free plan 1,000 credits marked \"claim free\", enough to call DeepSeek, Qwen, GLM, Kimi, MiniMax and 20+ other models through an OpenAI-compatible endpoint",
+  "value": "1,000 credits (free tier)",
+  "conditions": "Register an Ant Digital account and sign in to the console (the sign-in method is whatever the console offers); the free plan is 1,000 credits only, after which usage is pay-as-you-go; when creating an API key make sure you pick the free/credit type rather than metered billing.",
+  "regions": "[China] Ant Digital's DTMaaS model platform, sign-up through its console; whether non-mainland users can register depends on the console",
+  "risk": "1,000 credits is small — by the platform's own examples about 2,000 conversations or 48 images — so treat it as a trial, not a lasting free API; picking the wrong billing type when creating a key sends you straight to metered pricing; third parties mention invite bonuses and in-app packages, but the official pricing page shows only 1,000, so this entry quotes only that.",
+  "content": "Ant Digital's DTMaaS is a model platform whose official pricing page lists a free plan of 1,000 credits marked as claimable, with paid tiers at 3,750, 27,500, 100,000 and 200,000 credits a month. One credit balance covers more than 20 models — DeepSeek, Qwen, GLM, Kimi, MiniMax and others — through an OpenAI-compatible API at maas-api.antdigital.com/v1, which means existing OpenAI SDK code works after changing the base URL and key.",
+  "steps": [
+   "Sign up at maas.antdigital.com and open the console",
+   "Claim the free plan''s 1,000 credits on the pricing or benefits page",
+   "Create an API key and note the OpenAI-compatible base URL (https://maas-api.antdigital.com/v1)",
+   "Call one model with the free credits, then decide whether to move to paid"
+  ],
+  "source": "The official DTMaaS pricing page, read 2026-12-23: free plan 1,000 credits marked \"claim free\", with other tiers at 3,750 / 27,500 / 100,000 / 200,000 credits per month",
+  "brand_en": "Maas"
+ },
+ "berlin-phil-digital-concert-hall-14-days": {
+  "title": "Berlin Phil Digital Concert Hall: 7 days free plus 7 more with code DCH7JOY (redeem by 26 Dec)",
+  "highlight": "A new account gets seven days free, and the Advent code DCH7JOY adds seven more for 14 days in total: around 50 live concerts a year, 900+ concert recordings, and the New Year's Eve concert on 31 December falls inside the window",
+  "value": "14 days (7 at signup plus 7 with the code)",
+  "conditions": "New users only; the code DCH7JOY must be redeemed by 26 December 2026; the regular price is €16.90 a month, so check the account page after redeeming because the official pages do not spell out auto-renewal.",
+  "regions": "[Global] Online service, sign-up is enough; the registration page does not mention a card",
+  "risk": "New accounts only, an existing one cannot add it; the code expires on 26 December; the official pages say nothing about auto-renewal or cancellation, so check the account page after redeeming; the 14 days are two seven-day blocks, not one 14-day pass.",
+  "content": "The Berliner Philharmoniker's Digital Concert Hall gives a new account seven days free of charge and without obligation, and its Advent story page adds a second week with the code DCH7JOY, redeemable until 26 December 2026, so a new user can watch for 14 days in total. The library covers roughly 50 live concerts a year, more than 900 concert recordings, interviews and documentaries, and the New Year's Eve concert on 31 December 2026 falls inside the window. The regular subscription is €16.90 a month.",
+  "steps": [
+   "Open the Digital Concert Hall registration page and sign up with an email for the seven free days",
+   "Enter DCH7JOY in the voucher or promo-code field to add another seven",
+   "Redeem before 26 December, after which the code stops working",
+   "Check the account page before the trial ends to see whether anything needs cancelling"
+  ],
+  "source": "The Berliner Philharmoniker's official \"Adagio for Advent\" page, read 2026-12-23: \"we're offering a free seven-day trial with the code DCH7JOY, redeemable until 26 December 2026\", plus the Digital Concert Hall registration page read the same day, which says \"7 days access free of charge and without obligation\""
+ },
+ "epic-dungeon-clawler-free": {
+  "title": "Dungeon Clawler is free on Epic: a claw-machine deckbuilder (until 24 Dec 00:00 Beijing)",
+  "highlight": "Day 7 of Epic's 15-day holiday run: a claw-machine deckbuilding roguelike, shown as Free on the store page; hit Get, check out at $0 and keep it, no card",
+  "value": "Full game (limited-time 100% off)",
+  "conditions": "An Epic Games account; the button reads Get and a $0 checkout keeps the game for good with no card; the window runs 2026-12-22 16:00Z to 2026-12-23 16:00Z, i.e. 00:00 Beijing on 23 December to 00:00 on 24 December, after which the next Mystery Game takes over.",
+  "regions": "[Global] The free window is 2026-12-22T16:00Z to 2026-12-23T16:00Z per Epic's endpoint (00:00 to 00:00 Beijing, 23 to 24 December); whether you can claim it depends on your region's store page",
+  "risk": "The window is only 24 hours and then the next Mystery Game replaces it; the Epic page currently shows only Free, so the list price depends on your region's store page (store summaries say $14.99, a figure we could not confirm on the official page, so don't advertise it as the price); you must finish the $0 Get checkout to own it.",
+  "content": "Dungeon Clawler is day 7 of Epic's 15-day holiday giveaway: a roguelike deckbuilder where a claw machine hands you the pieces you build a run around. On Epic it is $0 for 24 hours only, from 00:00 Beijing on 23 December to 00:00 on 24 December; press Get, complete the $0 checkout, and the game stays in your library. No card and no subscription are involved. The store page lists Windows and macOS builds, and the next Mystery Game unlocks when this window closes.",
+  "steps": [
+   "Sign in to an Epic Games account, in the browser or the launcher",
+   "Open the store page and check that the price block reads Free",
+   "Press Get and finish the $0 checkout to add it to your library (this is not a trial)",
+   "Do it before 00:00 Beijing on 24 December; download whenever you like afterwards"
+  ],
+  "source": "Epic's official free-games endpoint, read 2026-12-23 11:02 (Dungeon Clawler, promotion 2026-12-22T16:00Z to 2026-12-23T16:00Z, discountPercentage 0 meaning 100% off; the next slot, Mystery Game 8, unlocks at 12-23T16:00Z) + the Epic store page (titled Dungeon Clawler, developed by Stray Fawn)"
+ },
+ "cmlink-qoder-lite-free-month": {
+  "title": "[Multi-region] CMLink x Qoder: a new SIM comes with one month of Qoder Lite ($10)",
+  "highlight": "Buy a new CMLink SIM on its official site and get a month of Qoder Lite (worth $10, 1,000 credits a month); it activates automatically from 20 January 2027, register at qoder.com with the same email, and it does not auto-renew",
+  "value": "One month of Qoder Lite ($10)",
+  "conditions": "You must buy a new SIM on the CMLink official site during the promo period; new Qoder users only, so the purchase email must never have had a Qoder account; the membership activates automatically from 20 January 2027 with an email notice; it runs 30 days and does not auto-renew; quantities are limited.",
+  "regions": "[Multi-region] The CMLink sites for the UK, Japan, Singapore, Thailand, Italy, Malaysia, the US, Canada and Australia; the campaign page of the site you buy from governs",
+  "risk": "The SIM and its plan cost money while Qoder Lite is worth only $10, so don't buy a card you won't use for the gift; a new email is required and existing Qoder accounts are out; activation waits until 20 January 2027; supplies are limited.",
+  "content": "Qoder and China Mobile International's CMLink are running a cross-promotion: buy a new SIM on the CMLink official site during the promo period, which runs through 18 January 2027, and you get one month of Qoder Lite, worth $10 and including 1,000 credits a month. Nothing needs claiming — the membership activates automatically from 20 January 2027 and an email tells you when it is ready; register at qoder.com with the same address you used to buy the SIM, and the month runs 30 days without auto-renewing.",
+  "steps": [
+   "Buy a new SIM on the CMLink site for your country before 18 January 2027",
+   "Register at qoder.com (international) with the same email you used to buy the SIM",
+   "Watch for the activation email from 20 January 2027",
+   "Use the month within its 30 days; no action is needed to avoid renewal"
+  ],
+  "source": "The official Qoder forum announcement, read 2026-12-23: \"buy a new CMLink SIM on the official website during the promo period and get a free Qoder Lite monthly membership (worth US$10)\", \"Now through January 18, 2027\", \"activated automatically from Jan 20, 2027\""
  }
 }

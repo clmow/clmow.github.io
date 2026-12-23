@@ -1,14 +1,15 @@
 ---
-title: "Epic喜加一本周免费游戏汇总：Demonic Mahjong 免费领（12-23 00:00 止）"
+title: "Epic喜加一本周免费游戏汇总：Dungeon Clawler 免费领（12-24 00:00 止）"
 url: free-games-tracker
-description: "每周Epic喜加一与Steam限时免费领取游戏清单，含领取截止时间、国区锁区提示及一键入库教程，本周可免费领 Epic《Demonic Mahjong》。"
+description: "每周Epic喜加一与Steam限时免费领取游戏清单，含领取截止时间、国区锁区提示及一键入库教程，本周可免费领 Epic《Dungeon Clawler》。"
 category: software
 date: 2026-12-11T00:40
-verified: 2026-12-22
-modified: 2026-12-22
+verified: 2026-12-23
+modified: 2026-12-23
 draft: false
 lang: both
 deals:
+  - epic-dungeon-clawler-free
   - epic-demonic-mahjong-free
   - epic-1000xresist-free
   - steam-vampire-party-free
@@ -24,8 +25,8 @@ deals:
   - ruins-to-fortress
   - epic-strange-antiquities-free
 read_note: "Epic 商店商品页与免费游戏页（美国出口）、Epic 免费游戏接口逐国读取、Steam 商店页与开发者公告、Steam appdetails 接口（含 DLC）、PlayStation Store 的哥斯拉内容包商品页（美国出口，15:19 实读）、Epic 手机店的 Horn 商品页（Android 与 iOS 两页，19:15 实读，两页都没有截止日期），2026-12-11 逐页读过；Julai、Zi、Dying Light – Hellraid 三条是当天 14:21 单独复核的商店页，本页六条都没有走完实际领取按钮，领取与绑定步骤按官方页面的流程写，Julai、Zi、Hellraid 的领取资格没有在结账页验证。Path of Exile 2 是 2026-12-13 新读的：GGG 的 1.0 Full Release FAQ 与上线公告、Steam 商店页与 appdetails、分地区 appdetails 逐区读过，游戏本身没有实际下载或登录过。"
-title_en: "Free PC Games This Week: Demonic Mahjong on Epic (until 23 Dec)"
-description_en: "Claim this week's free PC games: Demonic Mahjong is free on the Epic Games Store, with the claim steps, regional notes and the exact closing time."
+title_en: "Free PC Games This Week: Dungeon Clawler on Epic (until 24 Dec)"
+description_en: "Claim this week's free PC games: Dungeon Clawler is free on the Epic Games Store, with the claim steps, regional notes and the exact closing time."
 answer_en: "This calendar tracks every limited-time free PC game we could verify, newest first under its date: on 20 December 2026 the Epic giveaway is 1000xRESIST, Vampire Party is 100% off on Steam, and Bebok Invasion is free on the Xbox store, all three closing within hours of each other on 21 December Beijing time; Bunnyhop on Epic runs to 1 January 2027 and Path of Exile 2 has been free to play since its 1.0 launch on 11 December. Each line carries the store link and closing date, and the claim steps and traps live on the game's own detail page. Updated 20 December 2026."
 read_note_en: "The Epic product page and free games page (US exit), Epic's free games endpoint read country by country, the Steam store page and the developers' announcements, the Steam appdetails endpoint including the DLC, and the PlayStation Store page for the Godzilla content pack (US exit, read at 15:19), all read on 11 December 2026, with the Julai, Zi and Dying Light – Hellraid pages re-read at 14:21 SGT the same day; none of the six entries on this page was claimed end to end, so the steps follow the official flows and the claim eligibility of the three Epic discounts was not tested at checkout. Path of Exile 2 was read on 13 December 2026: GGG's 1.0 Full Release FAQ and launch post, the Steam store page and appdetails, and per-region appdetails country by country; the game itself was not downloaded or signed into."
 body_en: |
@@ -37,9 +38,11 @@ body_en: |
 
   ## Available now
 
-  ### 22 December
+  ### 23 December
 
-  - [**Demonic Mahjong** ↗](https://store.epicgames.com/p/demonic-mahjong-b2778d): day 6 of Epic's holiday run: a mahjong roguelike, $16.99 on Steam, free to keep with no card, until 00:00 Beijing on 23 December. → [details](/en/d/epic-demonic-mahjong-free/)
+  - [**Dungeon Clawler** ↗](https://store.epicgames.com/p/dungeon-clawler-e9f16f): day 7 of Epic's holiday run: a claw-machine deckbuilder, shown as Free, kept for good once claimed, until 00:00 Beijing on 24 December. → [details](/en/d/epic-dungeon-clawler-free/)
+
+  ### 22 December
   - [**Bunnyhop** ↗](https://store.epicgames.com/p/bunnyhop-a179fb): a gentle side-scrolling adventure, $4.99 normally, kept for good once claimed, open until 1 January 2027. → [details](/en/d/epic-bunnyhop-free/)
 
   ### 13 December
@@ -52,6 +55,7 @@ body_en: |
   - [**DAVE THE DIVER – Godzilla Content Pack** ↗](https://store.playstation.com/en-us/product/UP8236-PPSA19115_00-0215443120330132): a time-limited free DLC on the PS Store, free until 31 Dec and kept once claimed; the base game is needed to play. → [details](/en/d/dave-the-diver-godzilla-dlc-free/)
   ## Ended
 
+  - [**Demonic Mahjong** ↗](https://store.epicgames.com/p/demonic-mahjong-b2778d): the Epic giveaway ended 00:00 Beijing on 23 December; day 6 of the holiday run, $16.99 on Steam. → [details](/en/d/epic-demonic-mahjong-free/)
   - [**1000xRESIST** ↗](https://store.epicgames.com/p/1000xresist-fd0537): Epic giveaway ended 00:00 Beijing on 21 December; day 4 of the holiday run. → [details](/en/d/epic-1000xresist-free/)
   - [**Vampire Party** ↗](https://store.steampowered.com/app/5711280/Vampire_Party/): the Steam 100% discount ended 00:00 Beijing on 21 December. → [details](/en/d/steam-vampire-party-free/)
   - [**Bebok Invasion** ↗](https://www.xbox.com/en-US/games/store/bebok-invasion/9nmsm9fhgqx4): the Xbox giveaway ended 04:59 Beijing on 21 December. → [details](/en/d/xbox-bebok-invasion-free/)
@@ -95,9 +99,11 @@ tool: game-toc
 
 ## 进行中
 
-### 12 月 22 日
+### 12 月 23 日
 
-- [**Demonic Mahjong** ↗](https://store.epicgames.com/p/demonic-mahjong-b2778d)：Epic 假日 15 连送第 6 款：麻将肉鸽，原价 $16.99，永久入库、不绑卡，12-23 00:00 截止。→ [详情](/d/epic-demonic-mahjong-free/)
+- [**Dungeon Clawler** ↗](https://store.epicgames.com/p/dungeon-clawler-e9f16f)：Epic 假日 15 连送第 7 款：抓娃娃机肉鸽，价格区显示 Free，永久入库、不绑卡，12-24 00:00 截止。→ [详情](/d/epic-dungeon-clawler-free/)
+
+### 12 月 22 日
 - [**Bunnyhop** ↗](https://store.epicgames.com/p/bunnyhop-a179fb)：Epic 免费领的治愈系横版冒险，原价 $4.99，领了永久保留，开放到 2027-01-01。→ [详情](/d/epic-bunnyhop-free/)
 
 ### 12 月 13 日
@@ -110,6 +116,7 @@ tool: game-toc
 - [**DAVE THE DIVER – Godzilla 内容包** ↗](https://store.playstation.com/en-us/product/UP8236-PPSA19115_00-0215443120330132)：PS 商店限时免费 DLC，官方写免费到 12-31、领了永久保留；要玩得装本体。→ [详情](/d/dave-the-diver-godzilla-dlc-free/)
 ## 已结束
 
+- [**Demonic Mahjong** ↗](https://store.epicgames.com/p/demonic-mahjong-b2778d)：Epic 限免已结束（12-23 00:00 止），假日 15 连送第 6 款，麻将肉鸽，Steam 原价 $16.99。→ [详情](/d/epic-demonic-mahjong-free/)
 - [**1000xRESIST** ↗](https://store.epicgames.com/p/1000xresist-fd0537)：Epic 限免已结束（12-21 00:00 止），假日 15 连送第 4 款，叙事向神作。→ [详情](/d/epic-1000xresist-free/)
 - [**Vampire Party** ↗](https://store.steampowered.com/app/5711280/Vampire_Party/)：Steam -100% 已结束（12-21 00:00 止），poncle 的四人同屏派对游戏。→ [详情](/d/steam-vampire-party-free/)
 - [**Bebok Invasion** ↗](https://www.xbox.com/en-US/games/store/bebok-invasion/9nmsm9fhgqx4)：Xbox 免费已结束（12-21 04:59 止），原价 $4.49。→ [详情](/d/xbox-bebok-invasion-free/)
