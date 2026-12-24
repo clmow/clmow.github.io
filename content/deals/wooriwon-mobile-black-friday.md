@@ -52,7 +52,7 @@ source: 우리WON모바일 官方活动页 EVT0014805（2026-11-01～11-30，202
 last_verified: '2026-11-30'
 verified: true
 draft: false
-title_en: '[KR] Woori WON Mobile Black Friday: 11 plans at an effective ₩0 — six months of Kkul Money, ₩50,000 Naver Pay, free eSIM activation'
+title_en: 'Woori WON Mobile ₩0 plans, ₩50,000 Naver Pay'
 value_en: Up to about ₩207,000 (≈$143)
 highlight_en: The Woori Bank MVNO pays six months of Kkul Money (₩10,500–29,500 a month, 1 point = ₩1) plus a ₩5,000 membership coupon each month on nine plans, once you activate and enter the event page; three value plans add ₩50,000 of Naver Pay, the youth plans add a chicken coupon, and the ₩2,750 eSIM fee is refunded.
 regions_en: '[KR] Korea with local verification and payment (foreigners need an alien registration card); a new line or number port'

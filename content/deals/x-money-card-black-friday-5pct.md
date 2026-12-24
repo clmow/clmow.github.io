@@ -35,7 +35,7 @@ source: X Money官方Promotional Cashback Rewards Terms（2026-11-24实读：前
 last_verified: '2026-11-30'
 verified: true
 draft: false
-title_en: '[US] X Money Black Friday: 5% back on the first $1,000 spent with the X Card (up to $50, 11/23–11/30)'
+title_en: 'X Money: 5% back up to $50'
 value_en: Up to $50 cashback
 highlight_en: Between 11/23 and 11/30, pay with the X Card, physical or virtual, at merchants in the listed MCCs to earn 5% back on the first $1,000, capped at $50; no direct deposit required
 regions_en: '[US] US residents only; eligible MCCs cover general merchandise, electronics, clothing, home, sporting goods, toys and gifts, beauty and pets'

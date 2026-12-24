@@ -36,7 +36,7 @@ source: 'Merry Shipmas官方Luma页2026-12-08实读：「$1,500 in prizes」🥇
 last_verified: '2026-12-08'
 verified: true
 draft: false
-title_en: 'Merry Shipmas hackathon: free $100 OpenAI API credits'
+title_en: 'Merry Shipmas: $100 OpenAI API credits'
 value_en: $100 in OpenAI API credits for every builder
 highlight_en: Register for Merry Shipmas and every builder gets $100 in OpenAI API credits; it runs online from 12 to 19 December, with in-person days in San Francisco, New York, London and Bangalore
 regions_en: '[Global] Online from anywhere; in person in San Francisco, New York, London and Bangalore'

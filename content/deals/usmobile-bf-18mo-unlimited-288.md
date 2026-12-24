@@ -39,7 +39,7 @@ source: US Mobile官方黑五页与Pixel促销页实读（2026-11-26：11/27 11:
 last_verified: '2026-12-01'
 verified: true
 draft: false
-title_en: '[US] US Mobile Black Friday: 18 months of Unlimited Premium for $288 (about $16/mo) plus Pixel 11 Pro for $299'
+title_en: 'US Mobile Black Friday: 18 months $288, Pixel $299'
 value_en: Save $297 plus $800 off the phone
 highlight_en: 'Black Friday pricing extended through Cyber Monday, until 11/30 23:59 ET: pay $288 once for 18 months of the flagship unlimited plan (about $16/mo, saving $297) and get the Pixel 11 Pro for $299 (normally $1,099); port-in required, VoIP numbers excluded, limit 4 per household'
 regions_en: '[US] United States only; port-in from another carrier required, limit 3 plans and 1 phone per household'

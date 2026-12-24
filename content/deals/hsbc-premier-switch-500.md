@@ -34,7 +34,7 @@ source: HSBC UK 官网 Premier Bank Account 页（£500 与 CASS 转户条件；
 last_verified: '2026-12-05'
 verified: true
 draft: false
-title_en: '[UK] HSBC Premier switch offer: £500 for a full CASS switch with £100k income or savings'
+title_en: '[UK] HSBC Premier switch: £500 for a full CASS switch'
 value_en: £500 (≈$650)
 highlight_en: Move a full current account into HSBC Premier with the Current Account Switch Service and meet the £100,000 salary or £100,000 savings/investments test and HSBC pays £500; the account itself has no monthly fee and the bank bills it as the biggest UK switch bonus
 regions_en: '[UK] UK residents aged 18+ with £100k income or assets'

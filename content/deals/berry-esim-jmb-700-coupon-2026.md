@@ -38,7 +38,7 @@ source: AppBank 2026-11-24（a2network 官方发布：11/24–12/18、先到 10,
 last_verified: '2026-12-02'
 verified: true
 draft: false
-title_en: '[Japan] Berry eSIM x JMB members: JPY 700 coupon for the first 10,000, register by 18 December, voucher valid to 31 March 2027'
+title_en: '[Japan] Berry eSIM x JMB: JPY 700 coupon, first 10,000 (by 18 Dec)'
 value_en: JPY 700 off
 highlight_en: 'JAL Mileage Bank members only: register on the campaign page from the JAL site, receive a JPY 700 code by email and take JPY 700 off any travel eSIM covering 200+ countries; first 10,000 members, registration until 18 December'
 regions_en: '[Japan] JMB members; the eSIM covers 200+ countries and regions with data only and activation on arrival'

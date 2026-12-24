@@ -39,7 +39,7 @@ last_verified: '2026-12-11'
 verified: true
 draft: false
 meta_desc: 'Epic 免费送《Skull and Bones》豪华版：原价 $39.99，点 Get 走 $0 结账永久入库，12-18 00:00 截止。只送 Windows 版，要绑 Ubisoft 账号，大陆与俄罗斯不开放。'
-title_en: 'Epic: Skull and Bones Deluxe free to keep, $39.99 off'
+title_en: 'Epic: Skull and Bones Deluxe free, $39.99 off'
 value_en: Deluxe Edition ($39.99 list)
 highlight_en: "Epic has cut Skull and Bones Deluxe from $39.99 to $0: press Get, check out at $0 and keep it, but it is Windows only, needs a linked Ubisoft account, and is not offered in mainland China or Russia"
 regions_en: '[Global] Everywhere except mainland China and Russia; the US, Singapore, Hong Kong, Japan and Germany pages read $0, while the base game sits beside it at $2.99, down 90%'

@@ -38,7 +38,7 @@ last_verified: '2026-12-22'
 verified: true
 draft: false
 meta_desc: 'Epic 免费领《Demonic Mahjong》：麻将牌组构筑肉鸽，Steam 原价 $16.99，北京时间 12 月 23 日 00:00 截止，点 Get 永久入库。'
-title_en: 'Demonic Mahjong is free on Epic: a mahjong deckbuilder, $16.99 on Steam (until 23 Dec 00:00 Beijing)'
+title_en: 'Demonic Mahjong free on Epic: $16.99 deckbuilder on Steam'
 value_en: Full game ($16.99 on Steam, now 25% off at $12.74)
 highlight_en: 'Day 6 of Epic''s 15-day holiday run: a mahjong deckbuilding roguelike that sells for $16.99 on Steam; hit Get, check out at $0 and keep it, no card'
 regions_en: '[Global] The free window is 2026-12-21T16:00Z to 2026-12-22T16:00Z per Epic''s endpoint (00:00 to 00:00 Beijing, 22 to 23 December); whether you can claim it depends on your region''s store page'

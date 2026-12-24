@@ -31,7 +31,7 @@ source: Qoder CN 官方活动文档（2026-12-02 实读：2026-11-20 12:00 至 1
 last_verified: '2026-12-02'
 verified: true
 draft: false
-title_en: '[Mainland China]Qoder CN new-user tasks: a ¥10 Tmall Supermarket card and a ¥18 coffee voucher (register by Dec 21)'
+title_en: 'Qoder CN new-user tasks: ¥10 Tmall card + ¥18 coffee voucher'
 value_en: ¥10 Tmall card + ¥18 coffee voucher
 highlight_en: First-time Qoder CN personal users who register between 12:00 on Nov 20 and 23:59 on Dec 21 can earn a ¥10 Tmall Supermarket card with Word and Excel plugin tasks, and a ¥18 Taobao Flash coffee voucher by staying active three days with Credits spent, making a PPT and creating an automation; all five tasks also enter an iPhone 18 Pro draw
 regions_en: '[Mainland China] Qoder CN personal edition desktop app only; new users registering during the campaign'
