@@ -95,6 +95,9 @@ content:
         options:
           placeholder: 搜索或选择条目
           values:
+            - { value: "render-15-credit-gitpush2027", label: "[全球]Render送$15额度：码GITPUSH2027，2027-01-02前兑换 · render-15-credit-gitpush2027" }
+            - { value: "sybil-free-inference-until-2027", label: "[全球]Sybil全模型推理免费至2027-01-01，之后无免费档 · sybil-free-inference-until-2027" }
+            - { value: "kilo-code-free-models", label: "[全球]Kilo Code免费模型：Nemotron 3.5 Super VL与3 Ultra · kilo-code-free-models" }
             - { value: "dlnew-free-weekly-deepseek-tokens", label: "[全球]dl.new免费档：每周1000万DeepSeek tokens，免绑卡 · dlnew-free-weekly-deepseek-tokens" }
             - { value: "openorange-sunport-free-trial", label: "[全球]OpenOrange Sunport免费试用：免绑卡，验证账号即开 · openorange-sunport-free-trial" }
             - { value: "google-conversational-agents-trial-credits", label: "[全球]Google Dialogflow CX试用金：$600+$1,000，12个月 · google-conversational-agents-trial-credits" }
@@ -469,7 +472,7 @@ content:
             - { value: "iflytek-spark-x26-1b-free-tokens", label: "[中国区]讯飞星火Spark-X2.6：实名新号领10亿Tokens（31天有效） · iflytek-spark-x26-1b-free-tokens" }
             - { value: "visible-us-free-trial-15d", label: "[美区]Visible免费试用15天：无限流量+真实美国号，免绑卡 · visible-us-free-trial-15d" }
             - { value: "merkium-free-llm-api", label: "[全球]Merkium永久免费LLM API：7款模型、最高1M上下文、每分钟30次 · merkium-free-llm-api" }
-            - { value: "plugsky-free-llm-api", label: "[全球]Plugsky免费LLM API：新号每天100次/5万Token，老号保留500次/… · plugsky-free-llm-api" }
+            - { value: "plugsky-free-llm-api", label: "[全球]Plugsky免费LLM API：新号每5小时约21次/1.04万Token · plugsky-free-llm-api" }
             - { value: "netspend-200-dd-400", label: "[美区]NetSpend开户送$200：60天内工资直存满$400（需SSN，留到第90天） · netspend-200-dd-400" }
             - { value: "nuyek-black-friday-11-vps", label: "[美区]Nuyek黑五VPS：1C2G/25GB NVMe/8TB年付$11（每天放1台到元旦） · nuyek-black-friday-11-vps" }
             - { value: "nodaroo-free-container-host", label: "[美区/欧区]Vertex Nodes免费VPS/容器：2C4G50G KVM或2C6G容器（… · nodaroo-free-container-host" }
