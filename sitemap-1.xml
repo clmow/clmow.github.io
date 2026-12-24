@@ -114,7 +114,7 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/archive/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/archive/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/archive/"/>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -123,7 +123,7 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/archive/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/archive/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/archive/"/>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -1420,6 +1420,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/bmo-relationship-checking-2000/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/bmo-relationship-checking-2000/"/>
     <lastmod>2026-11-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/d/google-conversational-agents-trial-credits/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/google-conversational-agents-trial-credits/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/google-conversational-agents-trial-credits/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/google-conversational-agents-trial-credits/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/google-conversational-agents-trial-credits/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/google-conversational-agents-trial-credits/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/google-conversational-agents-trial-credits/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/google-conversational-agents-trial-credits/"/>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4030,24 +4048,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/trust-bank-sg-refer-and-earn/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/trust-bank-sg-refer-and-earn/"/>
     <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/d/so-energy-50-referral/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/so-energy-50-referral/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/so-energy-50-referral/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/so-energy-50-referral/"/>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/so-energy-50-referral/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/so-energy-50-referral/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/so-energy-50-referral/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/so-energy-50-referral/"/>
-    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
