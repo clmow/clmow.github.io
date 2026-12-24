@@ -15496,5 +15496,37 @@
    "Move to Always-On only if you need it awake, since free containers sleep"
   ],
   "source": "Added by the site editor, 2026-12-24"
+ },
+ "mint-mobile-free-trial-7d": {
+  "title": "Mint free trial: 7 days, 250MB, 250 minutes and 250 texts",
+  "highlight": "The official trial terms: 250MB of data, 250 voice minutes and 250 texts for at most 7 days, enough for short codes and verification codes only; activation is app-only, one trial per person, within 45 days of receiving it, and a credit card is required",
+  "value": "7 days with 250MB, 250 minutes and 250 texts",
+  "conditions": "Activate within 45 days of receiving the SIM or eSIM, and only through the Mint Mobile app on iOS or Android; a valid email, telephone number, mailing address and credit card are required; one free trial per customer, with $5 trial kits at third-party retailers; the allowance is 250 texts, 250 minutes and 250MB, and the trial stops when it runs out or at seven days; it is not renewable, and continuing means a paid plan.",
+  "regions": "[US] United States only; the terms say service is not available everywhere, so check your area",
+  "risk": "250MB is only enough for short codes, verification codes and the odd page load, and it runs out within a day or two if you treat it as a data plan; the 250 minutes and 250 texts stop at the cap; activation is app-only and must happen within 45 days, one trial per person; a credit card is required by the terms although nothing is charged during the trial; the trial cannot be renewed, so continuing means a paid plan; coverage is not nationwide, so the address and signal have to line up.",
+  "content": "Mint Mobile's trial is a seven-day, 250MB, 250-minute, 250-text plan, and the terms are unusually explicit about what it is for. It is a way to check coverage and receive short codes, not a data plan: 250MB is gone in a day or two of real browsing. Activation is app-only, within 45 days of receiving the SIM or eSIM, one free trial per person, and a credit card is required although nothing is charged during the trial. The plan cannot be renewed, so the only way to keep the line is to move to a paid plan.",
+  "steps": [
+   "Install the Mint Mobile app on iOS or Android",
+   "Request the trial in the app with an email, phone number, address and a credit card",
+   "Activate the eSIM in the app within 45 days of receiving it",
+   "Use it for verification codes and short codes rather than data; it ends at seven days or when the allowance runs out"
+  ],
+  "source": "Added by the site editor, 2026-12-24"
+ },
+ "usmobile-free-trial-30d": {
+  "title": "US Mobile free trial: 30 days, 30GB, port-in required",
+  "highlight": "The official pages describe a 30-day free trial with 30GB of data plus unlimited talk and text, with no charge during the trial; the catch is that you must port in your existing US number and leave a card",
+  "value": "30 days with 30GB of 5G data and unlimited talk and text",
+  "conditions": "New US Mobile customers only, and you must port in an existing number to qualify; the trial runs 30 days with 30GB of data and unlimited talk and text; a credit card is required at activation and the official blog says nothing is charged during the trial; if you do not convert, the line simply ends; the /esim page says up to two numbers can be transferred while the /plans FAQ says one, so follow the checkout page.",
+  "regions": "[US] United States only; the trial requires porting your existing US number onto a US Mobile 5G network",
+  "risk": "The first thing to know: the official FAQ on /esim and /plans says that after the trial the line automatically renews on the monthly Unlimited Premium plan ($32.50 a month on the plans page), while the official blog says you are not charged during the trial and that the profile just expires if you walk away; the two pages disagree, so what gets charged follows the checkout page; the trial requires porting your own number, which ends your current carrier cycle early and generally forfeits the remainder; if you do not convert, the line is gone; without a US number to port you do not qualify (US Mobile has a separate $15/month new-number promotion, which is not this trial).",
+  "content": "US Mobile runs a 30-day free eSIM trial with 30GB of 5G data and unlimited talk and text, on either the Warp 5G or Dark Star network. It is genuinely free while it runs, but two conditions decide whether it is usable: you must port in an existing US number, and you must leave a card at activation. The port-in is the real catch, because moving your number ends your current carrier cycle early and whatever is left of it does not come back. The second catch is what happens on day 31: the FAQ says the line automatically renews on the monthly Unlimited Premium plan, while the blog says the profile simply expires if you do not convert, so treat the checkout page as the answer and change the plan or walk away before the trial ends.",
+  "steps": [
+   "Pick Try for free on usmobile.com and choose the Warp 5G or Dark Star network",
+   "Sign up with an email and add a credit card, which is not charged during the trial",
+   "Port your existing US number in as instructed and install the eSIM from the QR code",
+   "Decide before the trial ends whether to convert; change the plan or walk away if not"
+  ],
+  "source": "Added by the site editor, 2026-12-24"
  }
 }
