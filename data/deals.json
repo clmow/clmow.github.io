@@ -22578,6 +22578,58 @@
   "backlogged": false
  },
  {
+  "id": "openorange-sunport-free-trial",
+  "title": "[全球]OpenOrange Sunport免费试用：免绑卡，验证账号即开",
+  "brand": "OpenOrange",
+  "domain": "openorange.ai",
+  "category": "ai",
+  "value": "免费试用（额度与时长官方未公开）",
+  "value_num": 0,
+  "cost": "免费试用",
+  "highlight": "官方价格页写明：注册后凭 GitHub / Apple / X 或银行卡免费验证账号，Sunport 就进入试用，全程免绑卡；试用给部分官方模型与联网搜索额度，跑在私网里的小型 VM 上；自带 Key（OpenAI、Anthropic、Google 等）的调用 OpenOrange 不收钱",
+  "regions": "[全球] 网页版 app.openorange.ai，OpenOrange, Inc.（特拉华）；官网支持 Google/GitHub/Apple/邮箱注册",
+  "start": "",
+  "end": "",
+  "end_time": "",
+  "content": "OpenOrange 卖的是一个叫 Sunport 的托管工作区，价格页把入门路径写得很直白：用 Google、GitHub、Apple 或邮箱注册，再用 GitHub、Apple、X 或银行卡免费验证一次账号，Sunport 就进入免费试用。试用给的是「一组官方模型 + 联网搜索」的额度，跑在私网里的小型机器上。\n三个限制要说清。第一，额度和试用时长官方都没公布，别按固定免费期规划。第二，只有部分模型在试用范围内，其余在 Models 页标着 Not in trial，充值任意金额才解锁。第三，试用期的 VM 在私网、没有公网 IP，文档里给的是 VM 和机器、没有 GPU 机型——它是给 agent 和对话用的工作区，不是能对外提供服务的免费 VPS。\n自带 Key 是这套里最实用的一条：用你自己的 OpenAI、Anthropic、Google 等 Key 调用，账单在你那边，OpenOrange 不收钱；所以余额花光、官方模型和联网搜索暂停之后，这部分照旧能用。另外新 Sunport 默认把模型请求与回复原文留 14 天，管理员可以改成 7/14/30/90 天或不留，清理也不是即时的，敏感内容别往里放。",
+  "conditions": "注册可用 Google、GitHub、Apple 或邮箱；开始试用要再验证一次账号，方式可选 GitHub、Apple、X 或银行卡，官方写明这一步不收费、也不用绑卡；试用含「一组官方模型 + 联网搜索」的额度，额度数值和试用时长官方都没公布；试用期的 agent / service VM 跑在 OpenOrange 自有容量上、用试用档规格、没有公网 IP；买任意金额的充值才解锁更大机器、公网 IP、专属 iMessage 号码和其余模型（Models 页把非试用模型标为 Not in trial）；自带 Key 走你自己的账单，OpenOrange 对这些调用不计费。",
+  "steps": [
+   "到 app.openorange.ai 用 Google / GitHub / Apple 或邮箱注册",
+   "在 Settings 里验证账号（GitHub、Apple、X 或银行卡，官方写明免费、免绑卡），试用随即开始",
+   "进 Chat 找 Clem 或直接建 agent，先用官方提供的模型和联网搜索额度",
+   "想用更多模型或大机器，去 Billing 充值（任意金额即可解锁）",
+   "不想用官方模型就走自带 Key，那部分 OpenOrange 不计费"
+  ],
+  "url": "https://openorange.ai/pricing/",
+  "aff_url": "",
+  "affiliate": false,
+  "source_url": "https://openorange.ai/pricing/",
+  "source": "OpenOrange 官方价格页 openorange.ai/pricing（2026-12-24 实读，cache-busted）：「Verify your account with GitHub, Apple, X or a card, at no charge, and your Sunport, your own private AI workspace, starts on a free trial.」「The trial includes credit for a set of the models we provide and web search, on small machines in a private network.」「Do I need a card to start? No.」「Use your own keys at no charge … OpenOrange charges nothing for those calls.」「When the balance runs out … The models we provide and web search pause until you add funds. Your Sunport, agents and machines keep running, and your own keys keep working.」；文档 docs.openorange.ai/what-is-a-sunport 同日实读：「On a free trial, agent and service VMs run on OpenOrange capacity in the trial's sizes, with no public IP.」「A free trial includes only some of the models OpenOrange provides. Models marks the rest Not in trial; buying credit, any amount, unlocks them.」；隐私政策 openorange.ai/privacy 同日实读 Retention 节：「New Sunports keep model request and response text for 14 days by default. Administrators can choose to keep no text, keep it for 7, 14, 30 or 90 days, or keep it indefinitely. … Clearing is not immediate」。价格页与文档均未给出额度数值、试用时长，也未提供 GPU 机型。",
+  "risk": "额度与试用时长官方都没公开，别按固定免费期规划；试用只覆盖部分官方模型，其余标 Not in trial；试用期的 VM 在私网、没有公网 IP，不能当公网服务器；官方文档只提供 VM 与机器，没提供 GPU 机型；默认保留模型请求与回复原文 14 天（管理员可改 7/14/30/90 天或不留，但清理不是即时的），敏感内容别往里放；余额为 0 时官方模型与联网搜索暂停，自己的 Key 仍可用——所以这是带额度的试用，不是永久免费 VPS。",
+  "origin": "phone",
+  "last_verified": "2026-12-24",
+  "verified": true,
+  "kyc_level": "none",
+  "identity_requirement": "email",
+  "residency_requirement": "none",
+  "phone_requirement": "none",
+  "funding_requirement": "none",
+  "value_tier": "low",
+  "utility": 0,
+  "backlogged": false,
+  "meta_desc": "OpenOrange Sunport 免费试用：GitHub/Apple/X 或银行卡免费验证即开、免绑卡，含部分官方模型与联网搜索额度、私网小型 VM、自带 Key 免费调用；额度与时长未公开，无公网 IP、无 GPU。",
+  "platform_requirement": [
+   "web"
+  ],
+  "geo_restriction": [
+   "GLOBAL"
+  ],
+  "added": "2026-12-24",
+  "status": "active",
+  "added_at": "2026-12-24T15:49:08+08:00",
+  "dedup_key": "openorange|ai|global|sunport-free-trial"
+ },
+ {
   "id": "sambanova-cloud-free-tier",
   "title": "[全球]SambaNova Cloud免费档：每模型每天20万token，免绑卡",
   "brand": "SambaNova",

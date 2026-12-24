@@ -15594,5 +15594,22 @@
    "Watch x-ratelimit-remaining-requests and -day in the response headers for what is left"
   ],
   "source": "Added by the site editor, 2026-12-24"
+ },
+ "openorange-sunport-free-trial": {
+  "title": "OpenOrange Sunport free trial: verify, no card",
+  "highlight": "The pricing page states that verifying your account with GitHub, Apple, X or a card, at no charge, starts a free trial of your Sunport: credit for a set of the models OpenOrange provides plus web search, on small machines in a private network, and calls on your own provider keys cost nothing here",
+  "value": "Free trial, with the quota and length not published",
+  "conditions": "Sign up with Google, GitHub, Apple or email, then verify the account with GitHub, Apple, X or a card, which the pricing page says is free and needs no card on file; the trial covers a set of the provided models plus web search, with neither the amount of credit nor the length published; trial agent and service VMs run on OpenOrange capacity in trial sizes with no public IP; any top-up unlocks bigger machines, public IPs, dedicated iMessage numbers and the models marked Not in trial; calls on your own provider keys bill your provider and OpenOrange charges nothing for them.",
+  "regions": "[Global] The web app at app.openorange.ai, run by OpenOrange, Inc. of Delaware; sign-up supports Google, GitHub, Apple or email",
+  "risk": "Neither the credit amount nor the trial length is published, so do not plan around a fixed free period; the trial covers only some of the provided models, with the rest marked Not in trial; trial VMs sit in a private network with no public IP, so this is not a public server; the docs offer VMs and machines but no GPU machine; new Sunports keep model request and response text for 14 days by default, adjustable to 7, 14, 30 or 90 days or none, and clearing is not immediate, so keep sensitive content out; when the balance hits zero the provided models and web search pause while your own keys keep working, which makes this a credit-limited trial rather than a permanently free VPS.",
+  "content": "OpenOrange sells a hosted workspace called a Sunport, and its pricing page describes the entry path plainly: sign up with Google, GitHub, Apple or email, then verify the account with GitHub, Apple, X or a card, at no charge, and the Sunport starts on a free trial. The trial gives credit for a set of the models OpenOrange provides plus web search, running on small machines inside a private network. Three limits matter. The credit amount and the trial length are not published. Only some models are in the trial, with the rest marked Not in trial until any top-up. And trial VMs have no public IP, so the workspace is for agents and chats rather than for hosting anything public, and the docs offer VMs without a GPU machine. Calls on your own provider keys are billed by that provider and cost nothing here, which keeps the Sunport usable after the balance runs out, when the provided models and web search pause. New Sunports also keep model request and response text for 14 days by default, adjustable by an administrator, so treat it as a workspace for work you would not mind logging.",
+  "steps": [
+   "Sign up at app.openorange.ai with Google, GitHub, Apple or email",
+   "Verify the account in Settings with GitHub, Apple, X or a card, which the pricing page says is free and needs no card, and the trial starts",
+   "Open Chat, ask Clem or create an agent, and use the provided models and web search credit",
+   "Top up any amount on Billing to unlock more models, bigger machines and public IPs",
+   "Use your own provider keys for calls OpenOrange does not charge for"
+  ],
+  "source": "Added by the site editor, 2026-12-24"
  }
 }
