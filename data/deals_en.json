@@ -15416,5 +15416,37 @@
    "Activate every code you claimed before 4 January 2027"
   ],
   "source": "The official RecoveryFox Christmas page, read 2026-12-24 in full: \"giving away 5 FREE software gifts worth over $200 in total\", \"Round 1: Dec 18–27, 2026\", \"Round 2: Dec 28, 2026 – Jan 4, 2027\", \"RecoveryFox AI … 1-Year license: $89.95 FREE\", \"HD Video Converter Factory Pro … 1-Year license: $29.95 FREE\", \"WonderFox DVD Ripper Pro … Coming in Round 2\", \"1-Year license: FREE\", \"Free updates throughout the 1-year license term. No technical support included.\", \"Activate your free license by Jan 4, 2027.\""
+ },
+ "devin-free-with-chatgpt-2026": {
+  "title": "Devin is free for 30 days: $200 credit, any ChatGPT account",
+  "highlight": "The Free offer card on Devin's pricing page: Free with ChatGPT Free, $0 and no card, $200 of cloud credit for 30 days, Devin Bots included, at the price of connecting GitHub; the page states no deadline",
+  "value": "$200 cloud credit (30 days)",
+  "conditions": "A ChatGPT account (the card reads \"Free with ChatGPT Free\", so the free tier works) and a GitHub account, with the ChatGPT account connected inside Devin; the card says $0, no card needed, $200 of cloud credit valid for 30 days, and the pricing page states no deadline.",
+  "regions": "[Global] Claimed online; the card sets no region limit and only asks for a connected GitHub account, so whether it opens for you depends on the page at signup",
+  "risk": "Neither the pricing page nor the docs give an end date for this offer, and the \"3 January\" date circulating online comes from the Devin for Startups holiday extras, not from this $200 offer; the credit expires after 30 days; token sharing, which bills GPT usage to your ChatGPT plan, is not available on the Devin Free plan (it needs Devin Pro, Max or Teams plus ChatGPT Go, Plus, Pro or Business), so do not count on it to save your ChatGPT quota; without a connected GitHub account you cannot get it.",
+  "content": "Cognition's pricing page carries a Free offer for people who already have ChatGPT: the card reads \"Free with ChatGPT Free\", \"$0 · No card needed\" and \"$200 Cloud credit for 30 days\", with Devin Bots, a standard Linux machine and the requirement to connect GitHub. The catch is what Free means here. It is $0 and needs no payment method, but token sharing, the feature that bills GPT usage to your own ChatGPT plan instead of Devin credits, is not part of the Free plan: the docs limit it to Devin Pro, Max and Teams with a ChatGPT Go, Plus, Pro or Business plan, so on this offer you are spending the $200 credit. The pricing page gives no end date; the 3 January date that shows up in coverage belongs to the separate Devin for Startups holiday extras.",
+  "steps": [
+   "Open devin.ai/pricing and find the Free offer card (Free with ChatGPT Free)",
+   "Start from the card and sign in with a ChatGPT account, granting the connection",
+   "Connect GitHub, which the card lists as required",
+   "Use the $200 of cloud credit within 30 days; no card is involved at any point"
+  ],
+  "source": "Added by the site editor, 2026-12-24"
+ },
+ "epic-fortune-seller-free": {
+  "title": "Fortune Seller is free on Epic for 24 hours (ends 25 Dec)",
+  "highlight": "Day 8 of Epic's 15-day holiday run: a gothic roguelike about running an antique shop, shown as Free, was $6.99, -100%; hit Get, check out at $0 and keep it, no card",
+  "value": "Full game ($6.99 normally, limited-time 100% off)",
+  "conditions": "An Epic Games account; the store page price block reads \"Free, was $6.99, -100%. Sale ends 12/25/2026 at 12:00 AM GMT+8\", the button reads Get, and a $0 checkout keeps the game for good with no card; the window runs 2026-12-23 16:00Z to 2026-12-24 16:00Z, i.e. 00:00 Beijing on 24 December to 00:00 on 25 December, after which the next Mystery Game takes over.",
+  "regions": "[Global] The free window is 2026-12-23T16:00Z to 2026-12-24T16:00Z per Epic's endpoint and the store page says \"Sale ends 12/25/2026 at 12:00 AM GMT+8\", which is the same moment; whether you can claim it depends on your region's store page",
+  "risk": "The window is only 24 hours and then the next Mystery Game replaces it; you have to finish the $0 Get checkout, adding it to the cart does not count; Epic's free-games endpoint lists the original price as 0 for this tier, so the $6.99 comes from the store page price block, not from that endpoint.",
+  "content": "Fortune Seller is day 8 of Epic's 15-day holiday giveaway: a gothic roguelike where you run an antique shop, match strange customers with the relics they crave, read the tarot and keep the rent from swallowing you. The store page lists it at $6.99 with a 100% discount, free for 24 hours only, from 00:00 Beijing on 24 December to 00:00 on 25 December; press Get, complete the $0 checkout, and the game stays in your library. No card and no subscription are involved. It ships for Windows and macOS, and the next Mystery Game unlocks when this window closes.",
+  "steps": [
+   "Sign in to an Epic Games account, in the browser or the launcher",
+   "Open the store page and check that the price block reads Free",
+   "Press Get and complete the $0 checkout, which adds the game to your library (not a trial)",
+   "Finish before 00:00 Beijing on 25 December; you can download it any time afterwards"
+  ],
+  "source": "Added by the site editor, 2026-12-24"
  }
 }
