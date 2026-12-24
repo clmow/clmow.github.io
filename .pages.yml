@@ -117,7 +117,6 @@ content:
             - { value: "edf-energy-75-switch", label: "[英区]EDF Energy 转户奖：新客拿 £75 电费抵扣，老用户每带一人再拿 £100 · edf-energy-75-switch" }
             - { value: "so-energy-50-referral", label: "[英区]So Energy 推荐奖：转户双方各拿 £50 账单抵扣 · so-energy-50-referral" }
             - { value: "agentphone-5-credit", label: "[全球]AgentPhone 新户送 $5 额度：够开一个月美/加本地号码，语音短信按量计费 · agentphone-5-credit" }
-            - { value: "chatgpt-pro-api-credits", label: "[全球]ChatGPT Pro 订阅每月送等额 API 额度：$100/$200/$500 三档 · chatgpt-pro-api-credits" }
             - { value: "travesim-asia-1gb-100yen", label: "[全球]TRAVeSIM亚洲周游eSIM 1GB/7天100日元 · travesim-asia-1gb-100yen" }
             - { value: "epic-bunnyhop-free", label: "[全球]Epic免费领Bunnyhop：原价$4.99的治愈系横版冒险（2027-01-01 … · epic-bunnyhop-free" }
             - { value: "ashampoo-burning-studio-2027-free", label: "[全球]Ashampoo Burning Studio 2027免费完整版（COMPUTER … · ashampoo-burning-studio-2027-free" }
