@@ -15418,18 +15418,18 @@
   "source": "The official RecoveryFox Christmas page, read 2026-12-24 in full: \"giving away 5 FREE software gifts worth over $200 in total\", \"Round 1: Dec 18–27, 2026\", \"Round 2: Dec 28, 2026 – Jan 4, 2027\", \"RecoveryFox AI … 1-Year license: $89.95 FREE\", \"HD Video Converter Factory Pro … 1-Year license: $29.95 FREE\", \"WonderFox DVD Ripper Pro … Coming in Round 2\", \"1-Year license: FREE\", \"Free updates throughout the 1-year license term. No technical support included.\", \"Activate your free license by Jan 4, 2027.\""
  },
  "devin-free-with-chatgpt-2026": {
-  "title": "Devin is free for 30 days: $200 credit, any ChatGPT account",
-  "highlight": "The Free offer card on Devin's pricing page: Free with ChatGPT Free, $0 and no card, $200 of cloud credit for 30 days, Devin Bots included, at the price of connecting GitHub; the page states no deadline",
+  "title": "Devin is $0: $200 cloud credit, ChatGPT and GitHub required",
+  "highlight": "The Free offer card on Devin's pricing page: $0, no card, $200 of cloud credit for 30 days, with ChatGPT and GitHub connections required; which ChatGPT plans qualify is not stated",
   "value": "$200 cloud credit (30 days)",
-  "conditions": "A ChatGPT account (the card reads \"Free with ChatGPT Free\", so the free tier works) and a GitHub account, with the ChatGPT account connected inside Devin; the card says $0, no card needed, $200 of cloud credit valid for 30 days, and the pricing page states no deadline.",
-  "regions": "[Global] Claimed online; the card sets no region limit and only asks for a connected GitHub account, so whether it opens for you depends on the page at signup",
-  "risk": "Neither the pricing page nor the docs give an end date for this offer, and the \"3 January\" date circulating online comes from the Devin for Startups holiday extras, not from this $200 offer; the credit expires after 30 days; token sharing, which bills GPT usage to your ChatGPT plan, is not available on the Devin Free plan (it needs Devin Pro, Max or Teams plus ChatGPT Go, Plus, Pro or Business), so do not count on it to save your ChatGPT quota; without a connected GitHub account you cannot get it.",
-  "content": "Cognition's pricing page carries a Free offer for people who already have ChatGPT: the card reads \"Free with ChatGPT Free\", \"$0 · No card needed\" and \"$200 Cloud credit for 30 days\", with Devin Bots, a standard Linux machine and the requirement to connect GitHub. The catch is what Free means here. It is $0 and needs no payment method, but token sharing, the feature that bills GPT usage to your own ChatGPT plan instead of Devin credits, is not part of the Free plan: the docs limit it to Devin Pro, Max and Teams with a ChatGPT Go, Plus, Pro or Business plan, so on this offer you are spending the $200 credit. The pricing page gives no end date; the 3 January date that shows up in coverage belongs to the separate Devin for Startups holiday extras.",
+  "conditions": "The card reads \"Free offer\", \"Free with ChatGPT\", \"$0 · No card needed\", \"Devin powered by ChatGPT plan\" and \"$200 Cloud credit for 30 days\", and lists \"Requires connected GitHub\"; the page never says which ChatGPT plans qualify, so it does not establish that a ChatGPT Free account works, and it states no end date.",
+  "regions": "[Global] Claimed online; the card sets no region limit and only asks for ChatGPT and GitHub connections, so eligibility is whatever the page shows at signup",
+  "risk": "Eligibility is not spelled out: the card says only \"Free with ChatGPT\" and never confirms that a ChatGPT Free account qualifies, so do not treat that as settled; the credit expires after 30 days; token sharing, which bills GPT usage to your ChatGPT plan, is not available on the Devin Free plan (it needs Devin Pro, Max or Teams plus ChatGPT Go, Plus, Pro or Business); the \"3 January\" date circulating online belongs to the Devin for Startups holiday extras, not to this offer.",
+  "content": "Cognition's pricing page carries a Free offer card: \"Free with ChatGPT\", \"$0 · No card needed\", \"Devin powered by ChatGPT plan\" and \"$200 Cloud credit for 30 days\", with Devin Bots, a standard Linux machine and \"Requires connected GitHub\". Two things are clear and one is not. Clear: it costs $0 with no card, and you have to connect both a ChatGPT account and GitHub. Not clear: which ChatGPT plans qualify. The headline says only \"Free with ChatGPT\", and the docs that discuss ChatGPT plans cover token sharing, the feature that bills GPT usage to your own plan, which needs a ChatGPT Go, Plus, Pro or Business plan and a Devin Pro, Max or Teams seat; they never say this $200 offer is open to ChatGPT Free. The pricing page also states no end date, and the 3 January date in coverage belongs to the separate Devin for Startups holiday extras.",
   "steps": [
-   "Open devin.ai/pricing and find the Free offer card (Free with ChatGPT Free)",
-   "Start from the card and sign in with a ChatGPT account, granting the connection",
-   "Connect GitHub, which the card lists as required",
-   "Use the $200 of cloud credit within 30 days; no card is involved at any point"
+   "Open devin.ai/pricing and find the Free offer card (headline \"Free with ChatGPT\")",
+   "Press View offer, which goes to app.devin.ai/auth/signup",
+   "Connect a ChatGPT account, then connect GitHub",
+   "Follow the page to pick up the $200 of cloud credit and use it within 30 days; eligibility is whatever the signup page shows"
   ],
   "source": "Added by the site editor, 2026-12-24"
  },
