@@ -95,7 +95,7 @@ content:
         options:
           placeholder: 搜索或选择条目
           values:
-            - { value: "devin-free-with-chatgpt-2026", label: "[全球]Devin免费30天，$200云额度，ChatGPT账号即可 · devin-free-with-chatgpt-2026" }
+            - { value: "devin-free-with-chatgpt-2026", label: "[全球]Devin $0领$200额度，要连ChatGPT与GitHub · devin-free-with-chatgpt-2026" }
             - { value: "epic-fortune-seller-free", label: "[全球]Epic免费领Fortune Seller，12-25 止，古董店肉鸽 · epic-fortune-seller-free" }
             - { value: "recoveryfox-wonderfox-christmas-2026", label: "[全球]RecoveryFox×WonderFox圣诞送5款正版软件：各1年授权，总值超$20… · recoveryfox-wonderfox-christmas-2026" }
             - { value: "cmlink-qoder-lite-free-month", label: "[多区]CMLink新购SIM送1个月Qoder Lite（价值$10，2027-01-18前… · cmlink-qoder-lite-free-month" }
