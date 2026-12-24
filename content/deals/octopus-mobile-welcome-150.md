@@ -1,5 +1,5 @@
 ---
-title: '[港区]手机八达通迎新：HK$150+单笔HK$100（1/3 前）'
+title: '[港区]手机八达通迎新：HK$150，需单笔消费满HK$100（1/3 前）'
 url: octopus-mobile-welcome-150
 category: bank
 link: https://www.octopuscards.com/onlineform/promotion/general/registration/tc/step1.jsp?promotionRegRefCode=202611MO

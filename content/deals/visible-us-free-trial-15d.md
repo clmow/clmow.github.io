@@ -82,7 +82,7 @@ body_en: |
 
   Visible keeps your trial account login and password accessible for up to 60 days after the trial ends, so you can still join by logging in and selecting Join now; after those 60 days the account is terminated. If you do join, you can pick the Visible plan ($25/mo, taxes and fees included, with unlimited data, talk, text and hotspot) or Visible+, choose a payment option, download the Visible app and activate. You can port your old number over or keep the Visible trial number; the trial number stays tied to the phone you used during the trial and cannot be ported to another carrier.
 
-  Still comparing US options? See our [free eSIM trials guide](/en/guides/free-esim-trials/), [US eSIM price comparison](/en/category/esim/), [T-Mobile's 30-day free trial](/en/d/tmobile-trial-30d/) and [AT&T's 30-day free trial](/en/d/att-us-free-trial-30d/). Checked 16 December 2026 against Visible's official Free Trial page, help center and eSIM Network Trial terms.
+  Still comparing US options? See our [free eSIM trials guide](/en/guides/free-esim-trials/), [all eSIM deals](/en/category/esim/), [T-Mobile's 30-day free trial](/en/d/tmobile-trial-30d/) and [AT&T's 30-day free trial](/en/d/att-us-free-trial-30d/). Checked 16 December 2026 against Visible's official Free Trial page, help center and eSIM Network Trial terms.
 steps_en:
 - Open visible.com/free-trial and pass the IMEI compatibility check on the compatibility checker
 - Create an account with your name, email and password; no payment method is asked for

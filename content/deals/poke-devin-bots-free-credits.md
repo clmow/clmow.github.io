@@ -1,5 +1,5 @@
 ---
-title: '[全球]Poke×Devin Bots：免费拿$200的Devin Bot+最高$10,000额度'
+title: '[全球]Poke×Devin Bots：最高$10,000额度（含Devin Max）'
 url: poke-devin-bots-free-credits
 category: ai
 link: https://poke.com/bots

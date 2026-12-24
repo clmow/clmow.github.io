@@ -38,7 +38,7 @@ last_verified: '2026-12-24'
 verified: true
 draft: false
 meta_desc: 'RecoveryFox × WonderFox 2026 圣诞送 5 款正版软件各 1 年授权（总值超 $200）：填邮箱领激活码，2027 年 1 月 4 日前激活，不用付钱。'
-title_en: 'RecoveryFox x WonderFox: 1-year, $200 free'
+title_en: 'WonderFox x RecoveryFox: $200+ software'
 value_en: Five one-year licences, over $200 in list price
 highlight_en: 'Enter an email and claim one-year licences for five titles: RecoveryFox AI ($89.95/yr), HD Video Converter Factory Pro ($29.95) and Video Watermark Pro are open now, DVD Ripper Pro ($29.95) and Photo Watermark from 28 December; no payment and no card'
 regions_en: '[Global] Online claim with a valid email for the activation code; the builds are for Windows'
