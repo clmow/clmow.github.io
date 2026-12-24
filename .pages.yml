@@ -95,6 +95,9 @@ content:
         options:
           placeholder: 搜索或选择条目
           values:
+            - { value: "snapdeploy-free-tier", label: "[全球]SnapDeploy免费档：4个容器，每月100容器小时 · snapdeploy-free-tier" }
+            - { value: "orkestr-starter-free", label: "[全球]orkestr免费档：€0，1个项目+300构建分钟 · orkestr-starter-free" }
+            - { value: "fizz-free-trial-15d", label: "[加区]Fizz免费试用：15天3GB eSIM，免绑卡 · fizz-free-trial-15d" }
             - { value: "devin-free-with-chatgpt-2026", label: "[全球]Devin $0领$200额度，要连ChatGPT与GitHub · devin-free-with-chatgpt-2026" }
             - { value: "epic-fortune-seller-free", label: "[全球]Epic免费领Fortune Seller，12-25 止，古董店肉鸽 · epic-fortune-seller-free" }
             - { value: "recoveryfox-wonderfox-christmas-2026", label: "[全球]RecoveryFox×WonderFox圣诞送5款正版软件：各1年授权，总值超$20… · recoveryfox-wonderfox-christmas-2026" }
