@@ -1928,6 +1928,24 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://clmow.github.io/d/render-15-credit-gitpush2027/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/render-15-credit-gitpush2027/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/render-15-credit-gitpush2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/render-15-credit-gitpush2027/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/render-15-credit-gitpush2027/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/render-15-credit-gitpush2027/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/render-15-credit-gitpush2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/render-15-credit-gitpush2027/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://clmow.github.io/d/webull-uk-5-free-shares/</loc>
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/webull-uk-5-free-shares/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/webull-uk-5-free-shares/"/>
@@ -4030,24 +4048,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/baidu-miaoda-free-points/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/baidu-miaoda-free-points/"/>
     <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/d/google-colab-free-gpu/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/google-colab-free-gpu/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/google-colab-free-gpu/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/google-colab-free-gpu/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/google-colab-free-gpu/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/google-colab-free-gpu/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/google-colab-free-gpu/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/google-colab-free-gpu/"/>
-    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

@@ -6431,19 +6431,19 @@
   "source": "Microsoft Learn Create free services with an Azure free account (read 2026-11-23) + Azure free account purchase page and FAQ + Azure free services list + Costbrake review (2026-11-10)"
  },
  "plugsky-free-llm-api": {
-  "title": "[Global] Plugsky free LLM API: 100 requests and 50,000 tokens a day for new accounts, 500 and 250,000 for older ones",
-  "highlight": "Sign up with no card and get two API keys for an OpenAI-compatible endpoint serving plugsky-micro and plugsky-lite. Accounts created from 2 November 2026 get 100 requests and 50,000 tokens a day with one concurrent request; older accounts keep 500 requests and 250,000 tokens with two. Both are capped at 30 RPM.",
+  "title": "Plugsky free API: 21 requests per 5-hour window",
+  "highlight": "Sign up with no card and get two API keys for an OpenAI-compatible endpoint serving plugsky-micro and plugsky-lite; accounts created from 2 November 2026 actually get about 21 requests and 10,400 tokens per rolling 5-hour window, with 100 requests and 50,000 tokens a day only as the reference, while older accounts keep about 105 requests and 52,000 tokens per window, both at one concurrent request and 30 RPM",
   "regions": "[Global] Sign up with an email, no card needed; the site lists no country restriction",
-  "value": "Free API (100 requests / 50,000 tokens a day for new accounts)",
+  "value": "Free API: about 21 requests and 10,400 tokens per rolling 5-hour window",
   "content": "The Free plan costs $0, needs no card and includes two API keys for plugsky-micro and plugsky-lite, 30B total parameters with about 3B active and a per-request ceiling of 32K input and 2K output. The endpoint is fully OpenAI-compatible at https://plugsky.com/v1 (api.plugsky.com/v1 also answers) with streaming, tool calling and JSON mode. Allowances differ by account age: accounts created from 2 November 2026 get 100 requests and 50,000 tokens a day with one concurrent request, while earlier accounts keep 500 requests and 250,000 tokens with two until the provider finishes migrating them. Both are limited to 30 RPM, reset at 00:00 UTC and return 429 when exhausted. The privacy policy states prompts and completions are not used to train models.",
-  "conditions": "The free tier needs no card; create a key and call it. New accounts get 100 requests and 50,000 tokens a day with one concurrent request, older ones 500 requests and 250,000 tokens with two. Both are capped at 30 RPM and at 32K input and 2K output per request, and the free tier only exposes micro and lite.",
+  "conditions": "The free tier needs no card; verify the email to unlock key creation and you get two keys per account; limits run on a rolling 5-hour window, so accounts created from 2 November 2026 get about 21 requests and 10,400 tokens per window with 100 requests and 50,000 tokens as the daily reference, while older accounts get about 105 requests and 52,000 tokens per window against 500 and 250,000; one concurrent request for new accounts and two for older ones, 30 RPM either way, and 32K input and 2K output per request; at the limit the account pauses and resumes as the window rolls, and free accounts are not deleted for inactivity; only plugsky-micro and plugsky-lite are included.",
   "steps": [
    "Sign up at plugsky.com with an email (Google sign-in also works) and open Dashboard then API keys",
    "Create a key and set your client's base_url to https://plugsky.com/v1",
    "Send one test request each to plugsky-micro and plugsky-lite",
    "Watch daily usage in the Dashboard or GET /v1/plugsky/usage, keeping 30 RPM and the daily cap in mind"
   ],
-  "risk": "New accounts get a fifth of the old allowance, with no date for levelling them; the free tier has only 30B-class micro and lite models, with 32K input and 2K output per request, so long documents get cut; the site is new and quotas and terms may change.",
+  "risk": "The daily 100 requests and 50,000 tokens are split across a rolling 5-hour window, so a burst meets about 21 requests and 10,400 tokens before the account pauses until the window rolls, and older accounts face the same logic at about 105 requests and 52,000 tokens; the free tier carries only micro and lite models, two keys and a 32K input and 2K output ceiling per request; the site is young, so allowances and terms can change.",
   "source": "Plugsky official pricing page (read 2026-11-23: Free $0, no card, new accounts 100 requests / 50,000 tokens / 1 concurrent, older 500 / 250,000 / 2, 30 RPM, 32K input / 2K output) + official FAQ and privacy policy (no training, anti-abuse logs on free-tier failover) + official docs (base_url) + live GET /v1/models returning 39 models with micro and lite on the free tier (2026-11-23)"
  },
  "merkium-free-llm-api": {
@@ -15626,6 +15626,56 @@
    "For other tools, create a key with dl api-key <name> or at dl.new/keys and paste it into the client",
    "Watch counted and real usage for the week at dl.new/usage",
    "At the limit, wait for the Monday 00:00 UTC reset or move to a paid plan"
+  ],
+  "source": "Added by the site editor, 2026-12-24"
+ },
+ "kilo-code-free-models": {
+  "title": "Kilo Code free models: Nemotron 3.5 Super VL and 3 Ultra",
+  "highlight": "The official free-models page currently lists two models at $0 input and $0 output, Nemotron 3.5 Super VL and Nemotron 3 Ultra, with a 1M maximum context; the list is live, generated from Kilo model pricing, so an upstream price change or removal alters it",
+  "value": "Two free models, Nemotron 3.5 Super VL and Nemotron 3 Ultra, up to 1M context",
+  "conditions": "Free models are the ones Kilo currently hosts at zero input and zero output pricing, and the page states the list updates from live model data while hosted promotions can end; besides picking a model, Auto Free (kilo-auto/free) routes requests to whichever free models are available; free models also serve background tasks such as session titles and context summaries, which otherwise consume credits; the page currently lists two free models out of a 164-model catalog.",
+  "regions": "[Global] kilo.ai, with one Kilo account across the VS Code and JetBrains extensions, the CLI and the cloud Reviewer",
+  "risk": "The free list is dynamic: the page is generated from live pricing and the docs say hosted promotions can end, so it can shrink to one model or none without notice; Auto Free may route requests to providers that log prompts and use them to improve their services, and the docs say not to submit personal or confidential data there, especially since it may route to NVIDIA free endpoints that log usage for trial evaluation; background tasks consume credits by default unless you switch them to a free model; availability follows upstream pricing, so what is free today may be priced tomorrow.",
+  "content": "Kilo Code is a coding agent that runs in VS Code, JetBrains, a CLI and the cloud, and it keeps a small set of hosted models at zero input and zero output pricing. The official free-models page currently lists two of them, Nemotron 3.5 Super VL and Nemotron 3 Ultra, with a maximum context of 1M, alongside a 164-model catalog and a note that the list is generated from live model data. That last part is the catch: hosted promotions can end, so a free model can be repriced or removed and the page follows within the same data the app uses. The easier entry point is Auto Free, the kilo-auto/free tier that routes each request to whichever free model is available, but the docs attach a warning to it, since it may route to providers that log prompts and use them to improve their services, NVIDIA free endpoints among them, and they say plainly not to submit personal or confidential data on that path. Background work such as session titles and context summaries also spends credits unless you point it at a free model.",
+  "steps": [
+   "Install the Kilo Code extension for VS Code or JetBrains, or the CLI, and sign in to a Kilo account",
+   "Type free in the model picker and choose a model labelled (free), or use Auto Free through kilo-auto/free",
+   "Point background tasks such as titles and summaries at a free model too, since they spend credits otherwise",
+   "Check kilo.ai/landing/free-models periodically, because an upstream price change updates the list"
+  ],
+  "source": "Added by the site editor, 2026-12-24"
+ },
+ "render-15-credit-gitpush2027": {
+  "title": "Render: 15 USD credits with code GITPUSH2027",
+  "highlight": "A holiday offer from the 23 December blog: enter GITPUSH2027 under Billing then Credit Balance in the Render Dashboard and a new or free-tier workspace gets 15 USD of credits against its whole bill, compute and bandwidth included",
+  "value": "15 USD in credits with the code GITPUSH2027, for new or free-tier workspaces",
+  "conditions": "Open to workspaces that are new or were on the free tier; one redemption per person with a limited total number of redemptions; redeem by 2027-01-02 23:59 Pacific; a payment method must be added first, since the official steps say to add one if none is on file; credits are applied to the bill at the end of the monthly billing period and cover the whole workspace bill including compute and bandwidth; credits expire two months after redemption; usage beyond the credits or after they expire is charged to the payment method.",
+  "regions": "[Global] Render, redeemed in the dashboard; a payment method must be on file first",
+  "risk": "A card is required to redeem, and once the credits run out or expire two months later the same services bill at list price, which the blog states plainly; suspend or delete paid services when done; one redemption per person and a limited total mean it can run out; only new or previously free-tier workspaces qualify; the blog frames 15 USD as roughly a paid web service from 7 USD a month plus a paid Postgres from 6 USD a month for a month, so treat it as a short runway rather than a lasting free tier.",
+  "content": "Render published a holiday credit offer on 23 December: apply the code GITPUSH2027 in the dashboard by 2 January 2027 and a new workspace, or one that was on the free tier, receives 15 USD of credits. They apply to the whole workspace bill, compute and bandwidth alike, which on a Hobby workspace with no monthly fee covers a paid web service and a paid database for about a month. The conditions are the part to read. A payment method has to be on file before redeeming, one person gets one redemption, the total number of redemptions is limited, credits expire two months after redemption, and Render charges the card for usage that exceeds the credits or continues after they expire. Their own closing advice is the right habit here: suspend or delete the paid services you no longer need.",
+  "steps": [
+   "Create a workspace in the Render dashboard, or switch to one still on the free tier",
+   "Open Billing and add a payment method if none is on file",
+   "Scroll to Credit Balance, enter GITPUSH2027 and click Apply",
+   "Pick a repository and deploy; the credits come off the monthly bill",
+   "Suspend or delete the paid web service or database once you are done"
+  ],
+  "source": "Added by the site editor, 2026-12-24"
+ },
+ "sybil-free-inference-until-2027": {
+  "title": "Sybil: all open-model inference free until 2027-01-01",
+  "highlight": "The pricing page states that usage is free until January 1, 2027 at 9:00 AM Pacific Time and that there is no free plan afterwards; the catalog holds over a hundred open-weight models, most of them checkpointed so the first request wakes them",
+  "value": "Every open model free to call until 2027-01-01 09:00 PT",
+  "conditions": "The promotion runs until 2027-01-01 09:00 Pacific, with every model free in chat and from the API while requests still show on the Usage page without being charged; after that a plan or credits are required and the terms say there is no free plan; paid plans start at Starter $20 a month with $60 of usage and Pro $100 a month with $400; models are marked Live, Checkpointed (asleep, woken by the first request), On demand (first request may take minutes) or Coming soon; the API is OpenAI-compatible at api.hub.sybil.com/v1 with model ids from GET /v1/models; whether signup needs a card is unverified, since the docs only say to sign up with email or Google and the signup page would not load.",
+  "regions": "[Global] sybil.com, sign up with email or Google; operated by Manifold Labs, Inc. of the United States",
+  "risk": "This is a limited promotion rather than a free tier: after 2027-01-01 09:00 Pacific you must pay, and the terms say there is no free plan; the Billing docs state that requests which are not paid for may be stored while the free promotion runs, so keep private data, company code and customer material out; whether signup needs a card is unverified, so do not assume no card is needed; most catalog models are checkpointed and wake on the first request, and on-demand models may take minutes; the counterparty is Manifold Labs, Inc., and the terms do not name a state.",
+  "content": "Sybil serves open-weight models behind one OpenAI-compatible API, and its pricing page makes the current offer plain: usage is free until January 1, 2027 at 9:00 AM Pacific Time, and from then a plan or credits pay for usage, with no free plan. While the promotion runs every model is free in chat and from the API, and requests still appear on the Usage page so you can see what you would have spent. Two cautions matter more than the price. The Billing documentation says requests that are not paid for may be stored while the free promotion runs, so this is not a place for private data or company code. And whether signup requires a card is unverified: the docs only describe signing up with email or Google, and the signup page would not load for checking. The catalog itself is large, with over a hundred open-weight models, most of them checkpointed so the first request wakes them and on-demand ones taking minutes, which shapes what the free window is actually good for: experiments and batch work rather than latency-sensitive apps.",
+  "steps": [
+   "Sign up at sybil.com with email or Google, with the card question unverified",
+   "Create an API key on the API keys page, which shows the full key once",
+   "Point your client at https://api.hub.sybil.com/v1 and use model ids from GET /v1/models",
+   "Call the models during the promotion, watching the Usage page without being charged",
+   "After 2027-01-01 09:00 Pacific, subscribe or buy credits to keep going"
   ],
   "source": "Added by the site editor, 2026-12-24"
  }
