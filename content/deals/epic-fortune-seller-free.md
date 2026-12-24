@@ -25,6 +25,7 @@ geo_restriction:
 - GLOBAL
 start: '2026-12-24'
 end: '2026-12-25'
+end_time: '00:00'
 conditions: '要一个 Epic Games 账号；商店页价格区实读为「Free, was $6.99, -100%. Sale ends 12/25/2026 at 12:00 AM GMT+8」，按钮是 Get，走 $0 结账即永久入库，不绑卡；免费窗口按 Epic 官方免费游戏接口为 2026-12-23 16:00Z 至 12-24 16:00Z，与商店页写的北京时间 12-25 00:00 一致；窗口一过就换下一款 Mystery Game。'
 steps:
 - 登录 Epic Games 账号（网页或客户端都行）

@@ -9,7 +9,7 @@ from __future__ import annotations
 import os
 import re
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, time as dtime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -527,10 +527,34 @@ def short_date(value: str | None) -> str:
     return f"{d.month}月{d.day}日" if d else ""
 
 
-def compute_status(deal: dict, today: date) -> str:
-    """active / expiring_soon（<=7 天）/ expired。"""
+def parse_end_clock(deal: dict) -> "dtime | None":
+    """条目可选的精确截止时刻（北京时间，"HH:MM"）。没写或写坏都返回 None。"""
+    raw = str(deal.get("end_time") or "").strip()
+    if not raw:
+        return None
+    m = re.fullmatch(r"(\d{1,2}):(\d{2})", raw)
+    if not m:
+        return None
+    h, mi = int(m.group(1)), int(m.group(2))
+    if 0 <= h <= 23 and 0 <= mi <= 59:
+        return dtime(h, mi)
+    return None
+
+
+def compute_status(deal: dict, today: date, now: datetime | None = None) -> str:
+    """active / expiring_soon（<=7 天）/ expired。
+
+    2026-12-24 Jun 拍板（Telegram 237642486 第 5 条）：带 end_time 的条目按精确时刻算——
+    Epic 连送那种「截止日 00:00 结束」的活动，当天 0 点就已经结束，不该整天显示「即将截止」。
+    不写 end_time 的条目完全走原来的口径（截止日当天仍算有效），900+ 条不受影响，网址不变。
+    """
     end = parse_date(deal.get("end", ""))
-    if end and end < today:
+    clock = parse_end_clock(deal)
+    if end and clock is not None:
+        moment = datetime.combine(end, clock, tzinfo=TZ)
+        if (now or now_local()) >= moment:
+            return "expired"
+    elif end and end < today:
         return "expired"
     if end and (end - today).days <= EXPIRING_DAYS:
         return "expiring_soon"

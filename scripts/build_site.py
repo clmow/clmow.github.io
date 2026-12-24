@@ -11476,7 +11476,7 @@ def main() -> None:
     today = today_local()
 
     for deal in deals:
-        deal["status"] = compute_status(deal, today)
+        deal["status"] = compute_status(deal, today, now_local())
 
     # 单条数据有问题只暂停这一条，不拖停整站（2026-12-07 停站护栏批）：
     # 数据硬伤（枚举 / 必填 / 日期 / 外链协议 / steps 类型）与描述不合格 → 整条暂停（中英都不出）；

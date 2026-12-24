@@ -2461,19 +2461,19 @@
   "source": "OpenAI official API docs (API credits for ChatGPT subscribers) + ChatGPT Business release notes (2026-10-28) + Korean Naver blog walkthrough (2026-10-31)"
  },
  "capy-free-local-agent": {
-  "title": "[Global] Capy: desktop coding agent with a $0 plan, 100 reviews a month and three free models",
+  "title": "Capy: $0 plan, 100 reviews a month, 4 free models",
   "highlight": "Runs on your own computer, plugs into the ChatGPT / Copilot / SuperGrok plan you already pay for, and the Free tier includes 100 review credits a month with unlimited members.",
   "regions": "[Global] The free plan runs on your own computer; cloud machines and Capy-hosted models are paid",
   "value": "Free plan $0 (100 reviews/month)",
   "content": "A desktop AI coding agent: once installed it opens threads, writes code, runs commands and reviews code on your own machine or its cloud machines. The pricing page lists Free at $0 with the agent on your computer, your own subscriptions and keys, 100 review credits a month, unlimited members and one subscription per organisation. Low, Medium and High reviews cost 1, 5 and 10 credits, so 100 is about 20 Medium reviews. The launch post adds that Particle-1, DeepSeek V4.1 Flash and GLM 5.3 are free on every plan and a comment earns a month of Lite, neither of which is on the pricing page, so follow the app. Free uses local compute without machine minutes, and credits start only with cloud machines or hosted models (Lite: 30,000 machine minutes and $20 of model credit, $1 for the first week).",
-  "conditions": "The free plan needs your own ChatGPT (Codex), Copilot or SuperGrok subscription or API key; local only with no cloud machine minutes; 100 review credits reset monthly without accumulating; the three free models and comment bonus are announced rather than listed, so follow the app.",
+  "conditions": "The free plan needs your own ChatGPT (Codex), Copilot or SuperGrok subscription or API key; local only with no cloud machine minutes; 100 review credits reset monthly without accumulating; per the pricing-page FAQ the four free models are Particle-1, free everywhere with no ads, plus DeepSeek V4.1 Flash 1214, DeepSeek V4.1 Flash 1017 and GLM-5.3-Flash, which are free only in the US, Canada, UK and Australia, carry a small ad card above the composer (never in code, pull requests or replies) and run only in conversation threads; none of the four has zero data retention.",
   "steps": [
    "Download the macOS / Windows / Linux app at capy.ai/download and sign in",
    "Connect your ChatGPT (Codex), Copilot or SuperGrok subscription or API keys under Settings → Models",
    "Pick your own computer as the machine, open a thread and hand over the task; choose Low / Medium / High when you want a review"
   ],
-  "risk": "The free plan is local only and depends on your own model subscription, so nothing continues in the cloud. The free models and the free Lite month appear only in the launch post and can be withdrawn.",
-  "source": "Capy official pricing page and docs.capy.ai (checked 2026-11-19) + X @okeyccronald launch post (2026-11-19)"
+  "risk": "The free plan is local only and depends on your own model subscription, so nothing continues in the cloud. Of the four free models only Particle-1 works everywhere; the other three are limited to the US, Canada, UK and Australia and carry an ad card; none of the four has zero data retention, so keep sensitive code out or switch to a paid ZDR model or your own API key; Capy can change the free lineup at any time, so follow the app.",
+  "source": "Capy official pricing page read 24 December 2026 (Free tier lists \"4 unlimited free models\"; FAQ: \"Particle-1 is free everywhere with no ads, and DeepSeek V4.1 Flash 1214, DeepSeek V4.1 Flash 1017 and GLM-5.3-Flash are free in the United States, Canada, United Kingdom and Australia, supported by a small ad card above the composer and never in code, pull requests or replies… None of the 4 free models have zero data retention\") plus the X @okeyccronald launch post (19 November 2026) as background only"
  },
  "tesseract-free-desktop-agent": {
   "title": "[Global] Tesseract: a free desktop AI agent that turns one sentence into a deck, site, logo or video",
@@ -11457,20 +11457,20 @@
   "source": "Google Colab official FAQ"
  },
  "lightning-ai-free-gpu-hours": {
-  "title": "[Global] Lightning AI free tier: one free CPU Studio, 50GB storage, 4-hour restarts",
-  "highlight": "The free tier gives one CPU Studio with VS Code and JupyterLab in the browser plus 50GB of persistent storage and no card; the free Studio restarts every 4 hours, so it suits short sessions rather than an always-on server",
+  "title": "Lightning AI: 1 free CPU Studio, first 10GB storage free",
+  "highlight": "The free tier gives one CPU Studio with VS Code and JupyterLab in the browser and needs no card; only the first 10GB of storage is free, beyond that it bills at $0.10/GB-month, and the free Studio restarts every 4 hours, so it suits short sessions rather than an always-on server",
   "regions": "[Global] Runs in the browser; GPUs are not part of the free tier",
-  "value": "One free CPU Studio (50GB persistent storage)",
-  "content": "Lightning AI is a browser-based development platform: a Studio is a container with VS Code or JupyterLab attached. The free tier gives one CPU Studio with 50GB of persistent storage and needs no card, which is enough for small scripts, notebooks and course work. The catch is the 4-hour restart: the free Studio is recycled every four hours, so anything long-running has to checkpoint and the environment resets. GPUs are billed hourly and are not part of the free tier, so treat this as a free dev box, not free GPU hours.",
-  "conditions": "No card for the free tier, one CPU Studio per account with 50GB of persistent storage; the free Studio restarts every 4 hours; GPU instances are billed hourly and are not free; more compute needs a card and a paid plan.",
+  "value": "One free CPU Studio (first 10GB of storage free)",
+  "content": "Lightning AI is a browser-based development platform: a Studio is a container with VS Code or JupyterLab attached. The free tier gives one CPU Studio and needs no card, which is enough for small scripts, notebooks and course work. Storage is where the free tier stops being free: the comparison table lists 10GB of free storage on every plan, with additional storage at $0.10/GB-month, and the total persistent-storage cap is 50GB on the pricing page while the billing FAQ says 200GB, so check the workspace. The free Studio is also recycled every four hours, so anything long-running has to checkpoint and the environment resets. GPUs are billed hourly and are not part of the free tier, so treat this as a free dev box, not free GPU hours.",
+  "conditions": "No card for the free tier, one CPU Studio per account; only the first 10GB of storage is free and beyond that it bills at $0.10/GB-month; the two official pages disagree on the total persistent-storage cap (50GB on the pricing page, 200GB in the billing FAQ), so follow what the workspace shows; the free Studio restarts every 4 hours; GPU instances are billed hourly and are not free.",
   "steps": [
    "Sign up at lightning.ai with an email, no card needed",
    "Create a Studio on a CPU instance",
-   "Work in the browser VS Code or JupyterLab; files persist in the 50GB storage",
+   "Work in the browser VS Code or JupyterLab; files persist in storage, with the first 10GB free",
    "Remember the free Studio restarts every 4 hours, so checkpoint long jobs",
    "GPUs need a card and a paid plan; the free tier has none"
   ],
-  "risk": "The free Studio restarts every 4 hours and long jobs get cut, so checkpoint your work; 50GB is the persistent storage cap; GPUs are always billed, so this is not free GPU hours; the environment resets on restart, so keep dependencies in a setup script.",
+  "risk": "Only the first 10GB of storage is free, not the whole 50GB, and beyond that it bills at $0.10/GB-month; the two official pages disagree on the total cap (50GB on the pricing page, 200GB in the billing FAQ), so follow what the workspace shows; the free Studio restarts every 4 hours and long jobs get cut, so checkpoint your work; GPUs are always billed, so this is not free GPU hours; the environment resets on restart, so keep dependencies in a setup script.",
   "source": "Lightning AI official pricing page (rechecked 22 December 2026: one free CPU Studio, 50GB persistent storage, restarts every 4 hours, no card; GPUs billed hourly). The earlier \"5 credits on signup plus 25 with a card, about 50 GPU hours\" wording could not be found on the official page and has been replaced."
  },
  "modal-starter-30-free-compute": {

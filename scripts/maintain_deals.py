@@ -428,7 +428,7 @@ def main() -> int:
 
     archived, pruned = 0, []
     for deal in deals:
-        deal["status"] = compute_status(deal, today)
+        deal["status"] = compute_status(deal, today, now_local())
         if deal["status"] == "expired":
             archived += 1
         # 过期条目一律保留：pruned 恒为空，不做任何删除（SEO 长尾需要长期收录）。

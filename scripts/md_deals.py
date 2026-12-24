@@ -93,7 +93,7 @@ DEAL_KEYS = frozenset({
     "cn_roaming", "free_sms_roam", "long_term_keep", "annual_keep_cost", "annual_keep_cost_en",
     "online_activation", "local_kyc", "euicc_compat", "euicc_note", "euicc_note_en",
     "euicc_source", "comm_note", "comm_note_en", "comm_source", "comm_verified", "start",
-    "end", "body", "conditions", "steps", "risk", "source_url", "last_verified", "draft",
+    "end", "end_time", "body", "conditions", "steps", "risk", "source_url", "last_verified", "draft",
     "title_en", "value_en", "highlight_en", "regions_en", "body_en", "conditions_en",
     "steps_en", "risk_en",
     # 2026-12-16 英文详情页重写：首屏快答 / FAQ 问答（FAQPage 同源）/ 英文核验日（中文页不动）
@@ -112,7 +112,7 @@ DEAL_STRING_LISTS = ("steps", "steps_en", "platform_requirement", "geo_restricti
 # 注：url / title / category / value / highlight / regions / conditions / body / risk / cost / value_tier
 # 是必填项，空值不会走到这里；steps 为空时保持原步骤（写空 = 不想改，不是删步骤）。
 CLEARABLE = (
-    "start", "end", "comm_verified",
+    "start", "end", "end_time", "comm_verified",
     "shots",  # 详情页配图（2026-12-12 进 CMS）：在表单里清空 = 把这一条的图删掉
     "meta_desc",  # 手写的 meta description（英文用 meta_desc_en，见下）
     "aff_url",  # 连带清 affiliate（见 main）
@@ -330,6 +330,8 @@ def load_md_deals() -> tuple[list[tuple[dict, dict, dict]], list[tuple[str, str,
             "regions": _s(meta.get("regions")),
             "start": _s(meta.get("start")),
             "end": _s(meta.get("end")),
+            # 2026-12-24 Jun 拍板：可选的精确截止时刻（北京时间 HH:MM），只有写了才按时刻判状态
+            "end_time": _s(meta.get("end_time")),
             "content": re.sub(r"\s+\n", "\n", body).strip(),
             "conditions": _s(meta.get("conditions")),
             "steps": _steps(meta.get("steps")),

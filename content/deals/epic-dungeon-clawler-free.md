@@ -25,6 +25,7 @@ geo_restriction:
 - GLOBAL
 start: '2026-12-23'
 end: '2026-12-24'
+end_time: '00:00'
 conditions: '要一个 Epic Games 账号；商店页按钮是 Get，走 $0 结账即永久入库，不绑卡；免费窗口按 Epic 官方免费游戏接口为 2026-12-22 16:00Z 至 12-23 16:00Z，即北京时间 12-23 00:00 到 12-24 00:00；窗口一过就换下一款 Mystery Game。'
 steps:
 - 登录 Epic Games 账号（网页或客户端都行）
