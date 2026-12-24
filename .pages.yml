@@ -95,6 +95,7 @@ content:
         options:
           placeholder: 搜索或选择条目
           values:
+            - { value: "dlnew-free-weekly-deepseek-tokens", label: "[全球]dl.new免费档：每周1000万DeepSeek tokens，免绑卡 · dlnew-free-weekly-deepseek-tokens" }
             - { value: "openorange-sunport-free-trial", label: "[全球]OpenOrange Sunport免费试用：免绑卡，验证账号即开 · openorange-sunport-free-trial" }
             - { value: "google-conversational-agents-trial-credits", label: "[全球]Google Dialogflow CX试用金：$600+$1,000，12个月 · google-conversational-agents-trial-credits" }
             - { value: "sambanova-cloud-free-tier", label: "[全球]SambaNova Cloud免费档：每模型每天20万token，免绑卡 · sambanova-cloud-free-tier" }
