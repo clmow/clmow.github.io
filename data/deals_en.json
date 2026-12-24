@@ -15528,5 +15528,21 @@
    "Decide before the trial ends whether to convert; change the plan or walk away if not"
   ],
   "source": "Added by the site editor, 2026-12-24"
+ },
+ "yugabyte-aeon-serverless-postgres-free": {
+  "title": "YugabyteDB Aeon: free Postgres, 1 vCPU, 8 GiB",
+  "highlight": "The official docs state one free Serverless Postgres cluster per organization with 1 vCPU and 8 GiB, no credit card; 2 vCPU / 16 GiB is the paid Medium size, and the docs give no storage figure, so the console decides",
+  "value": "Free tier: one Serverless Postgres cluster with 1 vCPU and 8 GiB",
+  "conditions": "The free tier is one Serverless cluster per organization with 1 vCPU and 8 GiB, no credit card; the size list is Small 1 vCPU/8 GiB (exactly the free allowance), Medium 2 vCPU/16 GiB, Large 4 vCPU/32 GiB, plus Custom; a larger size or a second cluster requires a billing profile first; one Serverless account per organization, created with your first cluster; the docs give no storage limit, so the console is the reference.",
+  "regions": "[Global] The official region table includes Singapore (AWS ap-southeast-1, Azure southeastasia, GCP asia-southeast1); that table covers Aeon as a whole, and the regions available to Serverless are what the create wizard offers",
+  "risk": "Official ToS: Yugabyte may delete a free-tier account and its data if it has not been accessed for 14 days, the first risk here; the free allowance is one cluster of 1 vCPU / 8 GiB, so Medium 2 vCPU/16 GiB or a second cluster needs a paid billing profile; the docs give no storage limit, so the console decides; the database password appears only in the credentials file downloaded at creation and the console never shows it again.",
+  "content": "YugabyteDB Aeon runs a managed PostgreSQL service called Serverless Postgres, and its docs state the free tier plainly: one cluster per organization with 1 vCPU and 8 GiB of RAM, and no credit card required. The size list starts at Small, which is exactly that free allowance of 1 vCPU and 8 GiB; Medium at 2 vCPU and 16 GiB, Large at 4 vCPU and 32 GiB, and Custom are paid, and choosing any of them or adding a second cluster prompts for a billing profile first. The docs give no storage figure, so the console is the reference. The main risk is not usage but absence: the terms of service say Yugabyte may delete a free-tier account and the data in it if the account has not been accessed for 14 days.",
+  "steps": [
+   "Sign up to YugabyteDB Aeon with an email address and click Start free",
+   "Your first Serverless cluster creates the organization Serverless account; keep the default Small size of 1 vCPU and 8 GiB",
+   "Add your own IP as a trusted address under Network Access rather than 0.0.0.0/0",
+   "Download and keep the credentials file, then connect with psql using the string the console gives"
+  ],
+  "source": "Added by the site editor, 2026-12-24"
  }
 }
