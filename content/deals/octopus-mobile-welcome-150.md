@@ -1,5 +1,5 @@
 ---
-title: '[港区]手机八达通新客迎新HK$150增值额：加卡+单笔HK$100消费+登记（至2027/1/3）'
+title: '[港区]手机八达通迎新：HK$150+单笔HK$100（1/3 前）'
 url: octopus-mobile-welcome-150
 category: bank
 link: https://www.octopuscards.com/onlineform/promotion/general/registration/tc/step1.jsp?promotionRegRefCode=202611MO
