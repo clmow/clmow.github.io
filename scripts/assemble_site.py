@@ -22,8 +22,16 @@ ROOT = Path(__file__).resolve().parent.parent
 EXCLUDE_TOP = {
     ".git", "node_modules", "build", "dist", "reports", "tmp", "measure", ".notes", "_fetch",
     ".astro", "src", "package.json", "package-lock.json", "astro.config.mjs",
+    # 2026-12-24：内部文档与源码不该随站发布（线上实测 /AGENTS.md、/scripts/*.py、/content/*.md 都是 200）。
+    # 只排除「构建期用、运行时没人 fetch」的：前端 JS 只 fetch /data/details/ 与 /data/search-index.*，
+    # data/deal-ids.json（投票 GAS 白名单）、data/meta.json、data/redirects.json 继续发布。
+    ".github", "docs", "scripts", "content",
 }
-EXCLUDE_REL = {"data/sources.json", "data/guides-published.json"}
+EXCLUDE_REL = {
+    "data/sources.json", "data/guides-published.json",
+    "data/deals.json", "data/deals_en.json", "data/guides.zh.json", "data/guides.en.json",
+    "AGENTS.md", "CLAUDE.md", "README.md", ".pages.yml", ".gitignore",
+}
 EXCLUDE_NAMES = {"__pycache__", ".DS_Store"}
 EXCLUDE_SUFFIX = {".pyc", ".pyo"}
 
