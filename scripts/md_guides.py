@@ -1255,7 +1255,8 @@ def _toc_short(title: str) -> str:
 
 
 def _game_toc_nodes(ids: list[str], deals: dict[str, dict], today: str,
-                    anchors: set[str] | frozenset = frozenset()) -> list[dict]:
+                    anchors: set[str] | frozenset = frozenset(),
+                    ended_ids: set[str] | frozenset = frozenset()) -> list[dict]:
     """按日期分组的目录树：年 → 月 → 日 → 条目（新在前；同一天保持正文顺序）。
 
     叶子只带数据，标题中英都取条目的（英文标题缺失时退回中文，与站内其它卡片同口径）。
@@ -1280,7 +1281,7 @@ def _game_toc_nodes(ids: list[str], deals: dict[str, dict], today: str,
                       _toc_short((en_index.get(did) or {}).get("title")
                                  or (en_index.get(did) or {}).get("title_en")
                                  or d.get("title") or did)),
-            "ended": bool(_iso_ok(end) and end < today),
+            "ended": bool((_iso_ok(end) and end < today) or did in ended_ids),
         }
         mo = years.setdefault(y, {"key": y, "label": (f"{y} 年", y), "months": {}})["months"]
         md_ = mo.setdefault(m, {"key": f"{y}-{m}",
@@ -1373,7 +1374,13 @@ def _attach_game_toc(sections: list[dict], deal_id: str, extra_deals: list[str],
         return
     today = _today_iso()
     anchors: set[str] = set()
+    ended_ids: set[str] = set()
     for sec in sections:
+        # 2026-12-24 Jun：规则是「移进『已结束』就加删除线」，所以判据取小节标题，
+        # 不只靠 end < today（Epic 日更那种 00:00 截止的条目，end 当天还没过完就判不出来）。
+        h2 = sec.get("h2") or ("", "")
+        sec_ended = any("已结束" in _s(x) for x in h2) or any(
+            _s(x).strip().lower() == "ended" for x in h2)
         for b in sec["blocks"]:
             if b["t"] != "list":
                 continue
@@ -1405,12 +1412,14 @@ def _attach_game_toc(sections: list[dict], deal_id: str, extra_deals: list[str],
                     anchors.add(anchor)
                 it["game"] = did
                 it["anchor"] = anchor
-                it["ended"] = bool(_iso_ok(end) and end < today)
+                it["ended"] = bool((_iso_ok(end) and end < today) or sec_ended)
+                if it["ended"]:
+                    ended_ids.add(did)
                 b["cls"] = "gtc-games"
     ids: list[str] = []
     _collect_ids([b for sec in sections for b in sec["blocks"]], ids)
     order = [x for x in ([deal_id] + list(extra_deals)) if x] + [x for x in dict.fromkeys(ids)]
-    nodes = _game_toc_nodes(order, deals, today, anchors)
+    nodes = _game_toc_nodes(order, deals, today, anchors, ended_ids)
     for b in blocks:
         b["nodes"] = nodes
 
