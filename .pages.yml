@@ -95,6 +95,8 @@ content:
         options:
           placeholder: 搜索或选择条目
           values:
+            - { value: "usmobile-free-trial-30d", label: "[美区]US Mobile免费试用30天：30GB+无限通话 · usmobile-free-trial-30d" }
+            - { value: "mint-mobile-free-trial-7d", label: "[美区]Mint免费试用7天：250MB/250分钟/250条短信 · mint-mobile-free-trial-7d" }
             - { value: "snapdeploy-free-tier", label: "[全球]SnapDeploy免费档：4个容器，每月100容器小时 · snapdeploy-free-tier" }
             - { value: "orkestr-starter-free", label: "[全球]orkestr免费档：€0，1个项目+300构建分钟 · orkestr-starter-free" }
             - { value: "fizz-free-trial-15d", label: "[加区]Fizz免费试用：15天3GB eSIM，免绑卡 · fizz-free-trial-15d" }
