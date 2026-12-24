@@ -15448,5 +15448,53 @@
    "Finish before 00:00 Beijing on 25 December; you can download it any time afterwards"
   ],
   "source": "Added by the site editor, 2026-12-24"
+ },
+ "fizz-free-trial-15d": {
+  "title": "Fizz free trial: 15 days and 3GB on eSIM, no card",
+  "highlight": "Fizz in Canada gives a free trial of 15 days and 3GB, eSIM only, with no payment method and no number transfer; it ends when the days or the data run out, and Quebec is excluded",
+  "value": "15 days and 3GB of free mobile data on eSIM",
+  "conditions": "eSIM only, so the phone must support it; 15 days or 3GB, whichever comes first, and no add-ons or pay-as-you-go during the trial; no payment method and no number transfer, with a temporary number while your own line keeps working; only for people who have never had a Fizz mobile plan or joined the trial; Quebec is excluded and the address must be inside the subscription zone.",
+  "regions": "[Canada] Canada only, Quebec excluded; your home address has to sit inside the subscription zone where the trial is offered",
+  "risk": "It is 15 days and 3GB and stops the moment either runs out, with no top-ups during the trial; Quebec is excluded; it needs an eSIM-capable phone, so a physical SIM will not work; subscribing afterwards ends the trial immediately, the unused part does not carry over and you get a new eSIM; the trial gives a temporary number, so keeping your own number means a normal transfer.",
+  "content": "Fizz, Videotron's flanker brand in Canada, runs a free trial that is unusually clean: fifteen days and 3GB of mobile data, eSIM only, with no payment method and no number transfer. You get a temporary number while your current line keeps working, and the trial ends automatically at fifteen days or when the 3GB is gone, whichever comes first. Nothing can be bought during it, so there is no way to overspend, and there is nothing to cancel. The catches are eligibility and geography: only people who have never had a Fizz plan or joined the trial, the address has to be inside the subscription zone, and Quebec is excluded.",
+  "steps": [
+   "Open the free-trial page on fizz.ca and check that your province is included (Quebec is not)",
+   "Sign up with an email, pick the trial plan and install the eSIM on a compatible phone",
+   "The clock starts at activation: 15 days or 3GB, whichever runs out first",
+   "To continue, move to a paid plan; whatever is left of the trial does not carry over"
+  ],
+  "source": "Added by the site editor, 2026-12-24"
+ },
+ "orkestr-starter-free": {
+  "title": "orkestr Starter is €0: 1 project, 300 build minutes, 100GB",
+  "highlight": "EU-hosted orkestr has a €0 Starter: one project and environment, 300 build minutes and 100GB of bandwidth a month, with custom domains, auto-SSL and deploy on git push; the catch is that it sleeps when idle",
+  "value": "Starter €0: one project, 300 build minutes, 100GB bandwidth",
+  "conditions": "Starter is €0: one project and environment; Postgres or Redis add-on, custom domain with auto-SSL and auto-deploy on git push included; 300 build minutes and 100GB of bandwidth a month; sleeps when idle, so the first visit is a cold start; always-on, extra projects and team seats need Pro at €15 per seat a month (€149 a year, 17% off).",
+  "regions": "[Global] Sign up online; data is hosted in the EU and the page says GDPR by design",
+  "risk": "The free plan sleeps when idle, so the first visit pays a cold start; it is limited to one project and environment, and a second project needs Pro; the 300 build minutes and 100GB of bandwidth are hard monthly allowances; always-on is a Pro feature, so the free plan cannot run 24/7.",
+  "content": "orkestr is an EU-hosted platform that sells two things on one account: always-on apps billed per seat and pay-as-you-go agent sandboxes. Its Starter plan costs €0 and is genuinely usable for a small project: one project and environment, a Postgres or Redis add-on, a custom domain with automatic SSL, deploys on git push, 300 build minutes and 100GB of bandwidth a month. The limits are the shape of the plan rather than a trial: it sleeps when idle, so the first request after a quiet spell waits for a cold start, there is only one project, and always-on plus team seats start at Pro for €15 per seat a month.",
+  "steps": [
+   "Sign up at orkestr.eu (EU-hosted)",
+   "Create one project, connect the repository and deploy on git push",
+   "Add Postgres or Redis from the project if you need a database",
+   "Point a custom domain at it; the SSL certificate is issued automatically"
+  ],
+  "source": "Added by the site editor, 2026-12-24"
+ },
+ "snapdeploy-free-tier": {
+  "title": "SnapDeploy: 4 containers, 100 container-hours a month",
+  "highlight": "The official free-tier page states up to 4 containers per account, 100 container-hours a month, no credit card and no trial clock; the catch is a container sleeps after about 15 minutes without traffic and takes 60-90 seconds to wake",
+  "value": "Free tier: 4 containers and 100 container-hours a month",
+  "conditions": "No card and no trial clock; up to 4 containers per account, and only the Small size (512MB RAM, 0.25 vCPU) is free while Medium (2GB) and Large (4GB) need Always-On; 100 container-hours a month, shared across containers, refreshed monthly, sleeping time not counted; 5 deploys in any 12 hours (up to 10 a day, failures included); a container sleeps after about 15 minutes without traffic and takes 60-90 seconds to wake; sample apps are stopped an hour after deploy.",
+  "regions": "[Global] Sign up and go, with no card and no trial period; containers are AWS Fargate tasks, so which regions you can use follows the platform page",
+  "risk": "Free containers sleep after about 15 minutes without traffic and scripts, cron jobs or CI runners cannot wake them, only a browser visit does; deploys are capped at 5 per 12 hours and failures count; sample apps stop after an hour; Medium and Large sizes need paid Always-On, so the free tier is Small only; the 100 container-hours are shared per account, so several containers split them.",
+  "content": "SnapDeploy runs containers as AWS Fargate tasks, and its documentation states the free tier plainly: every account gets it, with no credit card and no trial clock. What you get is up to four containers, each with its own HTTPS address, running 100 container-hours a month in total, on the Small size of 512MB RAM and 0.25 vCPU. Deploys are capped at five in any 12 hours and ten a day, failures included. The trade is availability: a container sleeps after about fifteen minutes without traffic and answers with a 503 until a browser visit wakes it in 60 to 90 seconds, so scripts, cron jobs and CI runners cannot keep it up, and sample apps are stopped an hour after deploy.",
+  "steps": [
+   "Sign up to SnapDeploy with a GitHub account (the docs say no card is needed)",
+   "Connect a repository and deploy on the Small size",
+   "Check the Free tier page for the remaining container-hours and deploys this month",
+   "Move to Always-On only if you need it awake, since free containers sleep"
+  ],
+  "source": "Added by the site editor, 2026-12-24"
  }
 }
