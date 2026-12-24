@@ -112,7 +112,6 @@ content:
             - { value: "orkestr-starter-free", label: "[全球]orkestr免费档：€0，1个项目+300构建分钟 · orkestr-starter-free" }
             - { value: "fizz-free-trial-15d", label: "[加区]Fizz免费试用：15天3GB eSIM，免绑卡 · fizz-free-trial-15d" }
             - { value: "devin-free-with-chatgpt-2026", label: "[全球]Devin $0领$200额度，要连ChatGPT与GitHub · devin-free-with-chatgpt-2026" }
-            - { value: "epic-fortune-seller-free", label: "[全球]Epic免费领Fortune Seller，12-25 止，古董店肉鸽 · epic-fortune-seller-free" }
             - { value: "recoveryfox-wonderfox-christmas-2026", label: "[全球]RecoveryFox×WonderFox圣诞送5款正版软件：各1年授权，总值超$20… · recoveryfox-wonderfox-christmas-2026" }
             - { value: "cmlink-qoder-lite-free-month", label: "[多区]CMLink新购SIM送1个月Qoder Lite（价值$10，2027-01-18前… · cmlink-qoder-lite-free-month" }
             - { value: "antdigital-dtmaas-free-credits", label: "[中国区]蚂蚁数科DTMaaS大模型平台：免费版1,000 Credits，调20+模型 · antdigital-dtmaas-free-credits" }
@@ -135,8 +134,8 @@ content:
             - { value: "so-energy-50-referral", label: "[英区]So Energy 推荐奖：转户双方各拿 £50 账单抵扣 · so-energy-50-referral" }
             - { value: "agentphone-5-credit", label: "[全球]AgentPhone 新户送 $5 额度：够开一个月美/加本地号码，语音短信按量计费 · agentphone-5-credit" }
             - { value: "travesim-asia-1gb-100yen", label: "[全球]TRAVeSIM亚洲周游eSIM 1GB/7天100日元 · travesim-asia-1gb-100yen" }
-            - { value: "epic-bunnyhop-free", label: "[全球]Epic免费领Bunnyhop：原价$4.99的治愈系横版冒险（2027-01-01 … · epic-bunnyhop-free" }
             - { value: "ashampoo-burning-studio-2027-free", label: "[全球]Ashampoo Burning Studio 2027免费完整版（COMPUTER … · ashampoo-burning-studio-2027-free" }
+            - { value: "epic-bunnyhop-free", label: "[全球]Epic免费领Bunnyhop：原价$4.99的治愈系横版冒险（2027-01-01 … · epic-bunnyhop-free" }
             - { value: "115-life-18th-free-storage", label: "[中国区]115生活18周年免费领空间：最高205TB、长期有效 · 115-life-18th-free-storage" }
             - { value: "google-photos-frame-lifetime-free", label: "[全球]Google Photos Frame 终身解锁免费：CHRISTMASLAUNCH · google-photos-frame-lifetime-free" }
             - { value: "gemini-agent-free", label: "Gemini Agent 免费吗？哪国能用、大陆能用吗 · gemini-agent-free" }
@@ -184,7 +183,6 @@ content:
             - { value: "heydeer-free-code-review", label: "[全球]HeyDeer免费档：GitHub PR代码审查每月300 credits（首月1,0… · heydeer-free-code-review" }
             - { value: "wondering-heart-free", label: "[全球]Epic免费送Wondering Heart：21幅插画拼图（原价$4.99，至202… · wondering-heart-free" }
             - { value: "pinlody-midnight-gold-free", label: "[全球]Epic免费送$4.99音乐弹球PInlody Midnight Gold（至2027… · pinlody-midnight-gold-free" }
-            - { value: "ttpk-stove-free", label: "[全球]STOVE免费领TTPK：竖屏像素节奏动作（原价KRW 3,400，至2026-12-… · ttpk-stove-free" }
             - { value: "lenovo-legion-game-key-drops", label: "[全球]Lenovo Legion每月免费送Steam Key：12月还剩4场（常驻更新） · lenovo-legion-game-key-drops" }
             - { value: "wwxx-uk-free-subdomain", label: "[全球]wwxx.uk免费二级域名：.wwxx.uk/.kk5.uk任选，可接Cloudfla… · wwxx-uk-free-subdomain" }
             - { value: "jegotrip-xmas-free-1day-esim", label: "[全球]JegoTrip免费1天eSIM：58国每日限量、500MB高速 · jegotrip-xmas-free-1day-esim" }
@@ -217,7 +215,6 @@ content:
             - { value: "priorlabs-tabpfn-free-api", label: "[全球]Prior Labs TabPFN-4-Plus免费API：每日500万计算Token… · priorlabs-tabpfn-free-api" }
             - { value: "createos-sandbox-500-credits", label: "[全球]CreateOS Sandbox新号送500 credits：Firecracker微… · createos-sandbox-500-credits" }
             - { value: "glen-team-memory-free", label: "[全球]Glen团队共享记忆：前15,000条记忆免费（最多3人，Claude Code/Co… · glen-team-memory-free" }
-            - { value: "tencentcloud-openclaw-free-30d", label: "[中国区]腾讯云OpenClaw：免费1个月，迁移成功再续3个月 · tencentcloud-openclaw-free-30d" }
             - { value: "aliyun-wanzhizhi-ai-site-15", label: "[中国区]阿里云万小智AI建站首月15元：送2000灵感值+1年.CN域名（日常¥30/月） · aliyun-wanzhizhi-ai-site-15" }
             - { value: "runable-free-1500-daily-credits", label: "[全球]Runable免费档每天1,500 credits：建站做App，限时送$50广告额度 · runable-free-1500-daily-credits" }
             - { value: "agentbarn-free-10-usage", label: "[全球]Agent Barn免费档送$10用量：1个Telegram Agent · agentbarn-free-10-usage" }
@@ -385,7 +382,6 @@ content:
             - { value: "thomas-cook-kolet-free-1gb", label: "[英区]Thomas Cook订套餐游送Kolet eSIM：1GB/48小时 · thomas-cook-kolet-free-1gb" }
             - { value: "paradev-pro-bfcm2026-90d", label: "[全球]Paradev Pro黑五码BFCM2026：免费90天（省$60，绑卡防自动续订） · paradev-pro-bfcm2026-90d" }
             - { value: "rarecloud-black-friday-2026", label: "[欧区]RareCloud黑五：VPS最高5折＋充值按档加赠最高2倍（赠额有时效） · rarecloud-black-friday-2026" }
-            - { value: "glm-coding-plan-flash-double", label: "[全球/中国区]GLM Coding Plan双倍Flash用量：GLM-5.3-Flash积… · glm-coding-plan-flash-double" }
             - { value: "ahamo-stella-ai-set-discount", label: "[日区]ahamo×Stella AI：首月免费+11个月减免，合计1年免月费（最高月¥2,7… · ahamo-stella-ai-set-discount" }
             - { value: "crawl4ai-cloud-free-credits", label: "[全球]Crawl4AI Cloud托管版：每月1,000免费credits（免绑卡，109个… · crawl4ai-cloud-free-credits" }
             - { value: "qoder-developer-pass-ultra", label: "[全球]Qoder开发者通行证Ultra：开源贡献者免费领1个月Ultra（20,000 Cr… · qoder-developer-pass-ultra" }
@@ -771,9 +767,9 @@ content:
             - { value: "gcp-300-credit", label: "[全球]Google Cloud新客$300/90天 · gcp-300-credit" }
             - { value: "gigsky-free-esim", label: "[多区]GigSky免费eSIM：100MB/7天/125国 · gigsky-free-esim" }
             - { value: "google-ai-student", label: "[美区/多区]Google AI学生计划：12个月免费 · google-ai-student" }
-            - { value: "airalo-first-order", label: "[全球]Airalo新客15%码NEWTOAIRALO15：首单85折、上限$100（至202… · airalo-first-order" }
             - { value: "esimcircle-free-100mb", label: "[全球]eSIMCircle免费100MB/7天：码ESIM_100、免绑卡免实名 · esimcircle-free-100mb" }
             - { value: "github-copilot-free", label: "[全球]GitHub Copilot免费版 · github-copilot-free" }
+            - { value: "airalo-first-order", label: "[全球]Airalo新客15%码NEWTOAIRALO15：首单85折、上限$100（至202… · airalo-first-order" }
             - { value: "github-student-pack", label: "[全球]GitHub Student Developer Pack · github-student-pack" }
             - { value: "remitly-first-transfer", label: "[多区]Remitly首笔汇款减$20 · remitly-first-transfer" }
             - { value: "taptap-send-referral", label: "[多区]Taptap Send新客$10抵扣+邀请返$20 · taptap-send-referral" }
@@ -833,6 +829,7 @@ content:
             - { value: "epic-1000xresist-free", label: "[已归档] [全球]Epic免费领1000xRESIST：原价付费的叙事神作，12-21 00:00 前领 · epic-1000xresist-free" }
             - { value: "epic-demonic-mahjong-free", label: "[已归档] [全球]Epic免费领Demonic Mahjong，原价$16.99→$0 · epic-demonic-mahjong-free" }
             - { value: "epic-dungeon-clawler-free", label: "[已归档] [全球]Epic免费领Dungeon Clawler：抓娃娃机肉鸽（12-24 00:00 前） · epic-dungeon-clawler-free" }
+            - { value: "epic-fortune-seller-free", label: "[已归档] [全球]Epic免费领Fortune Seller，12-25 止，古董店肉鸽 · epic-fortune-seller-free" }
       # <<< deal-options
       - name: deals
         label: 更多关联条目（可选，多选；出现在文末「站内相关」，这些条目的详情页也会链回本文）
