@@ -8564,7 +8564,7 @@ GAMETOC_CSS = R("""<style>
 .gd-points.gtc-games>li.gtc-g::marker{color:var(--tan-mid);}
 .gd-points.gtc-games>li.gtc-g b::after{content:none;}
 .gd-points.gtc-games>li.gtc-g a{color:var(--ink);}
-.gd-points.gtc-games>li.gtc-g a[href^="http"] b{font-weight:750;}
+.gd-points.gtc-games>li.gtc-g a[href^="http"] b{font-weight:750;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;}
 .gd-points.gtc-games>li.gtc-g a:hover b{color:var(--accent-strong);}
 .gd-points.gtc-games>li.gtc-g.is-ended{color:var(--ink-3);}
 .gd-points.gtc-games>li.gtc-g.is-ended a[href^="http"] b{text-decoration:line-through;text-decoration-color:var(--ink-4);color:var(--ink-3);}
