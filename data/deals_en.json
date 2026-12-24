@@ -15678,5 +15678,39 @@
    "After 2027-01-01 09:00 Pacific, subscribe or buy credits to keep going"
   ],
   "source": "Added by the site editor, 2026-12-24"
+ },
+ "antinuous-free-20-ai-usage": {
+  "title": "[Global] Antinuous free tier: $20/mo in AI usage",
+  "highlight": "The free tier carries $20 a month in AI usage released weekly, roughly $5 a week, open-weights models only, no compute or GPUs and no card; the Pro trial gives a week at $100 a month plus all models and a free sandbox, needs a card, and renews at $20 a month",
+  "value": "$20 a month in AI usage on the free tier, released weekly, open-weights models only",
+  "conditions": "The free tier and the Pro trial both need a verified email and a verified mobile number, and the company limits them to one account per mobile number; the Pro trial needs a payment card, renews at $20 a month after a week, and the company says it emails the day before, one trial per account; the free tier excludes compute and GPUs and only offers open-weights models.",
+  "regions": "[Global] antinuous.com; the free tier and the Pro trial both need a verified mobile number, one account per number, while paid plans do not",
+  "risk": "The free tier is open-weights models only, with no compute and no GPUs, so simulation or GPU work needs Max at $100 a month or Ultra at $200; the Pro trial takes a card and converts to $20 a month automatically, with only a one-day email warning, and the trial excludes GPUs too; allowances reset weekly, do not carry over and have no cash value, and failed, stopped or retried requests still count; one mobile number allows one account, and the terms forbid disposable email addresses and extra accounts to get around limits; the company describes the Free plan and the trial as offered at its discretion, so either can change.",
+  "content": "Antinuous is a Y Combinator Spring 2026 company building autonomous research agents for experiments, simulations and literature work, and it meters plans in dollars of AI usage rather than requests. The free tier carries $20 a month of that usage, released weekly so roughly $5 a week, open-weights models only, with no compute and no GPUs and no card at signup. Pro costs $20 a month for $100 a month in usage plus all models, a free sandbox and CPU jobs, and a new account can run Pro free for a week by adding a card, after which it renews at $20 unless cancelled. The gate is a mobile number: the free tier and the trial both need a verified one, limited to a single account per number, while paid plans skip it. The privacy policy states plainly that prompts, files and outputs are not used for training and that the company holds zero data retention agreements with every inference provider. Allowances reset weekly and do not carry over, and usage past the allowance needs prepaid credits at provider list prices with no markup.",
+  "steps": [
+   "Sign up at antinuous.com, verify the email and mobile number, and the free tier starts with $20 a month in usage released weekly",
+   "To try Pro, add a card in billing settings and start the one-week trial for $100 a month in usage, all models and the free sandbox",
+   "Cancel in billing settings before the week ends if you do not want the $20 a month subscription, and the account drops back to Free",
+   "Usage resets each week and does not roll over; past the allowance either wait for the reset or buy prepaid credits at provider list prices"
+  ],
+  "meta_desc": "Antinuous free tier: $20 a month in AI usage released weekly, open-weights models only, no card; the Pro trial gives a week at $100 a month, needs a card.",
+  "source": "Added by the site editor, 2026-12-24"
+ },
+ "gainflow-free-1000-credits": {
+  "title": "[Global] Gainflow free: 1,000 credits a month",
+  "highlight": "1,000 free credits a month, with a page at 1 credit, a search at 2 credits for up to 20 results and a brand plus KYB lookup at 5, so about 1,000 pages, 500 searches or 200 brand lookups; no card at signup, 20 requests a minute, 4 at a time, and an MCP connector included",
+  "value": "1,000 free credits a month, roughly 1,000 pages, 500 searches or 200 brand lookups",
+  "conditions": "The official FAQ says the free allowance is 1,000 credits a month for every personal account, refreshed monthly and not rolled over, with no card needed; the free plan allows 20 requests a minute and 4 at a time; showing Logo CDN images on the free plan requires a visible Logos by Gainflow link on a public page.",
+  "regions": "[Global] gainflow.ai, signing up by email code, Google or GitHub, with no regional restriction",
+  "risk": "The free plan has no zero data retention: zdr: true returns 403 on Free, Starter and Growth and only works on Scale at $299 a month or above; results are stored 30 days by default, with pages cached 24 hours, searches 15 minutes and brand profiles 30 days, and max_age_sec: 0 forces a live fetch; the privacy policy says requests and results are not used to train models, but page content passes through OpenRouter, Langfuse and Gemini for extraction and monitor rules; the terms forbid extra free accounts to get around limits; free-plan logo images need the attribution link; and the allowance wording differs, since the FAQ says every personal account while the docs say every account, leaving team accounts unstated.",
+  "content": "Gainflow is a web data API for agents, reached over REST, SDKs or an MCP connector, and every account starts with 1,000 free credits a month and no card. The pricing is per request rather than per month: a page or PDF costs 1 credit, a heavier page 2, a web search 2 for up to 20 results, and a brand lookup with a KYB check 5, which works out to about 1,000 pages, 500 searches or 200 brand lookups. The free plan runs at 20 requests a minute and 4 at a time, and MCP calls draw on the same credits, so a Claude or ChatGPT connection can use the allowance directly. The catch is retention: zero data retention is a Scale feature, and sending zdr: true on the free plan returns 403, so results sit in the 30-day history and pages come from a 24-hour cache unless a request asks for a live fetch. The privacy policy states that requests and results are not used to train models. Credits refresh each month and do not roll over, and one-time packs never expire.",
+  "steps": [
+   "Sign up at gainflow.ai or the console with an email code, Google or GitHub, and the account starts with 1,000 credits a month",
+   "Create a key on the API keys page, save the gf_live_ value to an environment variable since it is shown once, and keep it out of chat and client code",
+   "Call REST at api.gainflow.ai/v1/scrape or /v1/search, or connect the MCP server at mcp.gainflow.ai/mcp to Claude, ChatGPT or Claude Code",
+   "Check meta.credits_used in each response, let the allowance refresh monthly, and buy one-time packs if a month runs hot"
+  ],
+  "meta_desc": "Gainflow free plan: 1,000 credits a month, about 500 searches or 1,000 pages, no card, MCP included; no zero data retention on free, results kept 30 days.",
+  "source": "Added by the site editor, 2026-12-24"
  }
 }
