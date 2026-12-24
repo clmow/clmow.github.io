@@ -11006,7 +11006,7 @@
  {
   "id": "octopus-mobile-welcome-150",
   "dedup_key": "octopus|bank|multi|mobile-welcome-150",
-  "title": "[港区]手机八达通新客迎新HK$150增值额：加卡+单笔HK$100消费+登记（至2027/1/3）",
+  "title": "[港区]手机八达通迎新：HK$150+单笔HK$100（1/3 前）",
   "brand": "八达通 Octopus",
   "domain": "octopus.com.hk",
   "category": "bank",
@@ -29210,7 +29210,7 @@
  {
   "id": "tencent-cloudbase-miniprogram-ai-pack",
   "dedup_key": "cloudbase|ai|cn|tencent-cloudbase-miniprogram-ai-pack",
-  "title": "[中国区]腾讯云开发小程序成长计划二期：报名送10亿Token+10万张生图，另送6个月个人版环境（2026-12-31 前）",
+  "title": "[中国区]腾讯云开发送10亿Token+10万张生图（12-31 前）",
   "brand": "腾讯云开发 CloudBase",
   "domain": "cloudbase.net",
   "category": "ai",

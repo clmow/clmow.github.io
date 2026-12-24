@@ -353,7 +353,7 @@ content:
             - { value: "bait-mx-qr-free-esim-2gb", label: "[墨区]Bait门店扫QR免费eSIM：2GB/7天＋社媒流量与本地分钟（至2026-12-3… · bait-mx-qr-free-esim-2gb" }
             - { value: "solid-card-referral-10-60", label: "[多区]Solid虚拟Visa卡推荐礼：消费$150送$10卡额，90天刷$5,000再送$50 · solid-card-referral-10-60" }
             - { value: "surfshark-cashbackxl-100-nl", label: "[荷区]Surfshark×CashbackXL：27个月Starter €53.73全返 · surfshark-cashbackxl-100-nl" }
-            - { value: "tencent-cloudbase-miniprogram-ai-pack", label: "[中国区]腾讯云开发小程序成长计划二期：报名送10亿Token+10万张生图，另送6个月个人版… · tencent-cloudbase-miniprogram-ai-pack" }
+            - { value: "tencent-cloudbase-miniprogram-ai-pack", label: "[中国区]腾讯云开发送10亿Token+10万张生图（12-31 前） · tencent-cloudbase-miniprogram-ai-pack" }
             - { value: "ebs-aisoop-free-ai-kr", label: "[韩区]EBS AI이솦免费AI练习：ChatGPT/Gemini/Claude等5款模型、每… · ebs-aisoop-free-ai-kr" }
             - { value: "modelbest-minicpm-v47-free-api", label: "[全球]面壁MiniCPM-V 4.7视觉模型API限时免费：1B与35B-A3B输入输出0积… · modelbest-minicpm-v47-free-api" }
             - { value: "orkas-free-500-lifetime-credits", label: "[全球]Orkas开源本地多智能体App：免费500终身积分，桌面端登录即领（可调Opus 5… · orkas-free-500-lifetime-credits" }
@@ -510,7 +510,7 @@ content:
             - { value: "etrade-max-rate-checking-400", label: "[美区]E*Trade Max-Rate Checking$400：两笔各$1,500直存（码… · etrade-max-rate-checking-400" }
             - { value: "wells-fargo-everyday-checking-325", label: "[美区]Wells Fargo Everyday Checking$500：90天内$1,00… · wells-fargo-everyday-checking-325" }
             - { value: "openai-academic-researchers-plus-2026", label: "[多区]OpenAI学术研究者计划：11/23开放5万份，每份3个ChatGPT Plus席位… · openai-academic-researchers-plus-2026" }
-            - { value: "octopus-mobile-welcome-150", label: "[港区]手机八达通新客迎新HK$150增值额：加卡+单笔HK$100消费+登记（至2027/1… · octopus-mobile-welcome-150" }
+            - { value: "octopus-mobile-welcome-150", label: "[港区]手机八达通迎新：HK$150+单笔HK$100（1/3 前） · octopus-mobile-welcome-150" }
             - { value: "vyce-cloud-free-vps", label: "[全球]Vyce.cloud免费VPS：1核2GB+6GB盘，root SSH与公网IPv6（… · vyce-cloud-free-vps" }
             - { value: "wispbyte-free-24-7-panel", label: "[全球]Wispbyte免费24/7面板机：512MB内存+1GB硬盘，免绑卡、登录保活 · wispbyte-free-24-7-panel" }
             - { value: "waifly-free-nodejs-panel", label: "[全球]Waifly永久免费Node.js面板机：300MB内存+1GB存储+1个MySQL · waifly-free-nodejs-panel" }
