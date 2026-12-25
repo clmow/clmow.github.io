@@ -9487,10 +9487,10 @@
   "brand_en": "QwenWork (Alibaba Qwen Office)"
  },
  "openference-glm-deepseek-free-models": {
-  "title": "[Global] Openference: DeepSeek and Inkling Free Until Dec 31",
+  "title": "[Global] Openference: DeepSeek-V4.1 and Qwen4 free to Jan 31 2027",
   "highlight": "One endpoint in both OpenAI and Anthropic formats, with GLM-5.3-Flash-Free, DeepSeek-V4.1-Flash-1017-Free and Inkling-2-Mini-Uncensored-Free all at $0 and no draw on plan allowance; the first two have 1M context and Inkling 256K, all with vision, and accounts without a plan need a balance of at least $1, which free calls never spend",
   "regions": "[Global] Email signup, with no regional limits stated",
-  "value": "DeepSeek and Inkling at $0 for input and output through Dec 31 (GLM only through Dec 4)",
+  "value": "DeepSeek-V4.1 and Qwen4 at $0 for input and output, DeepSeek through 31 January 2027 and Qwen4 through 31 December 2026",
   "content": "Openference's official free-model page lists three models at $0 per million tokens: GLM-5.3-Flash-Free (free through Dec 4, 2026 UTC), DeepSeek-V4.1-Flash-1017-Free (through Dec 31, 2026 UTC), both with 1M context, image and video input and tool calling, and Inkling-2-Mini-Uncensored-Free (through Dec 31, 2026 UTC) with 256K context, vision and tool calling. Dec 4 UTC is GLM's last free day, after which DeepSeek and Inkling remain. The same host serves OpenAI (/v1/chat/completions) and Anthropic (/v1/messages) formats. Free models answer only with streaming (send stream:true, otherwise 400 streaming_required); an account without a plan needs at least $1 in credits, otherwise 402 free_model_requires_credits. Free usage has its own fair-use limits: too many in-flight requests return 429, and an exhausted daily allowance returns 429 with resets_at.",
   "conditions": "Register and create an API key; free models must be called with streaming; without a subscription the balance must be at least $1, which is never spent; the three models are removed after Dec 4, Dec 31 and Dec 31 UTC respectively (404 free_model_ended), so nothing permanent should depend on them; fair-use concurrency and daily caps apply.",
   "steps": [
@@ -13444,8 +13444,8 @@
   "brand_en": "AWS Quick"
  },
  "wows-ishizuchi-starter-pack-free": {
-  "title": "World of Warships Ishizuchi DLC free to Dec 25",
-  "highlight": "Steam has the World of Warships Ishizuchi Starter Pack DLC at $0, down from $24.20, free to keep if claimed before 25 December 10:00am Pacific",
+  "title": "World of Warships Ishizuchi DLC free to Dec 26",
+  "highlight": "Steam has the World of Warships Ishizuchi Starter Pack DLC at $0, down from $24.20, free to keep if claimed before 25 December 10:00am Pacific (26 December 2:00am Beijing time)",
   "value": "$24.20 value, kept permanently",
   "conditions": "Steam account required, with the free World of Warships base game in your library first; press Add to Account while the store shows Free / $0.00; one claim per account; the pack is not listed in the South Korean store.",
   "regions": "[Global] Claim on the Steam store, not listed in South Korea; Windows PC",
@@ -13848,8 +13848,8 @@
   "source": "dns.wwxx.uk home page (read 9 December 2026: entirely free with no card, both suffixes under the same rules, up to three domains per account, public names need at least three characters, 1–2 character names cost 200 points, A/AAAA/CNAME/TXT/MX plus NS delegation, DNSSEC everywhere, already on the Public Suffix List so it can go into your own Cloudflare, record changes and anti-abuse submissions reviewed by hand in about one working day, free self-service renewal within 90 days of expiry or a ticket for an extension up to 2099) + the user rules page (read 9 December 2026: run personally by WENTIAN, DNS and an HTTPS certificate required within seven days or the domain is reclaimed, TXT-only or NS-only set-ups do not count, one-year default term, prohibited uses and reclaiming, three domains per account, free VPS delisted)"
  },
  "lenovo-legion-game-key-drops": {
-  "title": "[Global] Lenovo Legion: free Steam keys every month (4 December drops)",
-  "highlight": "Legion drops several free Steam keys a month; a Legion account and an email-verified Twitch account are all it takes",
+  "title": "[Global] Lenovo Legion: free Steam keys every month (Evoland 2 due Dec 30)",
+  "highlight": "Legion drops several free Steam keys a month; the 23 December Prey drop is finished, Evoland 2 is next on 30 December (about 1:00am Beijing on 31 December), with a 1 January drop and an unannounced Mystery Key Drop to follow",
   "value": "Three known December games, about $32 at Steam list price",
   "conditions": "A Legion Gaming Community account (Lenovo ID) and an email-verified Twitch account; cookies on and blockers off; refresh at start time for the Gleam widget; the voucher is redeemed at Gamesplanet with your Lenovo ID at $0 to get the Steam key.",
   "regions": "[Global] Claim online; follow a Twitch channel as Gleam asks",

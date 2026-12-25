@@ -1,17 +1,17 @@
 ---
-title: '[全球]Openference：DeepSeek与Inkling $0至2026-12-31（GLM仅至12/4）'
+title: '[全球]Openference：DeepSeek-V4.1与Qwen4 $0至2027-01-31'
 url: openference-glm-deepseek-free-models
 category: ai
 link: https://openference.com/free-ai-api
 domain: openference.com
 brand: Openference
-value: DeepSeek 与 Inkling 输入/输出 $0 至 12/31（GLM 仅至 12/4）
+value: DeepSeek-V4.1 与 Qwen4 输入/输出 $0，DeepSeek 至 2027-01-31、Qwen4 至 2026-12-31
 value_num: 15
 cost: 需要充值
 value_tier: low
 utility: true
 backlogged: false
-highlight: OpenAI/Anthropic 双格式同一端点，GLM-5.3-Flash-Free、DeepSeek-V4.1-Flash-1017-Free 与 Inkling-2-Mini-Uncensored-Free 都按 $0 计价且不吃套餐额度；前两个 1M 上下文、Inkling 256K，三个都支持视觉，无订阅账户余额须 ≥$1（免费调用不动这笔钱）
+highlight: OpenAI/Anthropic 双格式同一端点，DeepSeek-V4.1-Flash-1214-Free（1M 上下文，免费至 2027-01-31 UTC）与 Qwen4-35B-A3B-Uncensored-Free（512K，免费至 2026-12-31 UTC）都按 $0 计价且不吃套餐额度；两者都支持视觉与工具调用，无订阅账户余额须 ≥$1（免费调用不动这笔钱）
 regions: '[全球] 邮箱注册，官方未写地区限制'
 kyc_level: none
 identity_requirement: email
@@ -21,22 +21,22 @@ funding_requirement: card_verify
 platform_requirement:
 - web
 start: ''
-end: '2026-12-31'
-conditions: 需注册账号并建 API Key；免费模型必须流式调用；无订阅计划时账户余额须 ≥$1（不扣费，仅作门槛）；三个模型分别在 12/4、12/31、12/31 UTC 后下架（404 free_model_ended），不能长期依赖；受 fair-use 并发与每日上限限制。
+end: '2027-01-31'
+conditions: 需注册账号并建 API Key；免费模型必须流式调用（非流式返回 400 streaming_required）；无订阅计划时账户余额须 ≥$1（不扣费，仅作门槛，不足返回 402 free_model_requires_credits）；DeepSeek-V4.1-Flash-1214-Free 最后免费日 2027-01-31 UTC、Qwen4-35B-A3B-Uncensored-Free 2026-12-31 UTC，到期模型直接停服；GLM-5.3-Flash-Free（12-04）与 DeepSeek-V4.1-Flash-1017-Free（12-22）已结束；受 fair-use 并发上限、账号共享 30 RPM 与每日额度限制（超限 429）。
 steps:
 - 到 openference.com 注册账号，在控制台建 API Key
 - 无订阅计划的话先充至少 $1 余额（免费调用不消耗）
-- 把 base_url 设为 https://api.openference.com/v1，填 Key 后选 GLM-5.3-Flash-Free 或 DeepSeek-V4.1-Flash-1017-Free
+- 把 base_url 设为 https://api.openference.com/v1，填 Key 后选 DeepSeek-V4.1-Flash-1214-Free 或 Qwen4-35B-A3B-Uncensored-Free
 - 请求务必带 stream:true（Cursor、Cline、Claude Code 等客户端默认流式）
-- 12/4 与 12/31 前把要测的流程跑完，之后换付费模型
-risk: '免费是限时的，到期模型直接下架，别把长期流程押上去；无计划账户要先放 $1 余额；只支持流式，非流式客户端会 400；GLM 只到 12/4，之后返回 404；批量跑容易撞 429。'
+- 在 2026-12-31（Qwen4）与 2027-01-31（DeepSeek）前把要测的流程跑完，之后换付费模型
+risk: '免费是限时的，到期模型直接停服，别把长期流程押上去；无计划账户要先放 $1 余额；只支持流式，非流式客户端会 400；GLM 已在 12/4 结束、1017 版 DeepSeek 已在 12/22 结束；账号共享 30 RPM，批量跑容易撞 429。'
 source_url: https://openference.com/free-ai-api
 source: Openference 官方「Free AI API」页（2026-12-02 复读：3 个免费模型——GLM-5.3-Flash-Free 1.0M／视觉／工具调用／免费至 12-04，DeepSeek-V4.1-Flash-1017-Free 1.0M／视觉／工具调用／免费至 12-31，Inkling-2-Mini-Uncensored-Free 192K／无视觉／工具调用／免费至 12-31，均为 UTC 含当日；无计划账户余额须 ≥$1；仅流式）+ 官方文档 plans/models 页（同一口径与 402/400 错误码）｜2026-11-28 首次核验时页面只列前两个模型，本次补上第三个；2026-12-04 复读：Last free day 表仍为 GLM-5.3-Flash-Free 4 December 2026、DeepSeek-V4.1-Flash-1017-Free 与 Inkling-2-Mini-Uncensored-Free 31 December 2026，Inkling 现标 256K、Vision Yes，整条截止改为 12-31
-last_verified: '2026-12-04'
+last_verified: '2026-12-25'
 verified: true
 draft: false
-title_en: '[Global] Openference: DeepSeek and Inkling Free Until Dec 31'
-value_en: DeepSeek and Inkling at $0 for input and output through Dec 31 (GLM only through Dec 4)
+title_en: '[Global] Openference: DeepSeek-V4.1 and Qwen4 free to Jan 31 2027'
+value_en: DeepSeek-V4.1 and Qwen4 at $0 for input and output, DeepSeek through 31 January 2027 and Qwen4 through 31 December 2026
 highlight_en: One endpoint in both OpenAI and Anthropic formats, with GLM-5.3-Flash-Free, DeepSeek-V4.1-Flash-1017-Free and Inkling-2-Mini-Uncensored-Free all at $0 and no draw on plan allowance; the first two have 1M context and Inkling 256K, all with vision, and accounts without a plan need a balance of at least $1, which free calls never spend
 regions_en: '[Global] Email signup, with no regional limits stated'
 conditions_en: Register and create an API key; free models must be called with streaming; without a subscription the balance must be at least $1, which is never spent; the three models are removed after Dec 4, Dec 31 and Dec 31 UTC respectively (404 free_model_ended), so nothing permanent should depend on them; fair-use concurrency and daily caps apply.
