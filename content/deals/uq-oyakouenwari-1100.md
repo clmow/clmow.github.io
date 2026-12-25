@@ -47,8 +47,8 @@ steps:
 - 受理期内完成申请，次月起自动减免 1,100 円/月，共 12 个月
 - 选コミコミ 的话，次月 10 日左右到账 300GB，需在 My UQ mobile 领取
 risk: 要新办或转网才有，老用户改套餐也可能失去现有优惠；U18 回线取消或退出家庭组，全家折扣当月终止；300GB 需自己在 App 领取、逾期作废；au PAY ゴールドカード 年费 11,000 円。
-source_url: https://news.yahoo.co.jp/articles/d0f3ab9b974bda2a0f489551a714054e69a7eabe
-source: UQ mobile 官方活动页与 KDDI 新闻稿（2026-11-18 发布，11-19 起受理）+ Yahoo!ニュース / ITmedia 报道；2026-12-01 复核：同 UQ mobile：官方漫游表列中国可通话/短信/数据，eSIM 云端开通，标 cn_usable
+source_url: https://www.uqwimax.jp/mobile/ouenwari/
+source: 'UQ mobile 官方活动页 uqwimax.jp/mobile/ouenwari/（2026-12-25 复核：页面在，明写「翌月から1年間1,100円/月割引」与「翌月から3年間つかえる300GB」，需在 My UQ mobile 领取且有期限）+ KDDI 新闻稿（2026-11-18 发布、11-19 起受理）；原先引用的 Yahoo!ニュース 报道链接已 404，改以官方页为准'
 last_verified: '2026-12-01'
 verified: true
 draft: false
@@ -64,6 +64,6 @@ steps_en:
 - Order or port a UQ mobile line on Komikomi Plan Value or Tokutoku Plan 2 (SIM or eSIM)
 - Complete the application during the acceptance period; the ¥1,100 discount starts the next month for 12 months
 - For Komikomi, the 300GB arrives around the 10th of the following month and must be claimed in My UQ mobile
-source_en: UQ mobile official campaign page and KDDI news release (announced 2026-11-18, applications from 11-19) + Yahoo! News / ITmedia coverage
+source_en: 'UQ mobile official campaign page uqwimax.jp/mobile/ouenwari/ (re-checked 25 December 2026: still live, states "1,100 yen off a month for a year from the following month" and "300GB usable for three years", claimed in My UQ mobile and time-limited) + KDDI news release (announced 18 November 2026, applications from 19 November); the Yahoo! News article previously cited now returns 404, so the official page is the source'
 ---
 2026-11-19起受理：新办UQ mobile的コミコミプランバリュー（¥3,828/月）或トクトクプラン2（¥4,048/月），满足「有5–18岁成员+同一自宅セット割/家族セット割组」后，次月起12个月每月减¥1,100。选コミコミプランバリュー还自动适用親子応援プラン，额外给3年有效的300GB数据；UQコミコミおトク割最长13个月再减¥660（14个月后需持有/绑定au PAYゴールドカード）。

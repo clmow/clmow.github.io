@@ -31,8 +31,8 @@ steps:
 - 30 天内下载 Monzo App、开个人活期账户并入金
 - 用 Monzo 卡完成一笔任意金额消费，奖励随即入账
 risk: 金额随机且逐批变化，可能只有 £5，部分邀请干脆没有奖励；必须先点链接再注册，否则无法匹配；已有 Monzo 账户的老用户不适用。
-source_url: https://www.reddit.com/r/beermoneyuk/comments/1y07z4j/easy_instant_550_takes_5_mins/
-source: Monzo 官方 Refer a Friend 页与推荐条款（v4.0 / 2026-08-13、v1.1 / 2026-10-29，2026-11-19 核验）+ r/beermoneyuk 原帖
+source_url: https://monzo.com/refer-a-friend
+source: 'Monzo 官方 Refer a Friend 页（monzo.com/refer-a-friend，2026-12-25 复核：页面写明双方各得推荐奖励、30 天内开户并完成首笔刷卡）+ 推荐条款（v4.0 / 2026-08-13、v1.1 / 2026-10-29，2026-11-19 核验）；原先引用的 r/beermoneyuk 帖子已被作者删除'
 last_verified: '2026-11-19'
 verified: true
 draft: false
@@ -47,6 +47,6 @@ steps_en:
 - Open the friend's invite link and enter your mobile number before anything else
 - Within 30 days download the Monzo app, open a personal current account and top it up
 - Make one card payment of any amount with the Monzo card; the bonus lands straight away
-source_en: Monzo official Refer a Friend page and referral terms (v4.0 / 2026-08-13, v1.1 / 2026-10-29, checked 2026-11-19) + r/beermoneyuk thread
+source_en: 'Monzo official Refer a Friend page (monzo.com/refer-a-friend, re-checked 25 December 2026: both sides get a referral bonus, account opened and first card payment made within 30 days) + referral terms (v4.0 / 13 August 2026 and v1.1 / 29 October 2026, checked 19 November 2026); the r/beermoneyuk post previously cited was deleted by its author'
 ---
 通过老用户的专属链接先输入手机号，再在30天内下载App、开个人活期账户、存入少量钱并完成一笔实体卡消费（Apple Pay/Google Pay算，ATM取现、转账和虚拟卡不算），双方各拿一笔奖励。金额不固定：官方4.0版个人推荐条款（2026-08-13）列前100个推荐£10/£20/£50三档、之后£5；从授权邀请点进去的1.1版条款（2026-10-29）没印金额，帮助页也写「并非每个邀请都带奖励」——以邀请链接与App内Referral hub显示为准。企业账户另有一套：开Monzo Business（含免费Lite档）并完成首笔卡消费，双方各£50，推荐人每月最多3笔。

@@ -2425,7 +2425,7 @@
    "For Komikomi, the 300GB arrives around the 10th of the following month and must be claimed in My UQ mobile"
   ],
   "risk": "You need a new line, port or plan change, which can end existing discounts; if the under-18 line leaves or the family group breaks up, the whole family's discount stops that month; the 300GB must be claimed in the app or it expires; the au PAY Gold Card costs ¥11,000 a year.",
-  "source": "UQ mobile official campaign page and KDDI news release (announced 2026-11-18, applications from 11-19) + Yahoo! News / ITmedia coverage",
+  "source": "UQ mobile official campaign page uqwimax.jp/mobile/ouenwari/ (re-checked 25 December 2026: still live, states \"1,100 yen off a month for a year from the following month\" and \"300GB usable for three years\", claimed in My UQ mobile and time-limited) + KDDI news release (announced 18 November 2026, applications from 19 November); the Yahoo! News article previously cited now returns 404, so the official page is the source",
   "cn_usable": true
  },
  "bitel-peru-esim-7days-unlimited": {
@@ -2579,7 +2579,7 @@
    "Make one card payment of any amount with the Monzo card; the bonus lands straight away"
   ],
   "risk": "The bonus varies by invite and can be as little as £5 or nothing. Skipping the link-then-number order breaks matching. Existing Monzo customers are excluded.",
-  "source": "Monzo official Refer a Friend page and referral terms (v4.0 / 2026-08-13, v1.1 / 2026-10-29, checked 2026-11-19) + r/beermoneyuk thread"
+  "source": "Monzo official Refer a Friend page (monzo.com/refer-a-friend, re-checked 25 December 2026: both sides get a referral bonus, account opened and first card payment made within 30 days) + referral terms (v4.0 / 13 August 2026 and v1.1 / 29 October 2026, checked 19 November 2026); the r/beermoneyuk post previously cited was deleted by its author"
  },
  "travelgoogoo-visa-free-esim-apac": {
   "title": "[APAC cards]Travelgoogoo x Visa free eSIM: 1-2GB global plus APAC data by card tier, unlimited messaging for a year",
