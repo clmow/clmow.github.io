@@ -66,5 +66,26 @@ def main() -> int:
     return 0
 
 
+def public_tree_gate() -> int:
+    """发布链第一道闸：公开树里不得有 AGENTS.md / CLAUDE.md / 运维与私有库文件。
+
+    2026-12-25 立（红线五）：这两个文件 12-20 删过一次又被内容推送带回来，
+    所以并入这个「静态检查」入口——每日构建跑的第一个检查脚本就是它，
+    这里失败即整条流水线停（fail-fast）。独立脚本见 check_public_tree.py。
+    """
+    from check_public_tree import git_files, violations
+
+    bad = violations(git_files())
+    if bad:
+        print("✗ 公开树体检失败：发现不该出现在公开仓库的文件", file=sys.stderr)
+        for b in bad:
+            print(f"  - {b}", file=sys.stderr)
+        return 1
+    return 0
+
+
 if __name__ == "__main__":
+    _tree = public_tree_gate()
+    if _tree:
+        sys.exit(_tree)
     sys.exit(main())
