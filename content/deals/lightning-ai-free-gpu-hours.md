@@ -35,7 +35,7 @@ last_verified: '2026-12-22'
 verified: true
 draft: false
 title_en: 'Lightning AI: 1 free CPU Studio, first 10GB storage free'
-value_en: One free CPU Studio (first 10GB of storage free)
+value_en: 1 free CPU Studio
 highlight_en: The free tier gives one CPU Studio with VS Code and JupyterLab in the browser and needs no card; only the first 10GB of storage is free, beyond that it bills at $0.10/GB-month, and the free Studio restarts every 4 hours, so it suits short sessions rather than an always-on server
 regions_en: '[Global] Runs in the browser; GPUs are not part of the free tier'
 conditions_en: No card for the free tier, one CPU Studio per account; only the first 10GB of storage is free and beyond that it bills at $0.10/GB-month; the two official pages disagree on the total persistent-storage cap (50GB on the pricing page, 200GB in the billing FAQ), so follow what the workspace shows; the free Studio restarts every 4 hours; GPU instances are billed hourly and are not free.

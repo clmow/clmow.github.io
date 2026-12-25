@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-25T18:57:19+08:00",
-  "last_updated_human": "2026-12-25 18:57",
+  "last_updated": "2026-12-25T18:59:40+08:00",
+  "last_updated_human": "2026-12-25 18:59",
   "timezone": "Asia/Shanghai",
   "counts": {
     "total": 947,
     "active": 712,
-    "expiring_soon": 77,
-    "closing_30d": 106,
+    "expiring_soon": 76,
+    "closing_30d": 105,
     "expired": 235
   },
   "categories": {

@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://clmow.github.io/d/codsim-checkin-free-esim/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/codsim-checkin-free-esim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/codsim-checkin-free-esim/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/codsim-checkin-free-esim/"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/codsim-checkin-free-esim/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/codsim-checkin-free-esim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/codsim-checkin-free-esim/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/codsim-checkin-free-esim/"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://clmow.github.io/d/wondering-heart-free/</loc>
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/wondering-heart-free/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/wondering-heart-free/"/>
@@ -4029,24 +4047,6 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/airnova-checkin-esim-balance/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/airnova-checkin-esim-balance/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/airnova-checkin-esim-balance/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/d/instinct-free-ai-agent/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/instinct-free-ai-agent/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/instinct-free-ai-agent/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/instinct-free-ai-agent/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/instinct-free-ai-agent/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/instinct-free-ai-agent/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/instinct-free-ai-agent/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/instinct-free-ai-agent/"/>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
