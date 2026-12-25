@@ -15,7 +15,8 @@ highlight: 免绑卡的免费 KVM/容器 VPS：1 核、2GB 内存、6GB 盘、ro
 regions: '[全球] 官网标注欧洲与亚洲两个在线地区（美国即将上线）；需注册满30天的GitHub账号'
 kyc_level: none
 start: ''
-end: ''
+end: '2026-12-25'
+end_time: '00:00'
 conditions: 免费Vps-Mini：1核/2GB/6GB/root SSH/公网IPv6，免信用卡；需面板手动续期，停机3天被删除；免费槽位先到先得，官网当前显示欧洲与亚洲均已满；注册须用注册满30天以上的GitHub账号登录。
 steps:
 - 打开 vyce.cloud，用注册满 30 天以上的 GitHub 账号登录（不需要信用卡）
@@ -42,4 +43,6 @@ steps_en:
 source_en: 'Vyce.cloud official homepage and FAQ (checked 21 November 2026: free Vps-Mini specs, no card, dashboard renewal, three-day deletion, GitHub account 30 days old, Europe and Asia shown full)'
 brand_en: Vyce.cloud
 ---
+（2026-12-25 复核：官网返回 Cloudflare 522「源站连接超时」，本机与云浏览器多次重试均不可达，按结束归档。）
+
 主打「免费起步」的小型VPS商：Vps-Mini免费、$0、不需信用卡，2分钟从点开到能登录。规格：1核CPU、2GB内存、6GB磁盘，带root权限与SSH、公网IPv6、浏览器内终端；每台服务器有独立SSH端口，另有19个端口留给应用。续期：免费机不是常开，要在面板手动续期才继续运行；忘了续期机器会关机但文件还在，续期后可重启；停机持续3天会被删除。免费槽位有限、先到先得。付费Vps-Plus $1.99/月（2核4GB 20GB）、Vps-Pro $3.99/月（4核8GB 40GB）买30天、期间不用续期。我方2026-11-21核验：官网区间状态把欧洲与亚洲都标成Full right now，此刻免费槽位已满。

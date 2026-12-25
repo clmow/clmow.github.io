@@ -23,7 +23,8 @@ platform_requirement:
 geo_restriction:
 - GLOBAL
 start: ''
-end: '2027-01-01'
+end: '2026-12-25'
+end_time: '00:00'
 conditions: 仅限新客；注册后需点邮件里的确认链接，额度才入账；额度自发放起 30 天内有效，未用完部分到期收回；不用绑卡，只有主动充值才发生付款。
 steps:
 - 打开 maxlayer.cloud/campaign/try-max/（优惠码已在链接里，无需另填）
@@ -51,4 +52,6 @@ steps_en:
 source_en: 'Maxlayer campaign page maxlayer.cloud/campaign/try-max/, read 7 December 2026: $100 for new customers with ''25 days left to claim'' and the four points New customers only, 30 days to use it, No card to enter, Billed by the hour; the FAQ says the credit lands only after email confirmation (''That confirmation is what releases it''), the remainder is taken back after 30 days (''What is left at the end is taken back''), the credit covers applications and managed databases, model calls cannot be paid from it (''the billing system makes that physical rather than a policy''), and once the campaign ends the page says there is no offer while credit already granted stays valid; pricing page maxlayer.cloud/pricing, same read: apps from $2 a month, databases from $10 a month across PostgreSQL, MySQL, MariaDB, MongoDB and Redis, with domains charged from prepaid credit and never promotional credit.'
 brand_en: Maxlayer Cloud
 ---
+（2026-12-25 复核：域名 maxlayer.cloud 已无 DNS 记录，云浏览器直接报 host not found，按结束归档。）
+
 Maxlayer 官方新客活动：注册即领 $100 云额度，链接自带码、免绑卡，点邮件确认后入账。按小时抵应用与托管数据库：最小应用 $2/月、最小数据库 $10/月，官方口径是一个应用加一个库还能再带 7 个；实例停掉即停止计费。应用可从 Git 仓库或容器镜像部署，推分支即发版；五种数据库引擎（PostgreSQL、MySQL、MariaDB、MongoDB、Redis）默认在项目私有网络，只能按主机名内网访问。额度自发放起 30 天内有效，到期收回未用部分；AI 模型调用不能抵，与 token 消费在账单上物理隔离。
