@@ -14,7 +14,7 @@ deals:
   - gemini-agent-free
 title_en: "How to Use ChatGPT Skydive: Cost, Limits, Windows"
 description_en: "Skydive is neither an add-on nor free: Pro 100/200/500 and Business Premium only, and only in the Mac app. Windows and Pro in the EEA, UK and Switzerland are still soon; it uses your ChatGPT and Codex allowance."
-answer_en: "Skydive is included only in ChatGPT Pro 100, Pro 200, Pro 500 and a Business Premium seat, and only in the Mac app: Plus and a Business Standard seat are left out, Windows is still \"soon\", and Pro in the EEA, the UK and Switzerland does not have it yet. It draws on the same allowance as ChatGPT and Codex — 5 hours a week on Pro 100, 10 on Pro 200, 25 on Pro 500, 5 on Business Premium — and Pro 100 is $100 a month, a Business Premium seat $100 a month billed annually. Facts from OpenAI's own pages read on 15 December 2026."
+answer_en: "Skydive is included only in ChatGPT Pro 100, Pro 200, Pro 500 and a Business Premium seat, and only in the Mac app: Plus and a Business Standard seat are left out, though OpenAI's holiday promo gives them one free hour a week until 2 January 2027, Windows is still \"soon\", and Pro in the EEA, the UK and Switzerland does not have it yet. It draws on the same allowance as ChatGPT and Codex — 5 hours a week on Pro 100, 10 on Pro 200, 25 on Pro 500, 5 on Business Premium — and Pro 100 is $100 a month, a Business Premium seat $100 a month billed annually. Facts from OpenAI's own pages read on 15 December 2026."
 read_note_en: "OpenAI's announcement at openai.com/index/meet-skydive/ (published 14 December 2026, read 15 December 2026: the form of the tool, 17x/26x response times, weekly hours for Pro 100/200/500 and Business Premium, Fastest on Pro 500 only, no retention of screen or microphone data), the Help Center article Using Skydive on your Mac (20001745, read 15 December 2026: Mac only, not in Plus or a Business Standard seat, no Pro in the EEA, UK or Switzerland, permissions and shortcuts, the allowance shared with ChatGPT and Codex, the 50% pause, credits once the allowance runs out), the Help Center article About ChatGPT Pro tiers (Pro 100 $100, Pro 200 $200, Pro 500 $500) and the ChatGPT Business pricing page (Premium seat $100 a month billed annually, $125 monthly; Standard $20 and $25; Premium only: Skydive), all read on 15 December 2026; the steps follow OpenAI's pages."
 body_en: |
   Skydive is the interface OpenAI announced on 14 December 2026: speak or type at your Mac and it watches the screen, clicks, types and navigates your apps. It is not a new subscription but a feature inside Pro and Business Premium that draws on the ChatGPT and Codex allowance you already pay for. This guide follows the order the questions arrive — whether you can use it, how to open it, how the allowance works, what it costs, and what it keeps — with every number taken from OpenAI's own pages on 15 December 2026.
@@ -22,7 +22,7 @@ body_en: |
   ## The short answer: five things decide whether you can use it
 
   - **Mac only**: the ChatGPT desktop app for macOS. Windows is officially "soon", and upgrading your plan will not bring it there (see step 1).
-  - **Pro and Business Premium only**: Pro 100, 200 and 500 outside the EEA, the UK and Switzerland, plus Business Premium worldwide; Plus and a Business Standard seat are left out (see step 1).
+  - **Pro and Business Premium only**: Pro 100, 200 and 500 outside the EEA, the UK and Switzerland, plus Business Premium worldwide; Plus and a Business Standard seat are left out apart from the holiday promo's one hour a week (see step 1).
   - **Mainland China is not supported**: the mainland is absent from OpenAI's list of supported countries and territories, and signing up or signing in requires being in a supported place; this page offers no workaround (see step 1).
   - **It eats your allowance**: 5 hours a week on Pro 100, 10 on Pro 200, 25 on Pro 500 at Default speed (2.7 at Fastest), 5 on Business Premium — OpenAI's estimate for spending the whole allowance on Skydive, not a separate quota (see step 3).
   - **The price is not small**: Pro 100 is $100 a month, and a Business Premium seat is $100 a month billed annually (see step 4).
@@ -67,7 +67,7 @@ body_en: |
 
   ## FAQ
 
-  - **Can I use Skydive on Plus?**: No. The help page says Plus and a Business Standard seat are not included; a Standard seat holder can ask for a Premium seat instead.
+  - **Can I use Skydive on Plus?**: Not normally. The help page says Plus and a Business Standard seat are not included; a Standard seat holder can ask for a Premium seat instead. The one exception is OpenAI's holiday promo: from 21 December 2026 11:00 PT to 2 January 2027 10:00 PT, Plus outside the EEA, the UK and Switzerland and Business Standard seats get one free hour a week at Default speed (see step 1).
   - **When does Windows get it?**: As of 15 December 2026 OpenAI says only "soon", with no date, and changing plans will not put it on Windows.
   - **Can Pro users in the UK or Europe use it?**: Not yet. Pro there has to wait for OpenAI; a Business Premium seat works in those places, but OpenAI does not present it as a swap.
   - **What happens when the allowance runs out?**: Wait for the weekly reset, or buy credits in Settings, then Usage. Hitting 100% does not kill a running task on its own; it asks first.
@@ -98,7 +98,7 @@ Skydive 是 OpenAI 在 2026-12-14 发布的电脑操作界面：对着 Mac 说�
 ## 先说结论：五件事决定你能不能用
 
 - **只有 Mac 能开**：ChatGPT 桌面版 macOS；Windows 官方只说 soon，升级套餐也换不来（见第一步）。
-- **只有 Pro 与 Business Premium**：Pro 100/200/500（EEA、英国、瑞士除外）加全球的 Business Premium；Plus 和 Business Standard 席位没有（见第一步）。
+- **只有 Pro 与 Business Premium**：Pro 100/200/500（EEA、英国、瑞士除外）加全球的 Business Premium；Plus 和 Business Standard 席位平时没有，节日促销期内每周各 1 小时（见第一步）。
 - **中国大陆不在支持地区**：中国大陆不在 OpenAI 公布的 ChatGPT 支持地区名单里，开通与登录都要求在支持地区，本文不写任何绕路办法（见第一步）。
 - **吃现有额度**：Pro 100 每周 5 小时、Pro 200 10 小时、Pro 500 默认 25 小时（Fastest 2.7 小时）、Business Premium 5 小时——这是官方按「整份额度全花在 Skydive 上」折算的预计时长，不是独立配额（见第三步）。
 - **价格不小**：Pro 100 是 $100/月，Business Premium 席位 $100/月（年付，见第四步）。
@@ -143,7 +143,7 @@ Skydive 是 OpenAI 在 2026-12-14 发布的电脑操作界面：对着 Mac 说�
 
 ## 常见问题
 
-- **Plus 能用 Skydive 吗？**：不能。帮助页写明 Plus 与 Business Standard 席位都不含；Standard 席位可以请管理员换成 Premium。
+- **Plus 能用 Skydive 吗？**：平时不能。帮助页写明 Plus 与 Business Standard 席位都不含；Standard 席位可以请管理员换成 Premium。例外是节日促销：2026-12-21 11:00 PT 至 2027-01-02 10:00 PT，Plus（EEA、英国、瑞士以外）与 Business Standard 席位每周可免费用 1 小时（见第一步）。
 - **Windows 什么时候有？**：截至 2026-12-15 官方只说 soon，没有日期；换套餐也不会在 Windows 上出现。
 - **英国、欧洲的 Pro 能用吗？**：暂时不能。这三地的 Pro 要等官方开放；Business Premium 席位在这些地区能用，但官方没把它写成替代方案。
 - **额度用完了怎么办？**：等每周重置，或在 Settings → Usage 买 credits 接着用；额度到 100% 不会自动停掉正在跑的任务，会先问你。
