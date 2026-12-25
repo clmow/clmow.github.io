@@ -17,7 +17,7 @@ kyc_level: cn_ok_extra
 kyc_note: 需学生认证与非大陆区账号环境
 start: '2026-08-19'
 end: '2026-12-31'
-conditions: 18岁以上在读高校学生；需通过SheerID学籍验证；需绑定有效付款方式；家庭组、第三方订阅（如Google Fi）用户不适用；学校发放的Workspace账号不适用；AI Plus 那档在美国、玻利维亚、阿尔巴尼亚、加拿大、澳门、香港、突尼斯不适用（官方博客原文，2026-12-25 实读），美国学生走 AI Pro 那档。
+conditions: 18岁以上在读高校学生；需通过SheerID学籍验证；需绑定有效付款方式；家庭组、第三方订阅（如Google Fi）用户不适用；学校发放的Workspace账号不适用。
 steps:
 - 用个人 Google 账号打开学生优惠页
 - 通过 SheerID 验证学籍
@@ -25,8 +25,8 @@ steps:
 - 到期前取消，避免自动转为付费
 risk: 试用结束会自动按原价续费（Pro $19.99/月、Plus $4.99/月），不取消就会扣款；每年需重新验证学籍。
 source_url: https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/
-source: Google 官方博客（2026-08-19）+ Google One 学生优惠条款；2026-12-25 复核：博客仍写「Redeem until December 31, 2026」「Valid form of payment required at sign-up」，AI Plus 排除名单为 U.S.、Bolivia、Albania、Canada、Macau、Hong Kong、Tunisia
-last_verified: '2026-12-25'
+source: Google 官方博客（2026-08-19）+ Google One 学生优惠条款
+last_verified: '2026-11-19'
 verified: true
 draft: false
 title_en: '[US/multi-region] Google AI for students: 12 months free ($240)'
