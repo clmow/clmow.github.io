@@ -168,7 +168,6 @@ content:
             - { value: "novita-ai-for-startups-10k-credits", label: "[全球]Novita初创计划最高$10,000：评审制分段配比，要VC已投+Series B及… · novita-ai-for-startups-10k-credits" }
             - { value: "dreamhost-free-shop-domain", label: "[全球]DreamHost免费.SHOP域名首年：仅现有客户，12/1至2027-01-31，… · dreamhost-free-shop-domain" }
             - { value: "simafri-free-vps", label: "[全球]Simafri免费VPS：0.5核/512MB/5GB NVMe/公网IPv6，免绑卡… · simafri-free-vps" }
-            - { value: "golxc-free-nat-vps", label: "[全球]GoLXC永久免费NAT VPS：1核/256MB/5GB SSD，共享IPv4+5端口 · golxc-free-nat-vps" }
             - { value: "figma-education-student-free", label: "[全球]Figma教育版学生免费Professional：学校邮箱+SheerID，1年后需重申 · figma-education-student-free" }
             - { value: "autodesk-education-1year-free", label: "[全球]Autodesk教育版免费1年：学生/教师全系软件，SheerID验证年度可续 · autodesk-education-1year-free" }
             - { value: "dave-the-diver-godzilla-dlc-free", label: "[全球]DAVE THE DIVER哥斯拉内容包PS限时免费：2026-12-31 前入库永久… · dave-the-diver-godzilla-dlc-free" }
@@ -179,7 +178,6 @@ content:
             - { value: "gcp-gemini-express", label: "[全球]Google Cloud Gemini Express：90天免费Gemini API… · gcp-gemini-express" }
             - { value: "cloudflare-security-audit-skill", label: "[全球]Cloudflare security-audit-skill：开源代码审计 Skil… · cloudflare-security-audit-skill" }
             - { value: "zoom-ai-launchpad", label: "[全球]Zoom AI Launchpad：最高$150,000额度，审批制 · zoom-ai-launchpad" }
-            - { value: "murf-startup-incubator", label: "[全球]Murf初创计划：$1,500 API额度，3个月 · murf-startup-incubator" }
             - { value: "digitalocean-200-credit-trial", label: "[全球]DigitalOcean $200额度：60天试用，要绑信用卡 · digitalocean-200-credit-trial" }
             - { value: "kamatera-100-30-day-trial", label: "[全球]Kamatera $100试用：30天，要卡且到期计费 · kamatera-100-30-day-trial" }
             - { value: "hetzner-promo-code-50", label: "[全球]Hetzner新客€50额度：只抵兑换当月账单 · hetzner-promo-code-50" }
@@ -345,7 +343,6 @@ content:
             - { value: "klarmobil-100gb-bf2026", label: "[德区]klarmobil黑五100GB 5G：月€9.99终身价、月可解约、可选eSIM（V… · klarmobil-100gb-bf2026" }
             - { value: "yesim-promo-codes-nov2026", label: "[全球]Yesim折扣码实测：TEE20/DEALZEU20无限量套餐8折、TECHYESIM… · yesim-promo-codes-nov2026" }
             - { value: "xserver-vpscloud-3m-extend", label: "[日区]XServer VPSクラウド：新规年付送3个月使用期（至2027/1/27，4GB档… · xserver-vpscloud-3m-extend" }
-            - { value: "liteserver-bf2026-nvme-40", label: "[荷区]LiteServer黑五：NVMe VPS年付6折（码BF2026-NVME）、虚拟主… · liteserver-bf2026-nvme-40" }
             - { value: "natvps-cybermonday-cm30", label: "[全球]natvps网一码CM30：NAT LXC VPS首期7折，最低$5.25/首年 · natvps-cybermonday-cm30" }
             - { value: "autoclaw-new-user-200m-tokens", label: "[中国区/全球]智谱AutoClaw新用户：注册即领2亿Tokens（价值¥120） · autoclaw-new-user-200m-tokens" }
             - { value: "ccode-free-10-monthly-credits", label: "[全球]CCode终端编程Agent：免费档每月$10额度，绑GitHub免绑卡 · ccode-free-10-monthly-credits" }
@@ -767,7 +764,6 @@ content:
             - { value: "oracle-cloud-300-trial-30d", label: "[全球]Oracle Cloud试用：$300额度30天+Always Free照旧，需实体卡… · oracle-cloud-300-trial-30d" }
             - { value: "aws-free-tier-200-credits", label: "[全球]AWS Free Tier新客最高$200额度：Google/GitHub登入，多数免… · aws-free-tier-200-credits" }
             - { value: "azure-free-account-200", label: "[全球]Azure免费账号：$200额度30天+12个月免费虚拟机+65项永久免费（卡验证不扣… · azure-free-account-200" }
-            - { value: "simhub-esim-reader-vowifi", label: "[全球]SIMHub：读卡器管理eSIM、打VoWiFi电话收短信，iOS/macOS/And… · simhub-esim-reader-vowifi" }
             - { value: "jetbrains-student-pack", label: "[全球]JetBrains学生包：全家桶免费 · jetbrains-student-pack" }
             - { value: "chase-total-checking-400", label: "[美区]Chase Total Checking$400开户奖励 · chase-total-checking-400" }
             - { value: "binance-lite-vouchers", label: "[全球]Binance新手任务：最高$100手续费券 · binance-lite-vouchers" }
