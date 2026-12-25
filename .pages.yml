@@ -190,7 +190,7 @@ content:
             - { value: "heydeer-free-code-review", label: "[全球]HeyDeer免费档：GitHub PR代码审查每月300 credits（首月1,0… · heydeer-free-code-review" }
             - { value: "wondering-heart-free", label: "[全球]Epic免费送Wondering Heart：21幅插画拼图（原价$4.99，至202… · wondering-heart-free" }
             - { value: "pinlody-midnight-gold-free", label: "[全球]Epic免费送$4.99音乐弹球PInlody Midnight Gold（至2027… · pinlody-midnight-gold-free" }
-            - { value: "lenovo-legion-game-key-drops", label: "[全球]Lenovo Legion每月免费送Steam Key：12月还剩4场（常驻更新） · lenovo-legion-game-key-drops" }
+            - { value: "lenovo-legion-game-key-drops", label: "[全球]Lenovo Legion每月免费送Steam Key：Evoland 2 定档12/… · lenovo-legion-game-key-drops" }
             - { value: "wwxx-uk-free-subdomain", label: "[全球]wwxx.uk免费二级域名：.wwxx.uk/.kk5.uk任选，可接Cloudfla… · wwxx-uk-free-subdomain" }
             - { value: "jegotrip-xmas-free-1day-esim", label: "[全球]JegoTrip免费1天eSIM：58国每日限量、500MB高速 · jegotrip-xmas-free-1day-esim" }
             - { value: "wenya-pro-3-months-producthunt", label: "[全球]Wenya码PRODUCTHUNT送3个月Pro（AI约时间，仅iPhone） · wenya-pro-3-months-producthunt" }
@@ -208,7 +208,7 @@ content:
             - { value: "qwenwork-desktop-activation-30d", label: "[中国区]千问办公桌面端首次激活送30天个人基础版会员 · qwenwork-desktop-activation-30d" }
             - { value: "proton-pass-basic-free-teams", label: "[全球]Proton Pass Basic：团队版永久免费（人数口径待核实） · proton-pass-basic-free-teams" }
             - { value: "fal-happy-wan-2-free-videos", label: "[全球]fal HappyWan登录送2段480p视频：限首发周（12/7起） · fal-happy-wan-2-free-videos" }
-            - { value: "wows-ishizuchi-starter-pack-free", label: "[全球]World of Warships礼包限免$24.20（2026-12-25 前） · wows-ishizuchi-starter-pack-free" }
+            - { value: "wows-ishizuchi-starter-pack-free", label: "[全球]World of Warships礼包限免$24.20（2026-12-26 前） · wows-ishizuchi-starter-pack-free" }
             - { value: "aws-quick-plus-amazon-seller-12m", label: "[全球]Amazon卖家12个月免费AWS Quick Plus：需卖家主账号（2026-12… · aws-quick-plus-amazon-seller-12m" }
             - { value: "agenta-cloud-hobby-free-credits", label: "[全球]Agenta Cloud免费档：注册送500积分，每天再领75 · agenta-cloud-hobby-free-credits" }
             - { value: "codsim-checkin-free-esim", label: "[全球]CodSIM签到攒MB换eSIM：100MB/7天起，非注册即送 · codsim-checkin-free-esim" }
@@ -374,7 +374,7 @@ content:
             - { value: "ebs-aisoop-free-ai-kr", label: "[韩区]EBS AI이솦免费AI练习：ChatGPT/Gemini/Claude等5款模型、每… · ebs-aisoop-free-ai-kr" }
             - { value: "modelbest-minicpm-v47-free-api", label: "[全球]面壁MiniCPM-V 4.7视觉模型API限时免费：1B与35B-A3B输入输出0积… · modelbest-minicpm-v47-free-api" }
             - { value: "orkas-free-500-lifetime-credits", label: "[全球]Orkas开源本地多智能体App：免费500终身积分，桌面端登录即领（可调Opus 5… · orkas-free-500-lifetime-credits" }
-            - { value: "openference-glm-deepseek-free-models", label: "[全球]Openference：DeepSeek与Inkling $0至2026-12-31（… · openference-glm-deepseek-free-models" }
+            - { value: "openference-glm-deepseek-free-models", label: "[全球]Openference：DeepSeek-V4.1与Qwen4 $0至2027-01-… · openference-glm-deepseek-free-models" }
             - { value: "tmobile-trial-30d", label: "[美区]T-Mobile Trial免费试用30天：无限高速流量+卫星短信（免信用卡） · tmobile-trial-30d" }
             - { value: "google-fi-free-trial-7d", label: "[美区]Google Fi免费试用7天：10GB高速+热点，需绑卡取消 · google-fi-free-trial-7d" }
             - { value: "tim-test-drive-esim-30gb", label: "[巴西区]TIM Test Drive免费试用：30GB/30天eSIM，含本地通话短信 · tim-test-drive-esim-30gb" }
