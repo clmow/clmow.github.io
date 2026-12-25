@@ -15712,5 +15712,158 @@
   ],
   "meta_desc": "Gainflow free plan: 1,000 credits a month, about 500 searches or 1,000 pages, no card, MCP included; no zero data retention on free, results kept 30 days.",
   "source": "Added by the site editor, 2026-12-24"
+ },
+ "axforge-free-3m-tokens": {
+  "title": "[Global] AxForge free: 3M tokens every 30 days",
+  "highlight": "Every new account gets 3M free tokens every 30 days across 10 open chat models including Qwen3.8, DeepSeek-V4.1-Flash, GLM-5.3-Flash and MiMo-V2.6-Flash; a card unlocks them and nothing is charged, while free calls queue behind paid ones",
+  "value": "3M free serverless tokens every 30 days, card check required",
+  "conditions": "Every new account gets 3,000,000 free serverless tokens every 30 days across the 10 open chat models on the pricing page; a card must be added to unlock them and the page says nothing is charged, though the card stays on file; free calls wait behind paid ones at busy times; web search is paid-plan only.",
+  "regions": "[Global] axforge.ai, hosted in Stockholm and Malaga, with a card check at signup",
+  "risk": "The free allowance unlocks only with a card on file, which some people will not want; free requests queue behind paid traffic at busy hours; tokens reset every 30 days and do not accumulate; web search needs a paid plan; per-model prices follow the live price sheet.",
+  "content": "AxForge serves open models from Stockholm and Malaga through an OpenAI-compatible API, and every new account gets 3M free serverless tokens every 30 days. The catch is the card: the allowance only unlocks after a card check, which the pricing page describes as nothing charged, and the card stays on file. The free tokens cover all 10 open chat models listed, among them Qwen3.8 27B, DeepSeek-V4.1-Flash, GLM-5.3-Flash, MiMo-V2.6-Flash, Gemma 4 26B and Nemotron 3.5 Lightning, and they work with Claude Code, Codex, Cline and OpenCode. At busy times free calls wait behind paid traffic, and web search for agents comes only with the paid Coder plans, which start at $6.42 a month.",
+  "steps": [
+   "Sign up at axforge.ai and create an API key",
+   "Add a card in billing to unlock the free allowance, with nothing charged",
+   "Point an OpenAI-compatible client such as Claude Code, Codex, Cline or OpenCode at the endpoint",
+   "The allowance resets every 30 days; past it you pay per token"
+  ],
+  "meta_desc": "AxForge gives every new account 3M free serverless tokens every 30 days across 10 open chat models; it needs a card on file, nothing is charged, and free calls queue behind paid ones.",
+  "source": "Added by the site editor, 2026-12-25"
+ },
+ "firecrawl-free-1000-credits": {
+  "title": "[Global] Firecrawl free: 1,000 credits a month",
+  "highlight": "The official free plan gives 1,000 credits a month with no card, one credit per page and two per search, so about 1,000 pages or 500 searches, at 2 concurrent requests and low rate limits, with 2,500 extra credits per $5",
+  "value": "1,000 free credits a month, about 1,000 pages scraped or 500 searches",
+  "conditions": "The free plan carries 1,000 credits a month at 2 concurrent requests and low rate limits; a page or PDF costs one credit and a search two, so 1,000 pages or 500 searches; no credit card is needed; extra credits cost $5 for 2,500.",
+  "regions": "[Global] firecrawl.dev, signing up with an email address and no card",
+  "risk": "The free plan allows only 2 concurrent requests and low rate limits, so batch jobs slow down noticeably; credits are counted per page and complex pages can cost more; without a card the allowance simply fails when spent rather than renewing; check the current expiry on top-up packs.",
+  "content": "Firecrawl turns pages into clean Markdown for agents and keeps a free plan with 1,000 credits a month and no card. The accounting is simple: a page or PDF costs one credit, a search costs two, so the allowance is about 1,000 pages scraped or 500 searches. The free tier runs two concurrent requests with low rate limits, which is enough for a prototype or a daily job but not for a crawl across a site, and extra credits cost $5 per 2,500. The allowance resets each month, so the practical approach is to schedule work rather than burst it.",
+  "steps": [
+   "Sign up at firecrawl.dev and create an API key",
+   "Call /v1/scrape for pages and /v1/search for search, or use the official SDKs",
+   "Watch the credit balance in the console, which resets each month",
+   "Buy a top-up pack when the allowance runs out, or trim the pages you fetch"
+  ],
+  "meta_desc": "Firecrawl gives 1,000 free credits a month, about 1,000 pages or 500 searches, with no card; the free plan runs 2 concurrent requests and you can buy 2,500 extra credits for $5.",
+  "source": "Added by the site editor, 2026-12-25"
+ },
+ "ghostrack-25-github-trial": {
+  "title": "[Global] GhostRack: $25 trial, 90-day GitHub",
+  "highlight": "Signing up with GitHub gives a $25 trial credit for 30 days, one per GitHub account which must be at least 90 days old, capped at 3 instances with shared IPs; the account still needs a $5 protected balance, a creation fee per instance and a 30-day base-price hold",
+  "value": "$25 trial credit valid for 30 days",
+  "conditions": "Signing up with GitHub issues a $25 trial credit, currently, valid for 30 days; the GitHub account must be at least 90 days old and gets one credit ever; the trial allows 3 instances at once with shared IPs and only GhostRack hosts or third-party sizes up to 2 vCPU; the account keeps a $5 protected balance, adjustable from $1 to $10,000 and not switchable off; adding funds lifts the limits.",
+  "regions": "[Global] ghostrack.io, signing up with a GitHub account at least 90 days old, for per-second billed VPS and containers",
+  "risk": "The $25 is not all burnable: the creation fee, a hold of 30 days of the base price, dedicated IP and gateway fees and hosted backups do not come out of trial credit, and the account still needs its $5 protected balance; the hold returns only when the instance is deleted; if the trial ends without funds, instances are deleted without a final backup; the protected balance starts at $1 and cannot be turned off.",
+  "content": "GhostRack rents Linux VMs and containers billed by the second, and it hands a trial credit to people who sign up with GitHub. The credit is currently $25 and lasts 30 days, one per GitHub account ever, and only for accounts at least 90 days old. It is not free money: the account also keeps a protected balance of $5 by default, adjustable between $1 and $10,000 and impossible to switch off, every instance carries a one-time creation fee and a refundable hold of 30 days of its base price, and dedicated IPs, gateways and hosted backups are billed separately. Until funds are added the trial is capped at 3 instances with shared IPs and only GhostRack hosts or third-party sizes up to 2 vCPU. Adding enough to cover the hold moves it onto the balance and frees the credit again; a trial that ends without funds deletes its instances without a final backup.",
+  "steps": [
+   "Sign up at ghostrack.io with a GitHub account at least 90 days old",
+   "Check the $5 protected balance on the account, then create an instance with the ghost CLI or the website",
+   "Stay within 3 instances, shared IPs and hosts of your own or third-party sizes up to 2 vCPU",
+   "Use the credit within 30 days; to keep going, add funds so the balance covers the hold"
+  ],
+  "meta_desc": "GhostRack gives a $25 trial credit for 30 days to GitHub accounts at least 90 days old, once per account, capped at 3 instances, on top of a $5 protected balance, a creation fee and a 30-day deposit hold.",
+  "source": "Added by the site editor, 2026-12-25"
+ },
+ "gonka-broker-free-monthly-tokens": {
+  "title": "[Global] Gonka Broker free: 1M tokens a month",
+  "highlight": "Every account gets at least 1M tokens a month on any model with no card, sized at the most expensive model so DeepSeek V4 Flash and GLM-5.3-Flash run about 1.2M and BGE-M3 about 6M; it needs an SMS-verified mobile number, one per number",
+  "value": "At least 1M tokens a month on any model, more on cheaper ones",
+  "conditions": "The grant is issued once a calendar month, renews on the 1st, does not accumulate and the unused part expires; it is sized as 1M tokens of the most expensive model, so cheaper models yield more; no card is needed but one mobile number must pass SMS verification, one grant per number, with VoIP and landline numbers refused; free funds are spent before paid deposits.",
+  "regions": "[Global] gonkabroker.com, signing up by email or Google with an SMS-verified mobile number; VoIP and landline numbers are refused",
+  "risk": "Phone verification is a hard gate: one grant per number, VoIP and landline refused, and the number is used only to confirm a person; the allowance is sized at the priciest model so the cheaper the model the further it goes; it expires each month rather than accumulating; free funds are spent first, but money you top up is not refunded.",
+  "content": "Gonka Broker resells open-model inference and gives every account at least 1M tokens a month with no card. The grant is sized as 1M tokens of the most expensive model in the catalog, which means cheaper models stretch further: DeepSeek V4 Flash and GLM-5.3-Flash run about 1.2M tokens, BGE-M3 about 6M, and MiniMax M2 about 1M. It renews on the first of each calendar month and the unused part expires, so there is no reason to save it. The gate is a phone number: one SMS-verified mobile per grant, VoIP and landline numbers refused, used only to confirm a person. The endpoint is OpenAI-compatible at proxy.gonkabroker.com/v1, so any SDK works, and free funds are always spent before a paid balance.",
+  "steps": [
+   "Sign up at gonkabroker.com with email or Google and create a gnk-prx- key",
+   "Verify a mobile number by SMS in the app or settings, and the grant arrives",
+   "Point any OpenAI SDK at https://proxy.gonkabroker.com/v1",
+   "The grant renews on the 1st of each month, and the unused part does not carry over"
+  ],
+  "meta_desc": "Gonka Broker gives every account at least 1M tokens a month on any model with no card, about 1.2M on DeepSeek V4 Flash and 6M on BGE-M3, after SMS phone verification, one per number.",
+  "source": "Added by the site editor, 2026-12-25"
+ },
+ "lovable-mobile-app-20-credits": {
+  "title": "[Global] Lovable: 20 free app credits, to Dec 31",
+  "highlight": "From December 17 15:00 CET to December 31 23:59 CET, the single message that adds a mobile app to a project costs up to 20 credits less: credits are spent first and then returned as bonus credits that expire in 30 days",
+  "value": "Up to 20 free credits on the message that adds a mobile app",
+  "conditions": "The offer runs from December 17, 2026, 15:00 CET to December 31, 2026, 23:59 CET; it covers one message, the one that adds a mobile app to a project that has none; each account can use it once across all workspaces; Enterprise is excluded; imported projects, template projects, remixed projects and drafts are out of scope.",
+  "regions": "[Global] lovable.dev, on every plan except Enterprise, once per account",
+  "risk": "Credits are spent before they are returned, so the workspace needs a little balance, which the free daily build credits usually cover; past 20 credits Lovable pauses and asks, and continuing is billed as normal usage with up to 5 extra credits free; the offer counts as used once the app is added, even if the build fails or you stop; unused credits do not carry over; image and video generation are not covered.",
+  "content": "Lovable builds web apps from chat, and through December it covers the cost of turning one into a mobile app. The offer is narrow on purpose: one message, the one in which Lovable adds an iPhone and Android app to a project that does not have one yet, costs up to 20 credits less. Credits are spent first and then returned as bonus credits that expire after 30 days, so the workspace needs a small balance to send the message, which the free plan daily build credits usually cover. It works on every plan except Enterprise, once per account across all workspaces, and it does not apply to imported, template or remixed projects, or to drafts. If the message runs past 20 credits Lovable pauses and asks, and the part you continue is billed normally with up to 5 credits free. The offer ends December 31 at 23:59 CET.",
+  "steps": [
+   "Open an existing web project, or start a new one, and work in its main chat rather than a draft",
+   "Send one message asking Lovable to add an iPhone and Android app",
+   "Credits are spent first and returned as bonus credits valid for 30 days",
+   "The offer ends December 31 at 23:59 CET, after which the same message bills normally"
+  ],
+  "meta_desc": "Lovable covers up to 20 credits on the message that adds a mobile app to a project through December 31, 23:59 CET, returned as 30-day bonus credits, once per account.",
+  "source": "Added by the site editor, 2026-12-25"
+ },
+ "munito-free-daily-tokens": {
+  "title": "[Global] Munito free: 1M tokens a day per model",
+  "highlight": "The free tier is per organization: deepseek-v4.1-flash (1017 and 1214), glm-5.3-flash and deepseek-v4-flash get 1M tokens a day each, other chat models 4M, resetting at 00:00 UTC with a 256K cap per request",
+  "value": "1M tokens a day each on four designated models, 4M on other chat models",
+  "conditions": "The free tier is counted per organization: deepseek-v4.1-flash-1017 and -1214, glm-5.3-flash and deepseek-v4-flash get 1,000,000 tokens a day each and other chat models 4,000,000; limits reset at 00:00 UTC; one request can use at most 256,000 tokens of prompt and output together; the Abliterated build has no free tier.",
+  "regions": "[Global] docs.munito.ai, an open-model inference API from a French team",
+  "risk": "The free tier runs on spare capacity below paid traffic and returns 429 or 503 at peak hours; allowances reset daily and do not accumulate, and one model hitting its cap leaves the others working; a free request is capped at 256K tokens of prompt plus output and gets a 400 beyond that; cache reads count in full against the daily cap.",
+  "content": "Munito is an open-model inference API run from France, and its free tier is unusually generous for chat work: 1,000,000 tokens a day each on deepseek-v4.1-flash-1017, deepseek-v4.1-flash-1214, glm-5.3-flash and deepseek-v4-flash, and 4,000,000 a day on every other chat model. The limits are counted per organization and reset at 00:00 UTC, so the practical trick is to spread work across models rather than burn one cap. A single request may use at most 256,000 tokens of prompt and output together even on models with longer context. The free tier runs on spare capacity below paid traffic, so peak hours return 429 or 503 and the request has to be retried; the Abliterated build of DeepSeek-V4.1-Flash-1017 is excluded and answers 403 on free.",
+  "steps": [
+   "Sign up with Munito and create an API key",
+   "Point your tool or SDK at the OpenAI-compatible endpoint",
+   "Prefer the four models with 1M tokens a day, and use other chat models for the larger 4M allowance",
+   "On a 429 free_daily_limit_exceeded, switch model or wait for the 00:00 UTC reset"
+  ],
+  "meta_desc": "Munito free tier gives 1M tokens a day each on deepseek-v4.1-flash, glm-5.3-flash and deepseek-v4-flash, 4M on other chat models, resetting at 00:00 UTC with a 256K context cap.",
+  "source": "Added by the site editor, 2026-12-25"
+ },
+ "pixai-christmas-2026": {
+  "title": "[Global] PixAI Christmas: free art, 3,000 credits",
+  "highlight": "December 18 12:00 to December 31 23:59 JST: one free generation a day on 33 Christmas recipes, 3,000 credits for your first share each day, and 30,000 credits for publishing and sharing a Christmas card, with a PixAI account",
+  "value": "One free generation a day plus 3,000 credits for the first daily share; 30,000 for sharing a Christmas card",
+  "conditions": "The event runs from December 18, 2026 12:00 to December 31, 2026 23:59 JST; one free generation a day on the 33 Christmas recipes; 3,000 credits for the first share each day; 30,000 credits for publishing and sharing a Christmas card; a PixAI account is required.",
+  "regions": "[Global] pixai.art with an account, on a schedule set in Japan time",
+  "risk": "The 30,000 credits need a Christmas card published and shared, not just a login; the 3,000 counts only the first share of each day and does not stack; the event closes at 23:59 JST on December 31; the daily free generation is one per day and does not accumulate.",
+  "content": "PixAI runs an anime image generator and its Christmas event mixes a free daily generation with credits for sharing. From December 18 12:00 to December 31 23:59 JST, 33 Christmas recipes are available and one generation a day is free, and the first share of each day brings 3,000 credits. A larger prize sits behind the Christmas card: publishing one and sharing it claims 30,000 credits, which is the condition that trips people up since a login alone does not pay it. Everything is settled in Japan time, so the event closes at 22:59 Beijing time on December 31, and the daily allowance does not accumulate if you skip a day.",
+  "steps": [
+   "Register or log in at pixai.art and open the Christmas event page",
+   "Generate once a day with a Christmas recipe for free",
+   "Share a work to take 3,000 credits on the first share of each day",
+   "Publish and share a Christmas card to claim 30,000 credits"
+  ],
+  "meta_desc": "PixAI Christmas runs to December 31 23:59 JST with one free generation a day on Christmas recipes, 3,000 credits for the first daily share and 30,000 for publishing and sharing a Christmas card.",
+  "source": "Added by the site editor, 2026-12-25"
+ },
+ "tavily-free-1000-credits": {
+  "title": "[Global] Tavily free: 1,000 API credits a month",
+  "highlight": "The official Researcher free plan gives 1,000 API credits a month with no card and resets on the first of each month; a startup program adds 100k credits and students get free access, while advanced searches spend more credits each",
+  "value": "1,000 API credits a month with no card",
+  "conditions": "The Researcher free plan gives 1,000 API credits a month with no credit card; basic and advanced searches spend different amounts; credits reset on the first of each month and do not roll over; the startup program offers 100k credits and students can apply for free access.",
+  "regions": "[Global] tavily.com, signing up with an email address and no credit card",
+  "risk": "An advanced search spends more credits than a basic one, so do not default to the deepest setting; the free plan has rate limits that batch concurrency will hit; the startup and student allowances need an application and are not granted at signup; credits reset monthly and do not accumulate.",
+  "content": "Tavily is a search API built for agents, and its Researcher free plan gives 1,000 API credits a month with no credit card. The credits reset on the first of each month and do not roll over, so the allowance suits a steady daily or weekly job rather than a burst. Cost per call depends on search depth: a basic search spends less, an advanced one more, which is the first knob to turn when the allowance runs short. Tavily also runs a startup program with 100k credits and a free tier for students, both by application. The API key comes straight from the dashboard and works with the Python and JavaScript SDKs.",
+  "steps": [
+   "Sign up at tavily.com and take the API key from the dashboard",
+   "Install the Python or JavaScript SDK, or call the REST API directly",
+   "Use basic searches to stretch credits and save advanced ones for deep queries",
+   "Let the allowance reset on the first of the month, or upgrade when it runs out mid-month"
+  ],
+  "meta_desc": "Tavily free plan gives 1,000 API credits a month with no card, resetting on the first of each month, plus 100k credits for startups and free access for students.",
+  "source": "Added by the site editor, 2026-12-25"
+ },
+ "tensorlake-free-sandbox": {
+  "title": "[Global] Tensorlake free: 1 sandbox, 2-hour sessions",
+  "highlight": "The official Free plan is $0 forever: one sandbox at a time with 1 vCPU, 1 GB RAM and 10 GB disk, sessions up to 2 hours, unmetered runs and 7-day retention, with prepaid credits from $5 at $0.01 per CU when you need more",
+  "value": "One permanent free sandbox with 1 vCPU, 1 GB RAM and 10 GB disk",
+  "conditions": "The Free plan is $0 with no time limit: one sandbox at a time at 1 vCPU, 1 GB RAM and 10 GB disk, sessions up to 2 hours, unlimited sessions and 7-day data retention; concurrency or larger sizes need prepaid credits from $5 at $0.01 per CU, up to 100 concurrent sandboxes.",
+  "regions": "[Global] tensorlake.ai, signing up with an email address and no card",
+  "risk": "The free tier runs one sandbox at a time with a 2-hour session cap, so long jobs have to be split and resumed; data is kept 7 days and is not storage; the 1 vCPU and 1 GB size will not carry heavy work; any concurrency at all needs paid credits.",
+  "content": "Tensorlake runs agent sandboxes on Firecracker microVMs, and its free plan is a permanent $0 tier rather than a trial: one sandbox at a time with 1 vCPU, 1 GB of RAM and 10 GB of disk, sessions of up to two hours, unlimited sessions and 7-day retention. That is enough to run an agent that writes and executes code, or to try the API before committing, as long as each job fits in a two-hour window and the 1 GB of memory. Prepaid usage credits start at $5 and cost $0.01 per CU, lifting the limits to 100 concurrent sandboxes and up to 16 vCPU with 24-hour sessions, with no postpaid overage. The service is SOC 2 Type II audited and encrypts storage.",
+  "steps": [
+   "Sign up at tensorlake.ai and take an API key",
+   "Start a sandbox through the official SDK and run the agent code or job",
+   "Keep each job inside the 2-hour session window and destroy the sandbox when done",
+   "Buy prepaid credits when you need concurrency or a larger size"
+  ],
+  "meta_desc": "Tensorlake free tier is $0 forever for one sandbox at a time with 1 vCPU, 1 GB RAM and 10 GB disk, two-hour sessions, unlimited runs and 7-day retention; credits start at $5.",
+  "source": "Added by the site editor, 2026-12-25"
  }
 }

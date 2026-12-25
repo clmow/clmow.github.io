@@ -248,7 +248,8 @@ def validate(doc) -> list[str]:
         cad = src.get("cadence_h")
         if not isinstance(cad, int) or cad <= 0:
             errors.append(f"{where} cadence_h 必须是正整数")
-        elif status == "active" and tier in TIER_CADENCE and cad != TIER_CADENCE[tier]:
+        elif (status == "active" and tier in TIER_CADENCE and cad != TIER_CADENCE[tier]
+              and not src.get("cadence_override")):
             errors.append(
                 f"{where} cadence_h={cad} 与 {tier} 默认 {TIER_CADENCE[tier]} 不一致"
                 "（如需覆盖请显式加 cadence_override=true）"

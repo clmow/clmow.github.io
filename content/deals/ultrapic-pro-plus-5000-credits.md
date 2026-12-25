@@ -21,7 +21,8 @@ platform_requirement:
 geo_restriction:
 - GLOBAL
 start: ''
-end: '2026-12-31'
+end: '2026-12-25'
+end_time: '00:00'
 conditions: 需UltraPic账号（Google/Apple/邮箱）；激活码官方标注用到2026-12-31（未标时区）；赠品credit有独立有效期，以Account Settings›Credit Details为准；按个人非商用授权；上传内容视为非机密、非专有。
 steps:
 - 打开 ultrapic.com/app 用 Google、Apple 或邮箱注册并登录
@@ -51,4 +52,6 @@ steps_en:
 source_en: 'UltraPic official app (ultrapic.com opened 22 November 2026 to confirm the product; the code is redeemed inside the app) + giveaway page techno360 (17 November 2026: code, 5,000 credits, $29.99 equivalent, per-feature credit costs, 31 December cut-off) + ShopDD Japanese and Mooseek Italian pages (18 November 2026) publishing the same code + OneHack (19 November 2026 redemption screenshots)'
 brand_en: UltraPic (AOMEI)
 ---
+（2026-12-25 复核：官方活动页已无法访问，按结束归档。）
+
 AOMEI的网页版AI图片工具，主打电商产品图：一键抠图换背景、AI生成场景背景、批量处理（一次50张）、生成式填充、魔法橡皮、去水印、最高8倍放大。Pro为$9.99/月给500 credits，Pro+为$29.99/月给5000 credits。本轮赠品给Pro+级5000 credits：注册后点头像→Enter Activation Code，粘贴9E17-BB65-F4B6-F363并确认两次。消耗：HD原图下载1/张、批量去背景1/张、AI生成背景5/2张、2倍放大5/张，即最多5000张抠图或1000次放大。
