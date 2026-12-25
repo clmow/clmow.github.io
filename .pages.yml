@@ -106,9 +106,9 @@ content:
             - { value: "lovable-mobile-app-20-credits", label: "[全球]Lovable建手机App送20积分：12月31日截止 · lovable-mobile-app-20-credits" }
             - { value: "antinuous-free-20-ai-usage", label: "[全球]Antinuous免费档每月$20 AI额度：按周发放 · antinuous-free-20-ai-usage" }
             - { value: "gainflow-free-1000-credits", label: "[全球]Gainflow免费额度：每月1000积分 · gainflow-free-1000-credits" }
+            - { value: "kilo-code-free-models", label: "[全球]Kilo Code免费模型：Nemotron 3.5 Super VL与3 Ultra · kilo-code-free-models" }
             - { value: "render-15-credit-gitpush2027", label: "[全球]Render送$15额度：码GITPUSH2027，2027-01-02前兑换 · render-15-credit-gitpush2027" }
             - { value: "sybil-free-inference-until-2027", label: "[全球]Sybil全模型推理免费至2027-01-01，之后无免费档 · sybil-free-inference-until-2027" }
-            - { value: "kilo-code-free-models", label: "[全球]Kilo Code免费模型：Nemotron 3.5 Super VL与3 Ultra · kilo-code-free-models" }
             - { value: "dlnew-free-weekly-deepseek-tokens", label: "[全球]dl.new免费档：每周1000万DeepSeek tokens，免绑卡 · dlnew-free-weekly-deepseek-tokens" }
             - { value: "openorange-sunport-free-trial", label: "[全球]OpenOrange Sunport免费试用：免绑卡，验证账号即开 · openorange-sunport-free-trial" }
             - { value: "google-conversational-agents-trial-credits", label: "[全球]Google Dialogflow CX试用金：$600+$1,000，12个月 · google-conversational-agents-trial-credits" }
@@ -146,7 +146,6 @@ content:
             - { value: "ashampoo-burning-studio-2027-free", label: "[全球]Ashampoo Burning Studio 2027免费完整版（COMPUTER … · ashampoo-burning-studio-2027-free" }
             - { value: "epic-bunnyhop-free", label: "[全球]Epic免费领Bunnyhop：原价$4.99的治愈系横版冒险（2027-01-01 … · epic-bunnyhop-free" }
             - { value: "115-life-18th-free-storage", label: "[中国区]115生活18周年免费领空间：最高205TB、长期有效 · 115-life-18th-free-storage" }
-            - { value: "google-photos-frame-lifetime-free", label: "[全球]Google Photos Frame 终身解锁免费：CHRISTMASLAUNCH · google-photos-frame-lifetime-free" }
             - { value: "gemini-agent-free", label: "Gemini Agent 免费吗？哪国能用、大陆能用吗 · gemini-agent-free" }
             - { value: "workbuddy-250-credits-new-user", label: "[全球]腾讯WorkBuddy国际版新用户送250积分：首次登录到账、14天有效 · workbuddy-250-credits-new-user" }
             - { value: "smol-machines-100-free-credit", label: "[全球]smol machines新号送$100云额度：免绑卡、无卡限4台 · smol-machines-100-free-credit" }
@@ -208,7 +207,6 @@ content:
             - { value: "qwenwork-desktop-activation-30d", label: "[中国区]千问办公桌面端首次激活送30天个人基础版会员 · qwenwork-desktop-activation-30d" }
             - { value: "proton-pass-basic-free-teams", label: "[全球]Proton Pass Basic：团队版永久免费（人数口径待核实） · proton-pass-basic-free-teams" }
             - { value: "fal-happy-wan-2-free-videos", label: "[全球]fal HappyWan登录送2段480p视频：限首发周（12/7起） · fal-happy-wan-2-free-videos" }
-            - { value: "wows-ishizuchi-starter-pack-free", label: "[全球]World of Warships礼包限免$24.20（2026-12-26 前） · wows-ishizuchi-starter-pack-free" }
             - { value: "aws-quick-plus-amazon-seller-12m", label: "[全球]Amazon卖家12个月免费AWS Quick Plus：需卖家主账号（2026-12… · aws-quick-plus-amazon-seller-12m" }
             - { value: "agenta-cloud-hobby-free-credits", label: "[全球]Agenta Cloud免费档：注册送500积分，每天再领75 · agenta-cloud-hobby-free-credits" }
             - { value: "codsim-checkin-free-esim", label: "[全球]CodSIM签到攒MB换eSIM：100MB/7天起，非注册即送 · codsim-checkin-free-esim" }
@@ -244,13 +242,13 @@ content:
             - { value: "gcp-always-free-e2-micro", label: "[全球]Google Cloud永久免费：1台e2-micro+30GB标准盘（限3个美国区域） · gcp-always-free-e2-micro" }
             - { value: "vodafone-de-callya-classic-esim", label: "[德区]Vodafone德国CallYa Classic预付eSIM：0€开卡、0月租、+49… · vodafone-de-callya-classic-esim" }
             - { value: "devin-for-startups-15k-credits", label: "[全球]Devin for Startups：初创申请通过送$15,000额度，另有最高$50… · devin-for-startups-15k-credits" }
-            - { value: "wisecleaner-christmas-giveaway-2026", label: "[全球]WiseCleaner圣诞赠送2026：11款付费软件每3天送一款（$435.63，至… · wisecleaner-christmas-giveaway-2026" }
             - { value: "opencsg-newuser-30-token-voucher", label: "[中国区]OpenCSG传神社区：新用户实名送30元Token券+CSGLite月订阅，报名盐… · opencsg-newuser-30-token-voucher" }
             - { value: "fireworks-nexus-pro-free-week", label: "[全球]Fireworks Nexus Pro：好友邀请免费用一周（原价$8/月），模型路由接… · fireworks-nexus-pro-free-week" }
             - { value: "grok-builders-ultra", label: "[全球]xAI「Grok for Builders」：开发者与开源维护者申请，入选送Ultra… · grok-builders-ultra" }
             - { value: "moontel-survey-free-esim", label: "[全球]Moontel做问卷换免费流量：完成首份问卷解锁永久eSIM · moontel-survey-free-esim" }
             - { value: "wajo-og-fo-invite", label: "[全球]Wajo Fo AI代办助理：走OG Fo邀请链接免费解锁不限任务与通话 · wajo-og-fo-invite" }
             - { value: "winxdvd-christmas-giveaway-2026", label: "[全球]WinXDVD圣诞赠送2026：22款正版软件免费领（$1,029，两轮至2026-1… · winxdvd-christmas-giveaway-2026" }
+            - { value: "wisecleaner-christmas-giveaway-2026", label: "[全球]WiseCleaner圣诞赠送2026：11款付费软件每3天送一款（$435.63，至… · wisecleaner-christmas-giveaway-2026" }
             - { value: "cuniq-esim-new-user-hk3-500mb", label: "[全球]CUniq eSIM新用户HK$3买500MB全球多地体验卡（1天，至2026-12-… · cuniq-esim-new-user-hk3-500mb" }
             - { value: "daytona-200-free-compute", label: "[全球]Daytona新号送$200沙盒额度：免绑卡、一次性 · daytona-200-free-compute" }
             - { value: "modelscope-notebook-free-cpu-gpu", label: "[中国区]魔搭Notebook免费算力：CPU长期免费＋GPU 36小时 · modelscope-notebook-free-cpu-gpu" }

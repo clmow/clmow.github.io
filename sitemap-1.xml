@@ -114,7 +114,7 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/archive/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/archive/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/archive/"/>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -123,7 +123,7 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/archive/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/archive/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/archive/"/>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -1816,24 +1816,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/fifth-third-momentum-checking-450/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/fifth-third-momentum-checking-450/"/>
     <lastmod>2026-11-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/d/wisecleaner-christmas-giveaway-2026/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/wisecleaner-christmas-giveaway-2026/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/wisecleaner-christmas-giveaway-2026/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/wisecleaner-christmas-giveaway-2026/"/>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/wisecleaner-christmas-giveaway-2026/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/wisecleaner-christmas-giveaway-2026/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/wisecleaner-christmas-giveaway-2026/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/wisecleaner-christmas-giveaway-2026/"/>
-    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4048,6 +4030,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/klarna-uk-card-referral-40-10/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/klarna-uk-card-referral-40-10/"/>
     <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/d/revolut-referral/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/revolut-referral/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/revolut-referral/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/revolut-referral/"/>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/revolut-referral/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/revolut-referral/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/revolut-referral/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/revolut-referral/"/>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
