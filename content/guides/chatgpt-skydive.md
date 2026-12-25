@@ -30,7 +30,7 @@ body_en: |
   ## Step 1: check whether you can open it at all
 
   - **System**: only the ChatGPT desktop app for macOS. OpenAI's Availability section says a Windows user who upgrades the plan still will not get Skydive on that computer.
-  - **Plan**: Pro 100, Pro 200 and Pro 500 include it, and so does a ChatGPT Business Premium seat. Plus and a Business Standard seat do not; a Standard seat holder can ask the workspace owner for a Premium seat.
+  - **Plan**: Pro 100, Pro 200 and Pro 500 include it, and so does a ChatGPT Business Premium seat. Plus and a Business Standard seat normally do not (a Standard seat holder can ask the workspace owner for a Premium seat). Exception: during the holiday promo from 21 December 2026 11:00 PT to 2 January 2027 10:00 PT, Plus outside the EEA, the UK and Switzerland and Business Standard seats get one free hour a week at Default speed, resetting every seven days from first use; starting less than seven days before the end means no second hour, eligible accounts get it automatically as the rollout reaches them, and a used-up hour shows Out of usage until the next reset (OpenAI Help Center, Skydive holiday promo, read 25 December 2026).
   - **Region**: Pro users in the European Economic Area, the UK and Switzerland do not have it yet ("soon"). A Business Premium seat works anywhere ChatGPT is available, those three included.
   - **Where it lives**: a Skydive icon in the bottom-left of the Mac app, to the right of your profile. If the sidebar does not show it, check for updates, then quit and reopen the app.
 
@@ -106,7 +106,7 @@ Skydive 是 OpenAI 在 2026-12-14 发布的电脑操作界面：对着 Mac 说�
 ## 第一步：先确认你能不能开
 
 - **系统**：只支持 ChatGPT macOS 桌面版；官方的 Availability 一节写明，Windows 用户升级套餐也不会在那台电脑上拿到 Skydive。
-- **套餐**：Pro 100、Pro 200、Pro 500 包含，Business Premium 席位包含；Plus 与 Business Standard 席位不包含，Standard 席位可以向管理员申请换 Premium。
+- **套餐**：Pro 100、Pro 200、Pro 500 包含，Business Premium 席位包含；Plus 与 Business Standard 席位平时不包含（Standard 席位可以向管理员申请换 Premium）。**例外**：2026-12-21 11:00 PT 至 2027-01-02 10:00 PT 的节日促销期间，Plus（EEA、英国、瑞士以外）与 Business Standard 席位每周可免费用 1 小时（Default 速度），第一次用后每 7 天重置，促销结束前不满 7 天开始的没有第二次；官方灰度放量，符合条件的账号自动获得，用满会显示 Out of usage 到下次重置。来源：OpenAI 帮助中心「Skydive holiday promo」（2026-12-25 实读）。
 - **地区**：EEA、英国、瑞士的 Pro 用户暂时没有（官方说 soon）；Business Premium 席位在所有 ChatGPT 可用地区都能用，包括这三地。
 - **入口**：Mac 版 ChatGPT 左下角、头像右边多了 Skydive 图标；侧栏没看到就先升级 app，再完全退出重开。
 
