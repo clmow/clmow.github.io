@@ -1,5 +1,5 @@
 ---
-title: '[中国区]超算互联网MaaS：新客领1000万Token，首单¥0.1秒5000万Token（至2026-12-31）'
+title: '[中国区]超算互联网MaaS：新客1000万Token，首单¥0.1'
 url: scnet-maas-new-user-tokens
 category: cloud
 link: https://www.scnet.cn/home/subject/maas/index.html

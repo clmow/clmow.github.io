@@ -1,5 +1,5 @@
 ---
-title: '[全球]LangSmith Managed Agents：新升级 Plus 首月免1席（$39/席），托管 agent Beta 可用'
+title: '[全球]LangSmith Managed Agents：Plus 首月免1席 $39/席'
 url: langsmith-managed-agents-plus-free-seat
 category: ai
 link: https://www.langchain.com/pricing
