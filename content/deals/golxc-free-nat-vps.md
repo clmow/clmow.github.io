@@ -23,7 +23,8 @@ platform_requirement:
 geo_restriction:
 - GLOBAL
 start: ''
-end: ''
+end: '2026-12-25'
+end_time: '00:00'
 conditions: '邮箱注册后等人工开通，官方写24小时内；每人限1台；LXC虚拟化、NAT共享IPv4、1个SSH端口+5个转发端口；连续高负载超过3小时禁止；支持只在Telegram社区。'
 steps:
 - 到 hoster.my.id/register/ 用邮箱注册
@@ -52,4 +53,6 @@ steps_en:
 source_en: 'GoLXC plan and registration page hoster.my.id/register/ (read 2026-12-11: Plan A free forever with 256MB RAM, 128MB swap, 5GB SSD, 20Mbps unmetered, 1 shared core, 1 SSH port, 5 open ports and 1 shared IPv4; Plan B at 512MB, 10GB and 50Mbps marked coming soon; Xeon E5-2690 v2; terms ban DDoS, scans, scams and phishing, spam, allow fair-use unmetered bandwidth, ban high utilisation over 3 hours, LXC, one VM per person, NAT IPv4, five forwarded ports, 24h activation and Telegram support) + Hoster blog posts of 1 March 2026 and the 23 September 2026 update (Indonesian and English, community-driven, email flagged as spam so use the forum mailbox)'
 meta_desc_en: 'GoLXC gives a free forever NAT VPS: 1 core, 256MB RAM, 5GB SSD, 20Mbps unmetered, a shared IPv4 and 5 ports, set up by hand within 24 hours.'
 ---
+（2026-12-25 复核：官方活动页返回 404，按结束归档。）
+
 小社区/个人维护，随时可能清退，仅限测试折腾、别放重要数据；GoLXC 是 hoster.my.id 的免费 NAT 小机：Xeon E5-2690 v2 上的 1 个共享核心、256MB 内存加 128MB swap、5GB SSD、20Mbps 不限量端口、1 个共享 IPv4，加 1 个 SSH 端口与 5 个可转发端口；永久免费、不用绑卡，邮箱注册后由人工开通（官方写 24 小时内），每人 1 台，支持走 Telegram 社区；条款禁止 DDoS 与扫描式攻击、诈骗钓鱼、发垃圾邮件；带宽不限量但按公平使用，连续高负载超过 3 小时会被处理；另有 512MB/10GB/50Mbps 的 Plan B 标着 Coming Soon，还没开。

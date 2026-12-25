@@ -22,7 +22,8 @@ funding_requirement: none
 geo_restriction:
 - GLOBAL
 start: ''
-end: ''
+end: '2026-12-25'
+end_time: '00:00'
 conditions: 读卡器与VoWiFi需自备兼容CCID读卡器（Android需USB OTG）或9eSIM B0/B1蓝牙读卡器，及eSTK/9eSIM/5ber/Xesim等可写eSIM卡，运营商须开通Wi-Fi通话；iOS要17+（旧机只能用SIMKit）；免费Apple ID签名7天过期须重签。
 steps:
 - 到GitHub的maow318/simhubforum仓库Releases页按平台下载：iOS/iPadOS取SIMHub-29.3.ipa，macOS取SIMHub-macOS-29.22.zip，Android取SIMHub-Android-23.1.apk
@@ -49,4 +50,6 @@ steps_en:
 - Attach a reader, read the EID and profile list, then download a new profile by scanning a QR code or entering an activation code; for Wi-Fi Calling pick the carrier profile and test with a number already on the card
 source_en: 'GitHub maow318/simhubforum and its Releases (read 2026-11-23: 388 stars, 90 forks; README lists iOS 29.3, macOS 29.22 and Android 23.0, while Releases carry android-v23.1 from 2026-10-30 plus SIMKit.ipa and mac-v29.22) + Google Play cc.forserein.simhub.esim (read 2026-11-23: $2.99, 50+ installs, updated 2026-11-21, no ads, no in-app purchases listed, publisher SIMKIT LTD) + iTunes lookup for id6759248276 returned zero results in the us/jp/hk/gb/de/sg storefronts (the app is no longer on the App Store)'
 ---
+（2026-12-25 复核：官方活动页返回 404，按结束归档。）
+
 三端SIM/eSIM卡片管理工具，支持iOS/iPadOS 17+、macOS 14+、Android 8+。USB CCID读卡器（Android需OTG）或9eSIM B0/B1蓝牙读卡器接上后，可读EID/ICCID、启用停用删除与下载Profile，兼容5ber、Xesim、eSTK、9eSIM与eSTK.me Max多芯卡；卡里的号还能走IKEv2/IPsec与IMS打VoWiFi电话、收发短信，Mac/NAS上的读卡器可经局域网或Tailscale借给iPhone用。价格：Google Play的SIMHub X仍卖$2.99、无广告、商店未标内购；iOS版2026-10-07起下架申诉中，开发者改在GitHub免费放29.3 IPA、29.22 macOS包与23.1 APK。

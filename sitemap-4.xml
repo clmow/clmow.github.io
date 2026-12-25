@@ -2,78 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://clmow.github.io/d/sansa-temple-3d/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/sansa-temple-3d/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/sansa-temple-3d/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/sansa-temple-3d/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/sansa-temple-3d/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/sansa-temple-3d/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/sansa-temple-3d/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/sansa-temple-3d/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/d/motion-prompt-library/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/motion-prompt-library/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/motion-prompt-library/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/motion-prompt-library/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/motion-prompt-library/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/motion-prompt-library/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/motion-prompt-library/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/motion-prompt-library/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/d/newsnow-realtime-news-aggregator/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/newsnow-realtime-news-aggregator/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/newsnow-realtime-news-aggregator/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/newsnow-realtime-news-aggregator/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/newsnow-realtime-news-aggregator/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/newsnow-realtime-news-aggregator/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/newsnow-realtime-news-aggregator/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/newsnow-realtime-news-aggregator/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/d/airnova-checkin-esim-balance/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/airnova-checkin-esim-balance/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/airnova-checkin-esim-balance/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/airnova-checkin-esim-balance/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/airnova-checkin-esim-balance/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/airnova-checkin-esim-balance/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/airnova-checkin-esim-balance/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/airnova-checkin-esim-balance/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://clmow.github.io/d/instinct-free-ai-agent/</loc>
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/instinct-free-ai-agent/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/instinct-free-ai-agent/"/>
@@ -4047,6 +3975,78 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/raycast-black-friday-bfpro-2026/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/raycast-black-friday-bfpro-2026/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/raycast-black-friday-bfpro-2026/"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/d/starz-black-friday-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/starz-black-friday-2026/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/starz-black-friday-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/starz-black-friday-2026/"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/starz-black-friday-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/starz-black-friday-2026/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/starz-black-friday-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/starz-black-friday-2026/"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/d/dynadot-black-friday-domains-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/dynadot-black-friday-domains-2026/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/dynadot-black-friday-domains-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/dynadot-black-friday-domains-2026/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/dynadot-black-friday-domains-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/dynadot-black-friday-domains-2026/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/dynadot-black-friday-domains-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/dynadot-black-friday-domains-2026/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/d/asda-mobile-payg-esim/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/asda-mobile-payg-esim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/asda-mobile-payg-esim/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/asda-mobile-payg-esim/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/asda-mobile-payg-esim/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/asda-mobile-payg-esim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/asda-mobile-payg-esim/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/asda-mobile-payg-esim/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/d/bamboosim-bfcm-45off/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/bamboosim-bfcm-45off/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/bamboosim-bfcm-45off/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/bamboosim-bfcm-45off/"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/bamboosim-bfcm-45off/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/bamboosim-bfcm-45off/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/bamboosim-bfcm-45off/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/bamboosim-bfcm-45off/"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>

@@ -15,7 +15,8 @@ highlight: 官网黑五页实读：BF2026-NVME 对全部NVMe VPS减40%（限年�
 regions: '[荷兰区] 荷兰Alkmaar机房、面向欧洲，欧盟客户价格另加VAT'
 kyc_level: none
 start: ''
-end: ''
+end: '2026-12-25'
+end_time: '00:00'
 conditions: 必须年付或更长周期才享折扣；码在结算页填写；欧盟客户报价不含VAT（结算自动加）；特价档数量有限、售完即止；官网未公布活动截止日。
 steps:
 - 打开 liteserver.nl 的 Black Friday 页，选 NVMe SSD VPS 或 HDD Storage VPS
@@ -43,4 +44,6 @@ steps_en:
 source_en: 'LiteServer Black Friday banner and offer text (read 2026-11-30: BF2026-NVME 40% off all NVMe VPS, BF2026-WEB 60% off hosting and reseller, annual or greater only, up to 10Gbps unmetered, prices excl. VAT) plus a 2026-11-29 taofai.com report citing a €34/yr 2GB plan'
 brand_en: LiteServer
 ---
+（2026-12-25 复核：官方活动页返回 404，按结束归档。）
+
 LiteServer黑五：全部NVMe VPS用码BF2026-NVME减40%，虚拟主机与分销用码BF2026-WEB减60%，两者都只对年付或更长周期生效；NVMe档最高10Gbps不限流量端口。官网同页另列不限带宽特价（Economy SSD、Ryzen 9950X、HDD存储VPS），第三方线报称荷兰KVM 2GB内存档€34/年起，官网未标具体档位价，下单前以购物车价格为准。

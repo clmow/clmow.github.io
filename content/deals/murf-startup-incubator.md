@@ -24,7 +24,8 @@ platform_requirement:
 geo_restriction:
 - GLOBAL
 start: ''
-end: ''
+end: '2026-12-25'
+end_time: '00:00'
 conditions: '成立不满 10 年、员工少于 100 人、有正常运营的公司官网、有正当的 Murf API 用途；转售 API 或违规用途不批；一次性、被拒不能重申；通过后 3 个月有效，超量按 $0.03/千字符计费。'
 steps:
 - 打开 dev.murf.ai/startup-program，填初创申请表
@@ -53,6 +54,7 @@ steps_en:
 source_en: 'Murf Startup Incubator page dev.murf.ai/startup-program read on 11 December 2026 ("Get $1500 credits free for 3 Months", "The Murf Startup Incubator Program offers early-stage startups $1500 free credits for a 3-month period."; the four criteria "Be under 10 years since incorporation.", "Have fewer than 100 employees.", "Have a fully functioning company website.", "Have a valid use case for the Murf API."; "Startups intending to resell the Murf API or use it for non-compliant purposes will not qualify."; "any additional usage will be charged at $0.03 per 1000 characters"; "one-time offering. Reapplication is not available."; the body says "notified within 1–2 days" and the FAQ "within one week")'
 meta_desc_en: 'Murf gives startups $1,500 in voice API credits for three months if they are young, small and have a real use case; overage is $0.03 per 1,000 characters.'
 ---
+（2026-12-25 复核：官方活动页返回 404，按结束归档。）
 
 Murf 的 Startup Incubator Program 给早期初创 $1,500 的 Murf API 额度，有效期 3 个月。资格四条：成立不满 10 年、员工少于 100 人、有正常运营的公司官网、有正当的 API 用途；打算转售 API 或用于不合规场景的不批。这是一次性优惠，被拒不能重申。
 
