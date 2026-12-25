@@ -95,6 +95,15 @@ content:
         options:
           placeholder: 搜索或选择条目
           values:
+            - { value: "ghostrack-25-github-trial", label: "[全球]GhostRack试用：$25额度（GitHub满90天） · ghostrack-25-github-trial" }
+            - { value: "tensorlake-free-sandbox", label: "[全球]Tensorlake免费沙箱：1个1C1G，单次2小时 · tensorlake-free-sandbox" }
+            - { value: "tavily-free-1000-credits", label: "[全球]Tavily免费档：每月1000次API额度 · tavily-free-1000-credits" }
+            - { value: "munito-free-daily-tokens", label: "[全球]Munito免费档：指定模型每天100万token · munito-free-daily-tokens" }
+            - { value: "gonka-broker-free-monthly-tokens", label: "[全球]Gonka Broker免费档：每月至少100万token · gonka-broker-free-monthly-tokens" }
+            - { value: "firecrawl-free-1000-credits", label: "[全球]Firecrawl免费档：每月1000积分 · firecrawl-free-1000-credits" }
+            - { value: "axforge-free-3m-tokens", label: "[全球]AxForge免费档：每30天300万token · axforge-free-3m-tokens" }
+            - { value: "pixai-christmas-2026", label: "[全球]PixAI圣诞活动：每天免费生成、分享得3000积分 · pixai-christmas-2026" }
+            - { value: "lovable-mobile-app-20-credits", label: "[全球]Lovable建手机App送20积分：12月31日截止 · lovable-mobile-app-20-credits" }
             - { value: "antinuous-free-20-ai-usage", label: "[全球]Antinuous免费档每月$20 AI额度：按周发放 · antinuous-free-20-ai-usage" }
             - { value: "gainflow-free-1000-credits", label: "[全球]Gainflow免费额度：每月1000积分 · gainflow-free-1000-credits" }
             - { value: "render-15-credit-gitpush2027", label: "[全球]Render送$15额度：码GITPUSH2027，2027-01-02前兑换 · render-15-credit-gitpush2027" }
@@ -480,7 +489,6 @@ content:
             - { value: "qantas-amex-ultimate-75k", label: "[澳区]Qantas Amex Ultimate：获批3个月内刷A$5,000送75,000Q… · qantas-amex-ultimate-75k" }
             - { value: "cyberghost-120-cashback", label: "[美区]CyberGhost返现120%：2年+4月$55.72返约$67 · cyberghost-120-cashback" }
             - { value: "pia-130-cashback", label: "[美区]PIA（Private Internet Access）在TopCashback返现1… · pia-130-cashback" }
-            - { value: "ultrapic-pro-plus-5000-credits", label: "[全球]UltraPic Pro+免费领5000credits（≈$29.99，至2026-1… · ultrapic-pro-plus-5000-credits" }
             - { value: "articul8-bivia-1b-tokens", label: "[全球]Articul8Bivia决策模型：前1万名注册送最高10亿tokens（≈$42，免… · articul8-bivia-1b-tokens" }
             - { value: "lovable-linkedin-premium-year", label: "[美区/英区/加区/澳区]Lovable×LinkedIn Premium：Pro Lite免… · lovable-linkedin-premium-year" }
             - { value: "google-antigravity-science-free", label: "[全球]Google Antigravity科学计划：1万名研究者免费用最高用量档6个月（含G… · google-antigravity-science-free" }
