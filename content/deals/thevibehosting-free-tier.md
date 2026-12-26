@@ -28,7 +28,7 @@ source: The Vibe Hosting 官方定价页（2026-10-16 更新，2026-12-26 核验
 last_verified: '2026-12-26'
 verified: true
 draft: false
-title_en: '[Global] The Vibe Hosting free containers: no signup, no card, $0.90 a month'
+title_en: '[Global] The Vibe Hosting: $0.90/mo free containers, no signup or card'
 value_en: $0.90 of free credit every month (256MB container)
 highlight_en: 'No signup, no phone and no card: one curl gets your agent a root Ubuntu container with an automatic HTTPS subdomain. $0.90 of credit a month, up to 256MB of RAM, two servers per network, sleeping after about 10 idle minutes with files kept.'
 regions_en: '[Global] Containers run in gVisor sandboxes, operated by a solo developer in the Czech Republic, with no SLA'
