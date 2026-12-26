@@ -95,6 +95,7 @@ content:
         options:
           placeholder: 搜索或选择条目
           values:
+            - { value: "thevibehosting-free-tier", label: "[全球]The Vibe Hosting 免费容器：免注册免绑卡，每月$0.90额度 · thevibehosting-free-tier" }
             - { value: "valyu-free-search-credits", label: "[全球]Valyu 搜索 API 免费额度：工作邮箱 2000/月、个人 1000 起 · valyu-free-search-credits" }
             - { value: "speechify-free-plan-500k-chars", label: "[全球]Speechify 免费档每月 50 万字符 TTS：免绑卡 · speechify-free-plan-500k-chars" }
             - { value: "cockroachdb-cloud-400-trial", label: "[全球]CockroachDB Cloud 新组织送 $400：30 天免费试用 · cockroachdb-cloud-400-trial" }

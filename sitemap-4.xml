@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://clmow.github.io/d/nutlope-hallmark-design-skill/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/nutlope-hallmark-design-skill/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/nutlope-hallmark-design-skill/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/nutlope-hallmark-design-skill/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/nutlope-hallmark-design-skill/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/nutlope-hallmark-design-skill/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/nutlope-hallmark-design-skill/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/nutlope-hallmark-design-skill/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://clmow.github.io/d/ai-website-cloner-template/</loc>
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/ai-website-cloner-template/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/ai-website-cloner-template/"/>
@@ -4030,24 +4048,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/immunefi-base-everest-audit-comp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/immunefi-base-everest-audit-comp/"/>
     <lastmod>2026-11-28</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/d/surfshark-black-friday/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/surfshark-black-friday/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/surfshark-black-friday/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/surfshark-black-friday/"/>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/surfshark-black-friday/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/surfshark-black-friday/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/surfshark-black-friday/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/surfshark-black-friday/"/>
-    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
