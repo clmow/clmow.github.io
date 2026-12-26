@@ -29380,7 +29380,7 @@
   "highlight": "Digiarty 联合 13 个品牌分两轮送 22 款 Windows 软件，填邮箱就领授权；每款每天限 1,000 份",
   "regions": "[全球] 线上领取，需有效邮箱；Windows 软件",
   "start": "2026-12-01",
-  "end": "2026-12-28",
+  "end": "2026-12-29",
   "content": "WinXDVD（Digiarty）2026 圣诞大赠送：和 13 个软件品牌一起送 22 款正版 Windows 软件，官方标称总值 $1,029。第一轮 12/1–12/14（WinX MediaTrans 终身版、Glary Utilities Pro、Ashampoo Backup Pro 26、Ashampoo Snap 17、Driver Booster、PDFolio 等 11 款），第二轮 12/15–12/28 上新（头牌 WinX DVD Copy Pro）。页面上的 $39.95 Winxvideo AI 是付费促销，不用买。",
   "conditions": "填有效邮箱解锁；每款每天限量（MediaTrans 每天 1,000 份），先到先得；多数赠品无免费升级，部分授权只有 6 或 12 个月。",
   "steps": [
@@ -29394,7 +29394,7 @@
   "risk": "赠品版一般不含免费升级；部分授权有期限；领取会收营销邮件；只限 Windows。",
   "added_at": "2026-12-05T00:00:00+08:00",
   "verified": true,
-  "last_verified": "2026-12-05",
+  "last_verified": "2026-12-26",
   "added": "2026-12-05",
   "status": "expiring_soon",
   "kyc_level": "none",
@@ -29410,7 +29410,8 @@
    "GLOBAL"
   ],
   "value_tier": "high",
-  "backlogged": false
+  "backlogged": false,
+  "end_time": "15:59"
  },
  {
   "id": "quote-trade-alphaleague-paper",
@@ -31086,7 +31087,7 @@
   "start": "2026-11-20",
   "end": "2026-12-27",
   "verified": true,
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-26",
   "content": "2026-11-20开跑的「超PayPay祭」刮刮卡到12-27 23:59：单笔含税满200円、在対象门店用PayPay或PayPayカード付款后App出现刮刮卡，1等返还全额（100%）、2等5%、3等0.5%，上限10万ポイント/回与整个期间（门店合算）。中奖概率看支付方式：余额（含余额卡）4次中1次；PayPayクレジット或PayPayカード2次中1次；设了PayPay银行「残高連携」的余额支付也升到2次中1次；PayPayカード绑Apple Pay/Google Pay在店里碰一碰必中（塑料卡碰一碰不算）。刮刮卡30天内有效。同期有PayPayクーポン与紹介プログラム：被介绍人新办PayPayカード并设好クレジット、期间内刷一笔，双方各500ポイント（介绍人最多10人共5,000）。",
   "conditions": "须完成PayPay本人确认；PayPayカード支付要先设PayPayクレジット；单笔满200円（含税），ポイント单独支付、商品券/デビット/他社カード券不算；中奖上限每笔与期间合计10万ポイント；刮刮卡30天内不用作废。",
   "steps": [
@@ -31105,7 +31106,8 @@
   "kyc_level": "foreign_only",
   "utility": 0,
   "value_tier": "low",
-  "backlogged": false
+  "backlogged": false,
+  "end_time": "22:59"
  },
  {
   "id": "tianyi-cloud-pc-free-month",
