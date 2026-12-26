@@ -23,7 +23,8 @@ platform_requirement:
 geo_restriction:
 - GLOBAL
 start: '2026-12-01'
-end: '2026-12-28'
+end: '2026-12-29'
+end_time: '15:59'
 conditions: 填有效邮箱解锁；每款每天限量（MediaTrans 每天 1,000 份），先到先得；多数赠品无免费升级，部分授权只有 6 或 12 个月。
 steps:
 - 电脑打开 winxdvd.com/giveaway/advent-calendar.htm
@@ -32,7 +33,7 @@ steps:
 - 12/15 再回来领第二轮
 risk: 赠品版一般不含免费升级；部分授权有期限；领取会收营销邮件；只限 Windows。
 source: WinXDVD 官方圣诞赠送页 2026-12-05 实读：22 款、$1,029、13 个合作品牌、第一轮 12/1–14 进行中、第二轮 12/15–28；MediaTrans 每天 1,000 份
-last_verified: '2026-12-05'
+last_verified: '2026-12-26'
 verified: true
 draft: false
 title_en: '[Global] WinXDVD Christmas Giveaway 2026: 22 paid apps free ($1,029, two rounds until 12/28)'

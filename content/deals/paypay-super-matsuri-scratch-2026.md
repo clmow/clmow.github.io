@@ -16,6 +16,7 @@ regions: '[日区] 日本国内门店与线上加盟店；需本人确认（eKYC
 kyc_level: foreign_only
 start: '2026-11-20'
 end: '2026-12-27'
+end_time: '22:59'
 conditions: 须完成PayPay本人确认；PayPayカード支付要先设PayPayクレジット；单笔满200円（含税），ポイント单独支付、商品券/デビット/他社カード券不算；中奖上限每笔与期间合计10万ポイント；刮刮卡30天内不用作废。
 steps:
 - PayPay App 完成本人确认（マイナンバーカード最快当天）
@@ -25,7 +26,7 @@ steps:
 risk: 抽奖不是必中，概率按每次抽选独立计算；要靠 PayPay カード/クレジット 提中奖率就得先办卡、设クレジット，别为了抽奖多消费；ポイント不可提现、不可转让；海外实体店不适用本档。
 source_url: https://about.paypay.ne.jp/pr/20261112/01/
 source: PayPay 官方新闻稿（2026-11-12）+ PayPay スクラッチくじ 活动页（2026-11-20 实读，活动 11-20 0:00 起）+ クポミル / nocash.news 整理（2026-11-16）
-last_verified: '2026-11-20'
+last_verified: '2026-12-26'
 verified: true
 draft: false
 title_en: '[Japan] Super PayPay Festival 2026: scratch cards up to a full refund (20 Nov - 27 Dec), better odds with PayPay Credit, guaranteed wins with tap-to-pay'
