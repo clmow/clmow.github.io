@@ -108,7 +108,6 @@ content:
             - { value: "claude-holiday-2026-2x-usage", label: "[全球]Claude 节日用量翻倍：Pro/Max/Ultra/Team 到 2027-01-… · claude-holiday-2026-2x-usage" }
             - { value: "steam-avatar-legends-tagah-pack-free", label: "[全球]Steam 限免：Avatar Legends 游戏 Tagah 角色包（原价 $6.… · steam-avatar-legends-tagah-pack-free" }
             - { value: "botkeep-christmas-free-3m", label: "[全球]BotKeep 圣诞免费 3 个月托管：码 CHRISTMAS2026（限 1 万名） · botkeep-christmas-free-3m" }
-            - { value: "epic-deathloop-free", label: "[全球]Epic免费领DEATHLOOP：原价$59.99（2025-06 送过，12-27 … · epic-deathloop-free" }
             - { value: "phoneproud-free-trial-esim-100mb", label: "[全球]Phone Proud 免费试用 eSIM：100MB/7 天 · phoneproud-free-trial-esim-100mb" }
             - { value: "ghostrack-25-github-trial", label: "[全球]GhostRack试用：$25额度（GitHub满90天） · ghostrack-25-github-trial" }
             - { value: "tensorlake-free-sandbox", label: "[全球]Tensorlake免费沙箱：1个1C1G，单次2小时 · tensorlake-free-sandbox" }
@@ -139,7 +138,6 @@ content:
             - { value: "recoveryfox-wonderfox-christmas-2026", label: "[全球]RecoveryFox×WonderFox圣诞送5款正版软件：各1年授权，总值超$20… · recoveryfox-wonderfox-christmas-2026" }
             - { value: "cmlink-qoder-lite-free-month", label: "[多区]CMLink新购SIM送1个月Qoder Lite（价值$10，2027-01-18前… · cmlink-qoder-lite-free-month" }
             - { value: "antdigital-dtmaas-free-credits", label: "[中国区]蚂蚁数科DTMaaS大模型平台：免费版1,000 Credits，调20+模型 · antdigital-dtmaas-free-credits" }
-            - { value: "berlin-phil-digital-concert-hall-14-days", label: "[全球]柏林爱乐数字音乐厅：新客 7 天免费＋圣诞码 DCH7JOY 再 7 天（12-26 … · berlin-phil-digital-concert-hall-14-days" }
             - { value: "fusemobile-uk-free-trial-esim", label: "[英区]Fuse Mobile免费eSIM试用：500MB/7天、四大网络自动切换 · fusemobile-uk-free-trial-esim" }
             - { value: "render-free-tier", label: "[全球]Render免费档：512MB Web Service，每月750实例小时 · render-free-tier" }
             - { value: "koyeb-free-instance", label: "[全球]Koyeb免费实例：512MB/0.1vCPU（需绑卡，注册扣Pro折算） · koyeb-free-instance" }
