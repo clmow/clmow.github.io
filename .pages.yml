@@ -95,6 +95,7 @@ content:
         options:
           placeholder: 搜索或选择条目
           values:
+            - { value: "epic-deathloop-free", label: "[全球]Epic免费领DEATHLOOP：原价$59.99（2025-06 送过，12-27 … · epic-deathloop-free" }
             - { value: "phoneproud-free-trial-esim-100mb", label: "[全球]Phone Proud 免费试用 eSIM：100MB/7 天 · phoneproud-free-trial-esim-100mb" }
             - { value: "ghostrack-25-github-trial", label: "[全球]GhostRack试用：$25额度（GitHub满90天） · ghostrack-25-github-trial" }
             - { value: "tensorlake-free-sandbox", label: "[全球]Tensorlake免费沙箱：1个1C1G，单次2小时 · tensorlake-free-sandbox" }

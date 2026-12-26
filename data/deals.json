@@ -30156,6 +30156,57 @@
   "backlogged": false
  },
  {
+  "id": "epic-deathloop-free",
+  "title": "[全球]Epic免费领DEATHLOOP：原价$59.99（2025-06 送过，12-27 00:00 止）",
+  "brand": "Epic Games",
+  "domain": "store.epicgames.com",
+  "category": "software",
+  "value": "完整游戏（原价 $59.99，限时 -100%）",
+  "value_num": 59.99,
+  "cost": "真正免费",
+  "highlight": "Epic 周免轮到《DEATHLOOP》：Arkane Lyon 的时空循环 FPS，原价 $59.99，商店页价格区实读「-100% $59.99* Free」，点 Get 走 $0 结账即永久入库，不绑卡；窗口只有 24 小时，北京时间 12-27 00:00 换成下一款 Mystery Game；2025 年 6 月它也在 Epic 免费送过一次（当时是 Mega Sale 的最后一款神秘游戏）",
+  "regions": "[全球] Epic 账号即可；免费窗口按 Epic 官方免费游戏接口为 2026-12-25T16:00Z 至 12-26T16:00Z，商店页写「Sale ends 12/26/2026 at 4:00 PM UTC」，两者是同一时刻（= 北京时间 12-26 00:00 至 12-27 00:00）；能不能领以你所在地区商店页为准",
+  "start": "2026-12-26",
+  "end": "2026-12-27",
+  "end_time": "00:00",
+  "content": "《DEATHLOOP》是 Arkane Lyon（《耻辱》系列团队）做的第一人称射击：主角 Colt 被困在黑礁岛的时间循环里，必须在一天重置前干掉八个目标才能脱身，每次循环都能带回新情报、新路线和新装备；另一个玩家可以扮演刺客 Julianna 入侵你的战役，也可以把这段交给 AI。Epic 这一档周免把它从 $59.99 直降到 $0，价格区写「-100% $59.99* Free」「Sale ends 12/26/2026 at 4:00 PM UTC」，也就是北京时间 12 月 26 日 00:00 到 12 月 27 日 00:00 这 24 小时；点 Get 走完 $0 结账就永久进库，不绑卡、不需要订阅。只送 Windows 版（Windows 10 1909 或更高）。这不是它第一次上 Epic 的免费名单——2025 年 6 月的 Mega Sale 最后一款神秘游戏就是它，所以老玩家先翻一下自己的库，别重复领。",
+  "conditions": "要一个 Epic Games 账号（免费注册），网页或客户端都能领；商店页价格区实读「-100% $59.99* Free」，按钮是 Get，点它走 $0 结账即永久入库，不绑卡、不订阅；只送 Windows 版（Windows 10 1909 或更高）；窗口按官方接口是 2026-12-25 16:00Z 至 12-26 16:00Z，过点换成下一款 Mystery Game。",
+  "steps": [
+   "登录或注册 Epic Games 账号（网页或客户端都行）",
+   "打开商店页，确认价格区显示 Free（原价 $59.99、-100%）",
+   "点 Get 走 $0 结账，把游戏加进库（不是试玩）",
+   "北京时间 12-27 00:00 前完成，之后随时可以下载"
+  ],
+  "url": "https://store.epicgames.com/p/deathloop",
+  "aff_url": "",
+  "affiliate": false,
+  "source_url": "https://store.epicgames.com/p/deathloop",
+  "source": "Epic 商店页 2026-12-26 11:40 SGT 实读（价格区原文「-100% $59.99* Free」「Sale ends 12/26/2026 at 4:00 PM UTC」，按钮 Get / Wishlist / Add to Cart，Developer Arkane Studios，Release Date 09/14/21，Platform Windows，单人 + 可选多人入侵，Windows 10 1909 或更高）｜Epic 官方免费游戏接口同刻实读（当前档 DEATHLOOP，促销 2026-12-25T16:00Z → 2026-12-26T16:00Z；下一档 Mystery Game 11 于 12-26T16:00Z 解锁）｜2025-06 那次免费：PC Gamer 2025-06-05「free on the Epic Games Store for the first time ever」、GameRant 2025-06-11「until June 12 at 11 am ET」、Neowin 与 GameGrin 2025-06-05 同题报道",
+  "risk": "窗口只有 24 小时，过点就换成下一款 Mystery Game；必须点完 Get 走完 $0 结账才算入库，加进购物车不算；Epic 的免费游戏接口这一档把原价字段写成 0，$59.99 这个原价是商店页价格区写的，别把两者混着说；2025-06 那次免费是媒体（PC Gamer 2025-06-05、GameRant 2025-06-11、Neowin、GameGrin）一致记载的，我们库里当时没有收这条，属于站外记载而非本库记录。",
+  "origin": "phone",
+  "last_verified": "2026-12-26",
+  "verified": true,
+  "kyc_level": "none",
+  "identity_requirement": "email",
+  "residency_requirement": "none",
+  "phone_requirement": "none",
+  "funding_requirement": "none",
+  "value_tier": "high",
+  "utility": 0,
+  "backlogged": false,
+  "meta_desc": "Epic 免费领《DEATHLOOP》：Arkane 的时空循环 FPS，原价 $59.99 现 -100%，北京时间 12 月 27 日 00:00 截止，点 Get 永久入库、不绑卡。",
+  "platform_requirement": [
+   "windows"
+  ],
+  "geo_restriction": [
+   "GLOBAL"
+  ],
+  "added": "2026-12-26",
+  "status": "expiring_soon",
+  "added_at": "2026-12-26T11:41:25+08:00",
+  "dedup_key": "epic-games|software|global|deathloop-free"
+ },
+ {
   "id": "sony-bank-wallet-ps-8000",
   "dedup_key": "sony-bank|bank|jp|wallet-ps-8000",
   "title": "[日区]Sony Bank WALLET PlayStation设计开户送8,000日元：判定日存5万日元，另送NFT与GT7车",

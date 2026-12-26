@@ -15881,5 +15881,21 @@
    "Install the eSIM from the emailed link in a few taps, with no QR code"
   ],
   "source": "Phone Proud official free page and eSIM terms (read 26 December 2026: /esim/free renders \"100MB of data, lasts 7 days\" for Japan, the US, Singapore, Hong Kong, mainland China, Thailand, Australia and Canada, and \"There is no free eSIM for United Kingdom\" for the UK; the page counter read \"21 of today's 25 free eSIMs left\" and resets at midnight UK time. /esim/terms, version of 18 December 2026: one free taster eSIM per person and per email address, up to 25 free eSIMs a day, a one-time 6-digit code, 100 MB for a week in most countries, 500 MB for a week in Turkey, 500 MB a day for 1 day in 26 countries, and the offer can be withdrawn at any time. Operator: 3D7 Technologies Ltd, company number 09785441.)"
+ },
+ "epic-deathloop-free": {
+  "title": "[Global] DEATHLOOP is free on Epic again (was $59.99, ends 27 Dec)",
+  "highlight": "This week's Epic freebie is DEATHLOOP, Arkane Lyon's time-loop shooter: the store page price block reads \"-100% $59.99* Free\", press Get, complete the $0 checkout and it stays in your library, no card needed. The window is 24 hours only and the next Mystery Game takes over at 00:00 Beijing on 27 December. It was also free on Epic in June 2025, so check your library first.",
+  "value": "Full game ($59.99 normally, limited-time 100% off)",
+  "conditions": "An Epic Games account (free to create), claimable in the browser or the launcher; the store page price block reads \"-100% $59.99* Free\", the button reads Get, and a $0 checkout keeps the game for good with no card and no subscription; Windows only (Windows 10 1909 or later); the window runs 2026-12-25 16:00Z to 12-26 16:00Z, after which the next Mystery Game takes over.",
+  "regions": "[Global] Any Epic Games account; the free window per Epic's own free-games endpoint is 2026-12-25T16:00Z to 12-26T16:00Z and the store page says \"Sale ends 12/26/2026 at 4:00 PM UTC\", the same moment (00:00 to 00:00 Beijing, 26 to 27 December); whether you can claim it depends on your region's store page",
+  "risk": "The window is only 24 hours and then the next Mystery Game replaces it; you have to finish the $0 Get checkout, adding it to the cart does not count; Epic's free-games endpoint lists the original price as 0 for this tier, so the $59.99 comes from the store page price block, not from that endpoint; the June 2025 giveaway is recorded by outlets (PC Gamer 2025-06-05, GameRant 2025-06-11, Neowin, GameGrin), not by an entry in our own catalog.",
+  "content": "DEATHLOOP is Arkane Lyon's first-person shooter about Colt, a man stuck in a time loop on the island of Blackreef: to break it he has to kill eight targets before the day resets, and every loop hands back new intel, routes and gear. Another player can invade your campaign as the assassin Julianna, or you can leave her to the AI. Epic is running it at $0 this week: the price block reads \"-100% $59.99* Free\" and \"Sale ends 12/26/2026 at 4:00 PM UTC\", which is 00:00 to 00:00 Beijing across 26 and 27 December; press Get, finish the $0 checkout and the game stays in your library, with no card and no subscription. Windows only (Windows 10 1909 or later). It is not the first time it has been free here: the final mystery game of the June 2025 Mega Sale was DEATHLOOP, so check your library before you claim it again.",
+  "steps": [
+   "Sign in to an Epic Games account, in the browser or the launcher",
+   "Open the store page and check that the price block reads Free (was $59.99, -100%)",
+   "Press Get and complete the $0 checkout, which adds the game to your library (not a trial)",
+   "Finish before 00:00 Beijing on 27 December; you can download it any time afterwards"
+  ],
+  "source": "Added by the site editor, 2026-12-26"
  }
 }
