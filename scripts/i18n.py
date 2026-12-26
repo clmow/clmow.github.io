@@ -1487,8 +1487,8 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
             "title": "Privacy policy | CLMOW",
             "updated": "2026-12-26",
             "desc": (
-                "CLMOW is a static site with no accounts. It covers cookies and storage, Google "
-                "Analytics 4, GDPR and CCPA rights, and consent choices. No ad network is integrated at present."
+                "CLMOW is a static site with no accounts: cookies, Google Analytics 4, GDPR and CCPA rights, "
+                "consent choices. No ad network is integrated at present."
             ),
             "h1": "Privacy policy",
             "lead": "A static site with no accounts and no server-side storage. Analytics is Google Analytics 4; no ad network is integrated at present. Analytics is off by default in the EEA, UK and Switzerland and on by default elsewhere, and can be switched off at any time.",
