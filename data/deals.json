@@ -30285,7 +30285,7 @@
  },
  {
   "id": "langsmith-managed-agents-plus-free-seat",
-  "title": "[全球]LangSmith Managed Agents：新升级 Plus 首月免1席（$39/席），托管 agent Beta 可用",
+  "title": "[全球]LangSmith Managed Agents：Plus 首月免1席 $39/席",
   "brand": "LangChain",
   "domain": "langchain.com",
   "category": "ai",
@@ -31810,7 +31810,7 @@
  {
   "id": "scnet-maas-new-user-tokens",
   "dedup_key": "scnet|cloud|cn|maas-new-user-tokens",
-  "title": "[中国区]超算互联网MaaS：新客领1000万Token，首单¥0.1秒5000万Token（至2026-12-31）",
+  "title": "[中国区]超算互联网MaaS：新客1000万Token，首单¥0.1",
   "brand": "超算互联网 SCNet",
   "domain": "scnet.cn",
   "category": "cloud",

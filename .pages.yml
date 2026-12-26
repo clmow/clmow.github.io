@@ -183,7 +183,7 @@ content:
             - { value: "ibm-powervs-2500-credits", label: "[全球]IBM PowerVS：$2,500额度90天，仅新客户要绑卡 · ibm-powervs-2500-credits" }
             - { value: "instacart-40-off-two-orders", label: "[美区]Instacart新客：前两单各40%off，最多省$30 · instacart-40-off-two-orders" }
             - { value: "asari-100-credits", label: "[全球]Asari AI送$20推理额度：名额有限，至2026-12-31 · asari-100-credits" }
-            - { value: "langsmith-managed-agents-plus-free-seat", label: "[全球]LangSmith Managed Agents：新升级 Plus 首月免1席（$39… · langsmith-managed-agents-plus-free-seat" }
+            - { value: "langsmith-managed-agents-plus-free-seat", label: "[全球]LangSmith Managed Agents：Plus 首月免1席 $39/席 · langsmith-managed-agents-plus-free-seat" }
             - { value: "gemini-team-standard-free-trial", label: "[美区]Gemini Team Standard：30天$0试用（1–5席，要绑卡） · gemini-team-standard-free-trial" }
             - { value: "ampere-free-1gb-esim", label: "[全球]Ampere免费1GB eSIM：90国7天，要装Ampere App注册（仅iOS） · ampere-free-1gb-esim" }
             - { value: "heydeer-free-code-review", label: "[全球]HeyDeer免费档：GitHub PR代码审查每月300 credits（首月1,0… · heydeer-free-code-review" }
@@ -668,7 +668,7 @@ content:
             - { value: "clearstreet-3pct-cash-match", label: "[美区]Clear Street券商3%现金配比：最高$10,000（净入金$5,000起，须… · clearstreet-3pct-cash-match" }
             - { value: "raisin-stack-welcome-bonus-1000", label: "[美区]Raisin STACK开户奖：最高$1,000（存$10,000起、锁90天，202… · raisin-stack-welcome-bonus-1000" }
             - { value: "firefox-builtin-vpn-unlimited-2027", label: "[全球]Firefox内置VPN无限流量：免费开放到2027/1/31 · firefox-builtin-vpn-unlimited-2027" }
-            - { value: "scnet-maas-new-user-tokens", label: "[中国区]超算互联网MaaS：新客领1000万Token，首单¥0.1秒5000万Token（… · scnet-maas-new-user-tokens" }
+            - { value: "scnet-maas-new-user-tokens", label: "[中国区]超算互联网MaaS：新客1000万Token，首单¥0.1 · scnet-maas-new-user-tokens" }
             - { value: "ymobile-yahoo-store-benefits", label: "[日区]Y!mobile×Yahoo!购物店：他社转网最高1.5万円PayPay+数据增量选项… · ymobile-yahoo-store-benefits" }
             - { value: "iijmio-gigaplan-half-price", label: "[日区]IIJmioギガプラン半价活动：语音SIM/eSIM前3个月月租减半（最低475円） · iijmio-gigaplan-half-price" }
             - { value: "dusk-bot-free", label: "[全球]dusk bot：免费开源的Grok Bot替代，用你已有的ChatGPT/Claud… · dusk-bot-free" }
