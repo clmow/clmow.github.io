@@ -1233,13 +1233,13 @@ CAT_FAQ: dict[str, list[dict[str, tuple[str, str]]]] = {
 # 第 4 列：中文「大陆可用」，英文「Sign-up notes」（英文页不写大陆可用口径）。
 # 详情页 opencode-zen-free-models 仍写 12 款（含 Beam Free），官方表 12-04 只剩 11 款，待维护者确认后再改数据。
 
-# ---------------------------------------------------------------- 合规页面（AdSense）
+# ---------------------------------------------------------------- 合规页面（关于 / 隐私 / 披露）
 # /about/ /privacy/ /disclosure/ 各一中一英，纯静态生成：面包屑、canonical、hreflang、
 # 一段 WebPage + BreadcrumbList 结构化数据。页脚只放一行「关于 · 隐私 · 披露」文字链接，
 # 不往页脚里塞免责长句（Jun 的要求：页脚保持紧凑、不撑高）。
 # 文案里的事实（纯静态无后端、无自有推广链接、投稿字段）跟实现一致，改实现时同步改这里。
 LEGAL_UPDATED = "2026-12-03"
-# 单页可以带 "updated": "YYYY-MM-DD" 覆盖这里（现只有隐私页 2026-12-06：加入 AdSense 披露）；
+# 单页可以带 "updated": "YYYY-MM-DD" 覆盖这里（隐私页用它刷新「最后更新」：接入或移除广告、改同意方式时）；
 # 其余合规页仍显示各自真正的最后更新日。
 
 LEGAL_PAGES: dict[str, dict[str, dict]] = {
@@ -1336,27 +1336,26 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
     "privacy": {
         "zh": {
             "title": "隐私政策 · CLMOW",
-            "updated": "2026-12-13",
+            "updated": "2026-12-26",
             "desc": (
                 "CLMOW是纯静态站点，没有账号也没有后端数据库。本页说明本站使用的 Cookie 与本地存储、"
-                "Google Analytics 4 统计、Google AdSense 广告与同意方式、GDPR 与 CCPA/CPRA 权利，以及如何联系我们。"
+                "Google Analytics 4 统计与同意方式、GDPR 与 CCPA/CPRA 权利，以及如何联系我们。本站当前未接入任何广告网络，也不写入广告 Cookie。"
             ),
             "h1": "隐私政策",
-            "lead": "本页是纯静态站点：没有账号、没有后端存储；统计用 Google Analytics 4，广告用 Google AdSense。"
-                    "两者在欧洲经济区、英国与瑞士默认关闭个性化，其他地区默认开启，都可以在页脚「Cookie 设置」随时关掉。",
+            "lead": "本页是纯静态站点：没有账号、没有后端存储；统计用 Google Analytics 4，本站当前未接入任何广告网络。"
+                    "统计在欧洲经济区、英国与瑞士默认关闭，其他地区默认开启，都可以在页脚「Cookie 设置」随时关掉。",
             "sections": [
                 ("本站不收集登录信息", [
                     "CLMOW是纯静态站点：没有账号、没有登录，也没有后端数据库。所有页面在发布前就构建成 HTML，"
                     "浏览本站不需要注册，也不需要提交任何个人信息。",
                 ]),
                 ("当前实际使用的存储", [
-                    "截至本页标注的更新日期，本站加载两类第三方脚本：Google Analytics 4（统计，衡量 ID G-QJ0YZR8S9P）"
-                    "与 Google AdSense（广告，发布商 ID ca-pub-6092071115962598）。两者都由 Google 提供；AdSense 的 "
-                    "loader 在每页 <head> 异步加载，页面会在它之前先按访客所在地区把 Consent Mode v2 的默认值定好："
-                    "欧洲经济区、英国、瑞士以及加拿大、土耳其、俄罗斯默认全部 denied（ad_storage、ad_user_data、"
-                    "ad_personalization、analytics_storage）；其他地区（美国、日本、香港、台湾、韩国、澳大利亚等）"
-                    "默认全部 granted。默认 denied 的地区，"
-                    "在你于页脚面板或 Google 的同意消息里允许之前，不会写入广告 Cookie，也不会投放个性化广告。",
+                    "截至本页标注的更新日期，本站只加载一类第三方脚本：Google Analytics 4（统计，衡量 ID G-QJ0YZR8S9P，"
+                    "由 Google LLC 提供）。页面启动时仍会按访客所在地区把 Consent Mode v2 的默认值定好：统计"
+                    "（analytics_storage）在欧洲经济区、英国、瑞士以及加拿大、土耳其、俄罗斯默认 denied，其他地区"
+                    "（美国、日本、香港、台湾、韩国、澳大利亚等）默认 granted；三项广告信号（ad_storage、ad_user_data、"
+                    "ad_personalization）一律 denied——本站没有任何广告脚本，也就不会被授权。默认 denied 的地区，"
+                    "在你于页脚面板或 Google 的同意消息里允许之前，不会写入统计 Cookie。",
                     "浏览器里还会用到四处本地存储，都属于必要项或只用于去重：一是标签页级别的 sessionStorage"
                     "（键名 ydj_last_sent），只记录投稿按钮 5 秒防重复的发送时间，关闭标签页即清除；二是本站域名下的 "
                     "localStorage，键名 dh_consent_v1 保存页脚「Cookie 设置」里必要项、统计与广告三个开关的状态和"
@@ -1372,9 +1371,9 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
                     "投稿时的名称、链接、地区、说明与发件邮箱；赞 / 踩时的随机访客编号与选项。本站没有账号，"
                     "不收集姓名以外的身份信息，也不收集支付信息。",
                     "目的：提供页面与必要功能（保存同意选择、赞 / 踩去重、投稿 5 秒防连点）；统计（了解阅读量与"
-                    "页面表现）；广告（选择、投放与衡量广告，防止欺诈）；核验投稿并在必要时联系你。",
-                    "保留：同意记录与访客编号只存在你的浏览器里，清除浏览器数据即删；统计 Cookie 最长两年；广告 Cookie "
-                    "的到期时间由 Google 设定；投稿记录在核验归档后保存 24 个月；赞 / 踩只存投票结果与随机编号。",
+                    "页面表现）；核验投稿并在必要时联系你。",
+                    "保留：同意记录与访客编号只存在你的浏览器里，清除浏览器数据即删；统计 Cookie 最长两年；"
+                    "投稿记录在核验归档后保存 24 个月；赞 / 踩只存投票结果与随机编号。",
                     "权利：你可以随时要求访问、更正、删除本站持有的与你有关的记录，撤回同意，或反对处理；"
                     "具体方式见下文「你在 GDPR 下的权利」与「联系」两节，行使权利不收费。",
                 ]),
@@ -1392,33 +1391,27 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
                     "（tools.google.com/dlpage/gaoptout），关掉不影响你阅读本站任何内容。",
                 ]),
                 ("Cookie 设置与同意", [
-                    "页脚的「Cookie 设置」可以随时打开同意面板：选择「仅必要」，或分别允许统计与广告，之后随时回来修改。"
+                    "页脚的「Cookie 设置」可以随时打开同意面板：选择「仅必要」，或分别允许统计与广告（「广告」开关为将来"
+                    "的广告网络保留，现在没有任何广告可加载），之后随时回来修改。"
                     "面板固定悬浮在页面底部，不占用正文空间。",
                     "在你同意之前，需要同意的地区不会加载 GA4；撤回同意后，GA4 会立即停止写入 Cookie 并清掉已写入的"
-                    "_ga Cookie，下次刷新页面也不再加载。广告一侧：默认关闭个性化广告的地区，允许「广告」后 Consent Mode "
-                    "会把广告相关的三项更新为 granted；默认开启的地区，关掉「广告」就立即恢复 denied，只投放非个性化广告。"
+                    "_ga Cookie，下次刷新页面也不再加载。广告一侧没有可加载的脚本：面板里的「广告」开关只保存你的选择，"
+                    "无论开关如何都不会产生任何广告请求。"
                     "欧洲经济区、英国与瑞士的访客还会看到 Google 的同意消息（Google 认证 CMP），在那边做的选择会直接"
                     "更新 Google 的同意状态，两处都可以随时撤回。",
                     "用浏览器隐私模式或禁用本地存储时，本站照常可以阅读，只是同意选择不会跨页面保存（这类环境里"
                     "默认只加载必要项，不加载统计）。",
                 ]),
-                ("广告：Google AdSense", [
-                    "本站已接入 Google AdSense（发布商 ID ca-pub-6092071115962598），由 Google 的 "
-                    "pagead2.googlesyndication.com 脚本加载。页面启动时先按地区设定 Consent Mode v2 默认值："
-                    "欧洲经济区、英国、瑞士与加拿大、土耳其、俄罗斯默认拒绝广告，其余地区（美国、日本、香港、"
-                    "台湾、韩国、澳大利亚等）默认开启个性化广告。"
-                    "默认拒绝的地区，在你允许之前 Google 不使用广告 Cookie，也不按你的跨站浏览行为做个性化投放，"
-                    "只会按页面内容请求非个性化广告；默认开启的地区，随时可以在页脚「Cookie 设置」一键关掉，"
-                    "关掉后同样只投放非个性化广告。",
-                    "允许「广告」后，Google 及其合作伙伴可能通过 Cookie 或类似技术，根据你此前对本站或其他网站的访问"
-                    "投放个性化广告，并收集页面、来源、设备类型与大致地区这类数据；这些数据由 Google 按自己的政策处理，"
-                    "详见 policies.google.com/technologies/ads 与 policies.google.com/privacy。",
-                    "你可以在 Google 广告设置（google.com/settings/ads）停用个性化广告，也可以在页脚「Cookie 设置」里"
-                    "撤回同意；这不会影响你阅读本站内容。",
+                ("广告：当前未接入任何广告网络", [
+                    "本站当前没有接入任何广告网络：页面不加载任何广告脚本，不写入广告 Cookie，也不投放任何广告。"
+                    "页面仍会按地区把 Consent Mode v2 的三项广告信号（ad_storage、ad_user_data、ad_personalization）"
+                    "设为 denied，所以即使将来出现广告脚本，也不会被默认授权。",
+                    "版式里的广告位为将来可能的广告网络保留。如果以后接入，我们会先更新本页，写明服务商、用途与"
+                    "涉及的数据，并同步更新同意面板；你随时可以在页脚「Cookie 设置」里关掉它。",
                 ]),
                 ("处理的合法依据（GDPR）", [
                     "对 EU/EEA/UK 用户，我们按《通用数据保护条例》（GDPR）第 6 条处理数据：必要存储与站点安全运行"
-                    "属于提供你请求的服务所必需、以及我们的正当利益（第 6(1)(b)、6(1)(f) 条）；统计与广告基于你的"
+                    "属于提供你请求的服务所必需、以及我们的正当利益（第 6(1)(b)、6(1)(f) 条）；统计基于你的"
                     "同意（第 6(1)(a) 条），可以随时撤回，撤回不影响撤回前处理的合法性；投稿信息用于核验活动与必要"
                     "联系，属于第 6(1)(b)、6(1)(f) 条。",
                 ]),
@@ -1432,14 +1425,10 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
                 ]),
                 ("加州居民（CCPA/CPRA）", [
                     "本站不以个人信息换取金钱对价，也不建立用户账号、不掌握客户名单或支付信息，不收集加州法律定义的"
-                    "敏感个人信息。但为投放跨情境行为广告（基于你此前访问本站或其他网站的行为），本站会把标识符与"
-                    "浏览活动信息提供给 Google：类别是 Cookie 与本地存储里的随机标识符、你访问的页面地址、来源页面、"
-                    "设备与浏览器类型、粗略地区；来源是你访问本站时的浏览器；目的是选择、投放与衡量广告并防止欺诈；"
-                    "保留期由 Google 按其广告数据处理条款和 Cookie 到期时间决定（统计 Cookie 最长两年，广告 Cookie "
-                    "一般不超过 13 个月）。这些信息由 Google 按其隐私政策处理。",
-                    "退出方式：在页脚「Cookie 设置」把「广告」关掉（立即只投放非个性化广告）；在 Google 广告设置"
-                    "（google.com/settings/ads）停用个性化广告；或在浏览器里开启 Global Privacy Control（GPC）信号——"
-                    "Google 会直接接收 GPC，并对适用州的访客限制个性化广告，本站不需要另做处理。"
+                    "敏感个人信息。本站当前未接入任何广告网络，因此不做跨情境行为广告，也不为广告目的共享标识符或"
+                    "浏览活动；唯一加载的第三方脚本是用于统计的 Google Analytics 4。如果将来接入广告网络，我们会先更新"
+                    "本页，写明服务商、用途与涉及的数据，并同步调整同意设置。",
+                    "退出方式：本站当前没有广告网络，也就没有广告可退出；页脚「Cookie 设置」里的「广告」开关只保存你的选择。"
                     "加州居民还有权：知情（信息类别、来源与用途）、要求删除、要求更正、限制敏感个人信息的使用，"
                     "以及不因行使这些权利而受到歧视。本站目前规模尚未达到 CCPA/CPRA 的适用门槛（年营收 2,662.5 万美元、"
                     "10 万加州消费者、50% 收入来自出售或共享三项均未满足），这一段按该法的口径如实说明。",
@@ -1456,36 +1445,36 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
                 ("托管与跨境传输", [
                     "本站由 GitHub Pages 托管（GitHub, Inc.，美国）。访问时 GitHub 会按自己的日志政策处理 IP 地址、"
                     "请求时间等技术数据，这部分不受本站控制，详见 GitHub 隐私声明（docs.github.com/site-policy）。"
-                    "统计、广告与投稿 / 投票接口由 Google LLC（美国）提供，数据按 Google 的隐私政策处理。"
-                    "如果这构成向美国传输数据，依据是提供你请求的页面所必需，或你对统计、广告的同意。",
+                    "统计与投稿 / 投票接口由 Google LLC（美国）提供，数据按 Google 的隐私政策处理。"
+                    "如果这构成向美国传输数据，依据是提供你请求的页面所必需，或你对统计的同意。",
                 ]),
                 ("外部链接", [
                     "站内链接指向品牌官网或社区原帖，这些网站的隐私做法由它们自己负责，请查看各自的隐私政策。",
                 ]),
                 ("政策更新", [
-                    "本页顶部的日期是最后更新时间。如果以后改变统计或广告的接入方式、或改变处理方式，我们会先更新本页并"
+                    "本页顶部的日期是最后更新时间。如果以后改变统计的接入方式、接入广告网络，或改变处理方式，我们会先更新本页并"
                     "调整同意设置，重大变更会在页首注明。",
                     "2026-12-09 的本次更新改了两件事：广告与统计的默认同意方式改为按地区执行（欧洲经济区、英国、瑞士"
                     "以及加拿大、土耳其、俄罗斯默认关闭，中国、新加坡、印度、巴西只默认关闭个性化广告，其余地区默认开启），"
                     "并补上加州共享说明与日语外部送信告知。",
                     "2026-12-13 的更新把中国、新加坡、印度、巴西改为默认全部开启（统计与个性化广告都默认开启，"
                     "可随时在页脚「Cookie 设置」里关掉）；欧洲经济区、英国、瑞士与加拿大、土耳其、俄罗斯仍默认关闭。",
+                    "2026-12-26 的更新：本站彻底不再接入 Google AdSense（后台已移除、根目录 ads.txt 已删除），"
+                    "本页所有广告披露同步改为「当前未接入任何广告网络」；广告位保留在版式里，将来若接入其他广告网络，"
+                    "会先更新本页与同意设置。",
                 ]),
                 ("日本語：外部送信に関する告知（電気通信事業法 第27条の12）", [
                     "当サイト（bricksub.com／羊毛情報局・CLMOW）は、利用者のブラウザから、下記の外部事業者へ"
                     "利用者情報を送信しています。電気通信事業法第27条の12に基づき、送信される情報、送信先、利用目的を"
                     "次のとおり公表します。",
-                    "① Google AdSense（広告の配信）：送信される情報は、Cookie などの識別子、閲覧したページの URL、"
-                    "その前後に見たページ、端末とブラウザの種類、IP アドレス（おおよその地域の判定に使用）です。"
-                    "送信先は Google LLC（アメリカ合衆国）。利用目的は、広告の配信・選択・最適化、広告効果の測定、"
-                    "不正行為の防止です。",
-                    "② Google Analytics 4（アクセス解析）：送信される情報は、Cookie などの識別子、閲覧したページの URL、"
+                    "① Google Analytics 4（アクセス解析）：送信される情報は、Cookie などの識別子、閲覧したページの URL、"
                     "スクロールや検索などの操作情報、端末とブラウザの種類、IP アドレス（おおよその地域の判定に使用）です。"
                     "送信先は Google LLC（アメリカ合衆国）。利用目的は、当サイトの利用状況の把握と改善です。",
-                    "送信の停止（オプトアウト）：ページ下部（フッター）の「Cookie 設定」で「広告」と「統計」を"
-                    "それぞれオフにできます（ヨーロッパ経済圏・英国・スイスでは初めからオフです）。Google による"
-                    "広告のパーソナライズは Google 広告設定（google.com/settings/ads）で、アクセス解析は Google "
-                    "アナリティクス オプトアウト アドオン（tools.google.com/dlpage/gaoptout）で停止できます。"
+                    "広告配信ネットワークは現在利用していません。将来導入する場合は、事業者・利用目的・送信される情報を"
+                    "本ページで事前に公表します。",
+                    "送信の停止（オプトアウト）：ページ下部（フッター）の「Cookie 設定」で「統計」をオフにできます"
+                    "（ヨーロッパ経済圏・英国・スイスでは初めからオフです）。アクセス解析は Google "
+                    "アナリティクス オプトアウト アドオン（tools.google.com/dlpage/gaoptout）でも停止できます。"
                     "停止しても当サイトの記事はすべて読めます。",
                     "本告知は、外部サービスの追加や利用目的の変更があったときに更新します。最終更新日はページ上部の日付です。",
                 ], "ja-external-transmission"),
@@ -1496,27 +1485,27 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
         },
         "en": {
             "title": "Privacy policy | CLMOW",
-            "updated": "2026-12-13",
+            "updated": "2026-12-26",
             "desc": (
                 "CLMOW is a static site with no accounts. It covers cookies and storage, Google "
-                "Analytics 4, Google AdSense, GDPR and CCPA rights, and consent choices."
+                "Analytics 4, GDPR and CCPA rights, and consent choices. No ad network is integrated at present."
             ),
             "h1": "Privacy policy",
-            "lead": "A static site with no accounts and no server-side storage. Analytics is Google Analytics 4 and ads are Google AdSense: off by default in the EEA, UK and Switzerland and on by default elsewhere, and both can be switched off at any time.",
+            "lead": "A static site with no accounts and no server-side storage. Analytics is Google Analytics 4; no ad network is integrated at present. Analytics is off by default in the EEA, UK and Switzerland and on by default elsewhere, and can be switched off at any time.",
             "sections": [
                 ("No sign-in data", [
                     "CLMOW is a static site: there are no accounts, no sign-in and no backend database. Every page "
                     "is built as plain HTML before publishing, so reading the site needs no sign-up and no personal details.",
                 ]),
                 ("What we actually store", [
-                    "As of the update date shown on this page, the site loads two third-party scripts: Google "
-                    "Analytics 4 (measurement ID G-QJ0YZR8S9P) and Google AdSense (publisher ID "
-                    "ca-pub-6092071115962598). Both come from Google. The AdSense loader is loaded asynchronously in "
-                    "every page head, but before it runs the page sets the Consent Mode v2 defaults for where the "
-                    "visitor is: nothing granted in the EEA, UK, Switzerland, Canada, Turkey and Russia; everything "
-                    "granted in the rest of the world, including the United States, Japan, Hong Kong, Taiwan, Korea "
-                    "and Australia. Where ads are "
-                    "denied, no advertising cookies are set and no personalised ads are served until you allow them "
+                    "As of the update date shown on this page, the site loads one third-party script: Google "
+                    "Analytics 4 (measurement ID G-QJ0YZR8S9P, provided by Google LLC). Pages still set the "
+                    "Consent Mode v2 defaults for where the visitor is before anything loads: analytics_storage is "
+                    "denied in the EEA, UK, Switzerland, Canada, Turkey and Russia and granted in the rest of the "
+                    "world, including the United States, Japan, Hong Kong, Taiwan, Korea and Australia, while the "
+                    "three advertising signals (ad_storage, ad_user_data, ad_personalization) are denied everywhere. "
+                    "Where analytics is "
+                    "denied, no analytics cookies are set until you allow them "
                     "in the consent panel or in Google's consent message.",
                     "Four local values are used too, all necessary or only for de-duplication: a tab-level "
                     "sessionStorage entry (key ydj_last_sent) that only records when you last sent a submission, so "
@@ -1538,10 +1527,10 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
                     "no accounts, no identity data beyond the name you type, and no payment details.",
                     "Purposes: providing the pages and the necessary functions (keeping your consent choice, "
                     "de-duplicating votes, the 5-second submit guard); analytics (how much of the site gets read and "
-                    "which pages perform); advertising (choosing, serving and measuring ads, preventing fraud); "
+                    "which pages perform); "
                     "verifying submissions and replying where needed.",
                     "Retention: your consent record and visitor ID stay in your browser until you clear it; analytics "
-                    "cookies for up to two years; advertising cookie expiry is set by Google; submission records for "
+                    "cookies for up to two years; submission records for "
                     "24 months after verification and archiving; votes store only the result and the random ID.",
                     "Your rights: you can ask for access to, correction of, or deletion of what we hold about you, "
                     "withdraw consent, or object to processing at any time; see \"Your rights under the GDPR\" and "
@@ -1566,39 +1555,31 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
                 ]),
                 ("Cookie settings and consent", [
                     "Cookie Settings in the footer opens the consent panel at any time: choose Essential only, or allow "
-                    "analytics and ads separately, and change it whenever you like. The panel floats over the bottom of "
+                    "analytics and ads separately (the Ads switch stays there for a future network; nothing is served "
+                    "today), and change it whenever you like. The panel floats over the bottom of "
                     "the page and takes no space in the layout.",
                     "Before you agree, GA4 does not load in regions that require consent; after you withdraw consent "
                     "it stops writing cookies immediately, deletes the _ga cookie it set, and is not loaded on the next "
-                    "page load. On the ad side, allowing Ads where personalisation starts denied updates the three ad "
-                    "signals in Consent Mode to granted; where personalisation is on by default, switching Ads off "
-                    "sets them back to denied at once and only non-personalised ads are served. Visitors in the EEA, "
+                    "page load. On the ad side there is nothing to load: the Ads switch in the panel only records your "
+                    "choice, and no advertising request is made either way. Visitors in the EEA, "
                     "UK and Switzerland also see Google's consent message (a Google-certified CMP); a choice made "
                     "there updates Google's consent state directly, and either place can be used to withdraw.",
                     "With private browsing or storage disabled the site still reads normally; your choice is just not "
                     "kept between pages, and in that case only necessary storage is used and analytics is not loaded.",
                 ]),
-                ("Advertising: Google AdSense", [
-                    "Google AdSense runs on the site (publisher ID ca-pub-6092071115962598), loaded from Google's "
-                    "pagead2.googlesyndication.com script. Before that loader runs, pages set the Consent Mode v2 "
-                    "defaults by region: ads denied in the EEA, UK, Switzerland, Canada, Turkey and Russia; "
-                    "personalised ads on by default in the rest of the world, including the United States, Japan, "
-                    "Hong Kong, Taiwan, Korea and Australia. Where ads are denied, Google sets no advertising cookies "
-                    "and does not personalise "
-                    "ads from browsing across sites until you allow them, and only non-personalised ads are "
-                    "requested; where personalisation is on by default, switching Ads off in Cookie Settings leaves "
-                    "only non-personalised ads at once.",
-                    "After you allow ads, Google and its partners may use cookies or similar technologies to serve ads "
-                    "based on your earlier visits to this or other websites, and may collect data such as page, "
-                    "referrer, device type and rough region; Google processes that under its own policies, see "
-                    "policies.google.com/technologies/ads and policies.google.com/privacy.",
-                    "You can turn off personalised advertising in Google Ads Settings (google.com/settings/ads), or "
-                    "withdraw consent in Cookie Settings. Either way the site stays readable.",
+                ("Advertising: no network integrated", [
+                    "No ad network is integrated at present: no advertising script is loaded, no advertising cookies "
+                    "are set and no ads are served. The Consent Mode v2 defaults still set the three advertising "
+                    "signals (ad_storage, ad_user_data, ad_personalization) to denied on every page, so nothing could "
+                    "be granted even if a script appeared.",
+                    "The ad slots in the page layout are kept for a possible future network. If one is added, this "
+                    "page will be updated first with the provider, the purpose and the data involved, and the consent "
+                    "panel will be updated with it; you will always be able to switch it off in Cookie Settings.",
                 ]),
                 ("Legal bases (GDPR)", [
                     "For users in the EU/EEA/UK we process data under Article 6 of the General Data Protection Regulation: "
                     "necessary storage and keeping the site secure are needed to provide the pages you ask for and rest "
-                    "on our legitimate interests (Art. 6(1)(b) and 6(1)(f)); analytics and advertising rest on your "
+                    "on our legitimate interests (Art. 6(1)(b) and 6(1)(f)); analytics rests on your "
                     "consent (Art. 6(1)(a)), which you can withdraw at any time without affecting processing that "
                     "already happened; submission details are used to verify an offer and reply if needed, under "
                     "Art. 6(1)(b) and 6(1)(f).",
@@ -1617,18 +1598,13 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
                 ("California residents (CCPA/CPRA)", [
                     "We do not trade personal information for money, the site has no user accounts, holds no customer "
                     "lists or payment details and collects no sensitive personal information as defined by California "
-                    "law. To serve cross-context behavioural advertising, however, the site does provide identifiers "
-                    "and activity information to Google: random identifiers in cookies and local storage, the page "
-                    "addresses you visit, the referring page, device and browser type and rough region; the source is "
-                    "your browser when you visit; the purposes are choosing, serving and measuring ads and preventing "
-                    "fraud; retention follows Google's advertising data terms and cookie expiry (analytics cookies up "
-                    "to two years, advertising cookies usually no more than 13 months). Google processes that under "
-                    "its own privacy policy.",
-                    "To opt out, switch Ads off in Cookie Settings (only non-personalised ads are served at once), "
-                    "turn off personalised advertising in Google Ads Settings (google.com/settings/ads), or send a "
-                    "Global Privacy Control (GPC) signal from your browser: Google receives GPC directly and uses it "
-                    "to restrict personalised advertising for visitors in the applicable states, with nothing more "
-                    "for the site to do. California residents also have the right to know (categories, sources and "
+                    "law. No ad network is integrated at present, so the site does not carry out cross-context "
+                    "behavioural advertising and does not share identifiers or browsing activity for advertising: the "
+                    "only third-party script it loads is Google Analytics 4, used for statistics. If an ad network is "
+                    "added later, this page will be updated first with the provider, the purposes and the data "
+                    "involved, and the consent settings will be updated with it.",
+                    "No ad network is integrated, so there is no advertising to opt out of; the Ads switch in Cookie "
+                    "Settings only records your choice. California residents also have the right to know (categories, sources and "
                     "purposes), to delete, to correct, to limit the use of sensitive personal information, and not to "
                     "be discriminated against for exercising these rights. The site is currently below the CCPA/CPRA "
                     "thresholds (USD 26.625 million revenue, 100,000 California consumers, 50% of revenue from sale "
@@ -1650,8 +1626,8 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
                     "The site is hosted on GitHub Pages (GitHub, Inc., United States). GitHub processes technical data "
                     "such as IP address and request time under its own logging policy, which is outside our control; see "
                     "the GitHub Privacy Statement (docs.github.com/site-policy). Where that amounts to a transfer to the "
-                    "United States, it rests on providing the pages you requested or on your consent for analytics and "
-                    "ads. Analytics, ads and the submission and vote endpoints are provided by Google LLC (United "
+                    "United States, it rests on providing the pages you requested or on your consent for analytics. "
+                    "Analytics and the submission and vote endpoints are provided by Google LLC (United "
                     "States) and processed under Google's privacy policy.",
                     "Readers in Japan: the Japanese-language notice on external transmission of user information "
                     "(Act on Telecommunications Business) is in the Japanese privacy policy, at "
@@ -1672,6 +1648,10 @@ LEGAL_PAGES: dict[str, dict[str, dict]] = {
                     "The 13 December 2026 update switches the defaults to fully on in China, Singapore, India and "
                     "Brazil (analytics and personalised ads both on by default, still switchable off in Cookie "
                     "Settings); the EEA, UK, Switzerland, Canada, Turkey and Russia stay off by default.",
+                    "The 26 December 2026 update removes Google AdSense for good: the site is no longer linked in the "
+                    "AdSense console, the publisher file ads.txt is deleted, and every advertising disclosure on this "
+                    "page now says no ad network is integrated. The ad slots stay in the layout in case a different "
+                    "network is added later; that would be announced here first.",
                 ]),
                 ("Contact", [
                     "Privacy questions, access or deletion requests: vvotzs@gmail.com.",
