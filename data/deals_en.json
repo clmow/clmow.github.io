@@ -15865,5 +15865,21 @@
   ],
   "meta_desc": "Tensorlake free tier is $0 forever for one sandbox at a time with 1 vCPU, 1 GB RAM and 10 GB disk, two-hour sessions, unlimited runs and 7-day retention; credits start at $5.",
   "source": "Added by the site editor, 2026-12-25"
+ },
+ "phoneproud-free-trial-esim-100mb": {
+  "title": "[Global] Phone Proud free trial eSIM: 100 MB for 7 days",
+  "highlight": "Pick a destination on the official free page and it shows that country's allowance (Japan, the US, Singapore, Hong Kong, mainland China, Thailand, Australia and Canada all read \"100MB of data, lasts 7 days\"); claim with an email address and a 6-digit code, no card, one per email address; up to 25 a day, resetting at midnight UK time; the UK is not offered and Turkey gets 500 MB for 7 days",
+  "value": "100 MB / 7 days",
+  "conditions": "An eSIM-capable phone; one per person and per email address (dots and plus-addressing count as the same address); an email address plus a one-time 6-digit code valid for 10 minutes; up to 25 a day, resetting at midnight UK time, with a waitlist email if they run out; data only, no number; the data and the number of days vary by destination (100 MB for 7 days in most, 500 MB for 7 days in Turkey, 500 MB for 1 day in 26 countries).",
+  "regions": "[Global] Only the destinations the site offers it for, with different allowances; the UK is excluded, Turkey gets 500 MB for 7 days, and 26 countries get 500 MB for 1 day",
+  "risk": "The terms let Phone Proud change or withdraw the free offer at any time (issued eSIMs are unaffected) and refuse claims that look like misuse, such as a temporary email address or many claims from one connection. The terms give the daily cap as 25 in one place and mention \"if the day's 50 have gone\" later, so trust the counter on the page. The free data has no cash value. Claiming signs you up for installation, pre-trip and low-data emails (unsubscribe any time; the eSIM keeps working). 100 MB only covers testing and arrival basics.",
+  "content": "Phone Proud is a UK travel eSIM seller (3D7 Technologies Ltd, company number 09785441) that runs a free taster: open the free page, pick a destination, and it shows that country's free data and validity before you claim. Checked on 26 December 2026, Japan, the US, Singapore, Hong Kong, mainland China, Thailand, Australia and Canada each showed 100 MB for 7 days, while the United Kingdom showed \"There is no free eSIM for United Kingdom\". Claiming needs an email address and a 6-digit code; no card, one eSIM per email address, up to 25 a day with the count resetting at midnight UK time.",
+  "steps": [
+   "Open phoneproud.com/esim/free and pick a destination under \"Where are you going?\"",
+   "The page shows that destination's free allowance (for example Japan: 100 MB of data, lasts 7 days)",
+   "Enter your email address and type the 6-digit code it sends",
+   "Install the eSIM from the emailed link in a few taps, with no QR code"
+  ],
+  "source": "Phone Proud official free page and eSIM terms (read 26 December 2026: /esim/free renders \"100MB of data, lasts 7 days\" for Japan, the US, Singapore, Hong Kong, mainland China, Thailand, Australia and Canada, and \"There is no free eSIM for United Kingdom\" for the UK; the page counter read \"21 of today's 25 free eSIMs left\" and resets at midnight UK time. /esim/terms, version of 18 December 2026: one free taster eSIM per person and per email address, up to 25 free eSIMs a day, a one-time 6-digit code, 100 MB for a week in most countries, 500 MB for a week in Turkey, 500 MB a day for 1 day in 26 countries, and the offer can be withdrawn at any time. Operator: 3D7 Technologies Ltd, company number 09785441.)"
  }
 }

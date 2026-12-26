@@ -22367,6 +22367,57 @@
   "backlogged": false
  },
  {
+  "id": "phoneproud-free-trial-esim-100mb",
+  "title": "[全球]Phone Proud 免费试用 eSIM：100MB/7 天",
+  "brand": "Phone Proud",
+  "domain": "phoneproud.com",
+  "category": "esim",
+  "value": "100MB/7天试用流量",
+  "value_num": 0,
+  "cost": "真正免费",
+  "highlight": "官方免费页选完目的地就直接给出该地的免费额度（实测日本、美国、新加坡、香港、中国内地、泰国、澳大利亚、加拿大都是「100MB of data, lasts 7 days」），填邮箱收 6 位验证码即可领，免绑卡、每个邮箱一份；每天 25 个名额、英国时间 0 点重置；英国明确不送，土耳其是 500MB/7 天",
+  "regions": "[全球] 仅限官方开放的目的地，且各地额度不同；英国不提供，土耳其为 500MB/7 天，另有 26 个国家是 500MB/1 天",
+  "start": "",
+  "end": "",
+  "end_time": "",
+  "content": "Phone Proud 是英国的一家旅行 eSIM 商家（运营方 3D7 Technologies Ltd），官网在跑一个免费试用：打开免费页选好目的地，页面会先把该国的免费流量和天数写清楚再让你领。2026-12-26 实测，日本、美国、新加坡、香港、中国内地、泰国、澳大利亚、加拿大都是 100MB / 7 天，英国则直接显示「There is no free eSIM for United Kingdom」。领取只要邮箱加一个 6 位验证码，不用绑卡，一个邮箱一份，每天 25 个名额、英国时间 0 点重置；领完可以留邮箱等第二天的邀请。",
+  "conditions": "需支持 eSIM 的手机；一个邮箱一份，同一地址加点或加号算同一人；要填邮箱并输入官方发来的 6 位一次性验证码（10 分钟内有效）；每天最多 25 份、英国时间 0 点重置，当天领完可留邮箱等次日邀请；仅数据、没有号码；流量和天数按目的地不同（多数 100MB/7 天，土耳其 500MB/7 天，另有 26 国为 500MB/1 天）。",
+  "steps": [
+   "打开 phoneproud.com/esim/free，在「Where are you going?」里选目的地",
+   "页面直接显示该地的免费额度（如日本：100MB of data, lasts 7 days）",
+   "填邮箱，收 6 位验证码并输入",
+   "按邮件里的链接一键安装 eSIM，无需扫码"
+  ],
+  "url": "https://phoneproud.com/esim/free",
+  "aff_url": "",
+  "affiliate": false,
+  "source_url": "https://phoneproud.com/esim/free",
+  "source": "Phone Proud 官方免费页与 eSIM 条款（2026-12-26 实读：/esim/free 选目的地后渲染「100MB of data, lasts 7 days」，日本、美国、新加坡、香港、中国内地、泰国、澳大利亚、加拿大均如此；英国显示「There is no free eSIM for United Kingdom」；页面计数器「21 of today's 25 free eSIMs left」并写明英国时间 0 点重置。/esim/terms 2026-12-18 版：one free taster eSIM per person and per email address、up to 25 free eSIMs a day、one-time 6-digit code、100MB for a week in most countries、500MB for a week in Turkey、500MB a day for 1 day in 26 countries、可随时撤回。运营方 3D7 Technologies Ltd，公司号 09785441）",
+  "risk": "官方写明可随时修改或撤回免费活动（已发出的不受影响），也会拒绝临时邮箱或同一网络大量领取这类疑似滥用；条款里名额一处写「每天 25 份」，后文又出现「当天 50 份发完可进等待名单」，两处口径不一致，以页面计数器为准；免费流量没有现金价值；领取后会收到安装、出行提醒和流量将尽的邮件（可退订，eSIM 继续可用）。100MB 只够测试安装和落地应急。",
+  "origin": "phone",
+  "last_verified": "2026-12-26",
+  "verified": true,
+  "cn_usable": true,
+  "kyc_level": "none",
+  "identity_requirement": "email",
+  "phone_requirement": "none",
+  "funding_requirement": "none",
+  "value_tier": "low",
+  "utility": 0,
+  "backlogged": false,
+  "platform_requirement": [
+   "android",
+   "ios"
+  ],
+  "geo_restriction": [
+   "GLOBAL"
+  ],
+  "added": "2026-12-26",
+  "status": "active",
+  "added_at": "2026-12-26T11:03:16+08:00",
+  "dedup_key": "phone-proud|esim|global|free-trial-esim-100mb"
+ },
+ {
   "id": "tensorlake-free-sandbox",
   "title": "[全球]Tensorlake免费沙箱：1个1C1G，单次2小时",
   "brand": "Tensorlake",
