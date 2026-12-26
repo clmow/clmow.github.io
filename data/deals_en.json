@@ -16091,7 +16091,7 @@
   "source": "Added by the site editor, 2026-12-26"
  },
  "thevibehosting-free-tier": {
-  "title": "[Global] The Vibe Hosting free containers: no signup, no card, $0.90 a month",
+  "title": "[Global] The Vibe Hosting: $0.90/mo free containers, no signup or card",
   "highlight": "No signup, no phone and no card: one curl gets your agent a root Ubuntu container with an automatic HTTPS subdomain. $0.90 of credit a month, up to 256MB of RAM, two servers per network, sleeping after about 10 idle minutes with files kept.",
   "value": "$0.90 of free credit every month (256MB container)",
   "conditions": "The anonymous tier gives $0.90 of credit a month, at most 256MB of RAM per server, two servers per network, and sleep after about 10 idle minutes (RAM is not billed while asleep, disk still is); CPU up to 2 cores is free; disk is $0.25 per GB-month (20GB per server), egress $0.10/GB and RAM $0.005 per GB-hour while awake; free credit resets monthly and does not roll over, and servers pause when it runs out; one account per person, and extra accounts or extra verifications get the main one suspended too; outbound SMTP is blocked and the terms ban proxies, VPNs, tunnels, fleet probes, crawlers and SEO spam.",
