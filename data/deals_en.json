@@ -15897,5 +15897,197 @@
    "Finish before 00:00 Beijing on 27 December; you can download it any time afterwards"
   ],
   "source": "Added by the site editor, 2026-12-26"
+ },
+ "botkeep-christmas-free-3m": {
+  "title": "[Global] Botkeep: three months of free hosting with code CHRISTMAS2026 (first 10,000 accounts)",
+  "highlight": "The official campaign page reads \"Host your Discord bot, app or website free for 3 months from the day you redeem Christmas Free\" and \"Up to 10,000 accounts can claim three months with this code. CHRISTMAS2026\"; the campaign runs 23 December 2026 to 1 January 2027 CET",
+  "value": "3 months of free hosting (3 slots / 1.5GB RAM / 1GB storage)",
+  "conditions": "A verified standard Free account (a fresh one works); redeem the code CHRISTMAS2026 on the campaign page and the three months start the day you redeem; one claim per account, first 10,000; the campaign ends 1 January 2027 CET",
+  "regions": "[Global] Needs a verified standard Free account; 10,000 slots, first come first served",
+  "risk": "Only 10,000 slots and they go in order; the campaign closes on 1 January 2027 CET; the spec is shared CPU, 3 slots, 1.5GB RAM and 1GB storage, which is thin for anything heavy; hosting stops when the three months end unless you pay",
+  "content": "Botkeep hosts Discord bots, small apps and static sites. During the Christmas campaign the code CHRISTMAS2026 gets you three months of free hosting starting the day you redeem it, on a spec of 3 service slots, 1.5GB of RAM, 1GB of storage and a shared CPU, which is fine for a bot or a small site and not much more. The campaign caps at 10,000 accounts, one claim each, and closes on 1 January 2027 CET.",
+  "steps": [
+   "Sign up for Botkeep and verify the account",
+   "Open botkeep.cloud/christmas-free",
+   "Redeem the code CHRISTMAS2026 for three months of free hosting",
+   "Deploy your Discord bot, app or static site"
+  ],
+  "source": "Added by the site editor, 2026-12-26"
+ },
+ "claude-holiday-2026-2x-usage": {
+  "title": "[Global] Claude doubles paid-plan usage until 3 Jan 2027 4pm PT (4 Jan 08:00 Beijing)",
+  "highlight": "The official help center reads \"From December 21, 2026 at 11am PT to January 3, 2027 at 4pm PT, your usage goes twice as far on Pro, Max, Ultra, Team and seat-based Enterprise plans\": usage counts half toward the five-hour and weekly limits, applied automatically with no code",
+  "value": "2x usage",
+  "conditions": "A Pro/Max/Ultra personal account created before 2026-12-21 10am PT, or a seat on a Team or seat-based Enterprise organization created before then; it applies automatically with nothing to redeem; App Store and Google Play subscriptions count; plans started before 10am PT on 21 December also get one limit reset, which had to be used by 24 December",
+  "regions": "[Global] The account must have been created before 2026-12-21 10am PT (organizations for Team/Enterprise); free plans, usage-based Enterprise, HIPAA and government or public-school plans are excluded",
+  "risk": "Free plans and usage-based Enterprise are excluded; accounts created after 2026-12-21 10am PT do not qualify; Anthropic reserves the right to close the offer to new subscribers early and to exclude accounts flagged for abuse; the one limit reset had to be used by 24 December and is gone if unused",
+  "content": "Anthropic is running a holiday promotion: from 21 December 2026 at 11am PT to 3 January 2027 at 4pm PT (4 January, 08:00 Beijing), usage on Pro, Max, Ultra, Team and seat-based Enterprise plans counts half toward the five-hour and weekly limits. It applies by itself, with no code and nothing to switch on. The catch is account age: the account (or the organization, for Team) must have been created before 21 December 2026 at 10am PT. Free plans, usage-based Enterprise, HIPAA and government or public-school plans are excluded. Plans that started before 10am PT on 21 December also get one limit reset, but it had to be used by 24 December.",
+  "steps": [
+   "Check that your account or organization was created before 2026-12-21 10am PT",
+   "Keep using Claude as usual; usage counts half automatically, with no code or setting",
+   "Use the one limit reset before 24 December if you want it",
+   "It reverts to normal limits after 2027-01-03 4pm PT (4 January 08:00 Beijing)"
+  ],
+  "source": "Added by the site editor, 2026-12-26"
+ },
+ "cockroachdb-cloud-400-trial": {
+  "title": "[Global] CockroachDB Cloud gives new organizations a 30-day trial with $400 in credit",
+  "highlight": "The official pricing page reads \"New Cloud organizations get a 30-day free trial with $400 in credit.\": a distributed SQL database billed per vCPU-hour, with the trial credit covering usage",
+  "value": "$400 credit / 30-day trial",
+  "conditions": "Create a new Cloud organization; the official page says the 30-day trial includes $400 in credit; billing is per vCPU-hour plus storage; the cluster stops when the trial ends unless you upgrade",
+  "regions": "[Global] Only newly created Cloud organizations qualify (existing ones do not); the trial runs 30 days",
+  "risk": "Only new organizations qualify; the credit expires after 30 days and continued use needs a card on a paid plan; Serverless and dedicated clusters are billed differently, so check the official pricing page for the exact rates",
+  "content": "CockroachDB Cloud is a distributed SQL database with strong consistency across regions, billed per vCPU-hour. New Cloud organizations get a 30-day trial with $400 in credit: create clusters, run load tests and wire up the SDKs while that credit covers the usage, and the cluster stops if you do not move to a paid plan when it ends. It is a reasonable way to prove out multi-region deployment and failover before committing to production.",
+  "steps": [
+   "Sign up for CockroachDB Cloud and create a new organization (existing ones do not trigger it)",
+   "Confirm the account shows the 30-day / $400 trial credit",
+   "Create a cluster, grab the connection string and connect with the official docs",
+   "Decide on a paid plan before the 30 days run out"
+  ],
+  "source": "Added by the site editor, 2026-12-26"
+ },
+ "nanonets-50-free-credits": {
+  "title": "[Global] Nanonets starts you with $50 in credits, no platform or seat fees",
+  "highlight": "The official pricing page reads \"Start free with $50 in credits\" and \"Starter Free - $50 in credits to start\": no platform fees, no seat licenses, billed only for what actually runs",
+  "value": "$50 starter credit",
+  "conditions": "Sign up and pick up the $50 credit on the Starter (Free) tier; the page says \"No platform fees. No seat licenses.\" and bills per run; connect your documents or mailbox with the official templates or API",
+  "regions": "[Global] Available on signup; usage beyond the credit is pay-as-you-go",
+  "risk": "The page does not explicitly say no card is required; the credit is consumed per page or task and then you pay; extraction accuracy on hard layouts (handwriting, multi-language receipts) needs your own spot checks",
+  "content": "Nanonets automates document extraction: invoices, receipts and bills of lading with a stable layout get pulled into structured fields by a template or a model you train. The Starter free tier starts you with $50 in credits, charges no platform or seat fees, and bills only for what actually runs, which makes it a cheap way to prove one workflow before scaling up.",
+  "steps": [
+   "Sign up for a Nanonets account",
+   "Confirm the $50 credit on the Starter free tier",
+   "Upload sample documents and pick a template or label your own fields",
+   "Decide on pay-as-you-go once it works"
+  ],
+  "source": "Added by the site editor, 2026-12-26"
+ },
+ "oneshot-pancake-episode-free": {
+  "title": "[Global] OneShot: The Pancake Episode is free to play on Steam, permanently",
+  "highlight": "The Steam store page lists it under \"Free To Play\" and Steam's appdetails endpoint returns no price at all, so it is permanently free rather than a limited giveaway; released 22 December 2026, and the button reads Play Game",
+  "value": "Full short game (free to play)",
+  "conditions": "A Steam account; the store page category is Free To Play and the button reads Play Game; add it to your library and keep it, no window to catch",
+  "regions": "[Global] Any Steam account; permanently free, with no deadline",
+  "risk": "It is a short spin-off rather than the main OneShot game; Windows only; check the store page for the languages it ships with",
+  "content": "The Pancake Episode, a short spin-off of OneShot, is permanently free on Steam rather than a timed giveaway: the store page lists it under Free To Play, and adding it to your library keeps it. It is a standalone little story released on 22 December 2026, Windows only.",
+  "steps": [
+   "Sign in to Steam",
+   "Open the store page and confirm the category reads Free To Play and the button reads Play Game",
+   "Add it to your library and download it whenever you like",
+   "There is no deadline, so there is no rush"
+  ],
+  "source": "Added by the site editor, 2026-12-26"
+ },
+ "speechify-free-plan-500k-chars": {
+  "title": "[Global] Speechify free tier: 500K characters of text-to-speech a month, no card",
+  "highlight": "The official pricing notes read \"Included every month: 500K characters, or 333K characters of Simba 3.5\" and \"Free: $0/month ... No credit card\": the free tier gives 500K characters a month on Simba 3.0/3.2 and stops until the next reset",
+  "value": "500K characters a month",
+  "conditions": "Sign up and use the free tier; the docs say 500K characters a month on Simba 3.0/3.2 (Simba 3.5 counts as 333K); no card needed; the balance is minted each billing period and requests are refused once it runs out",
+  "regions": "[Global] Available on signup with no card; the allowance resets monthly and does not roll over",
+  "risk": "The free characters cover Simba 3.0/3.2 only; Simba 3.5 counts at 333K; the balance resets monthly and does not carry over; voice cloning and commercial licensing need a paid plan",
+  "content": "Speechify turns text into speech: paste a page, a PDF or a document and it reads it back, and a browser extension covers any page you open. The free tier includes 500K characters a month on Simba 3.0/3.2 (Simba 3.5 counts as 333K), needs no card, resets monthly without carrying over, and voice cloning or commercial licensing is paid-only.",
+  "steps": [
+   "Sign up for Speechify",
+   "Try text-to-speech with the free tier, by pasting text or using the browser extension",
+   "Remember the free allowance covers 500K characters of Simba 3.0/3.2 (333K of Simba 3.5)",
+   "Look at paid plans only if you need cloning, commercial rights or more volume"
+  ],
+  "source": "Added by the site editor, 2026-12-26"
+ },
+ "steam-avatar-legends-tagah-pack-free": {
+  "title": "[Global] Steam: the Avatar Legends Tagah Character Pack is free to keep until 28 Dec 09:00 SGT",
+  "highlight": "The Steam store page reads \"Free to keep when you get it before Dec 28 @ 9:00am\"; Steam's own appdetails endpoint shows discount_percent 100 and a final price of $0; it is a DLC and needs the base game Avatar Legends: The Fighting Game",
+  "value": "DLC ($6.99 normally, limited-time 100% off)",
+  "conditions": "A Steam account; this is a DLC and needs the base game Avatar Legends: The Fighting Game, which is a separate paid title; the button reads Add to Account and the item stays in your library; claim before 2026-12-28 09:00 SGT",
+  "regions": "[Global] Any Steam account; the store page shows times in your local timezone, and we read 28 December 09:00 Singapore time",
+  "risk": "Without the base game the DLC is unusable; Steam shows the deadline in your own timezone, so do not compute it from UTC; the page carries the standard \"Some limitations apply\" note",
+  "content": "The Tagah Character Pack for Avatar Legends: The Fighting Game is free to keep on Steam right now: $6.99 marked down 100%, and pressing Add to Account keeps it in your library for good. Note that it is a DLC, so without the base game Avatar Legends: The Fighting Game, a separate paid title, you cannot actually play it. The offer runs until 28 December 09:00 Singapore time.",
+  "steps": [
+   "Sign in to Steam",
+   "Open the store page and check the price block reads Free (was $6.99, -100%)",
+   "Press Add to Account to keep it permanently",
+   "Claim before 28 December 09:00 Singapore time; without the base game, decide first whether it is worth buying"
+  ],
+  "source": "Added by the site editor, 2026-12-26"
+ },
+ "steam-holiday-express-free": {
+  "title": "[Global] Steam: The Holiday Express for Train Simulator Classic is free to keep until 5 Jan 2027 02:00 SGT",
+  "highlight": "The Steam store page reads \"Free to keep when you get it before Jan 5, 2027 @ 2:00am\"; Steam's appdetails endpoint shows discount_percent 100 and a final price of $0; it is a DLC and needs the base game Train Simulator Classic",
+  "value": "DLC ($6.99 normally, limited-time 100% off)",
+  "conditions": "A Steam account; this is a DLC and needs the base game Train Simulator Classic; the button reads Add to Account and the item stays in your library; claim before 2027-01-05 02:00 SGT",
+  "regions": "[Global] Any Steam account; the store page shows times in your local timezone, and we read 5 January 2027 02:00 Singapore time",
+  "risk": "Without Train Simulator Classic it cannot run; the deadline is shown in your own timezone; it is a 2013 DLC that adds one festive train and decorations, so do not expect much content",
+  "content": "The Holiday Express, a festive DLC for Train Simulator Classic, is free to keep on Steam: $6.99 marked down 100%, and Add to Account keeps it in your library. It adds a Christmas-liveried train and decorations to a route, and it dates from 2013, so there is not much content, but free is free. You need the base game Train Simulator Classic to run it; the offer ends 5 January 2027 at 02:00 Singapore time.",
+  "steps": [
+   "Sign in to Steam",
+   "Open the store page and check the price block reads Free (was $6.99, -100%)",
+   "Press Add to Account to keep it permanently",
+   "Claim before 5 January 2027 02:00 Singapore time"
+  ],
+  "source": "Added by the site editor, 2026-12-26"
+ },
+ "steam-tsw7-metrolink-holiday-pack-free": {
+  "title": "[Global] Steam: the TSW7 Metrolink Holiday Train Pack is free to keep until 5 Jan 2027 02:00 SGT",
+  "highlight": "The Steam store page reads \"Free to keep when you get it before Jan 5, 2027 @ 2:00am\"; Steam's appdetails endpoint shows discount_percent 100 and a final price of $0; it is a DLC and needs Train Sim World 7 plus the route",
+  "value": "DLC ($5.99 normally, limited-time 100% off)",
+  "conditions": "A Steam account; this is a DLC and needs the base game Train Sim World 7; the button reads Add to Account and the item stays in your library; claim before 2027-01-05 02:00 SGT",
+  "regions": "[Global] Any Steam account; the store page shows times in your local timezone, and we read 5 January 2027 02:00 Singapore time",
+  "risk": "Without Train Sim World 7 it cannot run, and you also need to own the Metrolink route to use the livery pack; the deadline is shown in your own timezone",
+  "content": "The Metrolink Holiday Train Pack for Train Sim World 7 is free to keep on Steam: $5.99 marked down 100%, and Add to Account keeps it. It adds a Christmas-liveried train and festive decorations to the Metrolink route, which you need to own along with the base game Train Sim World 7. The offer ends 5 January 2027 at 02:00 Singapore time.",
+  "steps": [
+   "Sign in to Steam",
+   "Open the store page and check the price block reads Free (was $5.99, -100%)",
+   "Press Add to Account to keep it permanently",
+   "Claim before 5 January 2027 02:00 Singapore time"
+  ],
+  "source": "Added by the site editor, 2026-12-26"
+ },
+ "tinyfish-hobby-free": {
+  "title": "[Global] TinyFish Hobby tier: 500 searches an hour and 1,000 URLs a day, free, plus $8 in wallet funds",
+  "highlight": "The official pricing page reads: TinySearch \"30 requests/min on Hobby free up to 500 requests per hour\" and TinyFetch \"150 URLs/min on Hobby free up to 1,000 URLs per day\"; new accounts start with $8 in Wallet funds, the page says \"No credit card to get started\", and the Hobby allowance does not expire",
+  "value": "Hobby free allowance + $8 wallet funds for new accounts",
+  "conditions": "Signing up puts you on the Hobby tier with no card; TinySearch is free up to 500 requests an hour and TinyFetch up to 1,000 URLs a day; TinyAgent, TinyBrowser and the rest are metered and draw on the $8 wallet funds",
+  "regions": "[Global] Available on signup with no card; each API has its own free allowance",
+  "risk": "Each API has a separate allowance and they do not pool; the $8 is one-time; TinyAgent bills $0.016 per step and burns through it quickly on complex tasks; rate limits are per tier (Hobby is 30 requests a minute)",
+  "content": "TinyFish sells search, fetching and browser automation as separate APIs: TinySearch returns ranked web results, TinyFetch turns any URL into clean content, and TinyAgent bills per step to drive a site for you. On the Hobby tier TinySearch is free up to 500 requests an hour and TinyFetch up to 1,000 URLs a day, with no expiry, and new accounts also start with $8 in wallet funds to try the metered pieces. No card is needed to sign up.",
+  "steps": [
+   "Sign up for a TinyFish account",
+   "Check the Hobby tier and the $8 wallet balance on the pricing page",
+   "Use TinySearch and TinyFetch first, since both are free at this tier",
+   "Spend the $8 wallet on agent-style tasks when you need them"
+  ],
+  "source": "Added by the site editor, 2026-12-26"
+ },
+ "unstructured-personal-150-credit": {
+  "title": "[Global] Unstructured gives new accounts $150 in parsing credits, one time, no card",
+  "highlight": "The official pricing page reads \"$150 in credit, one time. No card required.\": the Personal tier starts you with $150 to turn PDFs, scans, images, audio and video into structured JSON, and you top up later (from $50)",
+  "value": "$150 one-time credit (no card)",
+  "conditions": "Sign up with an email; the Personal tier reads \"$150 in credit, one time. No card required.\"; usage is metered per page or file until the credit runs out, and top-ups start at $50; you call the official API (Python/TS SDK or plain HTTP)",
+  "regions": "[Global] Sign up with an email, no card needed; the credit is one-time and does not refresh monthly",
+  "risk": "The credit is one-time and does not refresh; the free allowance still has rate and page limits; once it is gone you need a card to top up; parsing quality varies a lot by file type, so test a small sample before trusting a big batch",
+  "content": "Unstructured turns messy files into structured data: send PDFs, scans, images, audio or video to the API and get clean JSON chunks back, which is what RAG pipelines and document workflows want. The Personal tier gives a new account $150 in credit, one time, with no card required; usage is metered until the credit runs out, and you can top up from $50 whenever you want to keep going.",
+  "steps": [
+   "Sign up at unstructured.io",
+   "Check that the Personal tier shows the $150 credit",
+   "Call the parsing API per the docs, turning PDFs, scans, images, audio and video into structured JSON",
+   "No card is needed until the credit runs out; top up from $50 to continue"
+  ],
+  "source": "Added by the site editor, 2026-12-26"
+ },
+ "valyu-free-search-credits": {
+  "title": "[Global] Valyu search API: 2,000 free credits a month with a work email, 1,000 to start on personal",
+  "highlight": "The official pricing page reads \"2,000 free credits a month with a work email. Personal emails get 1,000 to start, then monthly with a card.\": a search API covering web, academic and financial sources",
+  "value": "2,000 credits/month (work email) or 1,000 to start (personal)",
+  "conditions": "Sign up with a work email for 2,000 credits a month; personal emails get 1,000 to start and need a card to renew monthly; call the API per the official docs (structured results with citations)",
+  "regions": "[Global] A work email gets 2,000 a month; personal emails start at 1,000 and need a card to keep renewing monthly",
+  "risk": "Work and personal emails get different allowances, and personal accounts need a card to renew monthly; the credit-to-search ratio is on the official pricing page; coverage follows their source list rather than a blanket crawl of the web",
+  "content": "Valyu sells a search API built for AI: one call returns structured results with citations across web, academic and financial sources, which is what an agent needs for retrieval. The free tier splits by email type: a work email gets 2,000 credits a month, a personal one starts at 1,000 and needs a card to renew monthly, and paid usage runs 1,600 credits per $10.",
+  "steps": [
+   "Sign up for Valyu with a work email",
+   "Confirm the 2,000 monthly credits on the Free tier",
+   "Call the search API per the docs and run a few queries to check coverage",
+   "Note that personal emails start at 1,000 and need a card to renew monthly"
+  ],
+  "source": "Added by the site editor, 2026-12-26"
  }
 }
