@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 注册Prior Labs账号并建API Key即可，Free档页面上没有付款要求（是否要绑卡待核实）；额度按账号计，每日与每月双池，UTC零点与每月1日重置；月度池新号前14天2000万、之后500万，当月已用继续计入；免费额度用尽不转按量，直接429；免费档可商用（官方FAQ：API在服务条款内允许商业用途），私有云／本地部署商用才需授权。
 steps:
-- 在priorlabs.ai注册账号，进入platform控制台
+- 在活动页注册账号，进入platform控制台
 - 创建API Key，装tabpfn_client或直接调REST
 - 调TabPFN-4-Plus（model_version="v4"），Thinking与预测共用Token池
 - 在Usage页看每日/每月余量，到70%会收到提醒邮件
@@ -36,7 +36,7 @@ conditions_en: Register a Prior Labs account and create an API key; the Free pla
 risk_en: 'The allowance counts compute, not characters, so large datasets or high n_estimators drain it fast, with a minimum charge per call; after a 429 you wait for the reset with no paid fallback; per-minute limits can bite even with quota left; the new-account twenty million is a 14-day pool.'
 body_en: 'Prior Labs'' metering docs: predictions and Thinking fits draw on the same daily and monthly token budgets, and TabPFN-4 standard predictions share the pool with Thinking. Defaults are 5,000,000 tokens a day (midnight UTC) and 5,000,000 a month; a new standard account gets a 20,000,000 monthly pool for the first 14 days, then 5,000,000, with tokens already used that month still counting. The estimated cost is reserved up front and the unused part returned, the minimum is 10,000 tokens per operation, and exceeding either remaining budget returns HTTP 429 with the reset time; a warning email goes out at 70%. The Free plan covers TabPFN-4-Plus with Thinking, the Python SDK, REST API and MCP.'
 steps_en:
-- Register at priorlabs.ai and open the platform console
+- Register at the offer page and open the platform console
 - Create an API key and install tabpfn_client or call the REST API
 - Call TabPFN-4-Plus with model_version="v4"; Thinking shares the same token pool
 - Watch daily and monthly usage on the Usage page; a warning email arrives at 70%

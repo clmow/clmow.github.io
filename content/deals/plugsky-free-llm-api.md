@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 注册免费档无需绑卡（官方写 no card），验证邮箱后才能建 Key，一个账号 2 把 Key；限额按滚动 5 小时窗口算：2026-11-02 起的新号约 21 次请求 / 10,400 Token 每窗口（官方把 100 次 / 50,000 Token 标为 daily reference），老号约 105 次 / 52,000 Token 每窗口（每天 500 次 / 250,000 参考）；新号 1 并发、老号 2 并发，两档均 30 RPM，单请求 ≤32K 输入、≤2K 输出；到窗口上限会暂停，窗口滚动后自动恢复；免费账号不会因不活跃被删；免费档只开放 plugsky-micro 与 plugsky-lite。
 steps:
-- 在 plugsky.com 用邮箱注册（也可 Google 登录），进 Dashboard → API keys
+- 在活动页用邮箱注册（也可 Google 登录），进 Dashboard → API keys
 - 创建 Key，把客户端 base_url 设为 https://plugsky.com/v1
 - 用 plugsky-micro 或 plugsky-lite 各发一条测试请求
 - 在 Dashboard 或 GET /v1/plugsky/usage 看当天用量，注意 30 RPM 与每日上限
@@ -44,7 +44,7 @@ conditions_en: 'The free tier needs no card; verify the email to unlock key crea
 risk_en: 'The daily 100 requests and 50,000 tokens are split across a rolling 5-hour window, so a burst meets about 21 requests and 10,400 tokens before the account pauses until the window rolls, and older accounts face the same logic at about 105 requests and 52,000 tokens; the free tier carries only micro and lite models, two keys and a 32K input and 2K output ceiling per request; the site is young, so allowances and terms can change.'
 body_en: 'The Free plan costs $0, needs no card and includes two API keys for plugsky-micro and plugsky-lite, 30B total parameters with about 3B active and a per-request ceiling of 32K input and 2K output. The endpoint is fully OpenAI-compatible at https://plugsky.com/v1 (api.plugsky.com/v1 also answers) with streaming, tool calling and JSON mode. Allowances differ by account age: accounts created from 2 November 2026 get 100 requests and 50,000 tokens a day with one concurrent request, while earlier accounts keep 500 requests and 250,000 tokens with two until the provider finishes migrating them. Both are limited to 30 RPM, reset at 00:00 UTC and return 429 when exhausted. The privacy policy states prompts and completions are not used to train models.'
 steps_en:
-- Sign up at plugsky.com with an email (Google sign-in also works) and open Dashboard then API keys
+- Sign up at the offer page with an email (Google sign-in also works) and open Dashboard then API keys
 - Create a key and set your client's base_url to https://plugsky.com/v1
 - Send one test request each to plugsky-micro and plugsky-lite
 - Watch daily usage in the Dashboard or GET /v1/plugsky/usage, keeping 30 RPM and the daily cap in mind

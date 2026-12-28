@@ -24,7 +24,7 @@ start: ''
 end: '2027-01-31'
 conditions: 需注册账号并建 API Key；免费模型必须流式调用（非流式返回 400 streaming_required）；无订阅计划时账户余额须 ≥$1（不扣费，仅作门槛，不足返回 402 free_model_requires_credits）；DeepSeek-V4.1-Flash-1214-Free 最后免费日 2027-01-31 UTC、Qwen4-35B-A3B-Uncensored-Free 2026-12-31 UTC，到期模型直接停服；GLM-5.3-Flash-Free（12-04）与 DeepSeek-V4.1-Flash-1017-Free（12-22）已结束；受 fair-use 并发上限、账号共享 30 RPM 与每日额度限制（超限 429）。
 steps:
-- 到 openference.com 注册账号，在控制台建 API Key
+- 到活动页注册账号，在控制台建 API Key
 - 无订阅计划的话先充至少 $1 余额（免费调用不消耗）
 - 把 base_url 设为 https://api.openference.com/v1，填 Key 后选 DeepSeek-V4.1-Flash-1214-Free 或 Qwen4-35B-A3B-Uncensored-Free
 - 请求务必带 stream:true（Cursor、Cline、Claude Code 等客户端默认流式）
@@ -43,7 +43,7 @@ conditions_en: Register and create an API key; free models must be called with s
 risk_en: 'The free run is time-limited and the models delist at the end, so keep long-term flows off them; an account without a plan needs $1 of balance; streaming is required and non-streaming clients get a 400; GLM ends on 12/4 and then returns 404; batch jobs hit 429.'
 body_en: 'Openference''s official free-model page lists three models at $0 per million tokens: GLM-5.3-Flash-Free (free through Dec 4, 2026 UTC), DeepSeek-V4.1-Flash-1017-Free (through Dec 31, 2026 UTC), both with 1M context, image and video input and tool calling, and Inkling-2-Mini-Uncensored-Free (through Dec 31, 2026 UTC) with 256K context, vision and tool calling. Dec 4 UTC is GLM''s last free day, after which DeepSeek and Inkling remain. The same host serves OpenAI (/v1/chat/completions) and Anthropic (/v1/messages) formats. Free models answer only with streaming (send stream:true, otherwise 400 streaming_required); an account without a plan needs at least $1 in credits, otherwise 402 free_model_requires_credits. Free usage has its own fair-use limits: too many in-flight requests return 429, and an exhausted daily allowance returns 429 with resets_at.'
 steps_en:
-- Register at openference.com and create an API key in the dashboard
+- Register at the offer page and create an API key in the dashboard
 - Without a plan, add at least $1 of credit (free calls do not spend it)
 - Set the base URL to https://api.openference.com/v1 and pick GLM-5.3-Flash-Free, DeepSeek-V4.1-Flash-1017-Free or Inkling-2-Mini-Uncensored-Free
 - Always send stream:true; clients such as Cursor, Cline and Claude Code stream by default

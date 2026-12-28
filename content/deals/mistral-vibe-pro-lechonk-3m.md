@@ -20,7 +20,7 @@ end: '2026-11-19'
 conditions: 只面向欧洲地区开发者；名额限量先到先得，码会显示This code is no longer available直到补货；需Mistral账号登录兑换页；需有效支付方式；到期按$14.99/月自动续订，需手动取消。
 steps:
 - 挂欧洲节点，登录 Mistral 账号（没有就先注册）
-- 打开 admin.mistral.ai 兑换页，填优惠码 LECHONK
+- 打开活动链接，兑换页，填优惠码 LECHONK
 - 确认 Vibe Pro 前 3 个月为 $0 并提交
 - 到期前在订阅页取消续订
 risk: 已领完归档：码的库存随时可能再补，领不到属正常；非欧洲区账号或风控可能直接失败；到期自动扣费 $14.99/月（已领取的用户仍需手动取消）。
@@ -38,7 +38,7 @@ risk_en: 'Archived as sold out: stock can return at any time, and failing to red
 body_en: Archived, with the code exhausted. On 17 November Mistral AI marked the open-weight Le Chonk (Mistral Large 4 at a trillion parameters with about 52 billion active) arriving with Vibe by releasing a limited run of three free months of Vibe Pro to European developers under code LECHONK. Vibe Pro lists at $14.99 a month before tax, about $45 across three months, with higher message and web-search limits, expanded Vibe capacity, round-the-clock agentic coding in CLI, IDE and web, and monthly API credit. The run sold out the same day, X hinted at more the next day and a batch arrived on 18 November with Vibe Desktop only to report the code unavailable again; third parties marked it dead from 19 November. It could return if Mistral restocks.
 steps_en:
 - Connect through a European node and sign in to a Mistral account (register first if needed)
-- Open the redemption page at admin.mistral.ai and enter code LECHONK
+- Open the redemption page at the offer page and enter code LECHONK
 - Confirm Vibe Pro is $0 for the first 3 months and submit
 - Cancel the renewal on the subscription page before it ends
 source_en: Mistral official campaign post on X (2026-11-17) + NodeSeek hands-on thread of 2026-11-18 (including the restock data point) + DDay.it coverage

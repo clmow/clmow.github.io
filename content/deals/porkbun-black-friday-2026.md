@@ -18,7 +18,7 @@ start: '2026-11-02'
 end: '2026-12-04'
 conditions: 只算首年新注册，续费按各后缀常规价（.xyz、.cyou 一类多在 $10 以上）；需注册账号并绑卡或用 PayPal；热门后缀与短域名先到先得，价格与库存随时变，下单前以购物车为准。
 steps:
-- 打开 porkbun.com/event/blackfriday，按后缀挑目标
+- 打开活动链接，按后缀挑目标
 - 搜想要的域名，确认购物车里显示首年价
 - 注册或登录账号，勾选免费 WHOIS 隐私
 - 结账并在账号里看续费价格与自动续费设置
@@ -36,7 +36,7 @@ conditions_en: First-year registrations only, with renewals at each extension's 
 risk_en: First-year price only, renewals go back to the regular rate, so long-term holding needs the total cost; in-demand extensions clear out during the sale; the cheapest extensions are ones like .xyz and .cyou with low resale value; registrations cannot be refunded; the Black Friday shelf changes prices and stock daily (this round .me fell again and .io came off), so the cart is the real price.
 body_en: 'The Porkbun 2026 Black Friday page runs through 4 December, 11:59 PM UTC, noting that prices stay while shelves clear. First-year prices read on 2026-12-01: .asia $1.03, .xyz $1.29, .me $1.52, .one $1.53, .icu $1.54, .shop $2.06, .co $2.37 and .cloud $3.88; .com at $11.81 and .net at $12.52 are everyday prices. .io (listed at $20.91 on 27 November) and .blog have come off the shelf. Everything goes through one checkout with free WHOIS privacy and free SSL.'
 steps_en:
-- Open porkbun.com/event/blackfriday and pick an extension
+- Open the offer link and pick an extension
 - Search the name you want and confirm the first-year price in the cart
 - Create or sign in to an account with free WHOIS privacy ticked
 - Check out, then read the renewal price and auto-renew setting in the account

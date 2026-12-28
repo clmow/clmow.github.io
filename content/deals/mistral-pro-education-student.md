@@ -19,7 +19,7 @@ end: ''
 conditions: 须用学校签发的机构邮箱（Gmail、iCloud、Outlook等个人邮箱与学生证、在读证明一律不接受）；账号此前不得用过Vibe或Le Chat；需绑卡按月付$5.99（不含税）；优惠最长12个月，到期转原价。
 steps:
 - 用学校机构邮箱注册Mistral账号，或把现有账号邮箱改成机构邮箱
-- 打开chat.mistral.ai/upgrade/student，或在定价页Pro卡片勾选「I'm a student」
+- 打开活动链接，或在定价页Pro卡片勾选「I'm a student」
 - 完成机构邮箱验证后按$5.99/月订阅
 - 在订阅页领取$150 Vibe Code与$15 API额度，需要接第三方客户端就复制订阅专属API Key
 risk: 学生资格只按邮箱域名判断，学校收回邮箱或复核不通过会掉档；忘记退订按$14.99原价续费；社区实测额度统一按峰价计费、缓存命中率低，$165面值的实际可用量打折；借用他人教育邮箱违反条款，可能封号。
@@ -37,7 +37,7 @@ risk_en: 'Student status rests entirely on the email domain: lose the mailbox or
 body_en: Mistral's pricing page says verified students can get Mistral Pro for $5.99/month instead of $14.99, for a maximum of 12 months, only on accounts that have never used Vibe (formerly Le Chat), taxes excluded. Pro includes all-day Vibe coding, higher message and search limits and 100+ connectors; the subscription page separately shows $150 of Vibe Code and $15 of API credit a month, $165 in total. Community reports say a mainland Chinese university address passes institutional verification, a domestic Visa card pays, and the subscription-only API key works against api.mistral.ai/v1 in clients such as Claude Code and OpenCode. The discount is worth roughly $108 over a year.
 steps_en:
 - Register a Mistral account with your school email, or change an existing account's email to it
-- Open chat.mistral.ai/upgrade/student, or tick "I'm a student" on the Pro card of the pricing page
+- Open the offer link or tick "I'm a student" on the Pro card of the pricing page
 - Verify the institutional email and subscribe at $5.99/month
 - Collect the $150 Vibe Code and $15 API credit, and copy the subscription-only API key if you want to use it in other clients
 source_en: 'Mistral official pricing page FAQ (read 2026-11-27: "Verified students can get Mistral Pro for $5.99 / month (normally $14.99)", 12-month cap, first-time Vibe users only) and the Mistral Help Center Education plan article (institutional email only) | Community: NodeSeek post-1037112 and post-1036101 (2026-11-06/07: $15 API + $150 Vibe Code = $165, mainland edu emails pass, domestic Visa accepted, peak-rate billing)'

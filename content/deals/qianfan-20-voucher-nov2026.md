@@ -18,7 +18,7 @@ start: '2026-10-20'
 end: '2026-11-30'
 conditions: 仅限首次注册千帆平台的新用户；必须完成实名认证（大陆身份证）；券到账后1个月内有效、过期作废；只能抵扣千帆平台的模型调用与部署费用，不能提现、不能转让；领取截止2026-11-30。
 steps:
-- 用百度账号进入百度智能云千帆控制台（console.bce.baidu.com/qianfan）完成首次注册
+- 用百度账号进入百度智能云千帆控制台完成首次注册
 - 按提示做实名认证（个人身份证）
 - 到「智聚 11.11 年终钜惠 → 千帆新客专享」确认 20 元代金券已到账
 - 在控制台调用 DeepSeek-V4.1 / GLM-5.3 等模型，用券抵扣，注意 1 个月有效期
@@ -36,7 +36,7 @@ conditions_en: First-time Qianfan registrations only; mainland real-name verific
 risk_en: Existing Qianfan accounts get nothing; real-name data must be handed over; the voucher expires in a month, so claiming and not using it is worth zero; 20 yuan only covers testing at official prices; the promotion terms can shift as the 30 November deadline approaches
 body_en: 'Baidu AI Cloud''s 11.11 page, running 20 October to 30 November 2026, gives first-time Qianfan users a 20 yuan voucher to try mainstream models, with several independent checkers recording the same: it lands after real-name verification, lasts a month from arrival and must be claimed by 30 November. It covers online inference on DeepSeek-V4.1, GLM-5.3 and ERNIE. This is separate from the Qianfan new-user resource packs of a million tokens each across 17 models (17 million in all for 90 days), so claim both, and 20 yuan buys roughly 18 million tokens of small-model calls at Qianfan''s inference rates.'
 steps_en:
-- Sign in to the Qianfan console at console.bce.baidu.com/qianfan and complete first-time registration
+- Sign in to the Qianfan console at the offer page and complete first-time registration
 - Finish real-name verification with a mainland ID
 - Open the 11.11 promotion page and confirm the 20 yuan voucher has arrived
 - Call DeepSeek-V4.1 or GLM-5.3 and spend the voucher within its one-month validity

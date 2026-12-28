@@ -11,7 +11,7 @@ cost: 真正免费
 value_tier: low
 utility: false
 backlogged: false
-highlight: 在 Gno.land 测试网部署可运行的 realm、dApp 或工具即可参赛，16 个项目分 $20,000（GNOT 发放），持续开发还能拿等额留存奖
+highlight: 在活动页测试网部署可运行的 realm、dApp 或工具即可参赛，16 个项目分 $20,000（GNOT 发放），持续开发还能拿等额留存奖
 regions: '[全球] 线上提交，18+；受制裁地区除外'
 kyc_level: cn_ok
 identity_requirement: photo_id
@@ -47,4 +47,4 @@ steps_en:
 source_en: 'DoraHacks official Gnome Tavern Hackathon page and organiser GnoLand (BVI) Limited terms (read 23 November 2026: 20,000 GNOT, 16 projects, retention pool, 18 December 01:00 UTC deadline, winner KYC)'
 brand_en: Gno.land
 ---
-不设主题，在 Gno.land 测试网部署能跑起来的 realm、dApp、开发工具或小 demo 都算，交公开仓库、README、演示视频与部署链接即可。奖金 $20,000 以 GNOT 发放：冠军 $2,000、亚军 $1,000、14 个 Builder 奖各 $500；获奖后继续开发还能拿最高等额的留存奖，3 个月与 6 个月各付一半，要求主网在线、每月至少一次发布、3 个月 50 个独立地址、6 个月 100 个，并有外部项目引用。12/18 01:00 UTC 截止，12/21 公布，获奖者 12/22 前完成 KYC，12/23–24 打款。
+不设主题，在活动页测试网部署能跑起来的 realm、dApp、开发工具或小 demo 都算，交公开仓库、README、演示视频与部署链接即可。奖金 $20,000 以 GNOT 发放：冠军 $2,000、亚军 $1,000、14 个 Builder 奖各 $500；获奖后继续开发还能拿最高等额的留存奖，3 个月与 6 个月各付一半，要求主网在线、每月至少一次发布、3 个月 50 个独立地址、6 个月 100 个，并有外部项目引用。12/18 01:00 UTC 截止，12/21 公布，获奖者 12/22 前完成 KYC，12/23–24 打款。

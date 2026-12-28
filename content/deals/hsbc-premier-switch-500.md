@@ -24,7 +24,7 @@ start: ''
 end: '2026-12-10'
 conditions: 英国居民、18岁以上；2025-01-01起未持有HSBC或first direct账户；满足年薪£100,000并打入Premier，或在HSBC UK有£100,000储蓄/投资（不含M&S、first direct、HSBC Expat），或已在其他国家符合Premier资格；必须CASS整户转移，90天内补足条件。
 steps:
-- 在 hsbc.co.uk 的 Premier 页面点「Apply now」提交开户申请
+- 在活动页的 Premier 页面点「Apply now」提交开户申请
 - 通过身份、地址与居住资格审核，并按所选路径准备收入证明或转入 £100,000 储蓄/投资
 - 开户后用 Current Account Switch Service 把旧账户整户转入（含直扣与余额）
 - 满足条件后 £500 由 HSBC 发放到账户；90 天内补足收入或资产门槛
@@ -42,7 +42,7 @@ conditions_en: UK resident, 18+; no HSBC or first direct account since 1 January
 risk_en: 'The bar is high: either £100,000 of income or £100,000 sitting with HSBC, which most people cannot meet; HSBC can withdraw the offer at any time and the payout timing follows its terms; a full switch closes the old account and moves direct debits, so check salary and bills first; the travel insurance and health benefits only apply once applied for.'
 body_en: Move a full account to HSBC Premier through the Current Account Switch Service and meet either £100,000 personal income paid into Premier or £100,000 held or moved into HSBC UK savings or investments, and HSBC pays £500; qualifying for Premier in another country also works. Premier has no monthly fee, and HSBC values the travel insurance and worldwide medical cover at up to £1,500 a year. This is separate from HSBC's £220 ordinary switch offer (Bank Account, two direct debits, £2,000 deposited and £500 card spend). New customers get 90 days to meet the criteria; anyone who held an HSBC or first direct account since 1 January 2025 is not new, and the offer can be withdrawn at any time.
 steps_en:
-- Open the Premier page on hsbc.co.uk and start the application
+- Open the Premier page on the offer page and start the application
 - Pass identity, address and residency checks and prepare proof of income or move £100,000 of savings/investments
 - Use the Current Account Switch Service to move the old account across, direct debits included
 - HSBC credits the £500 once the conditions are met; the income or savings test can be completed within 90 days

@@ -23,7 +23,7 @@ start: '2026-11-14'
 end: '2027-01-08'
 conditions: 新人券需注册后在「账号设置→实名认证」通过认证；黑客松券需登录报名、绑定项目主账号并提交成员信息与300—500字项目简述，材料待补正的按补齐时间排发券名额；临时邮箱批量注册的账号不予发放。
 steps:
-- 打开 opencsg.com，点右上角「登录/注册」注册账号
+- 打开活动链接，点右上角「登录/注册」注册账号
 - 进入「账号设置 → 实名认证」完成认证，通过后30元Token券与CSGLite一个月订阅自动到账
 - 可选：登录后在盐城黑客松活动页报名，绑定项目主账号并提交成员信息与300—500字项目简述，领报名轮20 Token券
 - 在「账号设置 → API Keys」创建以 gw-sk- 开头的Key，Base URL 填 https://opencsg.com/aigateway/v1，模型名从API市场的示例请求里复制
@@ -41,7 +41,7 @@ conditions_en: The new-user voucher requires passing real-name verification unde
 risk_en: 'The voucher''s validity is unpublished (a submission says three months, unconfirmed); hackathon vouchers are issued in the order materials are completed, with review and arrival times unstated; the 30-yuan newcomer voucher appears only in a 11-13 notice, so whether it is still issued is unconfirmed.'
 body_en: 'New users who register and pass real-name verification get a 30 yuan token voucher and one month of CSGLite (list price CNY 39 per OpenCSG). Registering for the Open Gravity OPC Pioneer Challenge (Yancheng) adds a 20-token voucher; individuals or teams of 2-4, closing Jan 8, 2027, 18:00 Beijing time. Vouchers cover model API calls only, not dedicated instances. Base URL: https://opencsg.com/aigateway/v1.'
 steps_en:
-- Open opencsg.com and register via Login/Register in the top right
+- Open the offer link and register via Login/Register in the top right
 - Complete real-name verification under Account Settings; the 30 yuan voucher and one-month CSGLite subscription arrive automatically once approved
 - 'Optional: sign in, register on the Yancheng hackathon page, bind a project main account and submit team details and a 300-500 character brief to get the 20-token registration voucher'
 - Create an API key (prefix gw-sk-) under Account Settings -> API Keys, set the base URL to https://opencsg.com/aigateway/v1 and copy the model name from the example request in the API market

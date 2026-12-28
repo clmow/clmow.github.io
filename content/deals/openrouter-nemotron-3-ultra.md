@@ -47,7 +47,7 @@ risk_en: 'Only NVIDIA serves the free endpoint, and its banner says not to uploa
 body_en: |
   Nemotron 3 Ultra is NVIDIA's open reasoning and orchestration model, with 550B total parameters and 55B active in a hybrid Transformer-Mamba mixture-of-experts, text in and out, and a 1M-token context; OpenRouter lists it on a :free endpoint at $0 for prompts and completions, with NVIDIA as the only free provider, a 65,536-token cap per completion and a limit of 20 requests a minute and 50 a day unless the account has bought $10 of credit in total, which raises the daily cap to 1,000; three sibling free endpoints are open too, nemotron-3.5-super-vl:free, nemotron-3.5-lightning:free and nemotron-3-nano-omni-30b-a3b-reasoning:free, the last with a 256K context rather than 1M, while paid endpoints run from $0.25 to $0.75 per million input tokens and $1.20 to $3.30 per million output tokens, and the free banner asks you not to upload confidential or personal data and notes that sessions are logged to improve NVIDIA products without being tied to your identity.
 steps_en:
-- Register at openrouter.ai and create an API key
+- Register at the offer page and create an API key
 - Set base_url to https://openrouter.ai/api/v1 and the model to nvidia/nemotron-3-ultra-550b-a55b:free
 - Call within the free limits (20 per minute, 50 per day, 429 when exceeded)
 - Top up $10 in total for 1,000 requests a day, or switch to a paid endpoint

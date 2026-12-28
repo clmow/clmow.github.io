@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 'Starter 是 €0：1 个项目与环境；含 Postgres 或 Redis 附加、自定义域名 + 自动 SSL、git push 自动部署；每月 300 构建分钟、100GB 带宽；空闲时休眠（冷启动）；要常开、多项目、团队席位得升 Pro（€15/席/月，年付 €149，省 17%）。'
 steps:
-- 在 orkestr.eu 注册（EU 托管）
+- 在活动页注册（EU 托管）
 - 建 1 个项目，连仓库，走 git push 自动部署
 - 需要数据库就在项目里加 Postgres 或 Redis 附加
 - 绑定自定义域名，SSL 自动签
@@ -45,7 +45,7 @@ conditions_en: 'Starter is €0: one project and environment; Postgres or Redis 
 risk_en: 'The free plan sleeps when idle, so the first visit pays a cold start; it is limited to one project and environment, and a second project needs Pro; the 300 build minutes and 100GB of bandwidth are hard monthly allowances; always-on is a Pro feature, so the free plan cannot run 24/7.'
 body_en: 'orkestr is an EU-hosted platform that sells two things on one account: always-on apps billed per seat and pay-as-you-go agent sandboxes. Its Starter plan costs €0 and is genuinely usable for a small project: one project and environment, a Postgres or Redis add-on, a custom domain with automatic SSL, deploys on git push, 300 build minutes and 100GB of bandwidth a month. The limits are the shape of the plan rather than a trial: it sleeps when idle, so the first request after a quiet spell waits for a cold start, there is only one project, and always-on plus team seats start at Pro for €15 per seat a month.'
 steps_en:
-- Sign up at orkestr.eu (EU-hosted)
+- Sign up at the offer page (EU-hosted)
 - Create one project, connect the repository and deploy on git push
 - Add Postgres or Redis from the project if you need a database
 - Point a custom domain at it; the SSL certificate is issued automatically

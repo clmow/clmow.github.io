@@ -29,7 +29,7 @@ start: ''
 end: ''
 conditions: 需姓名+可验证邮箱+reCAPTCHA；每个邮箱或设备一次；需eSIM兼容未锁网手机与Orbister App；仅欧美澳新39国，不含中国大陆及亚洲；24小时从目的地首次激活起算。
 steps:
-- 打开 orbister.app/try-out，填名、姓、邮箱并选目的地
+- 打开活动链接，填名、姓、邮箱并选目的地
 - 勾选 reCAPTCHA 后点 Send，到邮箱收兑换码与安装指引
 - 装 Orbister App，按邮件里的二维码/指引安装 eSIM
 - 落地后首次连网即激活，24小时内用完
@@ -46,7 +46,7 @@ conditions_en: A name, a verifiable email and reCAPTCHA; one trial per email or 
 risk_en: The trial covers only 39 Europe/Americas/ANZ destinations; mainland China and the rest of Asia are out; every request goes through reCAPTCHA and scripts or multiple accounts can trip IPLocate checks; the 24 hours start at activation on arrival, so installing early does not start the clock; allocation and terms can change at any time.
 body_en: 'Orbister''s free trial is for new users: on the try-out page enter first name, surname and email, pick a destination and pass reCAPTCHA, then a voucher and install guide arrive by email. Install the Orbister app and scan the code; it activates at the first connection in the destination and gives 500MB or 1GB depending on the destination for 24 hours after activation. Each email or device can request one trial, and Orbister uses IPLocate data to limit abuse; no card and no subscription. The trial covers 39 destinations across Europe, the Americas and Australia/New Zealand, with mainland China and the rest of Asia excluded; paid plans cover 180+ countries and top-ups go onto the same app.'
 steps_en:
-- Open orbister.app/try-out, enter first name, surname, email and pick a destination
+- Open the offer link enter first name, surname, email and pick a destination
 - Pass reCAPTCHA and tap Send, then get the voucher and install guide by email
 - Install the Orbister app and add the eSIM from the emailed QR code or guide
 - Connect on arrival to activate it and use it within 24 hours

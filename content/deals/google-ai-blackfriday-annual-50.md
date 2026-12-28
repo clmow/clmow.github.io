@@ -19,7 +19,7 @@ start: '2026-11-20'
 end: '2026-12-04'
 conditions: 仅限从未订阅过Google AI Plus/Pro、也未购买过Google One付费存储的账号（订阅过又取消、领过Pixel赠送Pro或学生试用的通常不算）；需美区账号与匹配的账单地址才显示$119.99；只优惠第一年，次年按$199.99自动续费；Ultra不参加；不能与其他Google One优惠叠加；同一支付方式/设备批量注册属风控范围。
 steps:
-- 用正在订阅的 Google 账号打开 one.google.com/ai 或 Google One「全部存储方案」页
+- 用正在订阅的 Google 账号打开活动链接，或 Google One「全部存储方案」页
 - 查看账号是否出现年付折扣价（有人 5 折、有人只有 25%，也有人看不到入口）
 - 选择年付 Google AI Pro 或 AI Plus，在结账页确认首年金额
 - 不打算按原价续费的，在一年到期前取消，剩余周期权益照常保留
@@ -37,7 +37,7 @@ conditions_en: Only accounts that never subscribed to Google AI Plus/Pro and nev
 risk_en: 'The offer was chaotic: the existing-user price ended a day early and some new users saw a 40% banner that vanished within hours, so only your own checkout decides; $119.99 excludes tax, added by billing address; after the first year it renews at list price, costing $80 more if you forget.'
 body_en: 'Google split its Black Friday offer in two. The early-access stage ran Nov 20–26 US time for accounts already paying for Google AI or Google One storage, up to 50% off, with US annual Pro at $99.99 instead of $199.99; it ended Nov 26 and existing purchases are unchanged. The new-customer stage runs Nov 27–Dec 4: accounts that never subscribed to Google AI Plus/Pro and never bought Google One storage get 40% off annual plans — US Pro $119.99 for the first year (about $10 a month), AI Plus $29.99 and basic storage $15.49, renewing at $199.99 / $49.99 / $19.99. Ultra ($99.99 a month) is excluded. The $119.99 price only shows for US accounts and often only at checkout; the banner says ENDS DECEMBER 4. Older accounts that simply cancelled usually do not count as new.'
 steps_en:
-- Sign in at one.google.com/ai with a Google account that never paid for AI or One storage
+- Sign in at the offer page with a Google account that never paid for AI or One storage
 - Switch the billing period to annual and find Google AI Pro ($119.99 against $199.99)
 - Go to checkout and confirm the first-year price, the renewal price and the renewal date
 - Cancel before the renewal date if you will not pay full price

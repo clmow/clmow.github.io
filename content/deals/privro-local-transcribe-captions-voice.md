@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 现代浏览器（桌面端体验最好）；本地使用免注册、免 API Key、不限次数；首次需联网加载模型；转写与配音速度取决于本机算力；4K 字幕视频导出对机器要求较高。
 steps:
-- 打开 privro.com，选 Transcribe、Caption Studio 或 Voice
+- 打开活动链接，选 Transcribe、Caption Studio 或 Voice
 - 首次进入等模型下载完，之后可断网处理本地文件
 - 上传视频／音频或粘贴 URL、开麦克风录音，跑转写
 - 字幕调好样式后按平台画幅导出视频，或导出 TXT／SRT 等文本
@@ -43,7 +43,7 @@ conditions_en: A modern browser, best on desktop; local use needs no account, AP
 risk_en: 'The free part is paid for with your own hardware: model downloads and inference use local RAM and GPU, so older machines are slow. Any cloud features may later be paid. Closing the browser tab interrupts long jobs. Accuracy depends on the model and audio quality, so proofread anything important.'
 body_en: Privro AI is a set of local browser tools. Whisper transcription accepts video, audio, microphone input or a URL and exports TXT, JSON, CSV, SRT, VTT, XLSX, DOCX and PDF. Caption Studio styles subtitles with karaoke effects, previews them in YouTube, TikTok, Instagram, Reddit, X and LinkedIn aspect ratios and exports video up to 4K. voice.privro.com generates multilingual voiceovers with on-device TTS. Local processing never uploads your media, and local use needs no account, no API key and has no usage cap. The first visit downloads models; after that everything runs on your CPU or GPU.
 steps_en:
-- Open privro.com and pick Transcribe, Caption Studio or Voice
+- Open the offer link and pick Transcribe, Caption Studio or Voice
 - Wait for the model download on first use, then you can work offline with local files
 - Upload video or audio, paste a URL or record from the mic and run transcription
 - Style the captions, export video in the platform aspect ratio or export TXT/SRT and other text formats

@@ -45,7 +45,7 @@ start: ''
 end: ''
 conditions: 需韩国手机号收短信验证，海外号码能否收码官方未写明；宣传为限量先到先得、官方未标注结束日；纯数据无号码，不支持通话短信；300MB用完限速384Kbps，不可加购、不可退；设备须无锁且未绑定过其他手机。
 steps:
-- 打开 mobiesim.co.kr/events/november-promotion/products，选日本/泰国/美国/越南/香港·澳门/印尼/中国/菲律宾
+- 打开活动链接，选日本/泰国/美国/越南/香港·澳门/印尼/中国/菲律宾
 - 挑「300MB/일 1일」标价 0원 的商品，点「바로 구매하기」
 - 输入韩国手机号收验证码完成下单（不用注册会员）
 - 收到QR安装，出发前在韩国先做개통체크自检，落地把数据线路切到这张eSIM
@@ -63,7 +63,7 @@ conditions_en: Needs a Korean mobile number to receive the SMS code (whether an 
 risk_en: A Korean mobile number is required, so mainland Chinese users will struggle to join; whether an overseas number can receive the code is unverified. Whether this stacks with kt M Mobile's November Japan unlimited 3-day freebie is not stated and needs checking, as both read as first-purchase offers. The 300MB expires at the end of its day with no top-up, and stock is limited with no end date, so the page can close without notice.
 body_en: 'mobi, the eSIM roaming brand of KT''s MVNO kt M Mobile, runs a year-end gift page: in Japan, Thailand, the USA, Vietnam, Hong Kong/Macau, Indonesia, China and the Philippines one 300MB/1-day data-only eSIM each drops from 1,000 KRW to 0 KRW, while other plans on the same page are 31-32% off (Japan unlimited for three days is 2,970 KRW). Checkout only asks for a phone number and an SMS code, with no account signup; the QR can be issued for 180 days after purchase and the eSIM stays usable for 90 days after issue, and you can run the in-Korea activation check before departure. It rides local networks via APN mobile.three.com.hk with 3HK/CSL and Plus as roaming providers. After the 300MB the speed drops to 384Kbps but stays unlimited, and top-ups are not possible.'
 steps_en:
-- Open mobiesim.co.kr/events/november-promotion/products and pick Japan, Thailand, the USA, Vietnam, Hong Kong/Macau, Indonesia, China or the Philippines
+- Open the offer link and pick Japan, Thailand, the USA, Vietnam, Hong Kong/Macau, Indonesia, China or the Philippines
 - Choose the 300MB per day, 1-day product listed at 0 KRW and tap Buy now
 - Enter a Korean mobile number, receive the SMS code and finish the order (no account needed)
 - Install the QR, run the activation check while still in Korea, then switch the data line to this eSIM on arrival

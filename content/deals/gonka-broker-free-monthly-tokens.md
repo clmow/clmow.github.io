@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: '每个自然月发放一次、1 号重置、不累积，未用完的当月清零；额度按最贵模型的单价折算成 token 数，所以便宜模型能跑更多；不绑卡，但要短信验证一个手机号，一个号码只能领一次，VoIP 与落地线号码不接受；充值后免费额度仍然先用。'
 steps:
-- 在 gonkabroker.com 注册（邮箱或 Google），创建 gnk-prx- 开头的 key
+- 在活动页注册（邮箱或 Google），创建 gnk-prx- 开头的 key
 - 在 App 或设置里用短信验证手机号，额度随即到账
 - 把任意 OpenAI SDK 的 base_url 指向 https://proxy.gonkabroker.com/v1
 - 每月 1 号额度自动续上，没用完的不结转
@@ -46,7 +46,7 @@ conditions_en: 'The grant is issued once a calendar month, renews on the 1st, do
 risk_en: 'Phone verification is a hard gate: one grant per number, VoIP and landline refused, and the number is used only to confirm a person; the allowance is sized at the priciest model so the cheaper the model the further it goes; it expires each month rather than accumulating; free funds are spent first, but money you top up is not refunded.'
 body_en: 'Gonka Broker resells open-model inference and gives every account at least 1M tokens a month with no card. The grant is sized as 1M tokens of the most expensive model in the catalog, which means cheaper models stretch further: DeepSeek V4 Flash and GLM-5.3-Flash run about 1.2M tokens, BGE-M3 about 6M, and MiniMax M2 about 1M. It renews on the first of each calendar month and the unused part expires, so there is no reason to save it. The gate is a phone number: one SMS-verified mobile per grant, VoIP and landline numbers refused, used only to confirm a person. The endpoint is OpenAI-compatible at proxy.gonkabroker.com/v1, so any SDK works, and free funds are always spent before a paid balance.'
 steps_en:
-- Sign up at gonkabroker.com with email or Google and create a gnk-prx- key
+- Sign up at the offer page with email or Google and create a gnk-prx- key
 - Verify a mobile number by SMS in the app or settings, and the grant arrives
 - Point any OpenAI SDK at https://proxy.gonkabroker.com/v1
 - The grant renews on the 1st of each month, and the unused part does not carry over

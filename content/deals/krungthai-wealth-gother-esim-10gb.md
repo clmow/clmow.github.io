@@ -49,7 +49,7 @@ start: '2026-10-20'
 end: '2026-12-31'
 conditions: 须为 Krungthai WEALTH 客户且资产达银行门槛；须用 KTC-KRUNGTHAI ICONIC / PRECIOUS+ / PRIVATE BANKING VISA INFINITE 全额支付 Gother 预订；须提前 15 个工作日联系 Gother（02-001-5855）办理预订并告知领取码；每笔预订限领 1 次，eSIM 不可转让、不可换现金；限量 3,000 张。
 steps:
-- 在 Gother（gother.com/th-th/promotions/ktc）选行程，用 KTC-Krungthai 联名卡全额付款
+- 在 Gother选行程，用 KTC-Krungthai 联名卡全额付款
 - 提前 15 个工作日致电 Gother 确认预订并按指引操作
 - 在 Krungthai NEXT App 的活动页领取 eSIM 权益码
 - 按 Gother 指引安装 eSIM，出发前激活（2027-01-31 前，激活后 7 天有效）
@@ -67,7 +67,7 @@ conditions_en: You must be a Krungthai WEALTH customer meeting the bank's asset 
 risk_en: 'The bar is high: a wealth-customer asset threshold, a specific co-branded card and a paid Gother booking; only 3,000 eSIMs exist for the whole campaign; the 7 days run from activation with no rollover; it is a data-only eSIM with no number; the bank disclaims responsibility for the eSIM service, so support goes through Gother.'
 body_en: 'From Oct 20 to Dec 31, 2026, Krungthai WEALTH runs a three-way campaign with Gother and KTC: eligible wealth customers who book flights, hotels or activities through Gother and pay in full with a KTC-Krungthai co-branded card can claim a free eSIM in the Krungthai NEXT app. The eSIM gives 10GB for 7 days and works only in Japan, China, South Korea, Hong Kong and Taiwan. KTC-KRUNGTHAI ICONIC and PRECIOUS+ get one, PRIVATE BANKING VISA INFINITE gets two, and the whole campaign is capped at 3,000 eSIMs. Claims close Dec 31 and the eSIM must be activated by Jan 31, 2027, with the 7 days starting at activation. The same campaign also offers up to 8% off Gother bookings and one overseas airport transfer.'
 steps_en:
-- Pick a trip on Gother (gother.com/th-th/promotions/ktc) and pay in full with a KTC-Krungthai card
+- Pick a trip on Gother  and pay in full with a KTC-Krungthai card
 - Call Gother at least 15 business days ahead to confirm the booking and follow its instructions
 - Claim the eSIM code on the campaign page in the Krungthai NEXT app
 - Install the eSIM as Gother instructs and activate it before Jan 31, 2027 (valid 7 days from activation)

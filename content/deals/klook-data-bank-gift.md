@@ -31,7 +31,7 @@ start: '2026-11-16'
 end: '2026-12-31'
 conditions: 仅限台湾、泰国、马来西亚、越南居住的Klook账户；每账户只能领1次；Data Bank数据必须叠加在购买的合格eSIM上，不能单独当免费eSIM；不能与优惠码/券同单叠加；本国/本市场eSIM不可用；阿根廷、文莱、中南美、关岛、马尔代夫、蒙古等目的地不支持。
 steps:
-- 用符合条件的 Klook 账户登录 klook.com 的 Data Bank 活动页
+- 用符合条件的 Klook 账户打开活动链接， Data Bank 活动页
 - 点一个礼盒领取神秘数据礼，数量当场揭晓并存进 Data Bank
 - 下次买合格 eSIM 时在结账页叠加 Data Bank 余额（先用赠送数据）
 - 想送朋友就在活动页用「Gift a friend」发出，对方须同为符合市场账户且只能收 1 份
@@ -48,7 +48,7 @@ conditions_en: Klook accounts resident in Taiwan, Thailand, Malaysia or Vietnam;
 risk_en: The box is random and mostly small (0.5–3GB); you must buy an eSIM to use it, so it isn't free data on its own; residency is decided by the Klook profile and mainland Chinese accounts don't see the entry; the data isn't cash, can't be withdrawn and disappears if unused for 180 days.
 body_en: Klook's Data Bank campaign (16 November to 31 December 2026, or while boxes last) gives signed-in users in those markets one mystery data box of 0.5GB to 50GB, with larger amounts less likely. It sits in Data Bank as a Gift from Klook, valid 180 days and reset 180 days on each credit. Claiming your own box unlocks two to five gifts for friends (0.5, 1 or 3GB unlocks five of the same size, 7GB two of 3.5GB, 15GB three of 5GB, 25GB five of 5GB and 50GB five of 10GB).
 steps_en:
-- Sign in with a qualifying Klook account and open the Data Bank campaign page on klook.com
+- Sign in with a qualifying Klook account and open the Data Bank campaign page on the offer page
 - Tap a gift box to claim the mystery data, revealed on the spot and stored in the Data Bank
 - When you next buy an eligible eSIM, add the Data Bank balance at checkout (gift data is used first)
 - To give to friends, use "Gift a friend" on the campaign page; they must also be in a qualifying market and can receive only one

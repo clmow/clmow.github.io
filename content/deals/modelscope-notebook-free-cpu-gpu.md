@@ -22,7 +22,7 @@ start: ''
 end: ''
 conditions: 需魔搭账号并授权绑定阿里云账号（授权时勾选全部选项）；单个实例最长运行 10 小时，闲置超过 1 小时自动关机；GPU 额度用完只能转 CPU 或付费；只能在魔搭 Notebook 内使用。
 steps:
-- 登录 modelscope.cn，进入「个人中心 > 我的 Notebook」
+- 打开活动链接，进入「个人中心 > 我的 Notebook」
 - 按提示绑定阿里云账号，授权页勾选全部选项
 - 领取免费额度后选 CPU 或 GPU 环境启动实例
 - 代码与模型放 /mnt/workspace，不用时手动关机省 GPU 时长
@@ -40,7 +40,7 @@ conditions_en: A ModelScope account linked to an Alibaba Cloud account, with eve
 risk_en: ModelScope calls this limited-time free compute, so quotas and specs may change; whether the Alibaba Cloud account needs real-name verification or a +86 number (to be confirmed); free storage has no SLA, so back up important data; outside access is restricted and pulling models from Hugging Face fails; leaving instances running burns GPU hours.
 body_en: ModelScope's documentation says every new user gets starter compute from its cloud partners. On both PAI-DSW and EAIS notebooks the CPU environment is 8 cores and 32GB, for long-term use; the GPU environment is 8 cores, 32GB RAM and 24GB VRAM for 36 free hours on PAI-DSW, or 16GB VRAM for 64 free hours on EAIS. PAI-DSW instances keep 100GB of free persistent storage under /mnt/workspace, and anything elsewhere is wiped at shutdown; EAIS has no persistent storage. ModelScope libraries are preinstalled, you get root, and access to outside sites such as Hugging Face and GitHub is restricted.
 steps_en:
-- Sign in at modelscope.cn and open My Notebook in your personal console
+- Sign in at the offer page and open My Notebook in your personal console
 - Link an Alibaba Cloud account when prompted and tick every permission
 - Claim the free quota and start a CPU or GPU instance
 - Keep code and models in /mnt/workspace and shut instances down when idle to save GPU hours

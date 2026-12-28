@@ -35,7 +35,7 @@ conditions_en: An OpenRouter account and API key; free endpoints carry request a
 risk_en: Free endpoints are throttled and can be withdrawn or turned paid at any time; output quality matches the paid versions but availability is not guaranteed, so don't put important work on them; no EU routing, so assess data leaving the region yourself.
 body_en: 'OpenRouter has put two new flagships on free endpoints: Alibaba''s Qwen4-Max (qwen/qwen4-max:free, 1M context, text, image and video input, tool calls and structured output, reasoning on by default) and Tencent''s Hy4 Flash (tencent/hy4-flash:free, 1M context, reads images). Both cost $0 for prompts and completions and work with an API key from a registered account, subject to official rate limits.'
 steps_en:
-- Register at openrouter.ai and create an API key
+- Register at the offer page and create an API key
 - Set base_url to https://openrouter.ai/api/v1 and the model to qwen/qwen4-max:free or tencent/hy4-flash:free
 - Call within the official rate limits (exceeding them returns 429)
 - Top up or switch to a paid endpoint if you need more

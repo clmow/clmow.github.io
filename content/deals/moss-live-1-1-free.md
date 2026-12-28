@@ -28,7 +28,7 @@ start: ''
 end: '2026-12-24'
 conditions: '隐私政策写明两条注册路子：大陆服务/页面用手机号加短信验证码，海外服务/页面用邮箱（也支持 Google 登录）；实名那条的原文是「当前不强制要求您进行身份证实名认证」，开放平台/API「暂不要求」个人或企业主体认证，这是官方现状而不是永久承诺；只走 WebSocket /v1/realtime，Chat Completions、Responses 等接口都不支持；同一用户最多同时保持 3 条连接；单次连接最长 60 分钟，从服务端返回 session_attached 起算，重连算新会话、独立计时；平台容量用满时可能开不了新会话；限免期间扣 0 积分、预占 ¥0。'
 steps:
-- 到 platform.moss.cn 注册（大陆手机号，或邮箱 / Google 登录），在控制台建 API Key
+- 到活动页注册（大陆手机号，或邮箱 / Google 登录），在控制台建 API Key
 - 服务端用 WebSocket 连 wss://api.mosi.cn/v1/realtime?model=moss-live-1.1，API Key 放 Authorization 握手头
 - 连上后发 attach_session，收到 session_attached 再开始送音频（16kHz 单声道 PCM）；要画面就再开 camera / screen 的 video.state
 - 语音与字幕从事件流里取；单条连接到 60 分钟就重连，同时最多 3 条
@@ -47,7 +47,7 @@ conditions_en: 'The privacy policy sets out two routes: a phone number with an S
 risk_en: 'The free run has ended and usage now bills per minute (the pricing page read on 24 December 2026 no longer carries the free marking): voice activity CNY 0.25 a minute, video activity CNY 0.40, voice standby CNY 0.05, video standby CNY 0.08, and in-session web search CNY 0.02 a call, with part minutes prorated; only /v1/realtime works and each connection stops at 60 minutes; the privacy policy uses inputs and outputs for training.'
 body_en: 'MOSS-Live-1.1 is a realtime audio and video model for voice assistants, video questions and screen sharing, and its limited-time free run has ended: the pricing page read on 24 December 2026 lists realtime interaction at list price again, CNY 0.25 a minute for voice activity, CNY 0.40 for video activity, CNY 0.05 and 0.08 for standby and CNY 0.02 a call for in-session web search, with part minutes prorated. Only the WebSocket endpoint /v1/realtime at api.mosi.cn works, each user can hold 3 connections at once, and a connection lasts 60 minutes from session_attached. The entry stays up as a record of the offer and of what the product costs now.'
 steps_en:
-- Register at platform.moss.cn (mainland phone number, or email or Google sign-in) and create an API key in the console
+- Register at the offer page (mainland phone number, or email or Google sign-in) and create an API key in the console
 - Connect from your server to wss://api.mosi.cn/v1/realtime?model=moss-live-1.1 with the key in the Authorization handshake header
 - Send attach_session, wait for session_attached, then stream 16 kHz mono PCM audio; for video, enable camera or screen with video.state
 - Read voice and transcript events; reconnect when a 60-minute connection ends, keeping at most 3 open

@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: Names.co.uk新客户；须在线付款并按一年期注册才享首年价；一个账户限一个免费.co.uk；续费按官网标准价；域名所有权与WHOIS资料须真实，部分后缀要求英国联系地址。
 steps:
-- 打开 names.co.uk，搜索想要的 .co.uk 域名
+- 打开活动链接，搜索想要的 .co.uk 域名
 - 加入购物车，确认首年价格为 £0（按一年期注册）
 - 可选同时以 £1.99 加一个 .com
 - 在线付款完成注册，之后自行设置 DNS 或转到 Cloudflare
@@ -36,7 +36,7 @@ conditions_en: New Names.co.uk customers; pay online on an annual term for the f
 risk_en: Only the first year is free and the renewal bills at the standard rate, so cancel if you do not want it; most registrars require a valid payment method for first-year offers; some .co.uk registrations need a UK address; the domain alone is not hosting, so a site still needs a host or something like GitHub Pages.
 body_en: The homepage footnote says a single .co.uk domain is free for a year and a .com costs £1.99 on a one-year registration; the same block lists first-year prices for other suffixes (.uk, .org.uk and .me.uk at £3.99, .net £8.99, .org £7.99, .info £6.99, .biz £6.99), all on annual terms. Year one is free and year two renews at list price (.co.uk is usually around £10), making it a starting point for a UK site, landing page or branded email.
 steps_en:
-- Open names.co.uk and search for the .co.uk name you want
+- Open the offer link and search for the .co.uk name you want
 - Add it to the basket and confirm the first-year price shows as £0 on annual registration
 - Optionally add a .com for £1.99 at the same time
 - Pay online to register it, then point the DNS wherever you like, including Cloudflare

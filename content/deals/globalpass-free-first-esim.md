@@ -26,7 +26,7 @@ start: ''
 end: '2026-12-20'
 conditions: 2026-12-21 实读页面显示本月额度已发完，下一批 200 份从 2027-01-01 起放；要用 Google 账号登录，且该账号没在 GlobalPass 买过 eSIM；每人每个 Google 账号一份，数量有限、送完页面会写明；eSIM 以 PDF 邮件发出（几分钟内），同时进账号里的 eSIM 列表；收到后 30 天内必须安装，否则取消；7 天从第一次连上所选国家的网络开始算；手机要支持 eSIM 且不能有运营商锁；官方保留随时结束活动的权利，已发出的照发。
 steps:
-- 打开 globalpass.pl/en/free-esim，在 96 国列表里选一个国家，看清该国是 100MB 还是 1GB
+- 打开活动链接，在 96 国列表里选一个国家，看清该国是 100MB 还是 1GB
 - 用 Google 账号登录，按页面提示领取
 - 邮件收到 PDF 票据（含二维码），同时可在账号 eSIM 列表里看到激活码与剩余流量
 - 收到后 30 天内装上，落地连网后 7 天开始倒计时
@@ -43,7 +43,7 @@ regions_en: '[Global] The page lists 96 countries and territories with different
 conditions_en: Read on 21 December 2026, the page said this month''s free eSIMs had all been given out and the next 200 start on 1 January 2027; a Google account that has never bought an eSIM from GlobalPass is required; one gift per person and per Google account, the number of gifts is limited and the page says when they run out; the eSIM arrives by email as a PDF within minutes and also appears in the account''s eSIM list; it must be installed within 30 days or the gift is cancelled; the 7 days start at the first connection to a network in the chosen country; the phone must support eSIM and must not be carrier-locked; GlobalPass may end the offer at any time and gifts already taken are still sent.
 risk_en: 'Read on 21 December 2026, the page said "All free eSIMs for this month have been given out", so nothing can be claimed this month and the next 200 start on 1 January 2027; this entry is archived at the owner''s request, the rules are versioned 17 December 2026, and GlobalPass may end the offer at any time; the allowance is only 100 MB or 1 GB, enough for maps and ride-hailing on arrival; data only, no number; an uninstalled eSIM is cancelled after 30 days; one per Google account and stock is limited.'
 steps_en:
-- Open globalpass.pl/en/free-esim, pick a country from the 96 and check whether it gives 100 MB or 1 GB
+- Open the offer link, pick a country from the 96 and check whether it gives 100 MB or 1 GB
 - Sign in with a Google account and claim it
 - The PDF ticket with the QR code arrives by email and the eSIM also shows in the account list with its activation code and remaining data
 - Install it within 30 days; the 7 days start once you connect to a network in that country

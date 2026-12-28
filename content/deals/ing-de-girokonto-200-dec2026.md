@@ -28,7 +28,7 @@ start: ''
 end: '2026-12-15'
 conditions: 须成年、信用良好、私人用途、有固定月收入，并在德国居住且工作；奖励针对在 ING 开的首个 Girokonto；12-15 前开户；连续 2 个月有入账、登录 App、给出营销同意。
 steps:
-- 在 ing.de/girokonto 点 Jetzt Girokonto eröffnen，12/15 前提交申请
+- 在活动页点 Jetzt Girokonto eröffnen，12/15 前提交申请
 - 完成身份验证与 SCHUFA 审核并开户
 - 开户后连续 2 个月每月转入一笔资金
 - 登录 ING App，在设置里同意「Tipps für Sie persönlich」，等奖金入账
@@ -46,7 +46,7 @@ conditions_en: Adults with good credit, private use, a regular monthly income, a
 risk_en: The exclusions for existing or former ING customers sit in the campaign terms (to be confirmed); there is a SCHUFA credit check; over 28 and under €1,000 a month in, the account costs €4.90 a month; withdrawing marketing consent can cost you the bonus; without a German address and job it is out of reach; tax treatment of the bonus is not stated (to be confirmed).
 body_en: 'ING Germany pays €200 for a customer''s first Girokonto: open it by 15 December 2026, receive incoming payments in two consecutive months, log in to the ING app and give consent to the "Tipps für Sie persönlich" marketing terms. The bonus lands automatically in your Extra-Konto or Girokonto within seven working days. The account is free with at least €1,000 paid in each month or for anyone under 28, otherwise €4.90 a month; the Visa debit card is free and a girocard costs €1.49 a month. If you have no ING savings account, the Extra-Konto pays 4.00% a year for the first four months.'
 steps_en:
-- Press Jetzt Girokonto eröffnen at ing.de/girokonto and apply by 15 December
+- Press Jetzt Girokonto eröffnen at the offer page and apply by 15 December
 - Complete identity verification and the SCHUFA check
 - Have money paid in during two consecutive months
 - Log in to the ING app, accept "Tipps für Sie persönlich" and wait for the bonus

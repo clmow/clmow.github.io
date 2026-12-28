@@ -27,7 +27,7 @@ end: ''
 conditions: 需自备Claude或ChatGPT订阅（Hub不给模型访问权）；一行安装适用于macOS 13.5+/Linux glibc 2.28+/Windows 10/11；页面默认无密码，同机其他用户可直接接管；会话以你的系统用户身份、bypassPermissions模式运行，无沙箱。
 steps:
 - 在要跑的机器上执行 curl -fsSL https://icons8.github.io/hub/install.sh | bash（Windows用 irm 的那一行）
-- 打开 http://127.0.0.1:8787/ ，点 Sign in to Claude（或 Codex）完成登录
+- 打开活动链接 ，点 Sign in to Claude（或 Codex）完成登录
 - 在设置里给本机每个hub加访问密码，需要远程再开Tailscale或Cloudflare Tunnel
 - 在页面用大白话写目标，协调器自己分派；只在它推回决策时回一句
 risk: 作者自标「实验性」：所有session以你的OS用户身份跑、不逐次询问权限，读到恶意文本可能被诱导执行命令；它不是沙箱，也不隔离会话；页面不设密码时同机任何用户都能操作、还能浏览整盘；建议放独立VM/容器、只挂需要的仓库、不存生产凭据。
@@ -45,7 +45,7 @@ risk_en: 'The authors label it experimental: every session runs as your OS user 
 body_en: 'Hub is an Apache-2.0 project from Icons8 that manages Claude Code or Codex sessions like workers: you talk to one coordinator session, which starts sessions, tracks progress and returns their questions and results. Executors each work in their own git worktree with their own tools and notes, and a session that dies restarts with its conversation. Installation is a single curl or irm line with no prerequisites and no admin rights (except Linux without git), after which you open 127.0.0.1:8787 and sign in to Claude or Codex; Telegram, voice and phone access are optional. Model usage runs through your existing subscription, and Hub itself charges nothing.'
 steps_en:
 - Run curl -fsSL https://icons8.github.io/hub/install.sh | bash (or the irm line on Windows)
-- Open http://127.0.0.1:8787/ and sign in to Claude or Codex
+- Open the offer link and sign in to Claude or Codex
 - Set a password for every hub on the machine, and use Tailscale or a Cloudflare Tunnel only if you need remote access
 - Write the goal in plain words on the page and answer only when the hub brings a decision back
 source_en: 'GitHub icons8/hub README (read 2026-11-28: Apache-2.0, one-line install, bypassPermissions and no sandbox, no page password by default, Claude Code and Codex engines; repository created 2026-11-19, 62 stars) + Product Hunt front page 2026-11-28 (413 votes, 169 comments) + FollowAgents and agent-orchestrators listings (2026-11-23)'

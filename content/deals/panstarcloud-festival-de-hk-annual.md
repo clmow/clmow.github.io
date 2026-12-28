@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 只卖年付12个月、一次性预付；无需优惠码，限量售完即止；新购标准云交付后6小时内可自助退订全额退款（累计流量≤10GiB、30天内最多3次）；香港档只有IPv4，德国档带IPv6。
 steps:
-- 打开 panstar.ai 的 Cloud Servers，机房选 Frankfurt（EU Central）
+- 打开活动链接， Cloud Servers，机房选 Frankfurt（EU Central）
 - 产品选 DE Pro Premium，档位选 DEPro Festival，计费周期 12 months
 - 要香港机就切到 HongKong（AP East），选 HKPro Festival 比内存与流量
 - 注册登录下单，结算页核对年付总价与税费；交付后 6 小时内不满意可按退款政策自助退订
@@ -36,7 +36,7 @@ conditions_en: Annual only, paid up front for 12 months; no coupon needed and st
 risk_en: 'A host opened in 2026, with reviews describing lines that swing fast and slow, so keep nothing needing stable uptime; the renewal price and throttling rule come from third parties rather than the site (unconfirmed); a year is paid up front, so a shutdown loses the whole year.'
 body_en: 'Official product pages read on 28 November 2026: Frankfurt DEPro Festival is $47.88 a year for 1 vCPU, 1GB RAM, 10GB disk, a 1Gbps port, 2048GiB of two-way traffic a month and IPv4 plus IPv6; Hong Kong HKPro Festival is $99 a year for 1 vCPU, 512MB RAM, 5GB disk, a 100Mbps port, 384GiB of two-way traffic and IPv4 only. Both bill on a 12-month term, need no coupon and show stock as Available. The matching monthly plans are DEPro Mini at $6.99 a month and HKPro Mini at $23.99 a month, so the annual plans work out to about $3.99 and $8.25 a month. Germany returns over AS9929 on all three Chinese carriers, Hong Kong over China Telecom 163PP, China Unicom 4837/10099 and China Mobile CMI. When traffic runs out you can buy a reset: $10.99 per use in Germany, $12.99 in Hong Kong, once per billing cycle.'
 steps_en:
-- Open Cloud Servers on panstar.ai and pick the Frankfurt (EU Central) region
+- Open Cloud Servers on the offer page and pick the Frankfurt (EU Central) region
 - Choose the DE Pro Premium product, then the DEPro Festival plan on a 12-month billing cycle
 - For Hong Kong, switch to the HongKong (AP East) region and pick HKPro Festival, comparing memory and traffic
 - Register, log in and order, checking the annual total and any tax at checkout; if it disappoints you, self-cancel within 6 hours of delivery under the refund policy

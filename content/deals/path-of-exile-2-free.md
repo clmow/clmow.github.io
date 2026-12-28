@@ -25,9 +25,9 @@ geo_restriction:
 - GLOBAL
 start: '2026-12-11'
 end: ''
-conditions: '只要一个免费账号：官网 pathofexile2.com 或 Steam 注册即能下载，不付款、不绑卡；国际服客户端约 150GB（Steam 标 155GB），Windows 与 macOS，Steam Deck 完整支持。'
+conditions: '只要一个免费账号：官网见活动链接 或 Steam 注册即能下载，不付款、不绑卡；国际服客户端约 150GB（Steam 标 155GB），Windows 与 macOS，Steam Deck 完整支持。'
 steps:
-- 打开 pathofexile2.com 或 Steam 商店页（app 2694490），不用买任何支持者包
+- 打开活动链接，或 Steam 商店页（app 2694490），不用买任何支持者包
 - 注册或登录 GGG 账号，邮箱即可，免费
 - 下载客户端，先留出 150GB 以上空间
 - 建角色时可以选 Conquerors of Wraeclast 赛季，跟大部队走
@@ -42,11 +42,11 @@ title_en: 'Path of Exile 2 is now free to play, no $30 pack'
 value_en: 'Full game (free to play)'
 highlight_en: 'Path of Exile 2 went free to play with its 1.0 launch on 11 December: the full six-act campaign, ten classes and endgame at no cost, with no $30 Early Access pack to buy'
 regions_en: '[Global] Free from the official client; Steam does not list it in CN, HK, TW or KR'
-conditions_en: 'One free account is all it takes: download from pathofexile2.com or Steam after signing up, with no payment and no card; the international client is about 150GB (Steam lists 155GB) on Windows and macOS, and Steam Deck is fully supported.'
+conditions_en: 'One free account is all it takes: download from the offer page or Steam after signing up, with no payment and no card; the international client is about 150GB (Steam lists 155GB) on Windows and macOS, and Steam Deck is fully supported.'
 risk_en: 'This is not a limited-time giveaway: it is free to play from 1.0, the shop sells only cosmetics, stash tabs and supporter packs, and GGG promises no pay-to-win. But the Steam page returns "This item is currently unavailable in your region" for mainland China, Hong Kong, Taiwan and Korea, as it does for Path of Exile 1; players there need the official client or a local publisher version, and accounts, characters and purchases do not carry between them.'
 body_en: 'Path of Exile 2 spent two years in paid Early Access and left it on 11 December 2026 with the 1.0 release, which also made the game free to play on the standalone client, Steam, the Epic Games Store, Mac, PlayStation 5 and Xbox Series. The launch added the last two acts with 24 areas and 18 bosses, the Duelist and Shadow classes, sword and dagger bases, a balance overhaul and the Conquerors of Wraeclast league. Nothing in the campaign or the endgame sits behind a paywall: the shop sells cosmetics, stash tabs and supporter packs, and GGG calls the model fair-to-play and never pay-to-win. The international client is about 150GB, Steam lists 155GB, and it runs on Windows and macOS with full Steam Deck support.'
 steps_en:
-- Open pathofexile2.com or the Steam store page (app 2694490); no supporter pack is needed
+- Open the offer link or the Steam store page (app 2694490); no supporter pack is needed
 - Register or sign in to a GGG account, free with an email address
 - Download the client and leave at least 150GB of space
 - When you create a character, the Conquerors of Wraeclast league is where most players start

@@ -22,7 +22,7 @@ start: '2026-12-08'
 end: '2026-12-15'
 conditions: OpenRouter 账号（Google/GitHub 登录，免绑卡）与 API Key；:free 端点 20 次/分、50 次/天，账号历史充值满 10 credits 后升到 20 次/分、1,000 次/天；免费期到太平洋时间 12-15 23:59（官方原文「until 11:59pm PST on December 15」）。
 steps:
-- 在 openrouter.ai 用 Google 或 GitHub 登录（免绑卡），建一个 API Key
+- 在活动页用 Google 或 GitHub 登录（免绑卡），建一个 API Key
 - 把 base_url 设为 https://openrouter.ai/api/v1，模型名填 meta/muse-ember-1.1:free
 - 想走官方就用 Meta Model API：api.meta.ai，模型 muse-ember-1.1，配 Meta 的 API Key
 - 12/15 前把要试的任务跑完，之后按标准价计费
@@ -41,7 +41,7 @@ conditions_en: 'An OpenRouter account (Google or GitHub sign-in, no card) and an
 risk_en: 'From 12/15 it bills at standard rates; the free tier gives only 20 requests a minute and 50 a day, too few for batches; data passes through OpenRouter and upstream Meta or Google, and flagged content is retained for review, so keep sensitive code out.'
 body_en: "Muse Ember 1.1 is Meta's small model for high-volume execution: a 1M-token context, tool calling, and text, image, video, audio and PDF input. It is free until 11:59pm PST on 15 December (15:59 Beijing time on 16 December) on Meta Model API, rate limited to 150 RPM and 3M TPM, and the same offer runs on OpenRouter, Vercel, OpenCode, Oracle and Google Cloud (subject to capacity). On OpenRouter meta/muse-ember-1.1:free charges $0 for input and output, served by Meta and Google Vertex, and stays OpenAI-compatible. Afterwards it is $0.07 per million input tokens and $0.35 per million output, with no long-context premium."
 steps_en:
-- Sign in at openrouter.ai with Google or GitHub (no card) and create an API key
+- Sign in at the offer page with Google or GitHub (no card) and create an API key
 - Set the base URL to https://openrouter.ai/api/v1 and the model to meta/muse-ember-1.1:free
 - To use Meta directly, call api.meta.ai with the model muse-ember-1.1 and a Meta Model API key
 - Finish whatever you want to test before 15 December; standard rates apply after that

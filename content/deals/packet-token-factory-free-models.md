@@ -24,9 +24,9 @@ geo_restriction:
 - GLOBAL
 start: ''
 end: '2026-12-16'
-conditions: 用邮箱或Google账号在dash.packet.ai注册，并完成一次手机短信验证（未验证不能调用）；免费期至2026-12-16，之后自动转按量计费；官方未公布免费档速率限制；模型名单与model ID以控制台Serverless页为准。
+conditions: 用邮箱或Google账号在活动页注册，并完成一次手机短信验证（未验证不能调用）；免费期至2026-12-16，之后自动转按量计费；官方未公布免费档速率限制；模型名单与model ID以控制台Serverless页为准。
 steps:
-- 在dash.packet.ai用邮箱或Google注册并完成短信验证
+- 在活动页用邮箱或Google注册并完成短信验证
 - 到Serverless模型页复制model ID，创建API Key
 - 把OpenAI SDK的base_url改成https://api.packet.ai/v1并填入Key
 - 用/chat/completions发一条测试请求，确认返回usage后正常使用
@@ -41,11 +41,11 @@ title_en: '[Global] Packet.ai Token Factory: open-weight model API free until De
 value_en: Free tokens
 highlight_en: 'OpenAI-compatible endpoint, so you only change base_url in your existing code: input and output tokens cost $0 during the free window, with just an email or Google account plus one SMS check and no card.'
 regions_en: '[Global] Sign up with an email or Google account; one SMS verification from a phone number, no card'
-conditions_en: Register at dash.packet.ai with an email address or Google account and complete one SMS phone verification, because unverified accounts cannot send requests. The free window ends on 16 December 2026 and billing starts automatically after that. No public rate limit has been published for the free tier, and the model list and model IDs follow the Serverless page in the console.
+conditions_en: Register at the offer page with an email address or Google account and complete one SMS phone verification, because unverified accounts cannot send requests. The free window ends on 16 December 2026 and billing starts automatically after that. No public rate limit has been published for the free tier, and the model list and model IDs follow the Serverless page in the console.
 risk_en: Billing starts automatically when the free window ends and is charged to the account wallet. No rate limit is published, so requests can be throttled at peak times. DeepSeek runs as NVIDIA's 4-bit NVFP4 build, so results may differ slightly from the official release. The platform is newly launched and the model list can change; Kimi K3 is only announced.
 body_en: 'Packet.ai''s managed inference service, Token Factory, serves open-weight models behind one OpenAI-compatible endpoint: point base_url at api.packet.ai/v1, use your own key and your existing OpenAI SDK keeps working, with the same parameters for streaming, JSON mode and tool calling. Three models are live: DeepSeek V4.1 Flash (1M context, image input), MiniMax M3.1 Flash (1M context, image and video input) and Qwen2.5 1.5B Instruct (32K). Input and output tokens are billed at $0 until 16 December 2026; after that each model is metered separately, DeepSeek V4.1 Flash at $0.23 in and $0.85 out per million tokens, MiniMax M3.1 Flash at $0.15 and $0.60, and Qwen2.5 1.5B at $0.10 each.'
 steps_en:
-- Register at dash.packet.ai with an email address or Google account and verify your phone
+- Register at the offer page with an email address or Google account and verify your phone
 - Copy a model ID from the Serverless models page and create an API key
 - Set the OpenAI SDK base_url to https://api.packet.ai/v1 and pass the key
 - Send one chat completion request and check that the usage block comes back

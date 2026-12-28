@@ -11,7 +11,7 @@ cost: 真正免费
 value_tier: low
 utility: false
 backlogged: false
-highlight: 法国发行的 Visa Infinite / Platinum / Premier 持卡人可在 MyVisa.fr 领码，回 KnowRoaming 兑换免费全球漫游 eSIM：Infinite 3GB、Platinum 2GB、Premier 1GB，境外首次联网起 30 天有效，每人每年 1 次，另享最多 3 次 25% 折扣
+highlight: 法国发行的 Visa Infinite / Platinum / Premier 持卡人可在活动页领码，回 KnowRoaming 兑换免费全球漫游 eSIM：Infinite 3GB、Platinum 2GB、Premier 1GB，境外首次联网起 30 天有效，每人每年 1 次，另享最多 3 次 25% 折扣
 regions: '[法区] 仅限法国发行的 Visa Infinite / Platinum / Premier 卡；eSIM 可在 150+ 国家与地区漫游，官方 Global 套餐覆盖中国大陆'
 cn_usable: 'yes'
 kyc_level: foreign_only
@@ -38,10 +38,10 @@ comm_source: knowroaming.com/plans/global 与 /terms-conditions（2026-12-02）
 comm_verified: '2026-12-02'
 start: '2026-10-01'
 end: '2027-09-30'
-conditions: 须持法国发行的有效 Visa Infinite / Platinum / Premier；先在 MyVisa.fr 领码，再在 KnowRoaming 官网或 App 注册账号并填码；手机须支持 eSIM 且未锁网；数据包必须在离开本国后首次联网才激活，连续 30 天、不结转；每人每年 1 次；25% 折扣只能用 3 次并须以合资格法国卡付款；不可与其他促销或折扣叠加；权益视供应情况而定，官方可随时调整或终止。
+conditions: 须持法国发行的有效 Visa Infinite / Platinum / Premier；先在活动页领码，再在 KnowRoaming 官网或 App 注册账号并填码；手机须支持 eSIM 且未锁网；数据包必须在离开本国后首次联网才激活，连续 30 天、不结转；每人每年 1 次；25% 折扣只能用 3 次并须以合资格法国卡付款；不可与其他促销或折扣叠加；权益视供应情况而定，官方可随时调整或终止。
 steps:
-- 在 MyVisa.fr 用你的法国 Visa Infinite / Platinum / Premier 卡领取 KnowRoaming 促销码（额度按卡等级）
-- 在 knowroaming.com 或 KnowRoaming App 注册账号
+- 在活动页用你的法国 Visa Infinite / Platinum / Premier 卡领取 KnowRoaming 促销码（额度按卡等级）
+- 在活动页或 KnowRoaming App 注册账号
 - 在兑换页填入促销码，确认拿到 3GB / 2GB / 1GB 全球数据包
 - 安装 eSIM（扫码或 App 内下载），手机保持解锁且支持 eSIM
 - 出国后首次联网自动激活，连续 30 天有效；不够用回账号续购，用同一张卡享 25% 折扣
@@ -52,14 +52,14 @@ verified: true
 draft: false
 title_en: '[France] KnowRoaming × Visa: free 1–3GB / 30-day global eSIM for French Visa cards (once a year)'
 value_en: Free 1–3GB / 30 days (≈ $16)
-highlight_en: 'French-issued Visa Infinite, Platinum and Premier cardholders fetch a code from MyVisa.fr and redeem a free global roaming eSIM at KnowRoaming: 3GB for Infinite, 2GB for Platinum, 1GB for Premier, valid 30 days from first use abroad, once a year, plus up to three 25% discounts'
+highlight_en: 'French-issued Visa Infinite, Platinum and Premier cardholders fetch a code from the offer page and redeem a free global roaming eSIM at KnowRoaming: 3GB for Infinite, 2GB for Platinum, 1GB for Premier, valid 30 days from first use abroad, once a year, plus up to three 25% discounts'
 regions_en: '[France] French-issued Visa Infinite / Platinum / Premier only; the eSIM roams in 150+ countries, and the official Global plan covers mainland China'
-conditions_en: A valid French-issued Visa Infinite, Platinum or Premier card; claim the code at MyVisa.fr, then register at KnowRoaming.com or in the app and enter it; an eSIM-ready, network-unlocked phone; the pack only starts on the first connection outside your home country and lasts 30 continuous days without rollover; one claim per cardholder per year; the 25% discount needs an eligible French card and is limited to three uses a year; cannot be combined with other promotions; benefits depend on availability and can be changed or withdrawn.
+conditions_en: A valid French-issued Visa Infinite, Platinum or Premier card; claim the code at the offer page, then register at the offer page or in the app and enter it; an eSIM-ready, network-unlocked phone; the pack only starts on the first connection outside your home country and lasts 30 continuous days without rollover; one claim per cardholder per year; the 25% discount needs an eligible French card and is limited to three uses a year; cannot be combined with other promotions; benefits depend on availability and can be changed or withdrawn.
 risk_en: 'Only French-issued Infinite, Platinum and Premier cards qualify; it is once a year and useless if you never go abroad; the 30 days start at the first foreign connection and do not carry over; the MyVisa.fr code page did not resolve on 2026-12-02, so the flow is untested.'
-body_en: 'A KnowRoaming partnership with Visa running from 1 October 2026 to 30 September 2027, open only to eligible cards issued in France: 3GB of global roaming data for Visa Infinite, 2GB for Visa Platinum and 1GB for Visa Premier. Claim a code on MyVisa.fr with the card, create a KnowRoaming account on the website or app and enter the promo code; the pack activates the first time you connect outside your home country, runs for 30 continuous days and can be claimed once a year per cardholder. Top-ups bought with the same French card get 25% off, up to three times a year. Participating banks in the GCC, Pakistan and Africa have their own tier: 25% off all purchases (six times a year) plus a free 3GB global pack valid 21 days from first use in 150+ countries; UK and European banks offer 10GB once a year, 10GB monthly or 30GB once a year. For reference, KnowRoaming sells Global 3GB/10 days for $16, 5GB/15 days for $22 and 10GB/30 days for $37.'
+body_en: 'A KnowRoaming partnership with Visa running from 1 October 2026 to 30 September 2027, open only to eligible cards issued in France: 3GB of global roaming data for Visa Infinite, 2GB for Visa Platinum and 1GB for Visa Premier. Claim a code on the offer page with the card, create a KnowRoaming account on the website or app and enter the promo code; the pack activates the first time you connect outside your home country, runs for 30 continuous days and can be claimed once a year per cardholder. Top-ups bought with the same French card get 25% off, up to three times a year. Participating banks in the GCC, Pakistan and Africa have their own tier: 25% off all purchases (six times a year) plus a free 3GB global pack valid 21 days from first use in 150+ countries; UK and European banks offer 10GB once a year, 10GB monthly or 30GB once a year. For reference, KnowRoaming sells Global 3GB/10 days for $16, 5GB/15 days for $22 and 10GB/30 days for $37.'
 steps_en:
-- Claim a KnowRoaming promo code on MyVisa.fr with your French Visa Infinite, Platinum or Premier card (the allowance depends on the card tier)
-- Create an account on knowroaming.com or in the KnowRoaming app
+- Claim a KnowRoaming promo code on the offer page with your French Visa Infinite, Platinum or Premier card (the allowance depends on the card tier)
+- Create an account on the offer page or in the KnowRoaming app
 - Enter the promo code on the redemption page and confirm the 3GB / 2GB / 1GB global pack
 - Install the eSIM by QR code or in the app on an unlocked, eSIM-ready phone
 - It activates on your first connection abroad and lasts 30 days; top up in your account with the same card for 25% off

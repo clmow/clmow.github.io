@@ -26,7 +26,7 @@ start: '2026-11-05'
 end: ''
 conditions: 须在活动期内申请5/10/15/25/35GB音声SIM或音声eSIM并完成开通；开通后保持同一容量档到特典结束，中途改容量、改数据/SMS专用或解约即失去折扣（SIM⇄eSIM形状变更可继续）；25GB用本活动后不能叠加25ギガプランお試し割；BIC SIM、JALモバイル渠道与在用ギガプラン的单纯容量变更不适用。
 steps:
-- 在 iijmio.jp 选 ギガプラン，SIM 形态选「音声eSIM」或「音声SIM」，容量选 5/10/15/25/35GB
+- 在活动页选 ギガプラン，SIM 形态选「音声eSIM」或「音声SIM」，容量选 5/10/15/25/35GB
 - 新规或 MNP 转入（或在 My IIJmio 里从旧套餐改到ギガプラン），按页面提示完成本人确认与支付方式
 - 收到 eSIM 开通二维码后激活；折扣自动从开通当月算第 1 个月起适用，无需另申请
 - 想再省通话费，同时勾选「通話定額オプション」（活动期内最多 3 个月 0 円）
@@ -45,7 +45,7 @@ conditions_en: Apply for a voice SIM or eSIM at 5/10/15/25/35GB during the campa
 risk_en: You need a Japanese address, Japanese payment method and identity verification, so it is effectively closed to overseas users. The end date is unannounced and can come at any time. Only three months are discounted — from month four you pay full price, so work out the long-run cost. Changing capacity or SIM type voids the discount, and a prorated first month can make the discount look smaller than advertised.
 body_en: 'Running since 5 November 2026 with no end date, for Giga Plan voice SIMs and voice eSIMs at 5, 10, 15, 25 and 35GB, whether new, ported in or moved from older plans: months 1 to 3 take ¥475 off at 5GB, ¥700 at 10GB, ¥800 at 15GB, ¥1,000 at 25GB and ¥1,200 at 35GB (tax included). The 15GB plan also adds 5GB a month for up to three months, so 20GB for three months. A parallel call-option discount makes unlimited call options free for up to three months, and together 15GB (20GB) with the 20GB unlimited-call bundle comes to about ¥800 a month (¥700 with the family discount). The first month is prorated and discounts cap at the bill without rollover.'
 steps_en:
-- On iijmio.jp pick the Giga Plan, choose voice eSIM or voice SIM, and a 5/10/15/25/35 GB tier
+- On the offer page pick the Giga Plan, choose voice eSIM or voice SIM, and a 5/10/15/25/35 GB tier
 - Order as a new line or MNP transfer (or switch from an old plan in My IIJmio) and finish identity verification and payment setup
 - Activate the eSIM profile; the discount starts automatically from the activation month, with no separate application
 - Add the flat-rate call option (Tsūwa Teigaku) while the campaign runs to get up to three months of it free

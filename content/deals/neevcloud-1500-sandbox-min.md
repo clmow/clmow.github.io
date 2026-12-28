@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 必须是完成认证的NeevCloud账号（个人KYC；企业另有流程）；1,500分钟/月按月重置、不累积；2 vCPU/4 GB以内为核心覆盖规格；空闲沙箱自动暂停、暂停后第一个请求自动唤醒；用超转按量计费。
 steps:
-- 在 neevcloud.com 注册并完成账号认证（个人流程即可，无需绑卡）
+- 在活动页注册并完成账号认证（个人流程即可，无需绑卡）
 - 进入 Agentic Studio → Sandboxes，确认本月免费额度为 1,500 分钟
 - 选一个模板（如 Playwright + Chromium 或 Claude Code）创建沙箱试跑
 - 控制台查看剩余分钟，估算长期用量再决定是否付费
@@ -36,7 +36,7 @@ conditions_en: A verified NeevCloud account (personal KYC, with a separate proce
 risk_en: Minutes are weighted by size, so large sandboxes drain them quickly. KYC means handing over identity details. The allowance resets monthly with no carry-over, and sandboxes that pause still consume minutes while awake. The platform is young, so stability and retention policies deserve a look.
 body_en: 'NeevCloud''s November 2026 v0.8.1 to v0.9.0 notes add a free tier to Agentic Studio''s Sandboxes: 1,500 sandbox minutes a month per verified account, renewed monthly, with no credit card once the account is verified for new and existing accounts alike and the console showing the remainder. Minutes are weighted by size: sandboxes at 2 vCPU and 4 GB or below are fully covered, smaller ones burn slower and larger ones proportionally more, and sandbox disks cost nothing inside the allowance. The platform ships OpenClaw, Claude Code, Codex CLI, opencode and Hermes templates and supports Docker, a Playwright and Chromium template, snapshots and MCP endpoints.'
 steps_en:
-- Sign up at neevcloud.com and complete account verification (no card needed)
+- Sign up at the offer page and complete account verification (no card needed)
 - Open Agentic Studio, then Sandboxes, and confirm the 1,500-minute monthly allowance
 - Create a sandbox from a template such as Playwright + Chromium or Claude Code
 - Watch the remaining minutes in the console before committing to paid usage

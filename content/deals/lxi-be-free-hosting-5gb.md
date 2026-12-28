@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 免费档：5GB空间、无限流量、5个.lxi.be子域名、PHP 8.3+MariaDB 10.11、免费SSL、无广告；€0永久、不绑卡、不签合同；自定义域名必须在LXI付费注册（托管仍免费），外部注册的域名暂不能绑定；注册后需确认邮箱，主机非即时开通（实测24–48小时）；注册与后台为德文。
 steps:
-- 打开 lxi.be 免费主机页点 Start for free，填姓名、邮箱和想要的子域名前缀
+- 打开活动链接，免费主机页点 Start for free，填姓名、邮箱和想要的子域名前缀
 - 到邮箱点确认链接，回到 My area 的 Hosting & email 看开通进度
 - 开通后进 Virtualmin 面板建站：传文件、建 MariaDB 库，或一键装 WordPress
 - 想用自己的域名就在 LXI 买域名（托管继续免费），否则直接用 yourname.lxi.be
@@ -36,7 +36,7 @@ conditions_en: Free gives 5GB, unlimited traffic, five .lxi.be subdomains, PHP 8
 risk_en: 'The platform appeared only in 2026 and has no third-party reviews in either language; the terms say nothing about reclaiming idle accounts or handling overage; the free subdomain belongs to lxi.be, so a real site would sit on someone else''s domain; activation takes 24–48 hours.'
 body_en: 'A Munich company, Henley Franc UG, gives real shared hosting on its free tier: 5GB of space, unlimited traffic, PHP 8.3, MariaDB 10.11 compatible with MySQL and phpMyAdmin, free auto-issued and renewing SSL and up to five yourname.lxi.be subdomains. The site promises €0 forever with no card, contract or injected ads and links. The Virtualmin/Webmin panel creates databases, uploads and unpacks ZIPs in a browser, installs WordPress, ClassicPress or phpMyAdmin in a click, takes backups and runs cron jobs, on EU servers. Registration checks a prefix immediately and starts provisioning after email confirmation, which the site calls instant while forum tests queue 24-48 hours. Free also includes AI credit: 5,000 to start, then 1,000 a day and 10,000 a month for LXI Maker sites and Studio copy, at one credit per 200 input or 50 output tokens. The official llms.txt of 17 October 2026 says FTP and SFTP are closed in favour of the browser file manager, though third-party guides show FTPS on 2121 and SSH or SFTP on 2222, so trust the live panel.'
 steps_en:
-- Open the LXI.be free hosting page, click Start for free and enter your name, email and the subdomain prefix you want
+- Open the offer link free hosting page, click Start for free and enter your name, email and the subdomain prefix you want
 - Click the confirmation link in the email, then follow provisioning in My area under Hosting & email
 - 'Once active, work in the Virtualmin panel: upload files, create a MariaDB database, or install WordPress in one click'
 - For your own domain, buy it at LXI (hosting stays free); otherwise use yourname.lxi.be

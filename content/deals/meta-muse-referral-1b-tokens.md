@@ -18,7 +18,7 @@ start: '2026-09-16'
 end: ''
 conditions: 18岁以上；必须身处Meta已开放市场（美、加、日、新、墨、澳、英、巴西、欧盟、港台韩纽，日期见「适用地区」）；必须是新账号且注册后48小时内在Settings兑换，过期入口消失；一个账号只能用一个邀请码；每个邀请码最多被兑换30次。
 steps:
-- 在 muse.ai/join 或 Muse app 用 Meta 账号注册（需在开放地区，网页版直接可用）
+- 在活动页或 Muse app 用 Meta 账号注册（需在开放地区，网页版直接可用）
 - 注册后 48 小时内打开 Settings：网页版 Settings → General → Usage → Redeem invite code；手机 app Settings → Redeem token
 - 输入朋友的邀请码并确认，双方各得 10 亿 tokens（新人叠加在每周免费额度上）
 - 之后在 Invite friends 分享自己的码，每成功一位再得 10 亿（同一个码最多被兑换 30 次，满 300 亿）
@@ -36,7 +36,7 @@ conditions_en: Aged 18+; located in a live Meta market (US, Canada, Japan, Singa
 risk_en: 'After 48 hours the code cannot be redeemed, and each code allows at most 30 redemptions (not in the help pages); redemption happens only in Settings, so anything asking for a password, code or card is a scam; mainland China is not an open market, and region-spoofed sign-ups risk a ban.'
 body_en: Meta's personal AI agent, launched on 8 September 2026 on iOS, Android, muse.ai, Mac and WhatsApp. Each user gets a persistent cloud Linux computer (Muse Secure VM) with a full browser where the agent browses, fills forms and gets things done, asking approval before sensitive acts such as emailing or paying and keeping a full action log. It connects Gmail, Google Calendar and Instagram and supports voice calls and custom Spaces. Basic use is free with a weekly allowance; Power costs $20 a month for 500M tokens a week and 10 calls a day, Maximum $100 for 3B tokens a week and 20 calls a day, and running out means waiting for a reset or buying tokens, which never expire. The official account announced invite codes on 16 September 2026 — a friend who completes onboarding and redeems your code within 48 hours gets 1 billion Muse tokens, and so do you, with each code redeemable up to 30 times (30 billion).
 steps_en:
-- Sign up at muse.ai/join or in the Muse app with a Meta account (must be in a launched market; the web works)
+- Sign up at the offer page or in the Muse app with a Meta account (must be in a launched market; the web works)
 - 'Within 48 hours of joining open Settings: web Settings → General → Usage → Redeem invite code; app Settings → Redeem token'
 - Enter your friend's invite code and confirm — each side gets 1 billion tokens, added on top of the weekly free allowance
 - 'Later, share your own code from Invite friends: each friend who redeems gives you another 1 billion (a single code caps at 30 redemptions, 30 billion)'

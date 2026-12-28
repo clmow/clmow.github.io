@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 需注册并创建API Key；$2每账号一次性、邀请码总额度$4；官方写「赠额有限」用完为止；未公布额度有效期；不向中国大陆提供；Claude Opus 4.6在L0有更高tokens/分钟，DeepSeek V4 Pro的L0 RPM为0。
 steps:
-- 到 hpc-ai.com/models-console 注册（注册时填邀请码 HPCAI-MAPI）
+- 到活动页注册（注册时填邀请码 HPCAI-MAPI）
 - 在 API Key 页创建密钥，导出 HPC_AI_API_KEY
 - BaseURL 填 https://api.hpc-ai.com/inference/v1，模型填 moonshotai/kimi-k2.7-code 等可调用 ID
 risk: 明确不服务中国大陆；赠额有限、用尽即止；免费层速率低（5 RPM），不适合批量任务。
@@ -35,7 +35,7 @@ conditions_en: Register and create an API key; $2 once per account, $4 total wit
 risk_en: Mainland China is excluded. Credit is limited and stops when used up, and the free tier's 5 requests a minute will not carry batch work.
 body_en: Launch gave every user $2 and registering with code HPCAI-MAPI totals $4 rather than adding to it; the OpenAI-compatible Model APIs switch more than 20 popular open models on one key, including Kimi K2.5 and MiniMax M2.5. At MiniMax 2.5 pricing $2 is roughly 4.3M input and 1.07M output tokens. Point the BaseURL at https://api.hpc-ai.com/inference/v1 and use the OpenAI SDK or the Codex CLI. Before any top-up the account is L0 at five requests a minute per account and model, with a 2M tokens a minute ceiling on standard models, and spending alone does not reach L1.
 steps_en:
-- Register at hpc-ai.com/models-console (enter the invite code HPCAI-MAPI during signup)
+- Register at the offer page (enter the invite code HPCAI-MAPI during signup)
 - Create a key on the API key page and export HPC_AI_API_KEY
 - Set the base URL to https://api.hpc-ai.com/inference/v1 and use a callable model ID such as moonshotai/kimi-k2.7-code
 source_en: HPC-AI official 'Introducing Model APIs' blog plus Quickstart and Rate Limit docs (checked 2026-11-20) + awesome-free-ai-coding probe record (2026-11-19) + visitor submission email (2026-11-19 19:49)

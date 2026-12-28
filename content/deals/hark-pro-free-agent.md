@@ -19,7 +19,7 @@ start: '2026-10-06'
 end: ''
 conditions: 免费档注册即用、无需邀请码、不用绑卡；升级或自动充值才需绑卡；Memory在EEA、英国、瑞士不可用；免费档有基础用量上限、未公布数值与重置方式，达上限需升级或充值；代登录、付款、下单前须在Hark内授权并确认；Handoff依赖你连接的账号（Gmail、Google Calendar、Microsoft 365等）。
 steps:
-- 在 hark.com 注册，或从 App Store / Google Play / hark.com/mac 下载 App（免费档无需绑卡）
+- 在活动页注册，或从 App Store / Google Play / hark.com/mac 下载 App（免费档无需绑卡）
 - 在设置里连接 Gmail、Google Calendar、Microsoft 365 等账号，让它能读邮件、看日程
 - 直接在 Chat 里说要办的事，例如「周五 19 点订两人位，顺便查附近停车」，需要上网的动作会自动交给 Handoff 云端电脑
 - 付款、下单、退订前看确认卡片（做什么、花多少钱），确认后再让它执行
@@ -38,7 +38,7 @@ conditions_en: The free tier needs no invite code or card; cards are needed only
 risk_en: 'Binding a card or enabling auto top-up charges when the allowance runs low, so skip the card for free-only use; the free cap and reset are unpublished and heavy use hits it fast (unconfirmed); check the confirmation card before paying or ordering.'
 body_en: 'A personal AI agent launched on 6 October 2026 by Brett Adcock''s Hark Labs as a life operating system: work happens in one long conversation, with projects on separate threads and a customisable home. The core is Handoff, which spins up a separate cloud computer per request with its own browser, file system and terminal that can sign in to millions of sites like a person, order, cancel, fill forms, file expenses, book tables and build slides; Hark says it handles six browsers at once, and beyond the browser it reaches Google Workspace and Microsoft 365 by API, reads files, queries external databases and uses MCP. Memory, Action Buttons, Panels that turn a sentence into a mini app, Scheduled Tasks and Specialties round it out. Hark Pro is fully free forever without ads, limited only by an unpublished base allowance; Pro² is $20 a month for double and Pro³ $100 for ten times, with identical features, and the US App Store adds Pro⁴ at $259.99 (ten times Pro², from 11 November 2026) at a higher in-app price. Passwords and card numbers sit in an encrypted vault Hark itself cannot see, sensitive actions ask first, and Hark promises not to sell data or share it with advertisers.'
 steps_en:
-- Sign up at hark.com, or install the app from the App Store, Google Play or hark.com/mac (no card needed for the free plan)
+- Sign up at the offer page, or install the app from the App Store, Google Play or hark.com/mac (no card needed for the free plan)
 - Connect Gmail, Google Calendar, Microsoft 365 and other accounts in settings so it can read mail and see your calendar
 - Ask for what you need in Chat, e.g. "Book a table for two at 7 PM Friday and check parking nearby"; anything that needs the web goes to the Handoff cloud computer
 - Before paying, ordering or cancelling, check the confirmation card (what it will do and what it costs) and approve it

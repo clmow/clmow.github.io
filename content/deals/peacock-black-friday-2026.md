@@ -21,7 +21,7 @@ start: '2026-11-23'
 end: '2026-11-30'
 conditions: 美区账号与美国支付方式；当前 Peacock 付费用户不能参加，过去 12 个月用过 Peacock 优惠的可能也被排除；到期按当时原价自动续费；官网首页未展示黑五价，下单前必须在结账页确认。
 steps:
-- 打开 peacocktv.com 选 Select 或 Premium，点进结账页
+- 打开活动链接，选 Select 或 Premium，点进结账页
 - 在结账页核对是否出现黑五价（$2.99 或 $8.99/月、年付 $29.99 / $89.99）
 - 价格没变就先别付，换个干净浏览器或第二天再试
 - 已有 Walmart+ 的先去 Walmart+ 权益页领免费 Peacock，别重复付费
@@ -39,7 +39,7 @@ conditions_en: US account and payment method; current paying Peacock subscribers
 risk_en: The sale price does not appear on the homepage, so you only learn whether you qualify at checkout; non-paying users only; renews at list price after 3 months or a year; Select omits sport and originals, so pick the right tier.
 body_en: Peacock returns to Black Friday this year. The Select tier (NBC and Bravo shows, without sport, films or Peacock originals) is $2.99/month for 3 months or $29.99 for the first year against $89.99, about 66% off; Premium (Premier League, NFL, NBA plus originals) is $8.99/month for 3 months or $89.99 for the first year against $129.99, 30% off. It runs from 11/23 to 11/30 and is limited to people not currently paying. The public homepage still shows list prices, so confirm the Black Friday price at checkout (unverified as of 25 November 2026). Anyone with Walmart+ already has Peacock Premium included (either Peacock or Paramount+, not both), so no need to buy it again.
 steps_en:
-- Open peacocktv.com, pick Select or Premium and go to checkout
+- Open the offer link, pick Select or Premium and go to checkout
 - Check whether checkout shows the Black Friday price ($2.99 or $8.99/month, annual $29.99 or $89.99)
 - If the price has not changed, do not pay yet - retry in a clean browser or the next day
 - If you have Walmart+, claim the free Peacock from the Walmart+ benefits page instead of paying twice

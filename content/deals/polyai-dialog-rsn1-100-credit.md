@@ -18,7 +18,7 @@ start: '2026-11-22'
 end: '2026-11-30'
 conditions: 需在2026-12-01前注册新API账号并在控制台建Key；额度用完按$0.02/接通分钟计费；电话线路与编排要另买平台套餐。
 steps:
-- 打开 poly.ai/pricing 点Start building注册
+- 打开活动链接，点Start building注册
 - 在控制台API Keys页生成Key
 - 用Key调用Dialog-RSN-1，先跑短对话测延迟
 - 12/1前确认额度到账，避免按量误扣
@@ -36,7 +36,7 @@ conditions_en: Sign up for a new API account before 2026-12-01 and create a key 
 risk_en: '[Archived] A read on 2026-12-01 found no $100 sign-up credit anywhere, only a Platform card offering $20 with a card already added; nothing is issued after the 12/1 cut-off; the API excludes phone lines, so outbound calling costs extra.'
 body_en: PolyAI's Dialog-RSN-1 is an audio-native dialog model that answers without a separate transcription step; PolyAI puts median time to first token under 300ms, aimed at live voice agents and phone assistants. On 22 November 2026 the new-account credit rose from $20 to $100 for sign-ups before 1 December, with voice output unbilled in the same window. Text is billed separately at $2 per million input tokens and $5 per million output tokens; telephony and orchestration are not included. Accounts run 2 concurrent calls until a card is added, then 10.
 steps_en:
-- Open poly.ai/pricing and choose Start building
+- Open the offer link and choose Start building
 - Create an API key on the API Keys tab
 - Call Dialog-RSN-1 with short test conversations to measure latency
 - Confirm the credit before 1 December so usage does not fall to pay-as-you-go

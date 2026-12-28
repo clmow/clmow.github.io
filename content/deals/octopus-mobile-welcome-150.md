@@ -28,7 +28,7 @@ end: '2027-01-03'
 conditions: 推广期前从未在该装置加入过手机八达通的客户与装置；旅客八达通App加的卡被条款第7条排除；增值、以信用卡/扣账卡/银包充值都不算消费，必须真实商户单笔≥HK$100；须先登记再达标；每人只奖一次；领奖时卡须仍在、未移除或退款，否则没收；手机乐悠咭另有条款。
 steps:
 - 在八达通 App 或 Apple Wallet 加入新手机八达通，或把实体卡转移到手机
-- 到 octopus.com.hk/mo 填完整卡号（含括号内数字）并完成登记
+- 到活动页填完整卡号（含括号内数字）并完成登记
 - 用这张手机八达通完成一次单笔 HK$100 以上的消费（充值不算）
 - 打开八达通 App 通知，第 7 天起 30 天内在 App 或服务站领取 HK$150
 risk: 旅客版八达通被排除，不少人按网上教程用旅客 App 开卡结果拿不到；Android 机型需 GMS 与 Google Wallet，国行机常常缺；13,210 个名额先到先得；登记与消费顺序、卡号填写错误都会导致无奖赏；奖赏不折现，领奖前移卡/退款会被没收。
@@ -43,13 +43,13 @@ highlight_en: First-time mobile Octopus users who spend HK$100 or more in a sing
 regions_en: '[HK] Mobile Octopus on iPhone, Apple Watch, Android, Samsung Pay, Huawei Wallet or Citi Octopus on iPhone'
 conditions_en: Customers and devices that had never held a mobile Octopus before the campaign; cards added through the Tourist Octopus app are excluded by clause 7; top-ups and card, debit or wallet funding do not count as spending, which must be a real merchant transaction of HK$100+ in one go; register before spending; one reward per person; the card must still exist and not be removed or refunded at claim, or the reward is forfeited; JoyYou on mobile has separate terms.
 risk_en: Tourist-app cards are excluded and many online guides wrongly use that route; Android phones need Google services and Google Wallet, which mainland models often lack; only 13,210 rewards exist; registering in the wrong order or mistyping the card number forfeits the reward; the value cannot be cashed out and removing or refunding the card cancels it.
-body_en: From 5 November 2026 to 3 January 2027, add a mobile Octopus to an eligible device for the first time or move a physical card onto the phone (iPhone and Apple Watch, Android, Samsung Pay, Huawei Wallet or Citi Octopus on iPhone), register the card number at octopus.com.hk/mo and spend HK$100 or more in one transaction on it for HK$150 of added value, limited to the first 13,210. Android also needs the latest Octopus app signed into an Octopus Wallet account and the Android Octopus in Google Wallet. Claim from day seven to day 30 after qualifying in the Octopus app or at a service station, and pick a free custom card face by 10 January 2027.
+body_en: From 5 November 2026 to 3 January 2027, add a mobile Octopus to an eligible device for the first time or move a physical card onto the phone (iPhone and Apple Watch, Android, Samsung Pay, Huawei Wallet or Citi Octopus on iPhone), register the card number at the offer page and spend HK$100 or more in one transaction on it for HK$150 of added value, limited to the first 13,210. Android also needs the latest Octopus app signed into an Octopus Wallet account and the Android Octopus in Google Wallet. Claim from day seven to day 30 after qualifying in the Octopus app or at a service station, and pick a free custom card face by 10 January 2027.
 steps_en:
 - Add a new mobile Octopus in the Octopus App or Apple Wallet, or move a physical card onto the phone
-- Register the full card number (including the digits in brackets) at octopus.com.hk/mo
+- Register the full card number (including the digits in brackets) at the offer page
 - Spend HK$100 or more in a single transaction with that card (top-ups do not count)
 - Turn on Octopus App notifications and collect the HK$150 within 30 days from day seven
 source_en: Octopus official promotion page and terms PDF (5 November 2026 to 3 January 2027, 13,210 rewards, Android must use Google Wallet) plus an ecitizen.forum thread (20 November 2026) with a data point of no reward after spending on 15 November
 brand_en: Octopus
 ---
-2026-11-05至2027-01-03，首次在合资格装置加入手机八达通或用手机转移实体八达通（iPhone/Apple Watch、Android版、Samsung Pay、华为钱包、Citi八达通在iPhone均可），到octopus.com.hk/mo填卡号登记，再用该卡完成一次单笔≥HK$100消费，即获HK$150增值额，名额13,210名先到先得。Android另需装最新版八达通App并登录八达通银包账户、且把Android版八达通加进Google Wallet。奖赏在满足条件后第7天起、30天内在八达通App或服务站领取；另可免费领一张自选卡面（2027-01-10前）。
+2026-11-05至2027-01-03，首次在合资格装置加入手机八达通或用手机转移实体八达通（iPhone/Apple Watch、Android版、Samsung Pay、华为钱包、Citi八达通在iPhone均可），到活动页记，再用该卡完成一次单笔≥HK$100消费，即获HK$150增值额，名额13,210名先到先得。Android另需装最新版八达通App并登录八达通银包账户、且把Android版八达通加进Google Wallet。奖赏在满足条件后第7天起、30天内在八达通App或服务站领取；另可免费领一张自选卡面（2027-01-10前）。

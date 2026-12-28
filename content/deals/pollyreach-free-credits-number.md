@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 免费200 credits用完后转付费，credits与分钟数换算官方未公开（待核实）；呼出有每日呼叫量上限、禁止高频批量外呼；复杂IVR仍可能转人工。
 steps:
-- 到 pollyreach.ai 注册（无需信用卡），领取 200 credits
+- 到活动页注册（无需信用卡），领取 200 credits
 - 在控制台申请一个免费号码，设置智能体身份与话术
 - 在对话框里直接下达任务（如「帮我订周五晚 7 点的位子」），结束后查收摘要与录音
 risk: 付费档位只在页面脚本里、未完整公开，实际扣费以 App 内为准；AI 代打电话在对方听来是 AI，部分机构会拒绝；号码为美国号，本地拨打国际电话可能产生对方费用。
@@ -35,7 +35,7 @@ conditions_en: Paid once the 200 free credits run out, with the credit-to-minute
 risk_en: Paid tiers are only in the page script and not fully published, so confirm charges in the app. The callee is talking to an AI and some businesses refuse. The free number is US-based, so international calls can cost the other side.
 body_en: 'It hands phone calls to an AI agent: give it a real number and say book a table for two at seven and it finds the number, dials, works through IVR menus, talks to people and handles interruptions, then sends a summary, recording and transcript; it also answers your calls around the clock, filtering spam and classifying messages. New users get 200 credits and a free number per the Product Hunt launch post with no card, enough for several rounds of outbound and inbound calls, after which Star costs $20 a month (2,000 credits, one agent, one US number), Pro $40 (4,000 credits, two agents) and Max $100 (10,000 credits, five agents), about 15% off annually.'
 steps_en:
-- Sign up at pollyreach.ai (no credit card) and collect the 200 credits
+- Sign up at the offer page (no credit card) and collect the 200 credits
 - Claim a free number and set the agent's identity and script
 - Send it a task in chat, e.g. "book a table for two on Friday at 7pm", then read the summary and recording
 source_en: PollyReach official pricing page + Product Hunt launch post (checked 2026-11-19)

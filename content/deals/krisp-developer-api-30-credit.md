@@ -23,7 +23,7 @@ start: ''
 end: ''
 conditions: 新账号送 $30 额度（12 个月有效）；官方仅明确充值需绑卡，未写明领取首笔 $30 是否要卡；每个新账号一次；按音频分钟计费；SDK 不适用。
 steps:
-- 在 krisp.ai 开发者页注册新账号
+- 在活动页开发者页注册新账号
 - 在控制台创建 API key，确认账户里有 $30 额度
 - 调用 Voice Isolation 或 Voice Translation API
 - 实时流用完记得关闭，避免持续计费

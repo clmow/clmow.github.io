@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 每人一次，同邮箱、同 Google/GitHub 账号、同机器、同网络（近 30 天登过别人拿过额度的账号）都会判重，删掉工作区也不重发；免费额度只能开四档小机、同时 1 台；Medium 及以上要付费计划（API 返回 409 tier_unavailable）；非开发用途的长时间满 CPU 会被暂停工作区。
 steps:
-- 打开 prized.dev 注册，或在本机跑 prized login 用浏览器登录（代码智能体创建的账号须过检查）
+- 打开活动链接，注册，或在本机跑 prized login 用浏览器登录（代码智能体创建的账号须过检查）
 - 在引导页选机型（Nano/Micro/Extra Small/Small）与区域，直接开一台 box
 - 用 prized ssh 连上去装环境、跑任务
 - 不使用时 pause，避免磁盘费累积；额度见底前决定是否买 $10 起的套餐
@@ -43,7 +43,7 @@ conditions_en: 'Once per person: the same email, Google or GitHub account, the s
 risk_en: One-off and never refilled; several accounts on the same machine or network get the credit clawed back as abuse; a paused box still pays disk by the GB-hour, so big images cost money; Medium and above need a paid plan; the 2-hour auto-pause will cut long jobs unless you change the window.
 body_en: 'Prized bills cloud dev boxes by the second against a monthly plan from $10 to $1,000: an awake box pays its monthly price over 730 hours (a Small at $100/month is $0.137 an hour) and a sleeping box only pays $0.0001 per GB-hour of disk. A new workspace gets $30 of free credit, no card needed, and the onboarding tour starts a box on it. Limits on the free credit: only Nano, Micro, Extra Small or Small; one box at a time; an automated review starts if one process holds a full CPU for more than 30 minutes (builds, tests and agents keep running); a box auto-pauses after 2 hours idle, though not in its first 24 hours. The credit never refills: when it hits zero the boxes pause and the dashboard offers a one-time top-up from $10. Credit rolls over up to two months. Sandboxes on the free credit allow 10 at once, each up to 2 vCPU, 4GB and 60 minutes.'
 steps_en:
-- Sign up at prized.dev or run `prized login` in a browser
+- Sign up at the offer page or run `prized login` in a browser
 - On the tour pick a size (Nano/Micro/Extra Small/Small) and a region and launch a box
 - Connect with `prized ssh` and set up your work
 - Pause the box when idle so disk charges stay small, and decide on a $10+ plan before the credit runs out

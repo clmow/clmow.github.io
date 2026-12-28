@@ -25,7 +25,7 @@ start: '2026-11-25'
 end: '2026-11-30'
 conditions: 18岁以上研究者、工程师、科学家或博士生，1–4人组队；报名要附已训练/构建/发表的项目；俄罗斯、白俄罗斯及美国全面制裁地区不可参加；入选由主办方决定，个人额度未公布、先用先得。
 steps:
-- 打开 whitecircle.com/halo/competition 看17个赛道与合作伙伴
+- 打开活动链接，看17个赛道与合作伙伴
 - 准备已训练或已发布的模型/项目链接作为报名材料
 - 11/30前通过官方Luma报名表单提交申请
 - 入选后加入官方Discord，领取赛道合作方额度
@@ -44,7 +44,7 @@ conditions_en: Researchers, engineers, scientists or PhD students aged 18+, in t
 risk_en: The $1.5M is a total pool with no per-person figure, granted while supplies last and subject to expiry; acceptance is selective, so applying does not guarantee anything; credits are for competition work only and cannot be shared or resold; submissions must be open source and use both Halo and the track partner's technology, and the organiser may rerun and publish them.
 body_en: 'The first competition built on White Circle''s open-source post-training framework Halo runs online from 1 to 10 December, free to enter, with applications closing 30 November. The 17 tracks split in two: making Halo faster on gpt-oss, Gemma, Mistral and Nemotron, or post-training a model on a task you choose. Overall prizes are $30,000, $15,000 and $10,000, and each track pays $5,000, $3,000 and $1,000. Accepted participants also draw on $1.5M in partner credits: OpenAI API, Mistral, Modal serverless GPUs, Baseten, Nebius Token Factory, OpenRouter, AWS GPUs, Lovable and White Circle grading credits. Teams of one to four; submissions must be open source.'
 steps_en:
-- Read the 17 tracks and partners on whitecircle.com/halo/competition
+- Read the 17 tracks and partners on the offer page
 - Prepare links to models or projects you have trained or published
 - Submit the application through the official Luma form by 30 November
 - If accepted, join the Discord and claim your track partner's credits

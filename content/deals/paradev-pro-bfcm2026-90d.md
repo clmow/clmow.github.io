@@ -25,9 +25,9 @@ geo_restriction:
 - GLOBAL
 start: '2026-11-25'
 end: ''
-conditions: 在 paradev.com 选 Pro 月付，结账优惠码栏填 BFCM2026 并确认总价显示 $0 再提交；需绑卡，仅限新购；不含模型/API 额度；90 天后自动按 $20/月续订，不用要提前取消。
+conditions: 在活动页选 Pro 月付，结账优惠码栏填 BFCM2026 并确认总价显示 $0 再提交；需绑卡，仅限新购；不含模型/API 额度；90 天后自动按 $20/月续订，不用要提前取消。
 steps:
-- 在 paradev.com 下载 macOS 或 Linux 桌面端并注册账号
+- 在活动页下载 macOS 或 Linux 桌面端并注册账号
 - 到 Pricing 页选 Pro、按年付切回月付，结账点「Have a discount code?」填 BFCM2026
 - 确认应付金额变成 $0 再提交（有卡验证扣款会原路退回）
 - 装好本机 Claude Code / Codex 后接进 Paradev，90 天到期前在账号页取消订阅
@@ -41,11 +41,11 @@ title_en: '[Global] Paradev Pro Black Friday code BFCM2026: 90 days free (save $
 value_en: 90 days of Pro free (save $60)
 highlight_en: 'Formerly Superset, an MIT-licensed workspace for coding agents: enter BFCM2026 at checkout and Pro ($20/month) is $0 for three months. Model credits are not included, so bring your own Claude Code or Codex key. Desktop apps are macOS and Linux only.'
 regions_en: '[Global] Desktop apps for macOS and Linux only; the iOS and Android apps control agents on your own machine'
-conditions_en: Choose the monthly Pro plan at paradev.com, enter BFCM2026 in the discount code field and confirm the total shows $0 before submitting. A card is required and the code applies to new purchases only, no model or API credits are included, and the plan renews at $20 a month after 90 days unless you cancel.
+conditions_en: Choose the monthly Pro plan at the offer page, enter BFCM2026 in the discount code field and confirm the total shows $0 before submitting. A card is required and the code applies to new purchases only, no model or API credits are included, and the plan renews at $20 a month after 90 days unless you cancel.
 risk_en: Miss the cancellation and it renews at the full $20 a month. Model usage is not included, so agent token costs are separate. Team and enterprise purchases cannot use the code. There is no Windows desktop app, and you still maintain your own repositories and branches.
 body_en: 'Paradev (formerly Superset) runs Claude Code, Codex and other coding agents side by side: each task gets its own Git worktree so parallel agents do not collide, and Sentry or GitHub events can trigger fixes automatically. Pro adds remote control of your own machine from the phone app and keeps sessions alive when the lid closes. Enter BFCM2026 at checkout and the $20 monthly Pro plan costs $0 for three consecutive months, saving $60 before it renews at full price. Desktop support is macOS and Linux only, and model usage is billed by whichever provider you connect.'
 steps_en:
-- Download the macOS or Linux desktop app from paradev.com and create an account
+- Download the macOS or Linux desktop app from the offer page and create an account
 - On the Pricing page pick Pro on monthly billing and enter BFCM2026 under "Have a discount code?"
 - Check that the amount due is $0 before submitting; the card verification charge is refunded
 - Connect your local Claude Code or Codex install, and cancel in the account page before the 90 days end

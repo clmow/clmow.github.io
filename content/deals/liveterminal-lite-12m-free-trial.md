@@ -24,7 +24,7 @@ start: '2026-11-27'
 end: '2026-11-30'
 conditions: 仅限 11/30 23:59 PT 前注册的新账号，每人一个免费账户；须活跃使用（写代码、构建、测试），不要挂闲置站点/Bot/VPN，14 天未用邮件警告后回收；每月交两三行使用反馈；挖矿、扫描、垃圾信息、转售即终止。
 steps:
-- 打开 liveterminal.ai 注册新账号（带 lowendtalk 来源参数）
+- 打开活动链接，注册新账号（带 lowendtalk 来源参数）
 - 进控制台，点右下角聊天窗，输入「LET Cyber Monday」
 - 等客服把账户切成 Lite 并开 12 个月免费试用
 - 在面板创建机器，用系统生成的登录信息接管 SSH，入站端口自己在映射里指定
@@ -43,7 +43,7 @@ conditions_en: New accounts only, created before 23:59 PT on Nov 30, one free ac
 risk_en: 'First-day reports are shaky: several users say the chat bot does not answer, sign-up loops back to login, and some saw a full capacity notice; the shared NAT IPv4 blocks ports 22/80/443/53, so no public website; after 12 months it becomes $9.99 a month; idle for 14 days and it is reclaimed.'
 body_en: 'LiveTerminal.ai''s Cyber Monday post on LowEndTalk: accounts created before 23:59 PT on Nov 30 that send "LET Cyber Monday" in the dashboard chat are switched to Lite with 12 months free, giving 4 vCPU (AMD Ryzen 9 7950X3D, shared), 8GB DDR5, 10GB NVMe, KVM on Cloud Hypervisor, Hetzner HEL1 in Helsinki, a 1Gbps shared uplink up to 800Mbps per machine and no monthly traffic cap. Networking is NAT shared IPv4 with outgoing traffic on a shared address and incoming traffic through port mappings you choose. After 12 months it bills at $9.99 a month, and extra vCPU or RAM can be added per second (+$0.043 per vCPU-hour, +$0.014 per GB-hour).'
 steps_en:
-- Sign up for a new account at liveterminal.ai
+- Sign up for a new account at the offer page
 - Open the dashboard chat at the bottom right and write "LET Cyber Monday"
 - Wait for the account to be switched to Lite with a 12-month free trial
 - Create a machine and use the credentials the panel generates for SSH, setting the incoming port mappings yourself

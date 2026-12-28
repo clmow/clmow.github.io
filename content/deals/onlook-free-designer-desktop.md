@@ -18,7 +18,7 @@ start: '2026-11-19'
 end: ''
 conditions: 免费、开源，需自备可用的Claude Code或Codex订阅（不提供模型额度）；桌面端主打macOS/Windows（Linux未正式提供）；导入的仓库要有可运行的dev server才能起画布。
 steps:
-- 从 onlook.com 下载桌面应用（或从 github.com/onlook-dev/onlook 自行构建）
+- 从活动页下载桌面应用（或从 github.com/onlook-dev/onlook 自行构建）
 - 用 GitHub 或本地文件夹导入项目，让它建 worktree、起 dev server
 - 在画布上点选元素下指令，agent 用你已有的 Claude Code / Codex 改代码
 - 审 diff，满意就开 PR，不满意就丢弃
@@ -36,7 +36,7 @@ conditions_en: Free and open source with your own working Claude Code or Codex s
 risk_en: The tool is free but model usage comes out of your own subscription. It is early software, so complex repos may fail to start. When cloud collaboration and image, vector or font generation ship as paid features, the free boundary may narrow.
 body_en: Onlook (YC W25) launched on Hacker News on 19 November 2026, rebuilt as an agentic design tool and open sourced end to end under Apache-2.0. The Electron desktop app imports a GitHub repo or local folder, creates its own git worktree, starts a dev server and lets an agent install what is missing; you select elements on the canvas and give instructions, changes appear as git diffs for pushing as a PR or discarding, and one project can hold several worktrees at once. Onlook trains no models, running your existing Claude Code or Codex subscription and turning agent output into a typed event stream for the chat pane, with design-specific tools for laying out frames, generating variants and suggesting. The desktop editor is free and open source, with team cloud collaboration to be charged later.
 steps_en:
-- Download the desktop app from onlook.com, or build it from github.com/onlook-dev/onlook
+- Download the desktop app from the offer page, or build it from the offer page
 - Import a project from GitHub or a local folder and let it create the worktree and start the dev server
 - Select elements on the canvas and give instructions; the agent edits code through your own Claude Code or Codex
 - Review the diff and open a PR or discard it

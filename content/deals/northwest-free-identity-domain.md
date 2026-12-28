@@ -27,7 +27,7 @@ start: ''
 end: ''
 conditions: 需注册 Northwest 账号并通过支付卡验证（只做零扣款验卡、不扣费，个别卡可能验证不通过，换一张再试）；$25 以上域名自补差价；主机 250MB/128MB 只够静态站或轻量 WordPress；续费免单限同一域名每年 $25 内。
 steps:
-- 打开 northwestregisteredagent.com/free-identity-services，点 Get Started 注册账号
+- 打开活动链接，点 Get Started 注册账号
 - 按提示填资料并通过支付卡验证（只验卡、不扣费）
 - 在域名搜索里挑 TLD，$25 以内的注册价直接免单，溢价域名补差价
 - 选模板或 AI 建站，绑定域名后主机、邮箱与电话线一并开通
@@ -46,7 +46,7 @@ conditions_en: You register a Northwest account and pass a zero-charge card chec
 risk_en: The card check is a zero-amount authorisation, not a barrier; if one card fails verification, another usually goes through. The free value is capped at $25 a year, so premium TLDs and extra domains are paid. 128MB of memory will buckle on WooCommerce or a plugin-heavy site. Brand monitoring is only a monthly report, not trademark protection.
 body_en: 'Northwest''s Free Identity Services bundles what a new business needs to start at zero: domain registration and annual renewal each covered up to $25 of value, with WHOIS domain privacy; the entry hosting tier gives you a WordPress template and AI site builder with 250MB of storage and 128MB of memory on open-source tooling you can migrate away from; plus one business mailbox with 250MB and 100 sends a day, a VoIP phone line with a local area code on iOS and Android, and a monthly brand-monitoring report on 1–2 keywords. The page says plainly there are no trial periods and no purchase required.'
 steps_en:
-- Open northwestregisteredagent.com/free-identity-services and click Get Started
+- Open the offer link and click Get Started
 - Fill in the details and pass a card check (verified, not charged)
 - Search for a TLD; anything at or under $25 registration is free, premium names need the difference
 - Pick a template or the AI builder, point the domain, and hosting, email and the phone line come with it

@@ -47,7 +47,7 @@ start: ''
 end: '2026-12-15'
 conditions: 需原生支持eSIM且未锁网的手机；一个可用邮箱；注册可能被风控拦住，报「无法完成注册」就换网络或浏览器重试；套餐须在购买后90天内激活，激活起连续5天、2GB用完即停。
 steps:
-- 打开 knowroaming.com/traveloffer，填 First name、Last name 和邮箱
+- 打开活动链接，填 First name、Last name 和邮箱
 - 点「Get my plan」提交，停在验证码页别刷新
 - 到邮箱收 KnowRoaming 的 6 位验证码，填回去完成确认
 - 登录账号在「我的 eSIM」核对 2GB / 5 天套餐，并在 Wi-Fi 下装好 eSIM
@@ -65,7 +65,7 @@ conditions_en: An eSIM-capable, carrier-unlocked phone and a working email; risk
 risk_en: '[Archived] On 2026-12-16 the official traveloffer page returned 404 and the free banner was gone, so the offer is dead; the 5 days and no-card terms were community reports; registration was often risk-blocked; some reported no signal in mainland China; mainland iPhones cannot install eSIM.'
 body_en: 'KnowRoaming runs a travel signup offer: enter a first name, last name and email on its traveloffer page, confirm the email and the pack arrives straight away - 2GB of global data that community tests say lasts 5 days from activation and stops when the data runs out, with no card and no payment details. The official page only promises a free 2GB global plan. The 5-day window and the Singapore exit IP come from community reports. The terms require activation within 90 days of purchase, so a pack claimed now can wait for the trip. It is data only with no number, so the home SIM keeps taking calls and texts, and 2GB covers maps, ride-hailing and messages on arrival. The Visa France offer on this site is a separate campaign.'
 steps_en:
-- Open knowroaming.com/traveloffer and fill in first name, last name and email
+- Open the offer link and fill in first name, last name and email
 - Tap Get my plan and stay on the verification screen without reloading
 - Collect the 6-digit code from KnowRoaming's email and enter it to confirm
 - Sign in, check the 2GB / 5-day pack under My eSIM and install the eSIM over Wi-Fi

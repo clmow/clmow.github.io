@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 需登录 Grok 账号提交申请；官方未公布筛选标准、名额、截止日期，也没写 Ultra 送多久。
 steps:
-- 打开 grok.com/builders
+- 打开活动链接
 - 点 Sign in to apply，登录 Grok 账号
 - 提交 Builders 计划申请
 - 入选后在账号里确认 Ultra 是否开通
@@ -44,7 +44,7 @@ conditions_en: You apply after signing in to a Grok account. xAI does not publis
 risk_en: Application-only with unclear criteria, so acceptance is not guaranteed; xAI does not say how long Ultra lasts or whether it renews as a paid plan, so watch your billing.
 body_en: xAI's Grok for Builders program is for developers and open source maintainers building with Grok. Every member gets an Ultra subscription with one shared usage pool covering the Grok Build coding agent, the Grok API (text, code, images, video, voice), Grok chat and Imagine, Grok Bot and X benefits. Members also try new models and features early and get a direct line to the Grok team.
 steps_en:
-- Open grok.com/builders
+- Open the offer link
 - Tap Sign in to apply and sign in to Grok
 - Submit the Builders application
 - If accepted, check that Ultra is active on your account

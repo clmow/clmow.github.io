@@ -45,7 +45,7 @@ conditions_en: 'Venture-backed and Series B or earlier, an AI-native product or 
 risk_en: 'The gate is hard: venture-backed, Series B or earlier, AI-native and new to Novita, so personal projects and bootstrapped teams will not qualify; $10,000 is the ceiling and $9,000 of it is matching that only comes after you spend, so it is not a straight giveaway; credits expire after a year; no deadline or review timeline is published, and the terms can change.'
 body_en: 'Novita''s startup program pays out in stages: $1,000 lands once you are approved, then every dollar you spend earns a dollar of credit up to $5,000, and after that every two dollars earns one up to a final $4,000, for a ceiling of $10,000 valid for one year. The credits split into at most $5,000 for Agent Sandbox and $5,000 for Model API, covering LLMs, image, video and voice models. The baseline criteria are strict: venture-backed, Series B or earlier, an AI-native product or platform, and new to Novita, with the review weighing your stage, team, current spend, backers, traction and expected usage. Accepted startups also get marketing exposure on Novita channels and time with its engineers.'
 steps_en:
-- Apply from startups.novita.ai with your company, funding stage, investors and expected usage
+- Apply from the offer page with your company, funding stage, investors and expected usage
 - Wait for the review; no timeline is published
 - Once approved, the first $1,000 in credits is issued
 - 'Then credits match your spend: $1 per $1 up to $5,000, then $1 per $2 up to $4,000, all within a year'

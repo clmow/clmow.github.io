@@ -18,8 +18,8 @@ start: ''
 end: ''
 conditions: 注册新账号即得 1,000 credits；有效期与是否绑卡官方页没写，以注册页为准；Explore 档按量付费，用完需自行购买。
 steps:
-- 到 landing.ai 注册 Explore 账号，领 1,000 credits
-- 在 docs.landing.ai 拿 API Key，按 DPT-3 文档调用
+- 到活动页注册 Explore 账号，领 1,000 credits
+- 在活动页拿 API Key，按 DPT-3 文档调用
 - 先用 Standard 档 DPT-3 Pro 跑普通文档
 - 看 Usage 里的 credit 消耗，估算剩余页数
 risk: 1,000 credits 的有效期官方页没写（第三方说 90 天，未证实）；是否绑卡也没写；DPT-3 Pro 每页约 1.5 credits，排版复杂或超长页更费。
@@ -35,8 +35,8 @@ conditions_en: A new account gets the 1,000 credits; the expiry and whether a ca
 risk_en: The expiry of the 1,000 credits is not published (third parties say 90 days, unconfirmed), nor is a card requirement; DPT-3 Pro costs about 1.5 credits a page and dense or long pages cost more.
 body_en: 'LandingAI bills agentic document extraction in credits, and its Explore plan sells 100 credits for $1: the page says to start with 1,000 free credits, roughly $10. Parsing a typical 4,000-character business page costs about 1.5 credits on DPT-3 Pro at the Standard tier, so 1,000 credits cover some 600 pages, while DPT-3 Verity takes about 0.55 credits a page, around 1,800 pages; Standard costs 50 percent less than Priority. Field extraction, visual grounding with citations, document splitting and classification, and many languages and formats are included, and credits can also be bought through AWS or Snowflake Marketplace.'
 steps_en:
-- Sign up for an Explore account at landing.ai and take the 1,000 credits
-- Grab an API key at docs.landing.ai and call DPT-3
+- Sign up for an Explore account at the offer page and take the 1,000 credits
+- Grab an API key at the offer page and call DPT-3
 - Start with DPT-3 Pro on the Standard tier for ordinary documents
 - Watch credit usage to estimate how many pages are left
 source_en: 'LandingAI pricing page read 2026-12-06 (Explore: pay-as-you-go, $1 buys 100 credits, start with 1,000 free credits; DPT-3 Pro about 1.5 credits per 4,000-character page, DPT-3 Verity about 0.55 credits a page, Standard 50% less than Priority; AWS and Snowflake Marketplace purchase)'

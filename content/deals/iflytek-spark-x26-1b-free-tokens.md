@@ -18,7 +18,7 @@ start: '2026-11-17'
 end: ''
 conditions: 需注册讯飞星辰MaaS并完成实名认证；领取弹窗默认勾选『额度用完转按量计费』，不想扣费要手动取消；额度仅Spark-X2.6可用，31天不用作废。
 steps:
-- 打开 maas.xfyun.cn 注册并登录
+- 打开活动链接，注册并登录
 - 完成实名认证
 - 在模型广场进Spark-X2.6详情页领取10亿Tokens
 - 取消『用完自动转按量计费』勾选
@@ -37,7 +37,7 @@ conditions_en: Register on the Spark MaaS platform and pass real-name verificati
 risk_en: Only one model is covered and the quota expires in 31 days; the pre-checked overage switch can generate a bill; verification needs a mainland phone number and ID.
 body_en: 'The iFlytek Spark MaaS platform gives new accounts 1 billion free tokens for Spark-X2.6, valid for 31 days from claiming, once per account, covering only that model. Spark-X2.6 is a 293B-parameter MoE with 30B active, a 1M context, and APIs compatible with OpenAI and Anthropic protocols, so Claude Code-style tools can connect directly. Once the free quota is used, the limited-time 40% discount applies: CNY 0.9 per million input tokens and CNY 3.6 per million output.'
 steps_en:
-- Register and sign in at maas.xfyun.cn
+- Register and sign in at the offer page
 - Complete real-name verification
 - Open Spark-X2.6 in the model marketplace and claim the 1 billion tokens
 - Untick the automatic pay-as-you-go switch

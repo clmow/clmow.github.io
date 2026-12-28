@@ -28,7 +28,7 @@ end: '2026-12-25'
 end_time: '00:00'
 conditions: '成立不满 10 年、员工少于 100 人、有正常运营的公司官网、有正当的 Murf API 用途；转售 API 或违规用途不批；一次性、被拒不能重申；通过后 3 个月有效，超量按 $0.03/千字符计费。'
 steps:
-- 打开 dev.murf.ai/startup-program，填初创申请表
+- 打开活动链接，填初创申请表
 - 写清公司官网、团队规模、成立年份与 API 用途
 - 等审批（官方一处写 1–2 天、FAQ 写一周）
 - 通过后 $1,500 额度进账号，3 个月内用完
@@ -47,7 +47,7 @@ conditions_en: 'Under ten years since incorporation, fewer than 100 employees, a
 risk_en: 'The credits only cover Murf''s text-to-speech and dubbing API, not a general-purpose model; after three months usage bills pay-as-you-go, with overage at $0.03 per 1,000 characters; the review time is stated two ways, 1 to 2 days in the body and within a week in the FAQ; region, closing date and whether a card is needed are not stated; reselling the API or a non-compliant use case gets rejected with no second attempt.'
 body_en: 'Murf''s Startup Incubator Program gives early-stage startups USD 1,500 in Murf API credits for three months. It is aimed at companies that are under ten years old, have fewer than 100 employees, run a working website and have a real use for the text-to-speech API; startups planning to resell the API or use it for non-compliant purposes do not qualify. The credit is a one-time offering and rejected applications cannot be resubmitted. Past the $1,500 threshold, usage bills at $0.03 per 1,000 characters, and after the three months the account moves to pay-as-you-go, so plan the integration around a set budget. The review time is published two ways: the page says you are notified within 1 to 2 days, while the FAQ says a response comes within one week.'
 steps_en:
-- Open dev.murf.ai/startup-program and fill in the startup application
+- Open the offer link and fill in the startup application
 - Describe your company website, team size, founding year and API use case
 - Wait for review, which the page puts at 1 to 2 days and the FAQ at one week
 - Once approved, $1,500 lands in the account and runs for three months

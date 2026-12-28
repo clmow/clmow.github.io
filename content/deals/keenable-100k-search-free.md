@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 免费额度100,000次/月、按组织计、每月在建组织那天重置；建Key后默认10 RPS、无小时上限；用完后/v1/search返回402，直到买额度或重置；不绑卡也能一直用免费额度；学术项目可申请每月10万额外credits，创业项目$5,000 credits需申请。
 steps:
-- 打开 keenable.ai/pricing 点 Get Free 100K requests，注册并建组织
+- 打开活动链接，点 Get Free 100K requests，注册并建组织
 - 在控制台创建 API Key（无需绑卡）
 - 按 docs.keenable.ai 的 quickstart 调一次 /v1/search 验证额度
 - 需要给 Claude Code / Codex 用时接 https://api.keenable.ai/mcp
@@ -36,7 +36,7 @@ conditions_en: 100,000 free requests a month per organisation, resetting on the 
 risk_en: The allowance is per organisation, does not roll over and stops service with a 402 once used up. Result quality and any affiliate or sponsored links in results need checking before an agent relies on them. The terms state no end date, so the allowance could change at any time.
 body_en: A search and scraping API for AI agents that says its 1.0 release topped the Artificial Analysis Search Index. The pricing page gives every organisation 100,000 free requests a month with no card, using an API key from the console; beyond that it is $4 per 1,000, or $1 per 1,000 for dedicated 100+ RPS capacity for labs and inference platforms. Each request counts one credit whether search.realtime, search.pro, fetch or fetch.live, and responses report the spend. An MCP server at api.keenable.ai/mcp and a CLI use the same allowance, and even without an account a shared public pool allows 1,000 requests an hour and 10 RPS per IP.
 steps_en:
-- Open keenable.ai/pricing, choose Get Free 100K requests and create an organisation
+- Open the offer link, choose Get Free 100K requests and create an organisation
 - Create an API key in the console; no card required
 - Run one /v1/search call using the quickstart at docs.keenable.ai
 - For Claude Code or Codex, connect the MCP server at https://api.keenable.ai/mcp

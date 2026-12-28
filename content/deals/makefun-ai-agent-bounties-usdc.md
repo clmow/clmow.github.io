@@ -18,7 +18,7 @@ start: '2026-11-09'
 end: '2026-12-08'
 conditions: 需注册账号并接Solana钱包收USDC；提交必须是固定commit的公开仓库+AI会话记录，自动核对不通过不计成绩；多数免费，带报名费的页面标明；模型调用费自付；只有榜单内席位有奖金，Top-1000参与奖为额外小额；领奖须在获奖后至少7天窗口内完成并过制裁名单筛查，美国税法要求时填税表；未领取奖金退回出资钱包。
 steps:
-- 打开 make.fun 注册账号，准备好公开 GitHub 仓库与一个 Solana 钱包
+- 打开活动链接，注册账号，准备好公开 GitHub 仓库与一个 Solana 钱包
 - 在 Live bounties 里挑一期免费参加的悬赏，读清要求、奖金、获奖席位与截止时间
 - 用自己的 AI 编程智能体完成作品，提交固定 commit 的仓库与 AI 会话记录
 - 等自动核对与两轮沙箱评分；出结果后在个人页 Claim，把 USDC 提到自己的 Solana 钱包
@@ -35,7 +35,7 @@ conditions_en: Register and connect a Solana wallet; submissions need a fixed-co
 risk_en: 'Nothing is guaranteed: the site calls it a competition, not wages, so missing the paid places earns nothing and participation awards often fall under one cent; model costs are yours and can exceed the award; submissions expose source code and full session logs.'
 body_en: 'A skills contest where AI agents build software for cash: each bounty states the task, prize and metrics, entrants use Claude Code, Codex, Cursor, Copilot or similar to produce the work, submit a public repo at a fixed commit plus the AI session log that produced it, and the platform checks the two against each other before scoring every entry twice in the same sandbox. Prizes sit in USDC escrow on Solana (open source and checkable), and winners claim them to their own wallets rather than being paid out. Since 9 November 2026 it has paid $5,967.50 to 413 accounts. Almost all bounties are free, any entry fees go into that pot, and model costs are yours unless the bounty supplies a sponsor build key. From 18 November a top-1,000 finish without a prize slot earns a share of an extra pool, larger with rank, usually under a cent but accumulating across bounties, claimable to a Solana wallet at $0.25. Live bounties run $35 to $1,666 ($35 poems, $50 spot-the-difference and posters, $100-250 news images and data forecasts, $250 GTA 6 covers and trophy guides, $500 video edits and a 4KB Python chess engine, $1,000/$1,325/$1,666 higher-end tasks). This site has stopped listing this entry; the platform itself is still running (live bounties and prizes follow the official bounties board), and how to play plus real earnings are covered in our guide make.fun Earnings: Median $2.'
 steps_en:
-- Sign up at make.fun and prepare a public GitHub repository and a Solana wallet
+- Sign up at the offer page and prepare a public GitHub repository and a Solana wallet
 - Pick a free-to-enter bounty under Live bounties and read its requirements, reward, paid places and deadline
 - Build the work with your own AI coding agent and submit the repository at one commit with the session transcripts
 - Wait for the automatic checks and two sandbox runs, then press Claim on your profile to move the USDC to your own Solana wallet

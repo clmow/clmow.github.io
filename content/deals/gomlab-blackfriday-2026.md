@@ -21,9 +21,9 @@ geo_restriction:
 - KR
 start: '2026-11-23'
 end: '2026-11-30'
-conditions: 在gomlab.com活动页下单，需韩国可用的支付方式；折扣为一次性买断价，活动期结束恢复原价；赠送AI积分为消耗品，用完需另购；磨砂限定周边数量有限。
+conditions: 在活动页活动页下单，需韩国可用的支付方式；折扣为一次性买断价，活动期结束恢复原价；赠送AI积分为消耗品，用完需另购；磨砂限定周边数量有限。
 steps:
-- 打开 gomlab.com 黑五活动页，挑需要的产品（内容创作包 / GomMix10 / GomPlayer+）
+- 打开活动链接，黑五活动页，挑需要的产品（内容创作包 / GomMix10 / GomPlayer+）
 - 在活动页下单并按韩元结账，确认价格已显示折扣价
 - 装好软件后用同一账号登录，核对赠送的AI积分是否到账
 - 12/15后按提示免费升级到GomPlayer+10
@@ -41,7 +41,7 @@ conditions_en: Order on the gomlab.com event page with a payment method that wor
 risk_en: The Korean store is Korean-language and KRW-only, so foreign cards may be declined. The lifetime price applies only during the event. Gifted AI credits expire and must be repurchased. Limited gifts ship within Korea only. The software is mainly Korean-language.
 body_en: 'GOM Lab''s official Black Friday page: up to 56% off the whole range from 23 to 30 November, with limited-edition gifts. The content pack (GomPlayer+, GomMix10, GomCam, GomPic+ and more) is KRW 180,000 down to 79,000 for a lifetime licence. Video editor GomMix10 is 89,000 down to 49,000 lifetime with 50 AI credits, and player GomPlayer+ is 22,000 down to 11,000 with 20 AI credits; both get the GomPlayer+10 version free on 15 December. AI credits are priced at 10 credits per KRW 1,000 and cover AI video generation, subtitle translation and image tools.'
 steps_en:
-- Open the gomlab.com Black Friday page and pick what you need (content pack, GomMix10 or GomPlayer+)
+- Open the offer link Black Friday page and pick what you need (content pack, GomMix10 or GomPlayer+)
 - Check out in KRW and confirm the discounted price at payment
 - Sign in to the app with the same account and check the AI credits arrived
 - Upgrade free to GomPlayer+10 after 15 December

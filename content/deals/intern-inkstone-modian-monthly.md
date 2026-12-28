@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 微信扫码或手机号注册，无需绑卡、不限科研身份；墨点按自然月发放、月底清零不结转；一个账号最多10个API Key，额度与限频全账户共享。
 steps:
-- 打开 discovery.intern-ai.org.cn，微信扫码或手机号注册登录
+- 打开活动链接，微信扫码或手机号注册登录
 - 左侧「科研模型」→Token Plan 页确认当月10墨点到账
 - 同页「创建 API Key」生成密钥（完整Key只显示一次，先存好）
 - 接工具时填Base URL：OpenAI协议用 /v1，Anthropic协议不带 /v1
@@ -44,7 +44,7 @@ conditions_en: Sign up with WeChat or a phone number; no card and no research af
 risk_en: 'The widely quoted 500 million tokens is a cached-hit theoretical ceiling, not a grant: 10 drops is roughly 10 million input or 2.5 million output tokens in normal use; test-phase rules can change and no end date is published, and the three free models may start billing; drops expire at month end.'
 body_en: 'Shanghai AI Lab''s science discovery platform Intern InkStone runs its interface as the Modian (ink drop) plan: during the test phase each user gets 10 ink drops a month, and one drop covers up to 50 million tokens at cached-input rates on DeepSeek-V4-Flash. GLM-5.3, Kimi-K2.6, Qwen3.8 and MiniMax-M3 bill at their own rates, while the in-house Intern-S2, Atria-Dawn-Preview and Agents-A1 are free for now. The endpoint speaks both OpenAI (https://discovery-api.intern-ai.org.cn/v1) and Anthropic formats, and the account also gets 5,000 compute points and 30GB of persistent cloud disk for A100-80G or Ascend 910B-64G dev machines.'
 steps_en:
-- Open discovery.intern-ai.org.cn and sign in with WeChat or a phone number
+- Open the offer link and sign in with WeChat or a phone number
 - Go to Research Models, Token Plan and confirm this month's 10 ink drops
 - Create an API key on the same page and save it at once, since it is shown only once
 - 'Point your tool at the base URL: /v1 for the OpenAI protocol, no /v1 for Anthropic'

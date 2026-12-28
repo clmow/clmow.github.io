@@ -27,7 +27,7 @@ start: ''
 end: ''
 conditions: '要有效信用卡才能开始试用（官方 FAQ）；1 台任意配置、但配置值不超过 $100，含 NVMe 与 1TB 流量，升级也只能在 $100 额度内；第 30 天前销毁服务器才算取消，否则按实际用量计费；卡过不了可走 ToS 的 $10 可退押金。'
 steps:
-- 打开 kamatera.com/free-trial 注册
+- 打开活动链接，注册
 - 绑定有效信用卡（过不了卡时走 ToS 的 $10 可退押金）
 - 开 1 台服务器，配置值压在 $100 以内，30 天 / 1TB 以内都不扣费
 - 不想续就在第 30 天前销毁服务器，销毁后押金可全额退回
@@ -46,7 +46,7 @@ conditions_en: 'A valid credit card is required to start the trial, per the offi
 risk_en: 'A valid credit card is required to start; if you do not terminate the server, billing for services used starts when the 30 days end, since terminating the server is how you cancel; usage past $100 or 1TB is charged to the card proportionally; region and any deadline are not stated; the terms sit in the FAQ and terms of service while the marketing page only says free trial and mentions neither the card nor billing at expiry.'
 body_en: 'Kamatera offers a 30-day trial worth up to USD 100, which covers one cloud server of any configuration valued up to $100, with NVMe storage, 1TB of traffic, and scaling only inside that $100. What the marketing page leaves out is in the official FAQ: customers must provide a valid credit card to start the trial, though nothing is charged while usage stays inside the limits, and if you do not cancel before the trial ends, Kamatera begins charging for services used. Cancelling means terminating the server, so destroying it before day 30 is the step that avoids a bill. The terms of service also describe a fully refundable USD 10 deposit, returned in full if the account is cancelled inside the 30 days, which is the route when a card is declined.'
 steps_en:
-- Sign up at kamatera.com/free-trial
+- Sign up at the offer page
 - Add a valid credit card, or the refundable $10 deposit described in the terms
 - Create one server worth no more than $100 and stay within 30 days and 1TB
 - Terminate the server before day 30 if you do not want to continue

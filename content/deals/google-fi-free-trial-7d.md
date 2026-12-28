@@ -42,7 +42,7 @@ start: ''
 end: ''
 conditions: 须为 Google Fi 新用户、18 岁以上美国居民；需 Google 账号、信用卡与无锁 eSIM 手机（以 Android 为主）；手机首次激活必须在美国境内。
 steps:
-- 打开 fi.google.com/about/free-trial，用 Google 账号登录
+- 打开活动链接，用 Google 账号登录
 - 加一张信用卡做资格校验（会有临时预授权，随后释放）
 - 在手机上装 Fi App，下载 eSIM 并激活新号码
 - 第 7 天前在 Fi App 取消，避免自动续 $50/月
@@ -60,7 +60,7 @@ conditions_en: New Fi users aged 18+ who reside in the US; Google account, credi
 risk_en: A card is required, so forgetting to cancel costs $50 a month; US residents only, and the first activation must be inside the US; eSIM support is mostly Android, some iPhones are excluded.
 body_en: 'Google Fi''s free trial runs 7 days: sign in with a Google account, add a credit card and activate an eSIM in the Fi app, which brings a new number. Inside the US you get unlimited calls and texts, up to 10GB of high-speed data (slower after that), hotspot for 10 devices, the built-in VPN and spam blocking. The current carrier line stays active so both can be compared. Cancel within the 7 days and the trial still runs free to the end; otherwise it renews at $50 a month on Unlimited Standard.'
 steps_en:
-- Open fi.google.com/about/free-trial and sign in with a Google account
+- Open the offer link and sign in with a Google account
 - Add a card for the eligibility check (a temporary hold is released later)
 - Install the Fi app, download the eSIM and activate the new number
 - Cancel in the Fi app before day 7 to avoid the $50 monthly renewal

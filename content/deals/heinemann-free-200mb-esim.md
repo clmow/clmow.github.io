@@ -49,7 +49,7 @@ start: ''
 end: ''
 conditions: 需支持 eSIM 且未锁网的手机（官方称 2018 年后多数机型可用）；扫码或 iPhone 点按钮安装，装好即激活，200MB 要在 3 天内用完；只含数据，不含通话与短信分钟数；官方未写领取次数、居住地与年龄限制；合同方是 1GLOBAL（Heinemann 只是入口），免费额度用完后加包按 1GLOBAL 价目自费。
 steps:
-- 用手机打开 https://www.heinemann-shop.com/en/global/esim/ ，相机扫页面里的二维码；用 iPhone 也可以直接点页面上的激活按钮
+- 用手机打开活动链接 ，相机扫页面里的二维码；用 iPhone 也可以直接点页面上的激活按钮
 - 系统自动弹出 SIM 管理／添加 eSIM，按提示装好，并把「移动数据」选到这张 eSIM
 - 装好即开始 3 天计时；到目的地打开数据漫游即可上网，200MB 用完自动停、不会扣费
 - 装好后官方提示会收到一条短信，里面有查用量和加包的链接（加包要自己点，不会自动加）
@@ -66,7 +66,7 @@ highlight_en: 'Heinemann, the airport duty-free retailer, gives away a free 200M
 regions_en: '[Global] The official list names 102 countries and regions, including mainland China, Hong Kong, Macau, Taiwan, Japan, South Korea, Singapore, Malaysia, Thailand, the US and most of Europe'
 conditions_en: 'An unlocked eSIM-capable phone (Heinemann says most phones made after 2018 qualify); install by scanning the QR code or tapping the iPhone button and the 200 MB activates at once, to be used within 3 days; data only, with no call minutes or SMS; the page states no limit on how many times you can claim and no residency or age rule; the contract is with 1GLOBAL, with Heinemann only the entry point, and any top-up after the free allowance is paid at 1GLOBAL prices.'
 steps_en:
-- Open https://www.heinemann-shop.com/en/global/esim/ on your phone and scan the QR code with the camera, or on an iPhone tap the activation button on the page
+- Open the offer link on your phone and scan the QR code with the camera, or on an iPhone tap the activation button on the page
 - The SIM manager opens by itself; follow the prompts to add the eSIM and set it as the line for mobile data
 - The 3-day clock starts at setup; on arrival turn on data roaming and the 200 MB is ready, stopping when used up with no charge
 - Heinemann says an SMS arrives with a link to check usage and add data (topping up is your own choice and never automatic)

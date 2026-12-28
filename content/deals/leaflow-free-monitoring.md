@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 需注册Leaflow账号；监控Agent只支持Debian 13+/Ubuntu 24.04+的x86_64机器；被动采集要在主机放行10050端口；免费额度上限官方未公布。
 steps:
-- 打开leaflow.net注册账号（免绑卡），进console.leaflow.net
+- 打开活动链接注册账号（免绑卡），进console.leaflow.net
 - 在监控里登记主机，选主动上报并复制Agent配置到机器上执行
 - 按机器实际装的服务勾选对应模板（Docker/Nginx/GPU等）
 - 加网页检查与告警通知人，需要对外时绑定自有域名发布状态页
@@ -36,7 +36,7 @@ conditions_en: Register a Leaflow account; the monitoring agent supports only x8
 risk_en: A free SaaS from a mainland Chinese vendor whose free-tier limits and long-term policy are unpublished; Fleet's automatic sudo review is explicitly billed by model API usage, so do not enable it by default; monitoring data sits with the vendor; a machine must stay online to run the agent.
 body_en: Leaflow's monitoring product page states that host monitoring, URL checks and alerts, SLO and error-budget tracking and public status pages cost nothing, and that hosts do not need to open any inbound port. The agent runs in push mode by default (the first reading usually appears within a minute) or pull mode (port 10050 must be open); templates cover CPU, memory, disk and network, systemd, Docker, Nginx, PHP-FPM, certificate expiry, S.M.A.R.T., NVIDIA GPUs, ICMP and Proxmox VE. URL checks run every 60 seconds by default and can validate status codes, body keywords, redirects and response time across multi-step sessions that share a session. Status pages can be bound to your own domain, and the vendor's launch post on NodeLoc adds that DNS and the Fleet machine fleet are not charged separately and that signup needs no card.
 steps_en:
-- Sign up at leaflow.net without a card and open console.leaflow.net
+- Sign up at the offer page without a card and open the offer link
 - Register the host under monitoring, choose push mode and run the generated agent command on the machine
 - Tick the templates for what the machine actually runs (Docker, Nginx, GPU and so on)
 - Add URL checks and alert recipients, then bind your own domain if the status page should be public

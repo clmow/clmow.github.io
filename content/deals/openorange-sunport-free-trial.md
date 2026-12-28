@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: '注册可用 Google、GitHub、Apple 或邮箱；开始试用要再验证一次账号，方式可选 GitHub、Apple、X 或银行卡，官方写明这一步不收费、也不用绑卡；试用含「一组官方模型 + 联网搜索」的额度，额度数值和试用时长官方都没公布；试用期的 agent / service VM 跑在 OpenOrange 自有容量上、用试用档规格、没有公网 IP；买任意金额的充值才解锁更大机器、公网 IP、专属 iMessage 号码和其余模型（Models 页把非试用模型标为 Not in trial）；自带 Key 走你自己的账单，OpenOrange 对这些调用不计费。'
 steps:
-- 到 app.openorange.ai 用 Google / GitHub / Apple 或邮箱注册
+- 到活动页用 Google / GitHub / Apple 或邮箱注册
 - 在 Settings 里验证账号（GitHub、Apple、X 或银行卡，官方写明免费、免绑卡），试用随即开始
 - 进 Chat 找 Clem 或直接建 agent，先用官方提供的模型和联网搜索额度
 - 想用更多模型或大机器，去 Billing 充值（任意金额即可解锁）
@@ -46,7 +46,7 @@ conditions_en: 'Sign up with Google, GitHub, Apple or email, then verify the acc
 risk_en: 'Neither the credit amount nor the trial length is published, so do not plan around a fixed free period; the trial covers only some of the provided models, with the rest marked Not in trial; trial VMs sit in a private network with no public IP, so this is not a public server; the docs offer VMs and machines but no GPU machine; new Sunports keep model request and response text for 14 days by default, adjustable to 7, 14, 30 or 90 days or none, and clearing is not immediate, so keep sensitive content out; when the balance hits zero the provided models and web search pause while your own keys keep working, which makes this a credit-limited trial rather than a permanently free VPS.'
 body_en: 'OpenOrange sells a hosted workspace called a Sunport, and its pricing page describes the entry path plainly: sign up with Google, GitHub, Apple or email, then verify the account with GitHub, Apple, X or a card, at no charge, and the Sunport starts on a free trial. The trial gives credit for a set of the models OpenOrange provides plus web search, running on small machines inside a private network. Three limits matter. The credit amount and the trial length are not published. Only some models are in the trial, with the rest marked Not in trial until any top-up. And trial VMs have no public IP, so the workspace is for agents and chats rather than for hosting anything public, and the docs offer VMs without a GPU machine. Calls on your own provider keys are billed by that provider and cost nothing here, which keeps the Sunport usable after the balance runs out, when the provided models and web search pause. New Sunports also keep model request and response text for 14 days by default, adjustable by an administrator, so treat it as a workspace for work you would not mind logging.'
 steps_en:
-- Sign up at app.openorange.ai with Google, GitHub, Apple or email
+- Sign up at the offer page with Google, GitHub, Apple or email
 - Verify the account in Settings with GitHub, Apple, X or a card, which the pricing page says is free and needs no card, and the trial starts
 - Open Chat, ask Clem or create an agent, and use the provided models and web search credit
 - Top up any amount on Billing to unlock more models, bigger machines and public IPs

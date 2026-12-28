@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 免费档只给前200个注册账号，350credits须60天内用完；免绑卡；credits用尽后要买$12起的包；Claude Code集成仅付费档可用。
 steps:
-- 打开klistra.ai注册账号（不用绑卡），确认账户里到账350credits
+- 打开活动链接注册账号（不用绑卡），确认账户里到账350credits
 - 新建项目，按场景写清分镜规格（画面、时长、素材、字幕）
 - 先出一版成片预览，改稿时只改规格里要变的那处再重新渲染
 - 导出需要的尺寸，60天内用完额度；用尽后按包购买
@@ -44,7 +44,7 @@ conditions_en: The free plan covers only the first 200 signups and the 350 credi
 risk_en: Only 200 free seats exist and they opened on 18 November, so they may already be gone; it is a one-person project with no SLA and the output quality is not independently verified; generated clips are expensive at 15-60 credits, so heavy use means buying packs; credits cannot be withdrawn; Chinese interface and Chinese copy support are unverified.
 body_en: 'Klistra is a one-developer AI motion design and video studio: you write a scene-by-scene specification, then a builder agent renders it, and an edit changes only the part of the spec that moved. Everything is billed in credits, with a first version costing about 50-150, a round of changes 20-150, rendering 15 seconds in three sizes 2-5, a generated clip 15-60, and a picture, voiceover or music track 1-5. The free plan gives 350 credits, enough for one 15-20 second video and requires no card; Pro is $25 a month ($20 billed yearly) with 600 credits a month that roll over once, and the Claude Code integration is paid-plan only.'
 steps_en:
-- Sign up at klistra.ai without a card and confirm the 350 credits land in the account
+- Sign up at the offer page without a card and confirm the 350 credits land in the account
 - Create a project and write the scene specification (visuals, timing, assets, captions)
 - Render a first version, then edit only the part of the spec you want changed and render again
 - Export the sizes you need and use the credits within 60 days; buy a pack after that

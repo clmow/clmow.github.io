@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 三步领 .xyz：注册免费账户（送 1,000 AI 额度、不用绑卡）→用 Linkraft AI 生成网站预览（不用发布上线）→在预览页点「领取优惠券」，结账用券首年 $0；只限非溢价、非保留的标准注册域名，溢价域名不参与免费；每人每种券限一张，不可转让、不可叠加；.xyz 官方标价注册 $0.87，第一年后按 NamesLink 标准价续费（第三方比价 2026-12-11：$14.35/年）；分享券要在公开社区发帖并把链接提交人工审核，通过后 $2.99 买 .com 首年（原价 $11.65），已删除或私密的帖子不算。
 steps:
-- 在 nameslink.com 注册免费账户，领 1,000 AI 额度，全程不用绑卡
+- 在活动页注册免费账户，领 1,000 AI 额度，全程不用绑卡
 - 用这额度让 Linkraft AI 生成一个网站预览，网站不用发布上线
 - 在预览页点「领取优惠券」，结账时用券，.xyz 域名首年 $0 到手
 - 想再拿 .com：把活动发到公开社区，在预览页填入帖子链接等审核，通过后 $2.99 买首年
@@ -46,7 +46,7 @@ conditions_en: 'Three steps for .xyz: create a free account (1,000 AI credits, n
 risk_en: 'The $0 first year is a hook: renewal follows list price, put at $14.35 a year by a third party on 2026-12-11; auto-renew is pre-ticked at checkout, a third-party test; the registrar was founded in 2025 and rates 3.2 on Trustpilot, so keep no important domain there.'
 body_en: 'NamesLink is an ICANN-accredited registrar (IANA ID 4587) set up in Hong Kong in 2025, and it is giving domains away to draw people into its own Linkraft AI website builder. Sign up for a free account and you get 1,000 AI credits with no card and no purchase, use them to have Linkraft AI generate a website preview, and the preview page carries a "claim coupon" button: take the coupon, apply it at checkout, and a .xyz domain is $0 for the first year against a list price of $0.87, though only standard, non-premium and non-reserved names qualify, with premium names excluded. The site never has to be published, and NamesLink says most people finish the three steps in under ten minutes. The other route is sharing: post the campaign in a public community such as X, LinkedIn, Reddit, GitHub, Juejin, Zhihu, V2EX or Linux.do, submit the post link for manual review, and a $2.99 .com coupon (normally $11.65) comes back for year one. Each customer gets one coupon of each kind, they cannot be transferred or stacked, and deleted or private posts do not qualify. The domain arrives with free WHOIS privacy, free SSL and DNS, renews at NamesLink standard price (third-party trackers put .xyz at $14.35 a year on 11 December 2026), and NamesLink says the checkout shows the renewal price before you confirm and sends a reminder ahead of the renewal date.'
 steps_en:
-- Create a free account at nameslink.com and collect the 1,000 AI credits; no card is needed at any point
+- Create a free account at the offer page and collect the 1,000 AI credits; no card is needed at any point
 - Have Linkraft AI generate a website preview with those credits; the site does not need publishing
 - Click "claim coupon" on the preview page and apply it at checkout for a .xyz domain at $0 for the first year
 - For the .com as well, post the campaign in a public community, paste the post link into the preview page and wait for review, then buy year one at $2.99

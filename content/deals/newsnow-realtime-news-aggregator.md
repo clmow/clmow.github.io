@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 官方站直接看；自部署需 GitHub 账号与 Cloudflare Pages／Vercel，登录同步要自建 GitHub App；免费部署有平台额度与缓存限制；抓取源可能随时失效，需自行维护。
 steps:
-- 先打开 newsnow.busiyi.world 试用
+- 先打开活动链接，试用
 - 要自部署就 fork newsnext/newsnow，导入 Cloudflare Pages 或 Vercel
 - 构建命令填 pnpm run build，输出目录 dist/output/public
 - 需要 GitHub 登录同步就建 GitHub App，把回调设为 https://你的域名/api/oauth/github
@@ -43,7 +43,7 @@ conditions_en: The official site needs nothing; self-hosting needs a GitHub acco
 risk_en: Both the official site and self-hosting depend on third-party news sources, so a dead source empties its section. Free hosting is subject to quotas and cold starts. Keep the GitHub App secret safe. The author has announced a next-generation NewsNext, so APIs and structure may change.
 body_en: 22,640 stars under the MIT license, moved from ourongxing/newsnow to newsnext/newsnow. It offers a real-time trending feed, a clean reading UI, GitHub OAuth login that syncs your sources, a 30-minute default cache that logged-in users can force-refresh, adaptive scraping (minimum 2 minutes) based on each source to reduce IP bans, and an MCP server (npx newsnow-mcp-server). To self-host, fork the repo and import it into Cloudflare Pages or Vercel with build command pnpm run build and output directory dist/output/public; for login sync, create a GitHub App and fill in the Client ID and secret.
 steps_en:
-- Try it first at newsnow.busiyi.world
+- Try it first at the offer page
 - To self-host, fork newsnext/newsnow and import it into Cloudflare Pages or Vercel
 - Set the build command to pnpm run build and the output directory to dist/output/public
 - For GitHub login sync, create a GitHub App with the callback https://your-domain/api/oauth/github

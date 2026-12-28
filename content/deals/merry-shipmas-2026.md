@@ -26,7 +26,7 @@ start: '2026-12-12'
 end: '2026-12-19'
 conditions: 在活动页注册即可参加，线上场免费、全球可报；线下场次按城市页面单独报名；作品须在12/19 23:59 PT前提交；评委与提交细则官方尚未公布。
 steps:
-- 打开 luma.com/26pn0mh3 报名线上场；要进线下场就选旧金山/纽约/伦敦/班加罗尔的城市页
+- 打开活动链接，报名线上场；要进线下场就选旧金山/纽约/伦敦/班加罗尔的城市页
 - 报名后按邮件或活动页拿参与链接，进线上频道
 - 12/12–19 做出能跑的产品，边做边找第一批用户
 - 12/19 23:59 PT 前按活动页说明提交
@@ -44,7 +44,7 @@ conditions_en: Register on the event page to take part; the online edition is fr
 risk_en: The $100 in OpenAI API credits is promised to every builder who joins, but the page does not say how or when they are delivered, so treat it as an unconfirmed perk; the $1,000 and $500 prizes are Nebius Token Factory credits for the top two only; judges, submission rules and extra prizes are still to be announced.
 body_en: 'Merry Shipmas is NERDCONF''s Christmas hackathon: it opens online on 12 December and runs to 19 December, 23:59 PT, with in-person days in San Francisco, Bangalore and London on the 12th and New York on the 14th. The brief is to ship something built with AI and find your first real users within seven days. Sponsors are OpenAI, Lovable, Nebius, Linq, Shelled AI and Luxor. The $1,500 prize pool goes to the top two in Nebius Token Factory credits; what every entrant gets is $100 in OpenAI API credits, enough to get a prototype running.'
 steps_en:
-- Register for the online edition at luma.com/26pn0mh3, or pick the San Francisco, New York, London or Bangalore page for an in-person day
+- Register for the online edition at the offer page or pick the San Francisco, New York, London or Bangalore page for an in-person day
 - Take the joining link from the confirmation or the event page and enter the online channel
 - Build something that runs between 12 and 19 December, and put it in front of your first users as you go
 - Submit as the event page describes before 19 December, 23:59 PT

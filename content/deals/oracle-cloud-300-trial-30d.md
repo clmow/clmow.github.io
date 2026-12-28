@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 一张实体信用卡/可当信用卡用的借记卡（预付卡与虚拟卡不收）；真实联系方式；每个自然人限一个免费账号；$300只在部分国家发放。
 steps:
-- 到 oracle.com/cloud/free 点开始免费试用，选所在国家可用的区域
+- 到活动页点开始免费试用，选所在国家可用的区域
 - 填邮箱与手机验证，绑实体卡完成身份核验（会有临时授权冻结）
 - 进入OCI控制台，在额度面板确认US$300与到期日
 - 30天内把要试的服务跑完；不打算付费就不要升级PAYG，Always Free会保留
@@ -36,7 +36,7 @@ conditions_en: A physical credit card or a debit card that works like one (no pr
 risk_en: Arm Ampere A1 instances in popular regions are often out of capacity, a long-standing community complaint; the $300 credit is limited to select countries; trial resources are reclaimed after 30 days without an upgrade; multiple accounts get suspended; virtual or prepaid cards are rejected.
 body_en: 'Oracle Cloud Free Tier gives a new account US$300 of credit to spend on all eligible OCI services, generative AI included, for 30 days, alongside the Always Free services that never expire; the trial ends when the credit is used up or the 30 days pass, whichever comes first. After 30 days, an account that does not move to Pay As You Go keeps its Always Free resources but loses the trial ones. Sign-up needs a physical credit card, or a debit card that works like a credit card: prepaid cards, virtual cards and PIN debit cards are explicitly not accepted. The card is used for identity verification and may carry a temporary authorisation hold for a few days, with no actual charge. The FAQ allows one free or trial account per person, prohibits multiple accounts, and warns that accounts idle for 30 days or more may be treated as abandoned.'
 steps_en:
-- Open oracle.com/cloud/free and start the free trial in a region available for your country
+- Open the offer link and start the free trial in a region available for your country
 - Verify your email and phone number and add a physical card for identity checks
 - In the OCI console confirm the US$300 balance and its expiry date
 - Use what you want to test within 30 days; stay on Free Tier rather than upgrading if you do not want to pay, so Always Free remains

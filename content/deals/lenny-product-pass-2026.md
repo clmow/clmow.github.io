@@ -18,8 +18,8 @@ start: '2026-07-28'
 end: ''
 conditions: 须订阅Annual（$200/年）或Insider（$400/年），月付不参与；用订阅邮箱领取，接受条款后订阅费不可退；每个产品单独领取、各有截止与门槛，多数仅限该产品新客；取消或退款后码被收回；禁转售、共享与重复注册。
 steps:
-- 在 lennysnewsletter.com 选 Annual $200 或 Insider $400 年付
-- 用订阅邮箱登录 lennysproductpass.com 并接受条款（接受后不可退款）
+- 在活动页选 Annual $200 或 Insider $400 年付
+- 用订阅邮箱打开活动链接，并接受条款（接受后不可退款）
 - 在后台逐个领取要用的产品码，先抢 Cursor Pro、Google AI Pro 这类热门码
 - 到对应品牌官网兑换，免费期从兑换当天开始算
 risk: 标题里的 $40,000 含企业席位，个人用不到；新客限制会把已付费的常用工具排除；接受条款后订阅费不退；码在退订后失效；热门产品会领完；$200 档只有部分产品且先到先得；合集每半年轮换。
@@ -36,8 +36,8 @@ conditions_en: Requires the $200 annual or $400 Insider plan; monthly plans do n
 risk_en: The $40,000 figure includes enterprise seats an individual will not use; the new-customer rule excludes tools you already pay for; the subscription fee is not refundable after accepting terms; codes die with the subscription; popular products run out; the $200 tier covers only part of the collection on a first-come basis; the collection rotates every six months.
 body_en: An annual Lenny's Newsletter subscription at $200, or Insider at $400, unlocks 34 tools free for a year or at a steep discount in two tiers; log in with the same email and claim each product separately, monthly plans excluded. The claimed $40,000+ value is mostly enterprise seats such as PostHog Scale ($16,500) and Intercom Fin ($7,140). Insider adds Cursor Pro ($240 a year), Google AI Pro ($240), Supabase Pro ($300), Canva Business ($200), ElevenLabs Creator ($264), Gamma, Lovable, n8n cloud and 40% off Stripe Atlas, over $1,200 together; the annual tier shares Granola, Linear, Notion Business, Framer, Replit, Railway, Mobbin and Runway, about 16 per round, first come first served.
 steps_en:
-- Pick Annual at $200 or Insider at $400 on lennysnewsletter.com
-- Sign in to lennysproductpass.com with the subscribing email and accept the terms (no refund afterwards)
+- Pick Annual at $200 or Insider at $400 on the offer page
+- Sign in on the offer page with the subscribing email and accept the terms (no refund afterwards)
 - Claim the codes you want from the dashboard, starting with in-demand ones like Cursor Pro and Google AI Pro
 - Redeem each code on the partner's site; the free year starts on the day you redeem it
 source_en: Official lennysproductpass.com terms and FAQ read on November 21, 2026, plus Lenny's Newsletter launch post of July 28, 2026 (tiers, 34-product list) and the 2Libra thread of November 20, 2026

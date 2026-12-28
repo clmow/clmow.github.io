@@ -18,7 +18,7 @@ start: '2026-12-04'
 end: '2026-12-08'
 conditions: 需 OpenRouter 账号与 API Key；匿名预览期免费，官方可随时结束或改价；数据可能被提供方留存（不用于训练），别放敏感代码。
 steps:
-- 在 openrouter.ai 选模型 stealth/tinsel-alpha
+- 在活动页选模型 stealth/tinsel-alpha
 - 用现有 OpenRouter Key 调 /chat/completions
 - 长任务交给大模型规划、它只跑单步
 - 随时看模型页，标价变 Free 结束就不能用了
@@ -35,7 +35,7 @@ conditions_en: An OpenRouter account and API key are needed; it is free during t
 risk_en: A stealth model can disappear or change price without notice; prompts and completions are retained; mainland China IPs were rejected in third-party tests; throughput is low at around 12 seconds of latency, so it is no daily driver.
 body_en: 'Tinsel Alpha (model ID stealth/tinsel-alpha) is a stealth model on OpenRouter pitched as a small model for high-volume coding and tool use: the price is Free, input and output are both $0, the context is 1.0M and it was released on 4 December 2026. OpenRouter says it is offered free to gather feedback, that prompts and completions may be retained by the provider but are not used for training, and the Stealth Model Terms cover the rest. Measured throughput is about 15 tok/s at roughly 12 seconds of latency, so it suits single steps rather than heavy lifting. It was retired on 8 December 2026: stealth/tinsel-alpha is gone from OpenRouter''s models API, and the page now says it was developed and operated by Meta and revealed to be Muse Ember 1.1, which OpenRouter itself calls an early version; to keep using that model, the Muse Ember 1.1 free API entry on this site covers meta/muse-ember-1.1:free, free until 15 December 2026.'
 steps_en:
-- Pick the model stealth/tinsel-alpha on openrouter.ai
+- Pick the model stealth/tinsel-alpha on the offer page
 - Call /chat/completions with your existing OpenRouter key
 - Let a larger model plan the work and use this one for single steps
 - Recheck the model page; when the price stops being Free it is over

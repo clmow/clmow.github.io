@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 邮箱注册后在控制台免费建 Key，免绑卡；每 Key 30 次/分且两次请求间隔 ≥2 秒，超限 429；无日额度上限；仅 ganymede-1.1 公布 1M 上下文与 16K 输出，其余模型上下文未公布；后续新模型可能改为收费。
 steps:
-- 在 chat.merkium.nl 注册账号并登录
+- 在活动页注册账号并登录
 - 打开 Console 的 API 页，创建 Key 并保存到环境变量
 - 把 OpenAI 兼容客户端的 base_url 设为 https://chat.merkium.nl/api/v1
 - 先用 ganymede-1.1 发一条测试请求，脚本里按 2 秒间隔排队避开 429
@@ -44,7 +44,7 @@ conditions_en: Register with an email and create a free key in the Console; no c
 risk_en: 'A Dutch personal project (Afonso Faro, not yet a company) with no SLA and no paid fallback, suitable for tests but not production; apart from ganymede-1.1 no context window is published; the 30-a-minute cap needs its own queue, so no concurrency.'
 body_en: ganymede-1.1 (780B MoE with 20B active, 1M context, 16,384 output, tool calling and streaming) plus pluto-1.2-flash and pro, pluto-1.1-flash and pro, and ceres-1.0 and pro are all free permanently; the site states this is not a trial, never expires and needs no credit card. The API is OpenAI-compatible at https://chat.merkium.nl/api/v1 and keys are free in the Console at chat.merkium.nl. Each key is limited to 30 requests a minute, enforced as one request every two seconds, with a 429 and Retry-After when exceeded, and no daily cap is published. The other six models publish output limits of 900 to 4,096 tokens but no context window. The provider says future models may be paid while these seven stay free, and that conversations are not used for training.
 steps_en:
-- Register at chat.merkium.nl and sign in
+- Register at the offer page and sign in
 - Open the API tab of the Console, create a key and store it in an environment variable
 - Point an OpenAI-compatible client's base_url at https://chat.merkium.nl/api/v1
 - Send a test request to ganymede-1.1 and space scripted calls two seconds apart to avoid 429

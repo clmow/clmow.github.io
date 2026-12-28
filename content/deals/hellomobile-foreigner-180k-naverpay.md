@@ -43,7 +43,7 @@ end: ''
 conditions: 须有外国人登录证且滞留30天以上，加本人名义的韩国信用卡/借记卡与简便认证App；促销码须在自助开通时填，事后补不了；Naver Pay分6个月发放，中途解约可能停发；好友推荐9万韩元须通过推荐链接加入。
 steps:
 - 在直营店、便利店或 Coupang 买 Hello Mobile 的 USIM / eSIM
-- 进 direct.lghellovision.net 选 월 15,900원 이상 档位，填促销码自助开通
+- 打开活动链接选 월 15,900원 이상 档位，填促销码自助开通
 - 完成简便认证 + 外国人登录证 + 本人名义卡验证
 - 开通后在活动页登记收款，Naver Pay 会按月发放
 - 想再省 9 万韩元就从好友推荐链接进入开通
@@ -62,7 +62,7 @@ risk_en: An Alien Registration Card is mandatory, so short-stay tourists cannot 
 body_en: The foreigner-only Data Speed USIM 7GB plan costs 22,900 won a month (7GB fast plus unlimited 3Mbps) and a store promotion adds 15GB a month (10GB for the launch plus 5GB from a friend referral). Self-activating any plan of 15,900 won or more with the promo code gives everyone 180,000 won of Naver Pay (30,000 a month for six months), and joining through a friend's referral link adds 90,000 won (15,000 a month for six months), up to 270,000 won. USIM and eSIM activation fees are waived, and cards bought at convenience stores or Coupang activate online.
 steps_en:
 - Buy a Hello Mobile USIM or eSIM at a direct store, convenience store or Coupang
-- Go to direct.lghellovision.net, pick a plan of 15,900 won or more and enter the promo code
+- Open the offer link, pick a plan of 15,900 won or more and enter the promo code
 - Pass simple authentication, the Alien Registration Card check and your own-name card check
 - Register for the payout after activation so Naver Pay arrives monthly
 - Join through a friend's referral link to add another 90,000 won

@@ -21,7 +21,7 @@ platform_requirement:
 - web
 conditions: 个人 Google 账号并接受 Maps Demo 项目条款；每个账号同一时间只能有一个 Demo 项目；只覆盖官方支持清单里的 API 与功能，UGC 照片和评论不在内；每天每个 API 100 次，额度官方可随时调整；只许测试与原型，生产使用被条款禁止，也没有 SLA。
 steps:
-- 用个人 Gmail 登录，打开 developers.google.com/maps/demo-key，点 Get a Demo Key
+- 用个人 Gmail 登录，打开活动链接，点 Get a Demo Key
 - 接受 Maps Demo 项目条款，key 当场显示，同时会收到一封说明邮件
 - 把 key 当普通 API key 用：写进环境变量或项目 secret，只调用支持清单里的 API
 - 在 AI Studio Build 里做地图应用时点 Enable Google Maps，会自动发 key 并注入 GOOGLE_MAPS_PLATFORM_KEY
@@ -41,7 +41,7 @@ conditions_en: A personal Google account and acceptance of the Maps Demo Project
 risk_en: 'Each API gets only 100 calls a day, which one debugging session can burn, and overage waits for the next day; the terms say the allowance can be changed or zeroed and the demo project stopped at any time with no SLA; testing only, as production use breaks the terms; one demo project per account.'
 body_en: 'The Maps Demo Key is Google''s way to try Google Maps Platform without a billing account: a personal @gmail.com account, no card, and 100 requests a day to each supported API. It covers the Maps JavaScript API (2D and 3D maps with satellite and terrain views, markers and info windows, custom styles, the Places UI Kit, drawing tools and the Place class), Places API (New), Geocoding API v4, Compute Routes, the Weather API and the Maps Experience agent tools, but not user-generated photos or reviews, and not Route Optimization, Solar or Nav Connect. When the daily limit is reached usage pauses until the next day with no risk of charges, though Google may change or zero the limits at any time. Inside AI Studio, a geospatial prompt brings up an Enable Google Maps card that provisions a demo key and injects it into the project''s secrets as GOOGLE_MAPS_PLATFORM_KEY. Production use is prohibited; to go live, add a billing account to the project or create a standard key with billing.'
 steps_en:
-- Sign in with a personal Gmail, open developers.google.com/maps/demo-key and select Get a Demo Key
+- Sign in with a personal Gmail, open the offer link and select Get a Demo Key
 - Accept the Maps Demo Project terms; the key is displayed at once and an email explains how to retrieve it
 - Use the key like any API key, in an environment variable or project secret, and only against the supported APIs
 - Building a map app in AI Studio — click Enable Google Maps and the key is provisioned and injected as GOOGLE_MAPS_PLATFORM_KEY

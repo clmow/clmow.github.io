@@ -18,7 +18,7 @@ start: '2026-11-20'
 end: ''
 conditions: 官方口径仅新用户首年免费；需在结账页填码newuser；二级域名二级市场转卖与成人内容等违规用途会被停。
 steps:
-- 打开 customer.l53.net 注册账号（建议海外 IP + 美国地址信息）
+- 打开活动链接，注册账号（建议海外 IP + 美国地址信息）
 - 进 Order → Domain Registration，搜索想要的 .ggff.net 前缀
 - 周期选 1 Year
 - 结账页 Apply Promo Code 输入 newuser，确认 Total 变为 $0.00
@@ -37,7 +37,7 @@ conditions_en: Officially new users only, first year free; enter code newuser at
 risk_en: After the free first year the domain renews at $0.99–2.99 a year and is reclaimed if not renewed; the old 2-year code has no official backing, so do not count on it; free domains carry little weight and are unsuitable for a main site.
 body_en: 'Official site read on 2026-11-26: third-level domains such as .ggff.net, jjjj.org and jjj.gg are free for the first year, with the site stating New user can use coupon ''newuser'' for free first year!; renewal is $0.99–2.99 a year and free WHOIS privacy is included. The Black Friday free 2-year code kxu26bf8k2y from the 11-21 source post no longer appears anywhere on the official site, so this entry follows the first-year-free newuser code; you can still try the 2-year code at checkout.'
 steps_en:
-- Open customer.l53.net and register an account (overseas IP and US address recommended)
+- Open the offer link and register an account (overseas IP and US address recommended)
 - Go to Order, then Domain Registration, and search for the .ggff.net prefix you want
 - Set the registration term to 1 Year
 - Enter newuser in the Apply Promo Code field at checkout and confirm the total becomes $0.00

@@ -18,7 +18,7 @@ start: '2026-11-30'
 end: ''
 conditions: 仅首个计费周期享7折，续费按原价；NAT共享IPv4、只给固定数量端口，不是独立IP全端口；价格不含VAT与支付网关费；兑换次数与截止官方未公布。
 steps:
-- 打开 natvps.cc 点 Deploy a server，机房选 US Tampa／Lithuania Vilnius／Finland
+- 打开活动链接，点 Deploy a server，机房选 US Tampa／Lithuania Vilnius／Finland
 - 档位选 NAT-256 或更高，计费周期选年付
 - 结算页填入 promo code CM30，确认首期金额已减 30%
 - 开通后核对可用端口与反代规则，先小额试用再续费
@@ -36,7 +36,7 @@ conditions_en: Discount applies to the first billing cycle only, renewals at lis
 risk_en: Shared NAT addressing with a fixed port count rules out anything needing a dedicated IPv4, all ports or wide UDP; the discount is first cycle only and renewals revert to list price; a young 2026 vendor with little track record; the code's quota and deadline are undocumented, so it may stop early; VAT and gateway fees push the real price up.
 body_en: natvps.cc's Cyber Monday offer takes 30% off the first billing cycle of every in-stock NAT LXC VPS with code CM30, renewals returning to list price. The entry NAT-256 tier is 1 vCPU / 256MB / 5GB NVMe / 250GB monthly traffic with 20 NAT ports plus 80 and 443 reverse proxy, normally $7.50 a year and $5.25 with the code; Tampa and Finland add IPv6 /80 while Lithuania does not. Shared AMD Radeon AI PRO R9700 GPU plans and 43 game servers take the same code. Prices exclude VAT and payment-gateway fees.
 steps_en:
-- Open natvps.cc and click Deploy a server, choosing Tampa, Vilnius or Finland
+- Open the offer link and click Deploy a server, choosing Tampa, Vilnius or Finland
 - Pick NAT-256 or higher and set annual billing
 - Enter CM30 at checkout and confirm the 30% reduction
 - Check which ports and reverse-proxy rules you get before renewing

@@ -23,7 +23,7 @@ start: '2026-05-21'
 end: ''
 conditions: 英国居民；首次获得Nationwide转户奖（自2021年起未拿过，单独/联名各限一次）；换入账户须非Nationwide/Virgin Money；28天内完成整体转户并带2个有效直扣；31天内存£1,000+刷1笔；持有Nationwide活期账户最多3个。
 steps:
-- 在 nationwide.co.uk 申请 FlexAccount（或 FlexDirect/FlexPlus），申请时选择转户并同意关闭旧账户
+- 在活动页申请 FlexAccount（或 FlexDirect/FlexPlus），申请时选择转户并同意关闭旧账户
 - 确认旧账户上的 2 个 Direct Debit 随转户迁移，28 天内完成
 - 31 天内往新账户存入 £1,000，并用借记卡消费至少一笔
 - 满足条件后 10 天内查收 £175（对账单显示 Switching Offer）
@@ -40,7 +40,7 @@ conditions_en: UK residents; a first Nationwide switch bonus since 2021, one eac
 risk_en: The full switch, including closing the old account, must complete within 28 days — partial or manual switches don't count; the 2 Direct Debits must already be active on the old account; anyone who has had a Nationwide switch bonus since 2021 can't get another; the bank can end the offer at any time.
 body_en: Switch to a new or existing FlexDirect, FlexAccount or FlexPlus with CASS from a non-Nationwide, non-Virgin Money account, bringing at least two active Direct Debits with it, within 28 days of opening or of telling the bank you want to switch into an existing account. Within 31 days deposit £1,000+ and make at least one Nationwide debit card purchase (gambling, crypto, cash withdrawals and transfers do not count; Apple and Google Pay do), and £175 arrives within 10 days.
 steps_en:
-- Apply for FlexAccount (or FlexDirect/FlexPlus) at nationwide.co.uk and choose to switch, agreeing to close the old account
+- Apply for FlexAccount (or FlexDirect/FlexPlus) at the offer page and choose to switch, agreeing to close the old account
 - Confirm the 2 Direct Debits on the old account move across within 28 days
 - Deposit £1,000 into the new account and make at least one debit-card payment within 31 days
 - Look for the £175 within 10 days of qualifying (it shows as Switching Offer on the statement)

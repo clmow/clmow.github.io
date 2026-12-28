@@ -47,7 +47,7 @@ start: ''
 end: ''
 conditions: 官网免费 SIM 页在线下单，卡 0€、运费 0€，只寄德国地址；免费通道只有实体卡，eSIM 只随付费套餐；激活前要在线或用经销商做实名登记，任何国家护照都可以；激活后拿到号码，但必须订套餐或充值才能通话、发短信、上网，连被叫也需要；180 天不使用或不充值会销号（先给 30 天预警）；充值余额 90 天后作废；结算页有支付方式区块，0€ 单是否强制绑卡未验证。
 steps:
-- 打开 lycamobile.de 的免费 SIM 页，选「Ich will nur eine kostenlose SIM-Karte」下单
+- 打开活动链接，免费 SIM 页，选「Ich will nur eine kostenlose SIM-Karte」下单
 - 填德国收货地址，按页面提示走结算（0€ 单可能要填支付方式，未验证是否强制）
 - 收卡后到官网 SIM 登记页或用经销商做实名，插卡开机即激活拿到号码
 - 想真正使用，先在官网订一个套餐或充值，否则打电话、短信、上网与被叫都不通
@@ -64,7 +64,7 @@ highlight_en: 'The official free-SIM page shows a card for EUR 0 with EUR 0 ship
 regions_en: '[DE] A German +49 number on the O2 network with EU roaming included; the card is posted only to German addresses'
 conditions_en: 'Order on the official free-SIM page for EUR 0 with free shipping, to a German address only; the free route is a physical SIM and eSIM comes only with a paid plan; before activation the card must be registered online or with a dealer, which any country''s passport can do; after activation the number exists but a plan or top-up is needed for calls, texts and data, and even for incoming calls; 180 days without use or a top-up deactivates the SIM after a 30-day warning; topped-up credit expires after 90 days; the checkout shows a payment section and whether the EUR 0 order forces a card on file is unverified.'
 steps_en:
-- Open the free-SIM page on lycamobile.de and choose the free SIM only option
+- Open the free-SIM page on the offer page and choose the free SIM only option
 - Enter a German delivery address and go through checkout, where a EUR 0 order may still ask for a payment method
 - Register the card online or with a dealer once it arrives, insert it and switch on to activate the number
 - To use it at all, order a plan or top up first, otherwise calls, texts, data and incoming calls stay dead

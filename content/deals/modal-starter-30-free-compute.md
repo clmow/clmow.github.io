@@ -28,7 +28,7 @@ conditions: 需注册并绑定支付方式；$30 只覆盖 compute，Model API �
 steps:
 - 用 GitHub／Google 注册 modal.com，绑定支付方式
 - pip install modal 并运行 modal setup 完成授权
-- 跑示例或到 modal.com/playground 直接开 GPU
+- 跑示例或到活动页直接开 GPU
 - 在工作区设 budget 上限，防止超额
 risk: 必须绑卡，超额会自动扣费；$30 不含 Model API 的 token 费用；免费额度不结转（官方未说明）；GPU 库存紧张时排队；忘记设 budget 容易超支。
 source: Modal 官方定价页
@@ -43,9 +43,9 @@ conditions_en: Sign up and add a payment method; the USD 30 covers compute only,
 risk_en: A card is mandatory and overages are charged automatically. The USD 30 does not cover Model API tokens. Unused credit does not roll over, though this is not stated officially. GPU stock can queue. Without a budget you can overspend easily.
 body_en: 'The pricing page states that Starter includes USD 30 of compute a month (GPUs, CPUs and memory all count) with no monthly fee, and you pay only for what exceeds it. It includes 3 seats, 250 containers, 10 concurrent GPUs and 1TiB of free egress a month. Per-second prices: T4 USD 0.00015/s (about USD 0.54/hour), L4 about USD 0.74, A100 80GB about USD 2.69, H100 about USD 4.29 and B200 about USD 7.49. Model APIs bill per token from the first request and are not covered by the USD 30. A payment method is required, and the docs do not say whether unused credit rolls over.'
 steps_en:
-- Sign up at modal.com with GitHub or Google and add a payment method
+- Sign up at the offer page with GitHub or Google and add a payment method
 - pip install modal and run modal setup to authenticate
-- Run a sample or open a GPU directly at modal.com/playground
+- Run a sample or open a GPU directly at the offer page
 - Set a workspace budget so you cannot overspend
 source_en: Modal official pricing page
 ---

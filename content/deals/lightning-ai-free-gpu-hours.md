@@ -23,7 +23,7 @@ start: ''
 end: ''
 conditions: 免费档免绑卡，注册即可开 1 个 CPU Studio；存储只有前 10GB 免费，超出 $0.10/GB/月；免费档持久存储总上限官方两页不一致（定价页 50GB、计费 FAQ 200GB），以工作区实际显示为准；免费 Studio 每 4 小时重启一次；GPU 实例按小时计费，不在免费范围。
 steps:
-- 打开 lightning.ai 注册（邮箱即可，不用绑卡）
+- 打开活动链接，注册（邮箱即可，不用绑卡）
 - 新建一个 Studio，选 CPU 实例
 - 在浏览器里的 VS Code / JupyterLab 写代码，文件存在存储里（前 10GB 免费）
 - 注意每 4 小时会重启一次，长任务先存 checkpoint
@@ -42,7 +42,7 @@ conditions_en: No card for the free tier, one CPU Studio per account; only the f
 risk_en: Only the first 10GB of storage is free, not the whole 50GB, and beyond that it bills at $0.10/GB-month; the two official pages disagree on the total cap (50GB on the pricing page, 200GB in the billing FAQ), so follow what the workspace shows; the free Studio restarts every 4 hours and long jobs get cut, so checkpoint your work; GPUs are always billed, so this is not free GPU hours; the environment resets on restart, so keep dependencies in a setup script.
 body_en: 'Lightning AI is a browser-based development platform: a Studio is a container with VS Code or JupyterLab attached. The free tier gives one CPU Studio and needs no card, which is enough for small scripts, notebooks and course work. Storage is where the free tier stops being free: the comparison table lists 10GB of free storage on every plan, with additional storage at $0.10/GB-month, and the total persistent-storage cap is 50GB on the pricing page while the billing FAQ says 200GB, so check the workspace. The free Studio is also recycled every four hours, so anything long-running has to checkpoint and the environment resets. GPUs are billed hourly and are not part of the free tier, so treat this as a free dev box, not free GPU hours.'
 steps_en:
-- Sign up at lightning.ai with an email, no card needed
+- Sign up at the offer page with an email, no card needed
 - Create a Studio on a CPU instance
 - Work in the browser VS Code or JupyterLab; files persist in storage, with the first 10GB free
 - Remember the free Studio restarts every 4 hours, so checkpoint long jobs

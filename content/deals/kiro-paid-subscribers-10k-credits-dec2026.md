@@ -27,7 +27,7 @@ start: '2026-12-02'
 end: '2027-01-31'
 conditions: 必须持有个人付费订阅（Pro $20/月起），Free 用户拿不到；12/2 自动入账，官方未说明以哪一天的订阅状态为准；团队/企业账户未提及；积分 2027-01-31 到期，用不完作废。
 steps:
-- 到 kiro.dev/pricing 选个人套餐（Pro $20/月起）并完成订阅
+- 到活动页选个人套餐（Pro $20/月起）并完成订阅
 - 12月2日之后登录 Kiro，在账户余额里确认 10,000 bonus credits 已到账
 - 在 IDE/CLI 里选任意模型（含 premium 模型）使用，注意 2027-01-31 到期
 - 只想薅一轮的话，用完积分前记得取消续订
@@ -45,7 +45,7 @@ conditions_en: You need an individual paid subscription from Pro at $20 a month;
 risk_en: This is an X announcement only, with no matching note on the official blog or pricing page, so the details (which subscription date counts, whether team accounts share it) are unpublished; it is compensation for paying at least $20, not something free; the credits expire on 31 January 2027; model availability is restricted by country, as Kiro states some premium models are unavailable in some regions.
 body_en: Kiro, AWS's AI coding IDE and CLI, announced on its official X account on 23 November 2026 that every individual paid subscriber gets an extra 10,000 bonus credits as a thank-you. They land automatically on 2 December with nothing to claim, work with any model and stay valid through 31 January 2027. At the official add-on price of $0.04 per credit that is about $400, the same as a month of allowance on the $200 Power plan. Current individual plans are Pro $20, Pro+ $40, Pro Max $100 and Power $200, billed on the first of each month. A first upgrade to Pro also comes with a free first month and 500 trial credits.
 steps_en:
-- Pick an individual plan at kiro.dev/pricing (from Pro at $20 a month) and subscribe
+- Pick an individual plan at the offer page (from Pro at $20 a month) and subscribe
 - Sign in to Kiro after 2 December and confirm the 10,000 bonus credits in the balance
 - Use any model, premium ones included, in the IDE or CLI before the 31 January 2027 expiry
 - Cancel the renewal once the credits are used if you only wanted this round

@@ -78,7 +78,7 @@ highlight_en: 'A Christmas campaign releases a limited batch of free eSIM vouche
 regions_en: '[Global] 58 destinations across Europe, mainland China, the US, Southeast Asia and Oceania, with the full list on the claim page'
 conditions_en: 'A JegoTrip app account, with the claim on the campaign page and activation in the app; one voucher per person, with the same user judged by JegoTrip ID, IP address, phone number or device ID; a daily quota on a first-come basis, restocked the next day once gone; the voucher must be used within 15 calendar days of claiming or it expires; after activation a day means 24 hours; charges settle in yuan; during the campaign selected destinations are 50% off and any eSIM purchase brings a CNY 50 flight voucher plus a one-day voucher, two of each per person.'
 steps_en:
-- Open the Christmas Special campaign page on global.jegotrip.com and tap CLAIM NOW on the Global 58 Destinations 1-Day eSIM card
+- Open the Christmas Special campaign page on the offer page and tap CLAIM NOW on the Global 58 Destinations 1-Day eSIM card
 - Sign in with a JegoTrip account and claim, then open the JegoTrip app and go to Account - Coupons - To Be Used
 - Tap Use or Activate, pick the destination, finish the zero-yuan order and install the eSIM
 - On arrival turn on data roaming for that eSIM; activation starts the 24-hour clock, and after 500 MB the line slows down but stays unlimited

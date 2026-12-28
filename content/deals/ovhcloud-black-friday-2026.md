@@ -16,9 +16,9 @@ regions: '[美区] OVHcloud US（与欧洲站不通用）；特价仅限弗吉�
 kyc_level: none
 start: '2026-11-17'
 end: '2026-12-01'
-conditions: 需OVHcloud US账号（us.ovhcloud.com，欧洲站账号不通用）；KS-1-B、RISE-GAME-2、SYS-GAME-2等特价仅限Vint Hill/Hillsboro；仅新下单，续费不适用；只对基础配置，加装项无折扣；下单后12个月转标准价；库存有限、售完即止。
+conditions: 需OVHcloud US账号（欧洲站账号不通用）；KS-1-B、RISE-GAME-2、SYS-GAME-2等特价仅限Vint Hill/Hillsboro；仅新下单，续费不适用；只对基础配置，加装项无折扣；下单后12个月转标准价；库存有限、售完即止。
 steps:
-- 注册或登录 OVHcloud US 账号（us.ovhcloud.com）
+- 注册或登录 OVHcloud US 账号
 - 打开 Deals 页，或直接进 Eco Kimsufi 的 KS-1-B 配置页
 - 机房选 Vint Hill 或 Hillsboro，确认基础配置（加装项不参与折扣）
 - 结账时确认安装费已减免、首年价格显示 $20.40/月
@@ -37,7 +37,7 @@ conditions_en: An OVHcloud US account (us.ovhcloud.com; European accounts do not
 risk_en: The machine ships with a single IPv4; extra IPs cost more. Storage is HDD in soft RAID rather than NVMe, so disk I/O is modest. US data centers have high latency from mainland China and are a poor fit for sites aimed at Chinese visitors. The price rises 15% after 12 months and renews automatically unless cancelled. Dedicated servers usually deploy instantly, but limited stock can cause delays.
 body_en: 'OVHcloud US Black Friday (11:00 ET on 17 November to 15:00 ET on 1 December 2026) takes up to 20% off selected dedicated servers and waives setup fees on some models. The Eco KS-1-B at Vint Hill and Hillsboro costs $20.40 a month for the first year (15% off the $24 list, for up to 12 months) with the $24 setup fee waived: Xeon D-2123IT with 4 cores and 8 threads, 32-64GB DDR4 ECC, 2×500GB to 2×960GB SSD NVMe in software RAID, 500Mbps public bandwidth, one IPv4 and full root. The page also offers up to $300 of public cloud credit, 30 days of Public VCFaaS, up to three months of Premium Autobackup and Snapshot on VPS, setup-fee waivers on selected RISE and SYS models and limited KS-LE-5 stock.'
 steps_en:
-- Register or sign in to an OVHcloud US account (us.ovhcloud.com)
+- Register or sign in to an OVHcloud US account 
 - Open the Deals page, or go straight to the Eco Kimsufi KS-1-B configuration page
 - Pick Vint Hill or Hillsboro and keep the base configuration (add-ons are excluded from the discount)
 - At checkout confirm the setup fee is waived and the first-year price shows $20.40/mo

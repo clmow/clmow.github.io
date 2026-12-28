@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 注册Glen工作区即可用免费档，免绑卡；免费团队最多3人、15,000条记忆；超出要上付费档。
 steps:
-- 在tryglen.com注册工作区
+- 在活动页注册工作区
 - 选Claude Code/Codex/Cursor等，复制提示词完成接入
 - 可选导入最近30天会话，让记忆从第一天就有内容
 - 邀请最多2位队友进免费团队（共3人）
@@ -35,7 +35,7 @@ conditions_en: Register a Glen workspace for the free tier with no card; the fre
 risk_en: 15,000 memories can run out in a month or two of heavy use; the free team is only 3 people; the 21%/29% figures are Glen's own replay, not your repository; memory reads public team Slack channels and shared sessions, so keep sensitive work in incognito.
 body_en: 'Glen records sessions from Claude Code, Codex, Cursor, Pi and other agents into a shared team memory that gets recalled while an agent works; you paste one prompt to connect the agent you already use instead of switching tools. The personal free tier gives 15,000 memories and the free team tier up to 3 people, while paid personal plans start at 250,000 memories and team plans are unlimited. Glen says it processes over 1 million messages a month and quotes its own replay of 100 merged pull requests: 21% faster merges and 29% fewer tokens per task. You can import the last 30 days of sessions, ask questions from Slack, any MCP client or the web app with sources, and keep a session out of the store with incognito.'
 steps_en:
-- Register a workspace at tryglen.com
+- Register a workspace at the offer page
 - Pick Claude Code, Codex, Cursor or another agent and paste the prompt to connect it
 - Optionally import the last 30 days of sessions so memory starts with content
 - Invite up to 2 teammates into the free team (3 people in total)

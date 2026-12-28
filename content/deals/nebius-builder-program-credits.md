@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 注册时需填姓名、邮箱、公司或学校、角色、国家与在建项目说明并完成双重验证；一邮箱一账号、同IP每24小时限一次；额度限原型与实验用途、90天过期；个人邮箱可能进人工审核。
 steps:
-- 在 dev.nebius.com/builders 填写注册表（姓名、邮箱、公司/学校、角色、国家、在建项目）
+- 在活动页填写注册表（姓名、邮箱、公司/学校、角色、国家、在建项目）
 - 点验证邮件完成双重验证，会员资格才生效
 - 在后台领取Token Factory、Tavily等额度码并在对应平台兑换，需要GPU时领AI Cloud额度
 - 90天内用完；想继续用就转按量付费（Token Factory 依文档开通账单）
@@ -36,7 +36,7 @@ conditions_en: Register with name, email, company or university, role, country a
 risk_en: The terms only promise Token Factory and Tavily credit at registration, while AI Cloud and Toloka are subject to separate eligibility; personal email addresses may be reviewed and disposable ones are refused; credit expires in 90 days and is limited to prototyping, so production or revenue use breaks the terms; spending more than 30% above the allocation can trigger an automatic pause, so set limits before calling the APIs.
 body_en: The Nebius AI Builder Program is free to join. Its page lists $25 of AI Cloud credit (enough for an H100 for up to a day or a B300 for an afternoon at Spot prices), $25 of Token Factory credit, $25 of Tavily real-time search credit and $50 of Toloka evaluation credit, plus a $1 NVIDIA x Nebius certification, a free Agentic AI course, office hours and a Discord community. Section C.1 of the service terms says verification issues credit codes for $25 Token Factory and $25 Tavily, and C.2 makes all promotional credits non-transferable and valid for 90 days from issuance; AI Cloud and Toloka credit follow their own terms and eligibility. Registration with disposable email domains is blocked, signups are limited to one per IP per 24 hours, and credits may only be used for prototyping, experimentation and learning rather than production or revenue work; an account using more than 30% above its allocation may be auto-paused.
 steps_en:
-- Fill in the form at dev.nebius.com/builders with your name, email, company or university, role, country and project
+- Fill in the form at the offer page with your name, email, company or university, role, country and project
 - Click the verification email so membership becomes active
 - Claim the Token Factory, Tavily and other credit codes and redeem them on each platform, taking AI Cloud credit when you need GPUs
 - Spend them within 90 days, then move to pay-as-you-go if you want to continue

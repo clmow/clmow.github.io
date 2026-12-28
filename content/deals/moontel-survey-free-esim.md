@@ -27,7 +27,7 @@ start: ''
 end: ''
 conditions: 需建账号，手机须支持eSIM且无锁；问卷按资料匹配，可能做到一半被筛掉；每份问卷换多少流量官网未写明。
 steps:
-- 确认手机支持eSIM且未锁网，打开Moontel网页版 app.moontel.net 注册账号
+- 确认手机支持eSIM且未锁网，打开Moontel网页版（活动链接） 注册账号
 - 完成第一份匹配问卷，等待确认后安装永久eSIM
 - 之后继续在App里做问卷，确认后流量自动加到这张eSIM
 risk: 流量额度官网没写，结果因人而异；问卷可用数量看当时供给，可能被筛掉白花时间；问卷会收集个人资料。
@@ -43,7 +43,7 @@ conditions_en: Account required; phone must support eSIM and be unlocked; survey
 risk_en: Data amounts are not published and vary; survey supply varies and you may be screened out after spending time; surveys collect personal data.
 body_en: 'Moontel turns surveys into free mobile data: create an account and complete a survey that matches your profile; once confirmed, a permanent eSIM unlocks, and further surveys in the app add more data. The eSIM never expires and works as a backup data line next to your main SIM; Moontel says it covers 218 countries and destinations, with optional one-time or monthly paid plans.'
 steps_en:
-- Check your phone supports eSIM and is unlocked, then sign up in the Moontel web app at app.moontel.net
+- Check your phone supports eSIM and is unlocked, then sign up in the Moontel web app at the offer page
 - Complete your first matched survey and install the permanent eSIM once it is confirmed
 - Keep doing surveys in the app; confirmed ones add data to the same eSIM
 source_en: 'Moontel How it works page and FAQ (moontel.net/how-it-works, read 2026-12-05: a matched survey unlocks a permanent eSIM, you may be screened out, 218 countries, allowance varies by destination)'

@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 免费版1台机器、5个快照、100 GiB出网/月、闲置30分钟暂停、单次运行120分钟起；新建免费账号是否需绑卡官方未写明（API有cardMissing状态，待核实）；机器只在美国。
 steps:
-- 用 GitHub 或 Google 登录 instabox.sh，在控制台按模板创建一台免费机器
+- 用 GitHub 或 Google 打开活动链接，在控制台按模板创建一台免费机器
 - 进入机器桌面或用 npx instabox@latest sh 连上 CLI
 - 在机器里跑 Claude Code / Codex（用你自己的模型 Key），任务结束让它自动暂停
 risk: 免费机器闲置即暂停，不能当常驻服务器；机器里存着 GitHub / Claude / Codex 登录态，做快照会一并带走；只有美国节点，国内直连延迟偏高。
@@ -35,7 +35,7 @@ conditions_en: Free means one machine, five snapshots, 100 GiB of egress a month
 risk_en: It pauses when idle, so it is not a always-on server. GitHub, Claude and Codex logins live inside the machine and travel into snapshots. US-only nodes mean high latency from Asia.
 body_en: 'Each AI agent gets its own cloud Linux machine: a Firecracker microVM on Debian 13 with 4 vCPU, 8 GiB of RAM, a 16 GiB root disk and a 20 GiB persistent disk at /data, preinstalled with Chromium, a desktop, Docker, Node.js, Python, Go, Rust and the Claude Code, Codex and OpenCode agents, with login state in /data/home that travels between machines. Free costs $0 for one machine, five snapshots and 100 GiB of egress a month, pausing after 30 idle minutes with state kept and nothing billed, running up to 120 minutes at a time extended to 480 with use; InstaBox says free machines have no uptime cap and simply pause when off, designed for bursty agent work. Sign in with GitHub or Google, run npx instabox@latest sh for the CLI, or create machines in the web console, and free machines start only from the agent-browser, android, omarchy and ci templates.'
 steps_en:
-- Sign in at instabox.sh with GitHub or Google and create a free machine from a template
+- Sign in at the offer page with GitHub or Google and create a free machine from a template
 - Open the machine desktop, or connect with npx instabox@latest sh
 - Run Claude Code / Codex with your own model keys; let it pause when the task ends
 source_en: Visitor submission (Gmail 2026-11-19 19:49) + InstaBox official pricing page and docs (checked 2026-11-19)

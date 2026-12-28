@@ -18,7 +18,7 @@ start: '2026-11-19'
 end: '2026-11-23'
 conditions: 需注册Nous Portal（免费账号即可）；官方未公布限额与确切结束时间，按公告推算约11-23结束（待核实）；免费额度用尽或窗口关闭后按付费路由计费。
 steps:
-- 到 portal.nousresearch.com 注册并登录
+- 到活动页注册并登录
 - 在模型目录里选 qwen/qwen4-max:free，创建 API Key
 - 把长文档/截图任务先跑完，窗口随时可能关闭
 risk: 结束时间与额度上限都没有官方数字，可能提前关闭；免费端点速率低；用完不要留自动调用，否则会走付费价。
@@ -35,7 +35,7 @@ conditions_en: Register a Nous Portal account, free tier enough; limits and the 
 risk_en: Neither the end time nor a quota is published, so it can be cut short; the free endpoint is rate limited; leave no automated calls behind or they land on the paid price.
 body_en: Nous Research announced on 19 November 2026 that Alibaba's new flagship Qwen4-Max is free on Nous Portal for five days, with the Qwen team and Inferact, whose platform and vLLM supply the compute. The catalogue ID is qwen/qwen4-max:free, with native vision and a 1M-token context aimed at long-horizon work, alongside a paid route at $1.43 per million input tokens and $4.28 per million output ($1.42 and $4.27 on 22 November). Nous published no rate limits, per-account quota or exact end, so the five days are inferred from the announcement to end around 23 November rather than an official date, and the Portal's free plan covers only free models under standard limits with no monthly credits.
 steps_en:
-- Register and sign in at portal.nousresearch.com
+- Register and sign in at the offer page
 - Pick qwen/qwen4-max:free in the catalogue and create an API key
 - Run the long-document and screenshot work early; the window can close without notice
 source_en: Nous Research X announcement (2026-11-18/19) + Sulat AI News and OrcaRouter coverage (2026-11-19, catalogue and paid prices checked) + visitor submission email (2026-11-19 19:49)

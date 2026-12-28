@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 浏览器打开即可浏览与复制，免登录、无付费墙；要复现视频需自备 Claude（Opus 效果最好）与 Remotion／HyperFrames 之类的渲染工具；提示词版权归原作者，商用前自行核对；订阅邮件只需邮箱。
 steps:
-- 打开 prompt-motion.com，按缩略图挑一个想做的动效
+- 打开活动链接，按缩略图挑一个想做的动效
 - 点进条目点 Prompt 复制完整提示词，标 Skill 的先按说明装技能
 - 到 Claude 里粘上提示词，按自己的品牌、文案与画幅改写
 - 用 Remotion、HyperFrames 或纯 HTML 渲染导出视频
@@ -43,7 +43,7 @@ conditions_en: Open the site to browse and copy, with no sign-in and no paywall;
 risk_en: 'The examples are other people''s work: the prompt is copyable, but the footage and commercial rights need checking on the original post. Results depend on Claude Opus and the renderer and drift with another model. The official templates cover common cases only, and complex shots still need editing. Sponsored slots and submissions change continuously, so the number of entries follows the site.'
 body_en: Prompt Motion is an AI motion-graphics case library launched on 5 October 2026. Each entry plays a short motion video made with Claude Opus and then shows the complete prompt that produced it; entries marked Skill instead link to an installable set of instructions. The videos come from creators on X, each entry credits the author and links back to the original post, and the prompt can be copied and adapted for your own project. The FAQ states that browsing and copying are free, and the site also offers a free Customize a prompt tool that rewrites a prompt for your purpose, format and colours, plus templates the team wrote and tested themselves. The site says videos are mostly made with Claude Opus and rendered with Remotion, HyperFrames or plain HTML, and that it is funded by two sponsored slots a week. To submit a video, paste the link to your X post in the Submit form and it is checked by hand.
 steps_en:
-- Open prompt-motion.com and pick a video from the thumbnails
+- Open the offer link and pick a video from the thumbnails
 - Open the entry and copy the full prompt, or install the skill when the entry is marked Skill
 - Paste the prompt into Claude and adapt the brand, copy and aspect ratio
 - Render and export the video with Remotion, HyperFrames or plain HTML

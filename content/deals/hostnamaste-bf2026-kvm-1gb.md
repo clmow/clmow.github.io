@@ -26,7 +26,7 @@ start: '2026-11-25'
 end: ''
 conditions: 需信用卡或 PayPal；unmanaged，只给 root 与控制面板；赠送的 1GB 内存要订单审核后开通；共享主机券需在结算页填对应码。
 steps:
-- 打开 hostnamaste.com/special-offers.php 选 KVM 档位与机房
+- 打开活动链接，选 KVM 档位与机房
 - 结算时用信用卡或 PayPal 付款，年付
 - 订单开通后开工单或等系统加赠 1GB 内存，开机核对实际内存
 - 想买共享主机就在购物车填 5PERYEARSHAREDHOSTING，价格会落到 $5/年
@@ -44,7 +44,7 @@ conditions_en: Card or PayPal required; unmanaged with root and a control panel 
 risk_en: Unmanaged VPS, so the OS and security are your job; the RAM bonus depends on order review and some promo tiers may be excluded; the cheap Los Angeles route is slow from China at peak hours; the Black Friday rate is not guaranteed on renewal, so check the billing term; the provider is small, so keep your own backups.
 body_en: 'HostNamaste''s Black Friday page lists six KVM plans, each with an extra 1GB RAM: 1GB/20GB NVMe/2TB at $14.99 a year (2GB after the bonus), 2GB/35GB/4TB at $24.99, 3GB/55GB/6TB at $34.99, 4GB/70GB/8TB at $44.99, 6GB/100GB/12TB at $64.99 and 8GB/140GB/16TB at $84.99. They are KVM with NVMe storage, Linux images and Windows trial templates, in Los Angeles, Toronto and the Netherlands. Three shared hosting coupons run alongside: Linux Foundation at $5 a year with 5PERYEARSHAREDHOSTING, Windows Foundation at $8 a year, and Linux reseller from $50 a year, all in Los Angeles.'
 steps_en:
-- Open hostnamaste.com/special-offers.php and pick a KVM plan and location
+- Open the offer link and pick a KVM plan and location
 - Pay annually bycard or PayPal at checkout
 - After activation open a ticket if the extra 1GB RAM is not applied, then check the RAM after boot
 - For shared hosting enter 5PERYEARSHAREDHOSTING in the cart to bring the price to $5 a year

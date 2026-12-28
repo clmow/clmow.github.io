@@ -22,7 +22,7 @@ start: ''
 end: ''
 conditions: 需社交账号注册并创建 API key；免费限时、按用户限 token 与请求数；模型权重可从 Hugging Face 下载；未来收费政策另行公布。
 steps:
-- 打开 raon-mini.krafton.ai，用社交账号登录并创建组织
+- 打开活动链接，用社交账号登录并创建组织
 - 在控制台生成 API key
 - 把 base URL 指向 https://raon-api.krafton.ai/v1，模型名用 raon-1-mini
 - 按 OpenAI / Anthropic 兼容格式调用；注意限速
@@ -40,7 +40,7 @@ conditions_en: Sign up with a social account and create an API key; free for a l
 risk_en: The free period is unannounced and pricing can start at any time; per-user token and request limits apply; Chinese and long-context behaviour need your own testing; the API is new and its stability and latency are unproven.
 body_en: 'Raon-1 mini is a 30B-A4B MoE open model from Korea''s KRAFTON under Apache 2.0 weights, and its API is free for a limited time to mark the release, with per-user token and request limits. It has a 262,144-token context and three endpoints: /v1/chat/completions (OpenAI), /v1/responses (Codex) and /v1/messages (Anthropic and Claude Code), with the base URL https://raon-api.krafton.ai/v1. Social login creates an organisation and key, the playground can be tried without signing in, and any future pricing will be announced separately.'
 steps_en:
-- Open raon-mini.krafton.ai, sign in with a social account and create an organisation
+- Open the offer link, sign in with a social account and create an organisation
 - Generate an API key in the console
 - Point the base URL at https://raon-api.krafton.ai/v1 and use the model raon-1-mini
 - Call it in OpenAI or Anthropic compatible format and watch the rate limits

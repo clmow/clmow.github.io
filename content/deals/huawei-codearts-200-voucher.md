@@ -18,7 +18,7 @@ start: '2026-11-12'
 end: '2026-11-24'
 conditions: 必须先用华为云实名认证主账号完成大赛报名（未报名不发、子账号不发）；每人限领一张，不能与100元档叠加；每日10:00限量1000张，抢完等下个工作日；券有效期约3个月，逾期回收；码道个人体验版免费开通，领券会消耗少量码道积分；周日没有发券窗口，11/23与11/24 10:00是最后两次机会。
 steps:
-- 在华为云开发者大赛页（developer.huaweicloud.com/competition/information/1300000350/html1）用主账号完成实名与报名
+- 在华为云开发者大赛页用主账号完成实名与报名
 - 开通码道 CodeArts（个人体验版 ¥0/月）并装好 HuaweiCloud Devkit 插件
 - 工作日 10:00 前进入码道对话框，发送领券口令
 - 到「费用中心 > 优惠与折扣 > 代金券」核实是否到账（对话框可能提示「已领取/到账 0 元」，以费用中心为准）
@@ -37,7 +37,7 @@ conditions_en: Enter the contest first with a verified Huawei Cloud master accou
 risk_en: Registering is a precondition and the voucher is issued after checking contest eligibility, so entering purely for the voucher without a submission may not get it; only 1,000 a day, gone in under a minute at peak; some users report getting only the ¥10 tier, so trust the voucher face value; the voucher can't be used for domains or sale plans and expires.
 body_en: The 2026 Huawei Developer Competition's Xiaohongshu Skill contest, run with Xiaohongshu and a ¥500,000 prize pool, gives every entrant a ¥200 no-threshold Huawei Cloud resource voucher. Entries and submissions close at 23:59 on 24 November 2026, and vouchers are released at 10:00 each working day from 12 to 24 November, 1,000 a day first come. After entering with the verified master account, send CodeArts the passphrase asking to collect the contest voucher and it lands in the Huawei Cloud account. Tests put validity at 31 December 2026 per the billing centre, covering Flexus and other cloud servers but not domains or flash-sale items and stacking with nothing.
 steps_en:
-- Register and complete real-name verification for the contest with the main account at developer.huaweicloud.com/competition/information/1300000350/html1
+- Register and complete real-name verification for the contest with the main account at the offer page
 - Open CodeArts (personal trial at ¥0/mo) and install the HuaweiCloud DevKit plugin
 - Enter the CodeArts chat before 10:00 on a weekday and send the claim command
 - Check Billing Centre > Discounts & coupons > Vouchers (the chat may say "claimed / 0 credited", so trust the billing centre)

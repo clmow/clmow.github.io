@@ -18,7 +18,7 @@ start: '2026-11-14'
 end: '2027-01-01'
 conditions: 库存极稀：首发 15 台，之后每天 1 台到 2027-01-01，售完只能等次日；官网没有写明虚拟化类型、端口开放策略与续费价，下单前要问客服或以结账页为准；无限流量类条款不存在，是 8TB/月硬流量；国际线路，国内访问速度取决于运营商，不是 CN2/9929 优化机。
 steps:
-- 打开 nuyek.com/shop，找 Black Friday VPS 的 $11/年 款，确认有货
+- 打开活动链接，找 Black Friday VPS 的 $11/年 款，确认有货
 - 核对结账页的配置、机房与续费价后付款
 - 开通后在面板拿 IP 与 root 密码，自己确认 SSH 与端口是否可用
 - 想抢次日库存就每天同一时间刷一次
@@ -36,7 +36,7 @@ conditions_en: 'Very limited stock: 15 at launch then one a day until 1 January 
 risk_en: A new seller with no long-term reliability record; stock is one unit a day so missing it is normal; renewal price and port policy are unpublished; cheap nodes are oversold and can stutter at peak, so keep nothing important on it.
 body_en: 'Nuyek''s 2026 Black Friday VPS: 1 vCPU, 2GB DDR4, 25GB NVMe, 100Mbps port, 8TB monthly traffic, one dedicated IPv4 plus a /56 IPv6 subnet, hosted in Highland, Illinois, for $11 a year. The shop says 15 units at launch, then one unit a day until 1 January 2027. The same page lists an i5-10500 / 16GB / 2x256GB NVMe / 100Mbps / 33TB dedicated server at $15 a month (20 units, monthly only, code BF2016-i510500-AKJQ).'
 steps_en:
-- Open nuyek.com/shop and find the $11/year Black Friday VPS while it is in stock
+- Open the offer link and find the $11/year Black Friday VPS while it is in stock
 - Check the configuration, location and renewal price on the checkout page, then pay
 - Grab the IP and root password from the panel and test SSH and your ports
 - If it sells out, check back at the same time the next day

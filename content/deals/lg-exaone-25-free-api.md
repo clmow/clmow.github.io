@@ -19,7 +19,7 @@ start: '2026-11-09'
 end: ''
 conditions: 需注册EXAONE API Platform账号（注册仅对部分国家/地区开放，可能需要相应网络环境）；免费期限、额度与速率限制官方未公布；模型不支持中文，只支持韩语/英语；输入+生成合计不得超524,288 Token。
 steps:
-- 打开 docs.exaone.ai 注册账号并完成邮箱验证
+- 打开活动链接，注册账号并完成邮箱验证
 - 在控制台创建 API Key
 - 把任意 OpenAI 兼容客户端的 Base URL 改为 https://api.exaone.ai/v1，模型名填 k-exaone_v2.5
 - 先用小请求验证连通与限速（失败多为地区或配额问题，可看 x-ratelimit-* 响应头）
@@ -37,7 +37,7 @@ conditions_en: Register an EXAONE API Platform account (open only in some countr
 risk_en: '"Free" comes with no promise on duration or quota, there''s no price page, and it can start charging or throttling at any time; Korean and English only, so it''s not for Chinese content; direct access from mainland China is limited; a technical-preview model is weaker and less stable than commercial ones, so don''t put it straight into production.'
 body_en: 'LG AI Research announced at Seoul''s NVIDIA AI Day on 9 November 2026 that the K-EXAONE 2.5 API is free: a 750B-parameter technical preview with 31B active, a 524,288-token maximum context counting input plus max_tokens, text only in Korean and English, with tool calling, structured output and streaming. The endpoint is OpenAI-compatible POST /v1/chat/completions under model name k-exaone_v2.5 at https://api.exaone.ai/v1. Register at docs.exaone.ai and create an API key with no card; over-quota requests return 429, rate limits appear in x-ratelimit-* headers, and agreeing to service-improvement use raises the daily limit.'
 steps_en:
-- Open docs.exaone.ai, register and verify your email
+- Open the offer link, register and verify your email
 - Create an API key in the console
 - Point any OpenAI-compatible client at https://api.exaone.ai/v1 with model k-exaone_v2.5
 - Send a small request to check connectivity and limits (failures are usually region or quota; check the x-ratelimit-* headers)

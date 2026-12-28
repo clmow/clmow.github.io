@@ -18,7 +18,7 @@ start: '2026-11-23'
 end: '2026-12-02'
 conditions: 需注册Meshy账号（邮箱即可、免卡）；黑五只对年付Pro/Premium生效且结账自动减；MESHYSTART50/FALL30 已于 11/30 到期；教育计划需学校邮箱审核。
 steps:
-- 在 meshy.ai 注册免费账号，先领每月100 credits试做模型
+- 在活动页注册免费账号，先领每月100 credits试做模型
 - 想要年付：11/23–12/2 直接订Pro/Premium年付，结账自动5折并送2个月
 - 只试一个月：用 MESHYSTART50（新客）或 MESHYFALL30 抵首月，订完立刻关自动续费
 - 去Subscriptions页看“Get Free Credits”，连Discord与社区任务再补额度
@@ -36,7 +36,7 @@ conditions_en: A Meshy account with just an email, no card; the Black Friday dis
 risk_en: The free plan is only 100 credits a month (Meshy's own example is about 10 Meshy 6 Lite models), so real volume needs a paid plan; free-plan output carries a CC BY 4.0 licence, so commercial use needs attribution; first-month codes only cut the first month and the plan renews at full price, so turn off auto-renew; the Black Friday deal ends December 2 and cannot be combined with codes like MESHYYEAR20.
 body_en: Meshy turns text or images into 3D models and textures for games, 3D printing and product renders. The free plan gives 100 credits a month, reset at 00:00 UTC on the first of each month, and connecting Discord adds 100 once; featuring a model in the community earns 50, sharing on X pays per unique click, and following creators also earns credits. The Contributor Program hands active creators a free Pro membership every month. For Black Friday, yearly Pro and Premium take up to 50% off automatically at checkout from November 23 to December 2, and free-plan users who subscribe get 2 extra months on the same plan, with no code and no stacking. The first-month codes MESHYSTART50 and MESHYFALL30 expired on 30 November; Meshy's standing offer is half off the first month on any monthly plan and 20% off yearly. Yearly subscribers now get 40% off extra credit packs.
 steps_en:
-- Sign up free at meshy.ai and try the 100 monthly credits
+- Sign up free at the offer page and try the 100 monthly credits
 - 'For a year: order yearly Pro or Premium between November 23 and December 2 to get up to 50% off plus 2 extra months automatically'
 - 'For one month: the first-month codes expired on 30 November, so monthly plans now renew at list price'
 - Open Subscriptions and the Get Free Credits section to add credits from Discord and community tasks

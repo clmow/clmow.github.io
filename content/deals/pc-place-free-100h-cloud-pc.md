@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 每月 100 运行小时，按分钟计，只在运行时扣，每月 1 日 UTC 重置；一人一台；GitHub 登录；闲置 15 分钟自动休眠（内存保留，重连通常 1 秒内唤醒）；名额满了要排队；要常开或更大规格得加卡（1GB 档 $2/月起）。
 steps:
-- 打开 pc.place/free，用 GitHub 账号登录（不需要付款方式）
+- 打开活动链接，用 GitHub 账号登录（不需要付款方式）
 - 系统当场建好一台 PC，名字与 API token 只显示一次，先保存好
 - 用 SSH（pc@<名字>.on.pc.place）、浏览器桌面，或 API / pc CLI / MCP 接入；也能用 E2B、Daytona、Vercel Sandbox、Modal 的 SDK
 - 闲置 15 分钟自动休眠，睡时不扣小时，下次连上就醒
@@ -36,7 +36,7 @@ conditions_en: 100 running hours a month, billed by the minute and only while ru
 risk_en: With 1 GB of RAM, heavy builds will struggle. A sleeping PC takes no work, so long jobs need their own keep-alive or a paid tier. The free tier is one PC per person, and idle or flagged accounts may be reclaimed. The page does not state any minimum GitHub account age, so sign-up gating depends on actual capacity.
 body_en: 'PC Place gives you a real Linux virtual machine of your own for nothing: 1 GB of RAM, 10 GB of disk, root access, SSH and a desktop with Chrome in the browser. Hours are billed by the minute and only while the machine runs, 100 of them a month, resetting on the 1st of each month UTC. After 15 idle minutes it sleeps with its memory kept and usually wakes in under a second, so a short daily session never runs out. Sign-in is through GitHub and no card is involved, one PC per person. It is reachable over SSH, the API, the pc CLI, MCP, or the E2B, Daytona, Vercel Sandbox and Modal SDKs, which makes it a usable sandbox for agents. Staying on all month or going bigger needs the paid tier, which starts at $2 a month for the same 1 GB machine.'
 steps_en:
-- Open pc.place/free and sign in with GitHub (no payment method needed)
+- Open the offer link and sign in with GitHub (no payment method needed)
 - The PC is created on the spot; its name and API token are shown once, so save them
 - Connect over SSH (pc@<name>.on.pc.place), through the browser desktop, or via the API, pc CLI, MCP, or the E2B, Daytona, Vercel Sandbox and Modal SDKs
 - After 15 idle minutes it sleeps, using no hours, and wakes on the next connection

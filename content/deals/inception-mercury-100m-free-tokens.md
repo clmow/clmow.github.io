@@ -18,7 +18,7 @@ start: ''
 end: '2026-12-28'
 conditions: 一次性赠送、不按模型分别发；需注册并创建API Key；额度用尽后要加付款方式才能继续；服务2026-12-28关停，额度须在此之前用掉。
 steps:
-- 到 platform.inceptionlabs.ai 注册（无需付款信息）
+- 到活动页注册（无需付款信息）
 - 在 API Keys 页创建密钥，免费额度自动到账
 - 用 OpenAI 兼容 SDK 调 Mercury 3；额度快用完时再到 Billing 加卡
 risk: API 2026-12-28 关停，长期项目不要绑定；额度一次性、不按月刷新；关停后提交的数据也将无法访问。
@@ -33,9 +33,9 @@ highlight_en: Sign up and get 100M tokens with no payment details, on a low-late
 regions_en: '[Global] Sign up on the Inception Platform with no payment details'
 conditions_en: A one-time grant shared across models; register and create an API key; a payment method is needed once the free tokens run out; the service closes on 28 December 2026, so spend the tokens before then.
 risk_en: The API shuts down on 2026-12-28, so do not tie long-term projects to it. The credit is one-time, and data submitted will be unreachable after the shutdown.
-body_en: 'Every new account gets 100 million free tokens once, shared across all models rather than per model, with no payment details required; free-tier rate limits rose tenfold on 19 October 2026, enough for near-production comparison testing. Mercury 3 is a diffusion language model with a 1M context at $0.10 per million input and $0.35 output (launch pricing at 50%). The endpoint at platform.inceptionlabs.ai is OpenAI-compatible. Important: the Mercury API is shutting down on 28 December 2026, after which the service and platform data are unreachable.'
+body_en: 'Every new account gets 100 million free tokens once, shared across all models rather than per model, with no payment details required; free-tier rate limits rose tenfold on 19 October 2026, enough for near-production comparison testing. Mercury 3 is a diffusion language model with a 1M context at $0.10 per million input and $0.35 output (launch pricing at 50%). The endpoint at the offer page is OpenAI-compatible. Important: the Mercury API is shutting down on 28 December 2026, after which the service and platform data are unreachable.'
 steps_en:
-- Register at platform.inceptionlabs.ai without payment details
+- Register at the offer page without payment details
 - Create a key on the API Keys page; the free credit lands automatically
 - Call Mercury 3 with any OpenAI-compatible SDK, and add a card under Billing only when the credit runs low
 source_en: Inception official Quick Start and FAQ (checked 2026-11-20, including the shutdown notice) + official 10x free tokens post (2026-10-19) + aifree.dev recheck (2026-11-15) + X @bobolv235824 (2026-11-19)

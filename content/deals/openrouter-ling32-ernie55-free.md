@@ -18,7 +18,7 @@ start: '2026-11-10'
 end: ''
 conditions: 需OpenRouter账号并生成API Key（Google/GitHub登录，免绑卡）；:free模型全站共享额度，有每分钟/每天速率限制；部分免费模型允许把请求用于训练，敏感内容别走免费档；模型随时可能下架或改价。
 steps:
-- 登录 openrouter.ai，在 Keys 页生成 API Key
+- 打开活动链接，在 Keys 页生成 API Key
 - 模型名填 inclusionai/ling-3.2-flash:free 或 baidu/ernie-5.5-flash-preview:free
 - 用 OpenAI 兼容端点 https://openrouter.ai/api/v1 调用（OpenAI SDK 改 base_url 即可）
 - 先跑小请求确认限流情况，再决定是否接进工作流
@@ -35,7 +35,7 @@ conditions_en: An OpenRouter account with an API key (Google or GitHub sign-in, 
 risk_en: Free capacity is congested at peak and returns 429s; there is no SLA and models can disappear; free requests may be used for training; a 1M context label says nothing about real throughput or stability.
 body_en: Per OpenRouter's model API on 21 November 2026, 15 of 476 models cost $0 for both prompts and completions, and the newest two are inclusionAI's Ling 3.2 Flash (live 13 November 2026, context 1,048,576) and Baidu's ERNIE-5.5-Flash-Preview (live 10 November, context 1,024,000). Both answer to the standard OpenAI-compatible API under model ids inclusionai/ling-3.2-flash:free and baidu/ernie-5.5-flash-preview:free. They are different models from the Qwen4-Max and Hy4 Flash entry, not duplicates.
 steps_en:
-- Sign in at openrouter.ai and create an API key
+- Sign in at the offer page and create an API key
 - Use model inclusionai/ling-3.2-flash:free or baidu/ernie-5.5-flash-preview:free
 - Point an OpenAI-compatible client at https://openrouter.ai/api/v1
 - Send a small request first to see the rate limits before wiring it into a workflow

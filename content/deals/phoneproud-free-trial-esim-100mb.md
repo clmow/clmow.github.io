@@ -27,7 +27,7 @@ start: ''
 end: ''
 conditions: 需支持 eSIM 的手机；一个邮箱一份，同一地址加点或加号算同一人；要填邮箱并输入官方发来的 6 位一次性验证码（10 分钟内有效）；每天最多 25 份、英国时间 0 点重置，当天领完可留邮箱等次日邀请；仅数据、没有号码；流量和天数按目的地不同（多数 100MB/7 天，土耳其 500MB/7 天，另有 26 国为 500MB/1 天）。
 steps:
-- 打开 phoneproud.com/esim/free，在「Where are you going?」里选目的地
+- 打开活动链接，在「Where are you going?」里选目的地
 - 页面直接显示该地的免费额度（如日本：100MB of data, lasts 7 days）
 - 填邮箱，收 6 位验证码并输入
 - 按邮件里的链接一键安装 eSIM，无需扫码
@@ -45,7 +45,7 @@ conditions_en: An eSIM-capable phone; one per person and per email address (dots
 risk_en: The terms let Phone Proud change or withdraw the free offer at any time (issued eSIMs are unaffected) and refuse claims that look like misuse, such as a temporary email address or many claims from one connection. The terms give the daily cap as 25 in one place and mention "if the day's 50 have gone" later, so trust the counter on the page. The free data has no cash value. Claiming signs you up for installation, pre-trip and low-data emails (unsubscribe any time; the eSIM keeps working). 100 MB only covers testing and arrival basics.
 body_en: 'Phone Proud is a UK travel eSIM seller (3D7 Technologies Ltd, company number 09785441) that runs a free taster: open the free page, pick a destination, and it shows that country''s free data and validity before you claim. Checked on 26 December 2026, Japan, the US, Singapore, Hong Kong, mainland China, Thailand, Australia and Canada each showed 100 MB for 7 days, while the United Kingdom showed "There is no free eSIM for United Kingdom". Claiming needs an email address and a 6-digit code; no card, one eSIM per email address, up to 25 a day with the count resetting at midnight UK time.'
 steps_en:
-- Open phoneproud.com/esim/free and pick a destination under "Where are you going?"
+- Open the offer link and pick a destination under "Where are you going?"
 - "The page shows that destination's free allowance (for example Japan: 100 MB of data, lasts 7 days)"
 - Enter your email address and type the 6-digit code it sends
 - Install the eSIM from the emailed link in a few taps, with no QR code

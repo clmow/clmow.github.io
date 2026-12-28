@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 'Free 档一人一工作区、项目只能公开；Lite 模式每个 campaign 最多 3 张图广告 + 1 个 carousel；不能连社媒/广告账号、不能发帖；聊天用 Infinall AI，评审团固定 3 个模型；活动期模型用量按 0 credits 计，导出与下载本来就不计 credits。'
 steps:
-- '打开 infinall.ai/pricing 点 Start free 到 app.infinall.ai，用邮箱或 Google 注册（免绑卡）'
+- '打开活动链接，点 Start free 到活动页，用邮箱或 Google 注册（免绑卡）'
 - '填入要推广的产品 URL，让生成结果贴合品牌'
 - '在 Image / Video / Audio / Motion 里选模型出图或出片，活动期价格卡显示 0 credits'
 - '到 Library 或 Studio 下载导出，图片与 MP4 下载不再计 credits'
@@ -45,7 +45,7 @@ conditions_en: 'Free is one person in one workspace with public projects only; L
 risk_en: 'No end date is published, so it can stop at any time; Free does not unlock every model (image is GPT Image 2 only and the pricing page lists eight video models, while the docs lock video and give Free 1,000 credits a month, so it may revert); the terms page is empty and no commercial-use licence is published; projects are public only, and the product URL and assets go to OriMind in India and cross borders.'
 body_en: 'Infinall is an AI marketing tool: you give it a product URL and it produces a campaign of ad images, short videos, audio and copy, with an Ad Spy that searches other brands'' ads, a Brand Brain that keeps outputs on brand, and an editor on a project canvas. On the pricing page the Free plan costs $0 with no card, and during the Year End offer every model it opens is unlimited and uses 0 credits, with the same for Pro. Free is still the narrow plan: GPT Image 2 at low and medium quality with upscaling to 2K, eight video models from Kling, MiniMax and LTX with sound and export up to 4K, audio and motion limited to free models, unlimited Ad Spy searches and Brand Brains, one workspace for one person, public projects, Lite campaigns of up to three image ads and one carousel, and no social or ad accounts, so no posting. Pro is $39 a month or $390 a year with two months free, and adds all 21 image and 29 video models, every audio and motion model, five workspaces up to 15 people, one connected social or ad account with unlimited posting and $5 a month per extra account. Two of Infinall''s own pages disagree: the docs, last checked against the app on 26 October 2026, still list Free at 1,000 credits a month and video as Pro-only, with an upgrade prompt on Free, while the pricing page now gives Free eight video models during the offer. The offer carries no end date and no regional limits, and the terms page says the full terms are not yet available, so nothing official covers commercial use of what you generate.'
 steps_en:
-- Open infinall.ai/pricing, press Start free and sign up at app.infinall.ai with an email or Google account, with no card
+- Open the offer link, press Start free and sign up at the offer page with an email or Google account, with no card
 - Add the product URL you want to advertise so outputs stay on brand
 - Pick a model under Image, Video, Audio or Motion and generate; during the offer the price card reads 0 credits
 - Download from the Library or the Studio; exporting images and MP4s never uses credits

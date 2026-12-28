@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: Google账号或邮箱注册，免绑卡；免费车道每账号每天100次请求+500万Token，6个id共享；单Key可设消费上限、可用模型与有效期；客户端需支持自定义base_url。
 steps:
-- 打开 oneaiapikey.com，用Google账号登录（也可邮箱）
+- 打开活动链接，用Google账号登录（也可邮箱）
 - 在console复制网关API Key
 - 把客户端base_url改成 https://api.oneaiapikey.com/v1（Anthropic协议用域名根）
 - 选一个带 :free 的模型id发测试请求，在用量页看剩余额度
@@ -36,7 +36,7 @@ conditions_en: Register with Google or an email, no card. Each account gets 100 
 risk_en: 'A third-party gateway, not an official Anthropic, OpenAI or Google channel, so it may stop or change terms; requests pass through its servers, so send no sensitive data or upstream keys; model names do not map to backends; the free pool is shared and peaks queue or fall back.'
 body_en: 'Signing up gives $10 of credit and one gateway key. The endpoint speaks both OpenAI and Anthropic formats, using https://api.oneaiapikey.com/v1 and the bare domain respectively. The free lane is shared by six model ids with a :free suffix: 100 requests and 5 million tokens a day, resetting at 05:30 IST (00:00 UTC). The $10 is spent first at each model''s discounted rate, and the six that bill $0 per token keep working after it runs out; when a model is busy, requests fall back to Qwen3.8 Max, Claude Sonnet 5.5 or Opus 5.5. The site lists 30 models and also sells a flat $25 a month unlimited single-model plan, with setup guides for Claude Code, Codex CLI, Cursor, Cline and Aider.'
 steps_en:
-- Open oneaiapikey.com and sign in with Google or an email
+- Open the offer link and sign in with Google or an email
 - Copy the gateway API key from the console
 - Point your client's base URL at https://api.oneaiapikey.com/v1 (the bare domain for Anthropic format)
 - Send a test request to a model id with the :free suffix and check the usage page

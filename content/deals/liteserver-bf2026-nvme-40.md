@@ -19,7 +19,7 @@ end: '2026-12-25'
 end_time: '00:00'
 conditions: 必须年付或更长周期才享折扣；码在结算页填写；欧盟客户报价不含VAT（结算自动加）；特价档数量有限、售完即止；官网未公布活动截止日。
 steps:
-- 打开 liteserver.nl 的 Black Friday 页，选 NVMe SSD VPS 或 HDD Storage VPS
+- 打开活动链接， Black Friday 页，选 NVMe SSD VPS 或 HDD Storage VPS
 - 挑档位并把计费周期改为 annual 或更长
 - 结算页填 BF2026-NVME（VPS）或 BF2026-WEB（虚拟主机），确认折扣已减
 - 核对含VAT总价与交付时间后付款

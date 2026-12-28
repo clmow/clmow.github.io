@@ -28,8 +28,8 @@ start: '2026-11-07'
 end: ''
 conditions: 折扣码只对年付与多年付生效，月付/季付不适用；双倍内存与流量要自己回帖或开工单申请，官方在帖内明确回复过部分特价档不参与；SSD0 当前售罄；循环折扣续费同价，但翻倍优惠只覆盖前三个付款周期。
 steps:
-- 打开 hostdare.com/promo.html 确认当前在售档位与价格
-- 到 bill.hostdare.com/store/los-angeles-ssd-kvm 选还有货的档（SSD1/SSD2），年付结算时填优惠码 XY604XMHXK
+- 打开活动链接，确认当前在售档位与价格
+- 到活动页选还有货的档（SSD1/SSD2），年付结算时填优惠码 XY604XMHXK
 - 付款后到官方 LowEndTalk 促销帖回复订单号/发票号，或开工单申请双倍内存与流量
 - 开机后在 Virtualizor 面板核对内存与月流量是否已翻倍，没生效就重启一次
 risk: '$19.49 的 SSD0 已售罄，能下单的是 $29.99 起的 SSD1；端口速率 1Gbps 与 200/500Mbps 两处不一，以购物车为准；翻倍要自己申请，部分特价档不参与。'
@@ -46,7 +46,7 @@ risk_en: 'The $19.49 SSD0 is sold out and the cheapest orderable is the SSD1 fro
 body_en: 'HostDare''s promo page lists three lines: Los Angeles NVMe with 25% recurring off using XY604XMHXK on annual or multi-year billing, Japan NVMe with 10% off using WWP2OEG8IM, and Bulgaria NVMe with 10% off. Los Angeles Intel NVMe after the code: SSD0 at $19.49/yr (1 core, 768MB, 10GB, 500GB/month, was $25.99), SSD1 at $29.99/yr (1 core, 1GB, 25GB, 1000GB/month, was $39.99), SSD2 at $53.24/yr (2 cores, 2GB, 50GB, 2000GB/month, was $70.99); the AMD ASSD line is $20.99 / $31.49 / $56.24 for the same sizes. HostDare''s official LowEndTalk post says ASSD/SSD/HDD orders can claim double RAM and double bandwidth by replying with the order number, valid for the first three billing terms. On 2026-12-01 the cart shows SSD0 gone (sold out), SSD1 with 8 left and SSD2 with 79.'
 steps_en:
 - Check hostdare.com/promo.html for the tiers still on sale
-- Order from bill.hostdare.com/store/los-angeles-ssd-kvm, choosing SSD1 or SSD2, and apply XY604XMHXK at checkout on annual billing
+- Order from the offer page choosing SSD1 or SSD2, and apply XY604XMHXK at checkout on annual billing
 - After paying, reply to the official LowEndTalk promo thread with the order or invoice number, or open a ticket for double RAM and bandwidth
 - Check the Virtualizor panel for the doubled memory and traffic, and reboot once if it has not applied
 source_en: HostDare promo page read 2026-12-01 (XY604XMHXK 25% recurring on Los Angeles, SSD0 $19.49/yr, SSD1 $29.99/yr, SSD2 $53.24/yr) plus the official LowEndTalk post of 2026-11-07 (double RAM and bandwidth on ASSD/SSD/HDD by replying with an order number, some tiers excluded) plus cart gid=18 read 2026-12-01 (SSD0 not listed, SSD1 8 available, SSD2 79)

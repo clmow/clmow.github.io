@@ -47,7 +47,7 @@ start: ''
 end: '2027-11-02'
 conditions: 仅限德国住址的个人：结算表单只有 PLZ／Ort／Straße，没有国家选项；要 SEPA 银行账户、过 SCHUFA 征信，并完成 VideoIdent 或 PostIdent 实名；过去 6 个月内不能有 O₂ 合约、也不能领过 Testkarte；每人限 1 张、不能替第三方下单；下单当天不能同时签 O₂ 合约——任一门槛不符，官方照收 €99.99 标价；官方发货为实体卡，激活后可在 Mein o2 免费换成 eSIM。
 steps:
-- 打开 o2online.de 的 O₂ Testkarte 商品页，点订购
+- 打开活动链接， O₂ Testkarte 商品页，点订购
 - 填德国地址（PLZ／Ort／Straße）与 SEPA 账户，提交 SCHUFA 查询
 - 按提示做 VideoIdent 或 PostIdent 实名
 - 收到实体卡后按说明激活，30 天自动开始、到期自动结束
@@ -64,7 +64,7 @@ highlight_en: 'The official product page shows EUR 0 monthly fee, EUR 0 connecti
 regions_en: '[DE] For use inside Germany only, with no EU roaming per the official pages; checkout accepts only a German address and a SEPA account'
 conditions_en: 'German residents only: the checkout form has fields for postcode, town and street with no country selection; a SEPA bank account, a SCHUFA credit check and VideoIdent or PostIdent identification are required; no o2 contract in the past six months and no previous Testkarte; one per person, not for third parties; no o2 contract may be signed on the day of the order. Any condition missed and o2 charges the EUR 99.99 list price. The card ships as a physical SIM that can be swapped for an eSIM free of charge in Mein o2.'
 steps_en:
-- Open the O2 Testkarte product page on o2online.de and start an order
+- Open the O2 Testkarte product page on the offer page and start an order
 - Enter a German address (postcode, town, street) and a SEPA account and accept the SCHUFA check
 - Complete VideoIdent or PostIdent identification
 - Activate the physical SIM when it arrives; the 30 days start then and end by themselves

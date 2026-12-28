@@ -28,7 +28,7 @@ start: '2026-11-23'
 end: '2026-12-02'
 conditions: 需在官网或App直购指定14天或30天套餐；必须先激活已购套餐才发免费码；免费码3个月内兑换、只能用于下一单；每个账号一次；3天/7天套餐、转售渠道、其它促销码均不参加。
 steps:
-- 在 maya.net 或Maya App选14天（$27.99）或30天（$49.99）套餐下单
+- 在活动页或Maya App选14天（$27.99）或30天（$49.99）套餐下单
 - 出发落地后激活并使用这张套餐
 - 激活确认后查收邮件/App里的免费套餐码
 - 三个月内在下一趟出行下单时兑换，注意不能再叠其它码
@@ -46,7 +46,7 @@ conditions_en: Buy the 14-day or 30-day plan directly on the site or app; the fr
 risk_en: You have to pay for a plan first and the free one only works on a later trip, so it does not cut this trip's cost; 3 and 7-day plans and resellers are out; the code cannot be used on the order that earned it or transferred; destination coverage and plan prices are whatever checkout shows; it is a data-only eSIM with no phone number.
 body_en: 'Maya Mobile''s Black Friday offer runs from November 23, 0:00 EST to December 2, 0:00 EST: buy a 14-day ($27.99) or 30-day ($49.99) plan on the website or in the app and, once you land and activate the first plan, Maya emails a code for the same plan free. The free plan is for your next trip, must be redeemed within three months and works only on the same Maya account, never on the order that earned it. The 3-day and 7-day plans, purchases through resellers or marketplaces, and other promo codes do not qualify.'
 steps_en:
-- Pick the 14-day ($27.99) or 30-day ($49.99) plan on maya.net or in the Maya app
+- Pick the 14-day ($27.99) or 30-day ($49.99) plan on the offer page or in the Maya app
 - Activate and use that plan when you land
 - Watch for the free plan code in your email or the app after activation is confirmed
 - Redeem it within three months on your next trip, without stacking other codes

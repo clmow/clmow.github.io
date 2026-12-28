@@ -27,7 +27,7 @@ end: '2026-12-25'
 end_time: '00:00'
 conditions: 仅限新客；注册后需点邮件里的确认链接，额度才入账；额度自发放起 30 天内有效，未用完部分到期收回；不用绑卡，只有主动充值才发生付款。
 steps:
-- 打开 maxlayer.cloud/campaign/try-max/（优惠码已在链接里，无需另填）
+- 打开活动链接，无需另填）
 - 用邮箱注册账号
 - 点确认邮件里的链接，$100 才进余额
 - 从 Git 仓库或容器镜像部署应用、或开托管数据库，30 天内用完
@@ -45,7 +45,7 @@ conditions_en: New customers only; the credit is released only when you click th
 risk_en: The credit is taken back 30 days after it is granted, so unused balance is lost; it covers apps and managed databases only, and AI model calls need a top-up; domains bill from prepaid credit, which the pricing page says never takes promotional credit; hourly metering means a running instance keeps spending; the campaign page showed 25 days left on 7 December 2026, and the claim window can close without notice.
 body_en: 'Maxlayer''s official campaign: sign up and get $100 of credit, with the code travelling in the link, no card needed, and the balance landing once you confirm your email. It covers applications and managed databases by the hour, with the smallest app at $2 a month and the smallest database at $10 a month, which the page frames as one app plus one database with room for seven more. Stopping an instance stops the charge. Apps deploy from a Git repository or a container image, with each push to the branch creating a deployment. The five database engines (PostgreSQL, MySQL, MariaDB, MongoDB and Redis) sit on the project''s private network, reachable by name and never exposed to the internet. Use the credit within 30 days of grant, after which the remainder is taken back. Model calls cannot be paid from it and are billed separately.'
 steps_en:
-- Open maxlayer.cloud/campaign/try-max/, where the code is already in the link
+- Open the offer link where the code is already in the link
 - Create an account with your email
 - Click the link in the confirmation email so the $100 lands
 - Deploy an app from a Git repository or container image, or open a managed database, and use the credit within 30 days

@@ -22,7 +22,7 @@ start: ''
 end: ''
 conditions: 需 OpenRouter 账号与 API key；模型名必须带 :free；只有 Recursive 一家 provider，限流与可用性随其变化；免费变体可随时下架。
 steps:
-- 在 openrouter.ai 注册并创建 API key
+- 在活动页注册并创建 API key
 - 把 base URL 设为 https://openrouter.ai/api/v1
 - 模型名填 recursive/flint-v1.1:free
 - 按 OpenAI 兼容格式调用；大批量前先看限流
@@ -40,7 +40,7 @@ conditions_en: An OpenRouter account and API key; the model name must include :f
 risk_en: The :free variant can be withdrawn or throttled; a single provider means no redundancy; 27 tok/s is slow for realtime interaction; text and coding only, with no image input.
 body_en: 'recursive/flint-v1.1:free on OpenRouter is Recursive''s MoE coding model: 39.8B total parameters with about 2.5B active per token, 262K context, released on 2 December 2026 with a knowledge cutoff of June 2026, and free for both input and output. It has a single provider (Recursive), with a P50 latency of about one second and 27 tok/s over the past three days. It is OpenAI-compatible: set the base URL to openrouter.ai/api/v1 and the model to recursive/flint-v1.1:free. The same model is also free through Vercel AI Gateway.'
 steps_en:
-- Register at openrouter.ai and create an API key
+- Register at the offer page and create an API key
 - Set the base URL to https://openrouter.ai/api/v1
 - Use the model name recursive/flint-v1.1:free
 - Call it in OpenAI-compatible format and check the rate limits before bulk use

@@ -18,7 +18,7 @@ start: '2026-11-17'
 end: '2026-11-22'
 conditions: 需要订阅OpenCode Go（$10/月）或Go Plus（$40/月）、要绑支付方式；提额只到2026-11-22；$500是月度用量上限而非可提现余额；5小时最多20%、每周最多50%；与其他付费模型共享额度；中国区用户需在Settings>Privacy把Regions设为Global。
 steps:
-- 登录 opencode.ai/console 订阅 Go，添加支付方式并复制 API Key
+- 打开活动链接，订阅 Go，添加支付方式并复制 API Key
 - 在 OpenCode 里执行 /connect，选 OpenCode Go 粘贴 Key
 - /models 选 GLM-5.3，正常写代码
 - 11/22 前把额度用在自己需要的任务上，之后额度回落可随时取消订阅
@@ -36,7 +36,7 @@ conditions_en: A Go ($10) or Go Plus ($40) subscription with a payment method; t
 risk_en: The $500 is a usage cap, not cash, and cannot be read as a 20% discount on real money. The 5-hour and weekly limits are real and heavy users will hit them, users report 529 errors at peak times, and the allowance drops after 11/22, so do not budget against it.
 body_en: Ended, with 22 November 2026 the last day. OpenCode announced Operation GLM's first stage on 17 November, $100 of GLM-5.3 usage for a $10 Go subscription, and about 11 hours later a second stage raising that to $500 a month for $10, or $1,000 for Go Plus at $40. The Go docs say higher GLM-5.3 limits apply through 22 November 2026. The $500 is the usage a plan covers on GLM-5.3 alone, not a balance, shared with every paid model in Go, capped at 20% of the monthly allowance in any five hours and 50% a week, resetting at 00:00 UTC on Mondays. Subscribe to Go, choose OpenCode Go under /connect and paste the API key, pick GLM-5.3 under /models, or call https://opencode.ai/inference/go directly; checked on 22 November it still held, falling back to normal limits the next day.
 steps_en:
-- Sign in at opencode.ai/console, subscribe to Go, add billing details and copy the API key
+- Sign in at the offer page subscribe to Go, add billing details and copy the API key
 - Run /connect in OpenCode, choose OpenCode Go and paste the key
 - Select GLM-5.3 with /models and work normally
 - Use the allowance before 11/22 and cancel the subscription once it reverts if you do not need it

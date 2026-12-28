@@ -24,7 +24,7 @@ start: ''
 end: '2027-03-30'
 conditions: 免费额度只覆盖 DeepSeek V4.1 Flash 一个模型，每天 500 万 token、00:00 UTC 重置、不累计；不用买套餐也不用绑卡，注册即可；活动期到 2027-03-30，之后要么上付费套餐要么停；付费走 Paddle，支持卡、Apple Pay、Google Pay。
 steps:
-- 打开 inferaft.com 注册账号，不用绑卡
+- 打开活动链接，注册账号，不用绑卡
 - 在模型列表里选 DeepSeek V4.1 Flash，直接用免费额度调用
 - 需要别的模型时再上套餐（$10/30 天起），额度按 30 天计、可滚存 12 个月
 - 每天 00:00 UTC 后额度重置，批量任务按这个节奏排
@@ -41,7 +41,7 @@ regions_en: '[Global] No regional limits stated'
 conditions_en: The free allowance covers DeepSeek V4.1 Flash only, 5 million tokens a day, resetting at 00:00 UTC and not rolling over; no plan or card is needed to start; the offer runs to 30 March 2027; paid billing goes through Paddle with cards, Apple Pay and Google Pay.
 risk_en: Free covers DeepSeek V4.1 Flash only, so other models need a paid plan; the daily 5 million does not carry over; the offer ends on 30 March 2027 and can change before then; paid plans cap usage at 50% within any 7 days, so plan concentrated jobs; Paddle is the merchant of record for payments.
 steps_en:
-- Sign up at inferaft.com; no card needed
+- Sign up at the offer page; no card needed
 - Pick DeepSeek V4.1 Flash and call it on the free allowance
 - Add a paid plan for other models ($10 per 30 days and up); credits last 12 months from your latest top-up
 - Batch jobs around the 00:00 UTC reset

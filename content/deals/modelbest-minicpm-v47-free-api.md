@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 国内站需大陆手机号验证码登录（邮箱注册也要绑手机号）；国际站可邮箱/Google/GitHub注册，是否需手机号两篇报道说法不一；免费为限时活动，官方未公布截止日，只承诺变动前一周公告；限时免费的是这两款模型，其他模型照常扣积分。
 steps:
-- 打开 platform.modelbest.cn（海外用 platform.modelbest.ai）注册并完成手机号或邮箱验证
+- 打开活动链接（海外用（活动链接））注册并完成手机号或邮箱验证
 - 登录控制台进入 API Keys 页面创建密钥
 - 把 base_url 换成 https://api.modelbest.cn/v1（国际站 .ai），model 填 MiniCPM-V-4.7-1B 或 MiniCPM-V-4.7-35B-A3B
 - 用 OpenAI SDK 直接调用，图片和视频以 base64 data URL 传入；要开深度思考就在请求里加 chat_template_kwargs.enable_thinking=true
@@ -44,7 +44,7 @@ conditions_en: The China site requires a mainland Chinese phone number for the l
 risk_en: The free period has no published end date and can turn into paid pricing at any time (the vendor promises a week's notice); the China site needs a mainland phone number, so overseas users must use the international site; free tier is still rate-limited, so bulk image or video jobs can hit throttling; only two independent write-ups covered it so far, and the price table is visible only after login or through the API; no SLA, so do not run production traffic on it.
 body_en: ModelBest, the cloud platform of Chinese model maker ModelBest (MiniCPM), has put both MiniCPM-V 4.7 vision models on limited-time free pricing. The 1.3B model suits screenshot reading and chart Q&A, while the 35B-A3B is the first MoE in the family (35.2B total parameters) and handles documents, OCR, multi-image and video. The catalogue returns is_free=true with input and output pricing at 0, so calls spend no credits; both models take text, images and video, 256K context, thinking mode, function calling and context caching, with OpenAI- and Anthropic-compatible protocols at api.modelbest.cn/v1 (China) and api.modelbest.ai/v1 (international).
 steps_en:
-- Sign up at platform.modelbest.cn (or platform.modelbest.ai outside China) and verify by phone or email
+- Sign up at the offer page (or platform.modelbest.ai outside China) and verify by phone or email
 - Open the console, go to API Keys and create a key
 - Set base_url to https://api.modelbest.cn/v1 (or .ai abroad) and model to MiniCPM-V-4.7-1B or MiniCPM-V-4.7-35B-A3B
 - Call it with the OpenAI SDK, passing images and video as base64 data URLs; add chat_template_kwargs.enable_thinking=true to switch thinking mode on

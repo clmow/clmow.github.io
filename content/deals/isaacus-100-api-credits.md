@@ -25,7 +25,7 @@ start: ''
 end: ''
 conditions: 需注册 Isaacus 平台并添加付款方式才能到账；额度2个月内有效；仅 API、按token计费；初创与学术另有申请通道。
 steps:
-- 在 isaacus.com 注册 Isaacus Platform 账号
+- 在活动页注册 Isaacus Platform 账号
 - 在账单页添加付款方式，$100额度立即到账
 - 创建 API Key，按文档调用 Kanon 模型
 - 2个月内用完，之后按token计费
@@ -42,7 +42,7 @@ conditions_en: An Isaacus Platform account with a payment method before the cred
 risk_en: $100 needs a card on file and expires after two months; the models lean on English legal text and may not pay off for general tasks; overage is billed; prices and credit can change; boilerplate tokens and chunking make real consumption higher than the input length.
 body_en: 'Isaacus is a legal AI API: new users get $100 of free credit immediately after adding a payment method, to be used within two months, after which billing is per token with no minimum. Models include Kanon 2.5/2 Embedder, Kanon 2 Reranker, Universal Classifier, Answer Extractor and Kanon 2 Enricher at $0.35 to $3.50 per million tokens; long inputs are chunked automatically and billed on the tokens actually fed to the model, plus a few boilerplate tokens. It suits contract search, clause extraction and legal-text classification; startups can apply for $5,000 of credit and 50% off for a year, and academics or non-profits can ask for more.'
 steps_en:
-- Create an Isaacus Platform account at isaacus.com
+- Create an Isaacus Platform account at the offer page
 - Add a payment method on the billing page and the $100 credit lands at once
 - Create an API key and call the Kanon models as documented
 - Use the credit within two months; billing is per token afterwards

@@ -19,7 +19,7 @@ start: ''
 end: ''
 conditions: 须在读且学校在官方下拉列表内，年满18岁；SheerID需填姓名、生日、学校邮箱，可能补传学生证或在读证明；认证一辈子只能做一次；每月credits不累计、当月清零，不能买加量包；一年后自动降级。
 steps:
-- 用 Google / GitHub / AWS Builder ID 登录 kiro.dev（不要走「Your organization」入口）
+- 用 Google / GitHub / AWS Builder ID 打开活动链接（不要走「Your organization」入口）
 - 进 Settings → Students，选自己的学校并点 verify
 - 按 SheerID 提示填姓名、生日、学校邮箱，必要时上传学生证或在读证明
 - 看到档位变成 Kiro Students 后，当月 1,000 credits 立即可用
@@ -37,7 +37,7 @@ conditions_en: Enrolled at a university in the official dropdown and 18+; SheerI
 risk_en: No entry point if your school is not listed; 1,000 credits a month cannot be topped up, so heavy use waits for the next cycle; a failed or wrong verification is hard to redo; a real student identity is required and proxy verification breaches the terms.
 body_en: Students at listed universities (133 as of 28 October 2026, across 16+ countries) verify with SheerID and get 1,000 credits a month for 12 months, the equivalent of the $20 Pro tier, with no card and no trial countdown; the IDE, CLI, Kiro Web and Crew all work, with premium models rather than only the free plan's five open-weight ones. After a year the account drops to Kiro Free, with code and specs kept locally and in the repository.
 steps_en:
-- Sign in at kiro.dev with Google, GitHub or AWS Builder ID (not the organization option)
+- Sign in at the offer page with Google, GitHub or AWS Builder ID (not the organization option)
 - Open Settings > Students, pick your university and press verify
 - Complete SheerID with your name, date of birth and university email, uploading a student ID if asked
 - Once the tier shows Kiro Students, this month's 1,000 credits are available

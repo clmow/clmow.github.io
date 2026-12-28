@@ -26,7 +26,7 @@ start: '2026-05-06'
 end: ''
 conditions: 英国居民、18岁以上；须为2026-05-06之后新开或新转入的Select或Reward；60天内存入£1,250并登录App；2026-05-06当天持有NatWest账户、或曾拿过NatWest/RBS/Ulster转户奖者不可参加；不能从RBS/Ulster转入；发放前账户须保持开启。
 steps:
-- 在 natwest.com 或 App 申请 Select（免费）或 Reward 账户
+- 在活动页或 App 申请 Select（免费）或 Reward 账户
 - 申请时选择 CASS 整体转户，从别家银行转入
 - 转户后 60 天内累计存入 £1,250，每笔留存至少 24 小时
 - 登录一次 NatWest 手机银行
@@ -45,7 +45,7 @@ conditions_en: UK resident, 18+; a Select or Reward account opened or switched i
 risk_en: The £1,250 is your own money and can go in several payments, but each must stay 24 hours; anyone who has had a NatWest Group switch bonus is out; the bank can change or withdraw the offer at any time; Reward charges £2 a month.
 body_en: Open a Select (no monthly fee) or Reward account and switch in from another bank with CASS; deposit £1,250+ over the 60 days after switching (in several payments if you like, each staying 24 hours) and log into the NatWest app at least once for £200 within 30 days. No Direct Debits are required, making this one of the lowest bars among the big UK banks.
 steps_en:
-- Apply for Select (free) or Reward at natwest.com or in the app
+- Apply for Select (free) or Reward at the offer page or in the app
 - Choose a full CASS switch from your other bank when applying
 - Deposit £1,250 in total within 60 days of the switch, keeping each payment in for at least 24 hours
 - Log into NatWest mobile banking once

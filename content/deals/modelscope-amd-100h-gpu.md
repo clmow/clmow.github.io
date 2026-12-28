@@ -18,7 +18,7 @@ start: '2026-05-18'
 end: '2027-01-30'
 conditions: 仅限新注册ADP用户，老用户不重复发放；表单需真实姓名、省市、领域与一句用途说明并等审核（通常几分钟到几天）；到账后启动实例还要绑阿里云账号并完成实名+滑块验证；社区实测单次开机上限约8小时、关机只保留/mnt/workspace目录（官方未书面承诺）；权益到期或用完后实例与数据被清理；报名截止2026-12-31，活动周期到2027-01-30。
 steps:
-- 用 +86 手机号登录 modelscope.cn，进入「我的 Notebook」，点顶部 AMD 活动横幅
+- 用 +86 手机号打开活动链接，进入「我的 Notebook」，点顶部 AMD 活动横幅
 - 跳转 developer.amd.com.cn，用魔搭账号一键授权登录 AMD 开发者计划
 - 按页面填姓名/邮箱/手机/个人开发者/省市/领域/用途说明，收邮箱与短信验证码提交
 - 回魔搭「我的 Notebook」确认出现「AMD GPU 环境 · 剩余 100 小时」
@@ -36,7 +36,7 @@ conditions_en: New AI Developer Program registrations only, with no repeat grant
 risk_en: It's an application, so the only proof is the AMD GPU environment row appearing in My Notebook; peak times can fail to start with a resource warning (no hours charged); claiming from multiple accounts can be treated as abuse; don't keep important data only on the instance.
 body_en: 'Register for AMD''s AI Developer Program and link it to a ModelScope account, and once approved 100 hours of AMD GPU credit lands in My Notebook with an AMD GPU environment row added. Machines have 23 CPU cores, 200GB of RAM and 192GB of VRAM (MI300X or MI308X, gfx942) with ROCm 7.2.3 and PyTorch 2.12 preinstalled, enough to run 27B to Qwen3.6-class open models. Extra hours stack: 25 per original technical article in the study group (up to 50), 50 per Notebook write-up in the inspiration stream (up to 150) and 700+ for an approved app deployment in the creation space. AMD''s global developer programme separately gives new members $100 of Developer Cloud credit (one MI300X).'
 steps_en:
-- Log in to modelscope.cn with a +86 number, open My Notebook and click the AMD banner at the top
+- Sign in on the offer page with a +86 number, open My Notebook and click the AMD banner at the top
 - It redirects to developer.amd.com.cn, where one click authorises your ModelScope account for the AMD Developer Program
 - Fill in name, email, phone, individual developer, province or city, field and use case, then submit with the email and SMS codes
 - Back in My Notebook, confirm the "AMD GPU environment · 100 hours left" row appears

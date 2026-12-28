@@ -43,7 +43,7 @@ conditions_en: Needs Claude Code, Codex, Cursor or OpenCode; a local Node instal
 risk_en: The skill only supplies design and review rules, not image assets or model quota. The 50 themes are fixed styles, so unique visuals still need work. Automated screenshots and linting depend on a local browser and may be skipped when the environment is incomplete. MIT allows commercial use, but check the license of each third-party photo used on a page.
 body_en: '65,023 stars under the MIT license. Hallmark is a design skill for coding agents: it deals three themes from a catalog of 50 materials, builds the page around what the visitor came to do, then lints the result in a real browser against machine-made tells such as an eyebrow above every heading, tracked-capital labels, one coloured word in a headline, a page of empty frames or nothing but photos, a hero that misses the screen, an email sign-up at the end of every page, and a form that says thanks without sending anything. Gates come in tiers: Floor never ships (contrast, focus, reduced motion, invented facts, broken phone layout), Reflex is defaults a model falls into and may overrule with a recorded reason, and Finish is craft detail that never blocks a release.'
 steps_en:
-- Point your coding agent at usehallmark.com or the GitHub repo to install it
+- Point your coding agent at the offer page or the GitHub repo to install it
 - Ask for a page around your business goal and Hallmark picks a theme and layout
 - Run /hallmark audit <path> for a report only, or /hallmark redesign <path> to rebuild a page
 - Fix everything at the Floor tier before shipping

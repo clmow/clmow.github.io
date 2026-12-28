@@ -24,11 +24,11 @@ start: ''
 end: ''
 conditions: 免费注册即用；免费版每账户最多3个DynDNS域名；只提供动态DNS解析，不含建站主机与邮箱；免费二级域名不能直接托管Cloudflare（官方只支持NS记录、未保证可托管）；子域名不能转出；自带域名需自己持有并改NS。
 steps:
-- 打开 ipv64.net/dyndns 点Register now注册账号（免费、无需卡）
+- 打开活动链接，点Register now注册账号（免费、无需卡）
 - 在账户里挑后缀与前缀登记DynDNS域名，最多3个
 - 复制对应设备的更新URL填进路由器或客户端（FRITZ!Box/Synology/cron等）
 - 要HTTPS就在支持DNS Challenge的机器上用acme.sh或Certbot签Let's Encrypt证书
-risk: '二级域名所有权在 IPv64.net，额度与后缀随时可能调整；免费二级域名不能直接托管 Cloudflare（实测不可）；3 个域名只够家庭网络；德国小公司运营、无 SLA。'
+risk: '二级域名所有权在活动页，额度与后缀随时可能调整；免费二级域名不能直接托管 Cloudflare（实测不可）；3 个域名只够家庭网络；德国小公司运营、无 SLA。'
 source_url: https://2libra.com/post/domain-service/iwbArYG
 source: IPv64.net官方DynDNS页（2026-11-24实读：免费版3个DynDNS域名、19个后缀、DynDNS2、A/AAAA、ACME支持、Prox IT UG运营、德国托管）+ 2Libra帖（2026-11-23，标注每人可注册3个）
 last_verified: '2026-11-24'
@@ -42,7 +42,7 @@ conditions_en: Free registration is enough; the free tier caps you at 3 DynDNS d
 risk_en: 'IPv64.net owns the subdomain and may change the free allowance and suffixes; free subdomains cannot be hosted on Cloudflare (tested), so the claim that they can needs your own check; three domains only suit a home network or self-hosted service; a small German company runs it with no SLA.'
 body_en: IPv64.net is a free DynDNS service from Germany's Prox IT UG. Registration and use cost nothing, and the free tier allows 3 DynDNS domains per account under 19 suffixes such as ipv64.net, ipv64.de, home64.de, nas64.de and vpn64.de. It speaks DynDNS2, updates A and AAAA records together or separately, supports IPv6 prefixes and ignores the shared IPv4 behind DS-Lite or CGNAT. Ready-made update URLs exist for FRITZ!Box, Speedport, UniFi, MikroTik, OPNsense, Synology and a Linux cron job. You can issue Let's Encrypt certificates through the DNS challenge with acme.sh or Certbot, and the DNS servers sit behind load balancers with DDoS protection and failover. You can also point your own domain's nameservers here to manage records, though IPv64 is not a registrar.
 steps_en:
-- Open ipv64.net/dyndns and click Register now (free, no card)
+- Open the offer link and click Register now (free, no card)
 - Pick a suffix and prefix in your account and register up to 3 DynDNS domains
 - Copy the device-specific update URL into your router or client (FRITZ!Box, Synology, cron and others)
 - For HTTPS, issue a Let's Encrypt certificate via the DNS challenge with acme.sh or Certbot on a machine you control

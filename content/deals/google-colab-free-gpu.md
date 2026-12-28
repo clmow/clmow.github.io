@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 只需 Google 账号，免绑卡；免费档 GPU 视库存分配、不保证；单次最长 12 小时、闲置断线；禁止挖矿、代理、多账号等滥用；部分地区需自备网络。
 steps:
-- 打开 colab.research.google.com，用 Google 账号新建笔记本
+- 打开活动链接，用 Google 账号新建笔记本
 - 运行时 → 更改运行时类型，硬件加速器选 GPU
 - 装依赖跑代码，跑完手动断开运行时省额度
 - 需要稳定 GPU 再考虑 Pro／Pro+
@@ -43,7 +43,7 @@ conditions_en: A Google account is all you need, no card; free-tier GPUs depend 
 risk_en: Free GPUs are often unavailable, and Google explicitly calls access very limited and not guaranteed. The 12-hour cap and idle disconnects break long jobs. Abuse can get an account banned. The free tier is not suited to long training runs.
 body_en: The official FAQ says Colab is entirely free, and the free tier offers "very limited" GPU access whose type and availability vary with stock, commonly a T4. Sessions last at most 12 hours, idle runtimes are disconnected, resources are not guaranteed and limits fluctuate. It suits small-model inference, coursework and light training. Mining, proxies, P2P, multiple accounts to bypass limits and similar abuse are banned. Paid Colab Pro includes 100 compute units a month and Pro+ 600 units, plus background runs of up to 24 hours.
 steps_en:
-- Open colab.research.google.com and create a notebook with your Google account
+- Open the offer link and create a notebook with your Google account
 - Runtime, Change runtime type, then pick GPU as the hardware accelerator
 - Install dependencies and run your code, then disconnect the runtime to save quota
 - Move to Pro or Pro+ if you need a reliable GPU

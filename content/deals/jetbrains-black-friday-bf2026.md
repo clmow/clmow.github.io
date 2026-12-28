@@ -27,7 +27,7 @@ start: '2026-11-25'
 end: '2026-12-02'
 conditions: 仅限新购个人年付与升级（现有订阅需剩至少 30 天），码每人限用一次；续费、月付、组织/团队采购不参加；不能与其他折扣叠加（续订连续折扣除外）；须在付款前填码，事后无法补。
 steps:
-- 打开 jetbrains.com 对应 IDE 的购买页，选个人年付（或多年度）
+- 打开活动链接，对应 IDE 的购买页，选个人年付（或多年度）
 - 结账时点「Have a discount code?」填 BF2026 并应用
 - 确认应付金额变成 6 折再付款（升级单按剩余价值折算）
 - 到账号订阅页核对到期日，次年不想续就提前关掉自动续订
@@ -45,7 +45,7 @@ conditions_en: Only new personal annual subscriptions and upgrades qualify, and 
 risk_en: Renewals are excluded, so existing customers can only buy a new subscription or upgrade. Without the code at checkout you pay full price and cannot apply it later. Subscriptions renew yearly at list price, so watch the renewal date. The student pack and open-source licences are already free, so do not buy them twice, and team or enterprise purchases are excluded.
 body_en: 'JetBrains is running its Black Friday deal from November 25 to December 2: a new annual individual subscription to any JetBrains IDE (IntelliJ IDEA, PyCharm, WebStorm, GoLand, Rider and the rest) or to ReSharper, and an upgrade from an existing individual annual IDE or ReSharper plan to annual All Products Pack or dotUltimate, cost 40% less with code BF2026 entered under "Have a discount code?" at checkout. All Products Pack is $299 for the first year, about $180 after the discount, and you can pay for two or three years at checkout for the same 40%. Several eligible subscriptions can share one cart; the code is used once but applies to every eligible item in that cart.'
 steps_en:
-- Open the purchase page for the IDE you want at jetbrains.com and pick a personal annual term, or a multi-year one
+- Open the purchase page for the IDE you want at the offer page and pick a personal annual term, or a multi-year one
 - At checkout click "Have a discount code?", enter BF2026 and apply it
 - Check the amount due shows the 40% discount before paying; upgrades are prorated to the remaining value
 - Confirm the end date in your account subscriptions page and turn off auto-renewal if you do not plan to continue

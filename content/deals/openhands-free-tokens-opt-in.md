@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 'opt in 换 token，不是默认打开：官方博客说 SaaS 和开源用户都可以选择加入，把数据共享回 micro1；也可以不加入，继续用开源自托管加自己的模型 key，不共享任何数据；博客发布于 2026-12-21，价格页（2026-12-24 实读）目前只有 Open Source 免费、Teams $500/月（含 10 席位、每月 5,000 session 上限）、Enterprise 定制，还没有免费 token 这一项，具体额度、入口和条款要等上线。'
 steps:
-- 到 openhands.dev 用 GitHub 或邮箱注册 SaaS 账号
+- 到活动页用 GitHub 或邮箱注册 SaaS 账号
 - 等免费 token 的 opt-in 入口上线（价格页目前还没有这一项）
 - 只在个人项目或开源仓库上开 opt in，别在公司仓库开
 - 不想共享就自托管开源版，用自己带的模型 key

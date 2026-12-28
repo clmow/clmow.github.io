@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: '额度只抵 Hive 自己托管的模型（官方写明是 Gemini 3.8 Flash，Hive 也可能提供 Claude Haiku 5.5），不是通用 API 余额；每人一次，同一邮箱或同一个 GitHub 再开号不再给；免绑卡、免 API Key；额度不过期，但每天最多花 $5、每周最多 5 个新会话（周一起算，UTC），会话内的追问和自家 worker 不计数；早期访问期平台本身 $0，之后 $20/月，收费前会提前通知。'
 steps:
-- 打开 hive.codes，用 Google 或 GitHub 登录（别的登录方式不给额度）
+- 打开活动链接，用 Google 或 GitHub 登录（别的登录方式不给额度）
 - 在 Settings → Usage & billing 确认「Hive credits」显示 $20
 - 选 Start free with Gemini 3.8 Flash，直接开一个 worker 会话
 - 额度不过期，但每天上限 $5、每周 5 个新会话，界面会显示「$14.20 of $20 left · 3 of 5 free sessions left this week」
@@ -36,7 +36,7 @@ conditions_en: 'The credits only pay for models Hive hosts (the docs name Gemini
 risk_en: 'This is not a general API credit: it only covers models Hive runs, and connecting your own key bills your own account; after the early-access preview Hive moves to $20 a month with advance notice, and the docs do not say whether the credits carry over; the $5-a-day and five-sessions-a-week caps bite well before heavy use; one grant per inbox or GitHub account.'
 body_en: 'Hive is an early-access workspace for running coding agents, and every person who signs in with Google or GitHub gets $20 of Hive credits, with no card and no API key. The credits never expire, but they are narrower than they look: they only pay for the models Hive hosts for you, which the docs name as Gemini 3.8 Flash, and Hive may also offer Claude Haiku 5.5 on the same credits. Two caps apply on top: at most $5 of model use a day, and up to five new worker sessions a week, counted from Monday UTC, with follow-up messages and your own hive''s workers outside the count. Hive itself is free during the preview and becomes $20 a month afterwards, with notice before billing starts. One grant per person; a second account on the same inbox or GitHub account gets nothing.'
 steps_en:
-- Open hive.codes and sign in with Google or GitHub (other sign-in methods get no credits)
+- Open the offer link and sign in with Google or GitHub (other sign-in methods get no credits)
 - Check Settings, then Usage and billing, and confirm the Hive credits line reads $20
 - Choose Start free with Gemini 3.8 Flash and open a worker session
 - The credits do not expire, but the caps are $5 a day and five new sessions a week; the page shows a line like "$14.20 of $20 left · 3 of 5 free sessions left this week"

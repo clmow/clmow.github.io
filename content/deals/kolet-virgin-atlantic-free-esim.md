@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 需装Kolet App、邮箱注册并通过手机号验证；eSIM兼容且解锁的手机；同一EID/设备只能领一次（重复领第二张会没信号）；1GB约2天有效；纯流量无号码。
 steps:
-- 打开 virginatlantic.shop.kolet.com，点顶部「Try Kolet for free」
+- 打开活动链接，点顶部「Try Kolet for free」
 - 下载 Kolet App，用邮箱注册并通过手机号验证
 - 在国内使用时目的地选中国，按提示领取 1GB 免费包
 - 扫码安装 eSIM，开数据漫游；用完后可在 App 内续充
@@ -42,12 +42,12 @@ highlight_en: Claim 1GB straight from the Virgin Atlantic partner page, about tw
 regions_en: '[Global] 190 countries; forum tests show it working in mainland China on China Mobile or Unicom'
 conditions_en: The Kolet app with an email signup and phone verification; an unlocked eSIM phone; one claim per EID or device and no signal on a second one; 1GB valid about two days; data only with no number.
 risk_en: Only about 2 days, then it stops; one free claim per device and reinstalling doesn't help (the community calls it "black EID"); claiming needs phone verification, and virtual numbers may be blocked.
-body_en: Kolet's Virgin Atlantic landing page (virginatlantic.shop.kolet.com) gives 1GB free, which it says is about two days of mobile data, with no card or contract and 190 destinations covered. Install the Kolet app, pick a destination and claim; topping up later is at local prices in the app and unused data carries into a future allowance. Forum tests on 13 November 2026 found it working in mainland China, roaming on China Mobile or China Unicom with an exit IP in Poland or the UK.
+body_en: Kolet's Virgin Atlantic landing page  gives 1GB free, which it says is about two days of mobile data, with no card or contract and 190 destinations covered. Install the Kolet app, pick a destination and claim; topping up later is at local prices in the app and unused data carries into a future allowance. Forum tests on 13 November 2026 found it working in mainland China, roaming on China Mobile or China Unicom with an exit IP in Poland or the UK.
 steps_en:
-- Open virginatlantic.shop.kolet.com and tap "Try Kolet for free" at the top
+- Open the offer link and tap "Try Kolet for free" at the top
 - Download the Kolet app, register with email and verify the phone number
 - To use it in China, choose China as the destination and claim the free 1GB
 - Scan the QR code to install the eSIM and turn on data roaming; top up in the app when it runs out
 source_en: 'Kolet x Virgin Atlantic partner page (still offering the free 1GB in 2026-11) plus Virgin Atlantic''s own Kolet page at virginatlantic.com/en-EU/experience/upgrades-and-extras/kolet (checked 2026-11-21: 1GB, about two days, no card) and the NodeSeek thread 1051360 (2026-11-13) with NodeLoc and Naixi forum tests the same day'
 ---
-Kolet与维珍航空合作落地页（virginatlantic.shop.kolet.com）给1GB免费流量，官方说明约等于2天移动上网，不需信用卡、无合约，覆盖190个目的地。装Kolet App后选目的地领取，用完后可在App内按当地价续充，没用完的流量还能转成下次额度。论坛2026-11-13实测中国大陆可用（漫游移动/联通，出口波兰或英国IP）。
+Kolet与维珍航空合作落地页给1GB免费流量，官方说明约等于2天移动上网，不需信用卡、无合约，覆盖190个目的地。装Kolet App后选目的地领取，用完后可在App内按当地价续充，没用完的流量还能转成下次额度。论坛2026-11-13实测中国大陆可用（漫游移动/联通，出口波兰或英国IP）。

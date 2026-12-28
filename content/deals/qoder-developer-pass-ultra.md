@@ -19,7 +19,7 @@ end: ''
 conditions: 需个人 Qoder 账号（可先免费注册）+ GitHub 满 2 年并符合任一贡献标准；每人限领一次，团队／企业席位不适用；审核 5–7 个工作日且只通知通过者；新版 Ultra 的 20,000 Credits 1 个月内有效（付费用户叠加包 3 个月），到期清零。
 steps:
 - 注册并登录个人 Qoder 账号
-- 打开 docs.qoder.com 的「开发者通行证 Ultra」活动页点立即申请
+- 打开活动链接，「开发者通行证 Ultra」活动页点立即申请
 - 填 GitHub 主页、Qoder 注册邮箱、1–3 个代表仓库与贡献说明
 - 等审核邮件，通过后权益直接到账，登录 Qoder、Qoder IDE、CLI 或插件即可使用
 risk: 门槛对普通用户偏高，只有真维护开源项目的人过得去；审核只通知通过者，被拒不告知原因；Credits 一个月清零，别攒着；官方禁止虚构贡献、买卖共享账号，违规收回权益。
@@ -37,7 +37,7 @@ risk_en: The bar is high for ordinary users and only real maintainers clear it; 
 body_en: 'Qoder, Alibaba''s agentic coding platform, opened its Developer Pass Ultra on 27 November and takes applications continuously. There are three baseline conditions: an individual Qoder account in a supported region, a GitHub account at least two years old, and public open-source activity in the last 90 days, meaning commits, reviews, releases or issue maintenance in a repository under an OSI-approved licence. One contribution standard out of six will do: maintained repositories totalling at least 1,000 stars (awesome-style lists excluded); projects depended on by at least 100 public repositories or 30 packages; at least 50,000 monthly downloads across package registries; at least 20 merged pull requests in other people''s repositories in the past 12 months; at least 10 outside contributors merged in your own repositories in the past 12 months; or core membership in an open-source foundation or a major language project. Applicants below the bar can still apply with one to three representative repositories and a short note. Approved passes land on the account automatically and fall back to the free tier without auto-renewing.'
 steps_en:
 - Register and sign in to an individual Qoder account
-- Open the Developer Pass Ultra page on docs.qoder.com and press apply
+- Open the Developer Pass Ultra page on the offer page and press apply
 - Fill in the GitHub profile, the Qoder account email and one to three repositories with a short contribution note
 - Wait for the review email; once approved the pass is credited and works across Qoder, the IDE, the CLI and plugins
 source_en: 'Qoder official event document (read 2026-11-27 16:58: both tiers, three baseline conditions, six contribution standards, review and expiry rules) + linux.do thread (2026-11-27) + third-party checks by two Chinese deal-verification sites (2026-11-27) + X roundup by @ShuaiMilo (2026-11-27 16:44 Beijing)'

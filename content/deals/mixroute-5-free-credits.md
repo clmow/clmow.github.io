@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: $5只能先用在免费模型上，充值后才解锁250+全部模型（$5余额同样能用于付费模型）；额度永不过期；新账号50 RPM、首充后100 RPM；付费模型必须充值；汇率与结算以账单为准。
 steps:
-- 到 console.mixroute.ai 注册，拿到自动创建的 API Key
+- 到活动页注册，拿到自动创建的 API Key
 - 把 base_url 改成 https://api.mixroute.ai/v1，模型名换成模型页里的 ID
 - 先用免费模型验证链路，再决定要不要充值解锁 250+ 模型
 - 如果要长期用，按 $10 起充，留意 Growth／Pro／Scale 的加赠档位
@@ -36,7 +36,7 @@ conditions_en: $5 starts on free models, with all 250+ unlocked after a top-up (
 risk_en: Before a top-up the $5 only covers free models, which reads like the 250+ catalogue does not work; gateway reliability and rate limits ride on upstream providers and can only be routed around by the platform; official price with no markup is not cheaper than going direct, it only saves managing accounts; a small operator whose long-term survival is your own risk
 body_en: 'The FAQ and pricing page (checked 21 November 2026) promise $5 at signup with free models right away and no card, full access to 250+ models after a top-up, credit that never expires, 2%, 3% or 5% bonus on top-ups and zero markup over official prices, at 50 RPM for new accounts and 100 after the first top-up. Migrating means changing three things: base_url to https://api.mixroute.ai/v1, the key, and the model id from its model page, all in OpenAI format, so moving from OpenRouter or an official SDK takes little work; the first API key is created at signup. It is run by Singapore''s ELITE CLOUD and takes cards, USDT and USDC.'
 steps_en:
-- Register at console.mixroute.ai and copy the auto-created API key
+- Register at the offer page and copy the auto-created API key
 - Change the base URL to https://api.mixroute.ai/v1 and use the model IDs from the model page
 - Test the link with a free model before topping up
 - Top up from $10 when you need the paid models, noting the Growth, Pro and Scale bonus tiers

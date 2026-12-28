@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 免费档资源在三台电脑之间共享总配额；主机与他人共享、容量有限，领取时区域只是「偏好」；不含虚拟机（需Bare Metal付费档）；Hoody AI免费额度的模型与可用性不保证；账号活跃度与容量限制可能调整。
 steps:
-- 打开 hoody.com 注册（不需要信用卡）
+- 打开活动链接，注册（不需要信用卡）
 - 领取免费服务器，进入 web 终端或 SSH 登录
 - 装依赖、跑脚本；需要对外服务时把端口一绑，URL 自动公开
 - 重要文件同步到外部存储，避免随实例清理丢失
@@ -35,7 +35,7 @@ conditions_en: The free quota is shared across three computers; hosts are shared
 risk_en: The free tier has no SLA on shared hosts, so resources can be reclaimed or changed at any time; don't keep the only copy of important data there; the platform is new and its terms and free policy can change.
 body_en: 'A platform selling each cloud computer as a Linux host reachable at a URL, free at $0 a month with no card and no expiry: up to three computers sharing 2 CPU cores, 3GB of RAM, 20GB of storage and 10Mbps, each keeping two snapshots, with five .hoody.bot bot domains, five Realms and free Hoody AI credit. Root and systemd let it run code, browsers, GUI desktops, scheduled jobs and HTTP services that publish a URL on binding a port, and it can back up to S3, Google Drive, Dropbox or WebDAV. It suits practice, small scripts, throwaway sites and browser automation; Paid Plus at $10 a month gives 12 computers (3 cores, 6GB, 75GB) across eight regions.'
 steps_en:
-- Open hoody.com and sign up (no credit card needed)
+- Open the offer link and sign up (no credit card needed)
 - Claim the free server and open the web terminal or log in over SSH
 - Install dependencies and run scripts; for a public service, bind the port and the URL is published
 - Sync important files to external storage so they aren't lost when the instance is cleaned up

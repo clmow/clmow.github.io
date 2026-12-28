@@ -42,7 +42,7 @@ start: ''
 end: ''
 conditions: 需护照号与 e-visa 申请号（无 e-visa 走机场扫码并拍照核验）；落地后拨 900 激活；24 小时内未完成注册会被暂停；一护照仅一张。
 steps:
-- 出发前打开 mobifone.vn/travel，填邮箱、护照号、e-visa 申请号与预计到达日
+- 出发前打开活动链接，填邮箱、护照号、e-visa 申请号与预计到达日
 - 保存邮件里的 eSIM 二维码，在 Wi-Fi 下先安装
 - 落地越南后启用该 eSIM 并拨 900，10GB/24 小时开始计时
 - 如需通话短信，在同一页面加购 FR10/FR30
@@ -58,12 +58,12 @@ highlight_en: Foreign visitors to Vietnam get one free eSIM per passport, activa
 regions_en: '[VN] Foreign visitors entering Vietnam only, one per passport'
 conditions_en: Passport number plus an e-visa application number (or the airport QR route with a passport photo); call 900 after landing; registration must finish within 24 hours; one per passport.
 risk_en: 'The free bundle is data only, with calls and texts extra; the e-visa route needs the correct application number and a made-up one is rejected; registration within 24 hours of activation is required or the eSIM is suspended; one per passport; the site loops in a 302 from abroad.'
-body_en: 'MobiFone gives foreign visitors to Vietnam a free eSIM: 10GB of high-speed data for 24 hours, one per passport. Travellers with an e-visa register at mobifone.vn/travel before flying, entering an email, passport number and e-visa application number; install the emailed QR code first, then call 900 after landing to start the clock. Without an e-visa, scan the poster QR code in the arrivals hall and photograph the passport to verify. The free pack is data only; calls and SMS need an FR10 or FR30 add-on. The eSIM profile can be installed for 90 days after issue.'
+body_en: 'MobiFone gives foreign visitors to Vietnam a free eSIM: 10GB of high-speed data for 24 hours, one per passport. Travellers with an e-visa register at the offer page before flying, entering an email, passport number and e-visa application number; install the emailed QR code first, then call 900 after landing to start the clock. Without an e-visa, scan the poster QR code in the arrivals hall and photograph the passport to verify. The free pack is data only; calls and SMS need an FR10 or FR30 add-on. The eSIM profile can be installed for 90 days after issue.'
 steps_en:
-- Before flying, open mobifone.vn/travel and enter email, passport number, e-visa number and arrival date
+- Before flying, open the offer link and enter email, passport number, e-visa number and arrival date
 - Save the emailed QR code and install the eSIM on Wi-Fi
 - After landing, enable the eSIM and dial 900 to start the 10GB/24-hour pack
 - Buy FR10 or FR30 on the same page if you need calls or SMS
 source_en: 'MobiFone official travel page and FAQ (multiple independent reads, 2026-10-13 to 2026-11-10: free 10GB/24 hours, one per passport, dial 900, 90-day profile) plus OzBargain (2026-10-11) and two travel guides'
 ---
-MobiFone 给入境越南的外国旅客一张免费 eSIM：10GB 高速流量、24 小时有效，一护照限一张。持 e-visa 的出发前在 mobifone.vn/travel 填邮箱、护照号与 e-visa 申请号，收到二维码先装好，落地拨 900 激活即开始计时；没有 e-visa 的在主要机场到达区扫海报二维码、拍照护照完成核验。免费包只含数据，打电话发短信要另买 FR10/FR30。eSIM 配置自签发起 90 天内可装。
+MobiFone 给入境越南的外国旅客一张免费 eSIM：10GB 高速流量、24 小时有效，一护照限一张。持 e-visa 的出发前在活动页填邮箱、护照号与 e-visa 申请号，收到二维码先装好，落地拨 900 激活即开始计时；没有 e-visa 的在主要机场到达区扫海报二维码、拍照护照完成核验。免费包只含数据，打电话发短信要另买 FR10/FR30。eSIM 配置自签发起 90 天内可装。

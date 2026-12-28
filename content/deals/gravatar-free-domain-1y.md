@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 首年免费，续费按后缀$9+/年起（不续会释放域名）；需Gravatar/WordPress.com账号；同一账号能领几个以后台可选为准；免费档自定义邮箱只支持收信转发，不支持发信。
 steps:
-- 登录 gravatar.com，进入个人资料编辑器，点顶部或侧边栏的 claim domain
+- 打开活动链接，进入个人资料编辑器，点顶部或侧边栏的 claim domain
 - 选一个可用的一级域名（.bio / .link / .social 等）并完成领取
 - 确认域名已自动跳转到你的 Gravatar 主页
 - 想当 Bluesky handle 就在 Bluesky 设置里填这个域名，并记下一年后续费日期
@@ -36,7 +36,7 @@ conditions_en: Free for a year, then $9+ a year by suffix (the domain is release
 risk_en: Only the first year is free and the second is billed at $9+ a year, so a forgotten renewal costs money. The domain is tied to your Gravatar account, free-tier mail only forwards, and Gravatar labels the offer limited time.
 body_en: Gravatar's link-in-bio page promises a free custom domain for one year in popular suffixes such as .link, .bio and .social, free the first year and then $9+ a year, and points out you can use it for a Bluesky handle too. Claim it from the top of the Gravatar dashboard or the sidebar of the profile editor; Smart Redirects are on by default and send the domain to your Gravatar profile. The domain can carry a custom address such as hello@yourname.bio that forwards to the mailbox tied to Gravatar, though the free tier cannot send from it.
 steps_en:
-- Sign in at gravatar.com and open the profile editor
+- Sign in at the offer page and open the profile editor
 - Choose the claim-domain option at the top or in the sidebar
 - Pick an available suffix (.bio, .link, .social and others) and claim it
 - Confirm the redirect works, then set a reminder for the one-year renewal

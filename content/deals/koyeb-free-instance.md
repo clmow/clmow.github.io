@@ -24,7 +24,7 @@ start: ''
 end: ''
 conditions: 必须绑有效信用卡（官方：防滥用）；注册时先做 $29 预授权（立即撤销，0–21 天看发卡行退回），随后按所选 Pro 计划折算扣当月剩余天数，可在 Usage and billing 里降到 Starter；每组织只能 1 台免费实例，不能做 Worker、不能挂卷、不能自定义扩缩，1 小时无流量缩容到 0；免费 Postgres 另限 5 小时活跃/1GB。
 steps:
-- 在 koyeb.com 注册并绑一张信用卡
+- 在活动页注册并绑一张信用卡
 - 留意注册页默认选中的是 Pro（$29/月），会按当月剩余天数折算扣费
 - 创建 Web Service 时选 Free 实例类型（512MB / 0.1 vCPU / 2GB SSD），区域选法兰克福或华盛顿
 - 进 Usage and billing 把计划降到 Starter，避免继续按 Pro 计费
@@ -43,7 +43,7 @@ conditions_en: A valid credit card is required (anti-abuse); signup places a $29
 risk_en: 'This is not a no-card freebie: without a card you cannot start, signup charges the pro-rated Pro amount (more than just the $29 hold), and forgetting to downgrade keeps the monthly charge; the $29 hold can take 7–21 days to clear; the free instance cannot run workers, cannot attach persistent volumes and scales to zero after an hour, so it suits demos and previews only.'
 body_en: 'Koyeb is a PaaS for web services and jobs. Each organization gets one free instance with 512MB of RAM, 0.1 vCPU and 2GB of SSD, deployable only in Frankfurt or Washington, D.C., with no Worker services, no volumes and no custom scaling; it scales to zero after an hour without traffic. The catch is billing: a credit card is mandatory, signup places a $29 pre-authorization hold that is immediately cancelled and then charges the pro-rated amount for the plan selected at signup, which is Pro at $29 a month, so you pay for the remaining days of the current month unless you downgrade to Starter in Usage and billing. Koyeb states the free web service itself is never charged.'
 steps_en:
-- Sign up at koyeb.com and add a credit card
+- Sign up at the offer page and add a credit card
 - 'Check the plan selected at signup: Pro at $29 a month is the default and is charged pro-rated for the rest of the month'
 - Create a Web Service on the Free instance type (512MB / 0.1 vCPU / 2GB SSD) in Frankfurt or Washington, D.C.
 - Downgrade to Starter in Usage and billing so you stop paying for Pro

@@ -25,7 +25,7 @@ start: '2026-05-01'
 end: '2027-12-31'
 conditions: 美国新客户并通过身份验证（SSN/税号+政府证件）；只认工资、政府福利等真正直存，ACH/P2P/退税不算；直存须保持到第90天；社区反馈$5/月费与提现费（官方页未列，以账户协议为准）；奖励算应税收入。
 steps:
-- 从 netspend.com/signup/debitaccount/offer-200 申请 Debit Account 并完成身份验证
+- 从活动页申请 Debit Account 并完成身份验证
 - 把工资或政府福利的 Direct Deposit 改到新账户
 - 60 天内累计到 $400，并保持直存不断到第 90 天
 - 第 90 天后 5–7 个工作日查账户是否入账 $200，再决定要不要继续用
@@ -43,7 +43,7 @@ conditions_en: New US customers passing verification with an SSN or tax ID and g
 risk_en: Forum users report the $5 monthly fee is hard to waive and withdrawals cost $2, cutting $15-20 off the payout; some say the bank has withheld bonuses until a CFPB complaint; an SSN is required; a second applicant at the same address gets blocked. Do the fee and withdrawal arithmetic first.
 body_en: Open a Netspend Prepaid Card or Debit Account between 1 May 2026 and 31 December 2027, activate and pass verification, take $400 or more in Direct Deposits within 60 days and hold them to day 90 for $200 in 5-7 working days, once per SSN. ACH transfers, P2P and tax refunds are not Direct Deposits. The optional savings account pays 6.00% APY to $2,000 and 0.50% above, held at Pathward, N.A., an FDIC member.
 steps_en:
-- Apply for the Debit Account at netspend.com/signup/debitaccount/offer-200 and verify your identity
+- Apply for the Debit Account at the offer page and verify your identity
 - Move your payroll or government benefit direct deposit to the new account
 - Reach $400 within 60 days and keep the deposit running to day 90
 - Check for the $200 credit 5-7 business days after day 90, then decide whether to keep the account

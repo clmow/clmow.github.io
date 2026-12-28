@@ -43,7 +43,7 @@ start: ''
 end: ''
 conditions: 开卡需§172 TKG身份核验（护照可行，实测一次通过）；黑五2.99€到2026-11-29，之后恢复9.95€（NORMA Plus App内1.99€）；0月租但通话/短信各9欧分、无自带流量；eSIM需手机支持（*#06#看EID）；10€只能抵话费不能提现；非欧盟地区通话与上网按漫游价另计。
 steps:
-- 在 norma-connect.de 选 Startpaket（实体卡或 eSIM），用黑五价 2.99 € 下单
+- 在活动页选 Startpaket（实体卡或 eSIM），用黑五价 2.99 € 下单
 - 收到邮件后按提示做 NECT 身份核验（护照信息页 + 人脸），装上 eSIM 二维码
 - 激活时选 Start 套餐，到账后确认 10 € 开卡话费已入账
 - 每 12–15 个月充 5 € 维持活跃（官方称余额不过期，社区按此习惯操作）
@@ -61,7 +61,7 @@ conditions_en: A §172 TKG identity check to activate (a passport works, passing
 risk_en: An identity check is mandatory and there is no public list of accepted passport types, with only one or two Chinese-passport reports so far; the EUR 10 is call credit that cannot be withdrawn or transferred; EUR 2.99 is a Black Week price and returns to EUR 9.95 after 29 November; a zero-fee card includes no data, so overseas data is a separate purchase; changing phones means requesting the eSIM again; German fraud checks occasionally decline foreign payment methods.
 body_en: A prepaid brand from the NORMA supermarket chain and Deutsche Telekom on Telekom 5G (D-Netz). The Start base plan has no monthly fee or contract, charging 9 euro cents a minute or text in 60/60 billing with no data included, bought in the app when needed. Over Black Friday the starter pack, physical or eSIM, drops from €9.95 to €2.99 and activating Start returns €10 of starting credit, about €7 ahead, usable for calls, texts and data and never expiring per the FAQ. The NORMA Plus app has it at €1.99 (teltarif, 30 October 2026, to 29 November). Activation does a German §172 TKG identity check through NECT, which visitors report passing first time with a Chinese passport, and the eSIM arrives as an emailed QR code with no German address needed. Incoming texts roam free in China in tests, and Wi-Fi calling works.
 steps_en:
-- Order a starter pack (physical SIM or eSIM) at norma-connect.de at the EUR 2.99 Black Week price
+- Order a starter pack (physical SIM or eSIM) at the offer page at the EUR 2.99 Black Week price
 - Complete the NECT identity check from the email (passport photo page plus a face check) and install the eSIM QR code
 - Choose the Start plan on activation and confirm the EUR 10 credit lands in the prepaid balance
 - Top up EUR 5 every 12-15 months to keep the line active (official terms say credit never expires; this is the community habit)

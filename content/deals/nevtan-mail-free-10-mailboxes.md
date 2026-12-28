@@ -23,7 +23,7 @@ start: ''
 end: ''
 conditions: 需注册并自备域名，按后台引导完成 MX 与 SPF/DKIM/DMARC 验证后邮箱才开始收发；免费档上限 10 个邮箱、每个 1GB；IMAP/SMTP、更大空间与更多别名要付费（Workspace Starter 起 $0.42/用户/月，年付）；官网自身数字不一致（首页与 llms.txt 仍写 5GB/邮箱，定价页与 FAQ 是 1GB），以结账页为准。
 steps:
-- 在 mail.nevtan.com 注册，填姓名、联系邮箱、自有域名与密码，点验证邮件里的链接激活
+- 在活动页注册，填姓名、联系邮箱、自有域名与密码，点验证邮件里的链接激活
 - 后台按引导把 MX、SPF、DKIM、DMARC 记录加到域名 DNS，等验证通过
 - 建最多 10 个邮箱，每个 1GB，直接用网页版收发
 - 要在手机或 Outlook 客户端收发时，再升 Workspace Starter（$0.42/用户/月，年付）开 IMAP/SMTP
@@ -40,7 +40,7 @@ conditions_en: Sign up with a domain of your own and pass the guided MX plus SPF
 risk_en: 'The free tier has no IMAP or SMTP, so phone clients and Outlook cannot connect and mail works only in a browser; each 1GB box fills fast; NevTan''s site only appeared in 2026 and it hosts both mail and DNS, so a shutdown is costly to migrate — start with a domain you do not need.'
 body_en: 'NevTan Mail''s pricing page lists the Free tier: 1 GB of storage per user, up to 10 users per workspace, business email on your own domain for up to 10 users, the NevTan AI assistant and NevTan Office, free forever and with no card needed. The official FAQ and free-business-email page add that it is not a trial, does not expire from inactivity and is not funded by scanning mail for ads or selling data. IMAP/SMTP, more space and more features need a paid plan: Workspace Starter is $0.42 per user a month billed yearly ($5.04 a year) or $0.50 monthly and includes 30GB, unlimited users and SMTP & IMAP access; Drive + Mail is priced per mailbox at $1 (30GB), $2 (100GB) and $5 (1TB). You add MX plus SPF, DKIM and DMARC records to your domain in the admin flow before mail starts flowing.'
 steps_en:
-- Sign up at mail.nevtan.com with your name, contact email, your domain and a password, then confirm the activation email
+- Sign up at the offer page with your name, contact email, your domain and a password, then confirm the activation email
 - Add the MX, SPF, DKIM and DMARC records the admin flow shows to your domain's DNS and wait for verification
 - Create up to 10 mailboxes of 1GB each and use the webmail interface
 - Upgrade to Workspace Starter ($0.42 per user a month, yearly) when you need a phone or Outlook client over IMAP/SMTP

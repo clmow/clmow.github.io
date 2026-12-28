@@ -27,7 +27,7 @@ start: '2026-11-23'
 end: '2026-12-06'
 conditions: 须MNP或新号码申込ベストプラン／ベストプランV，并在申込月次月底前完成开通；ソフトバンク、LINEMO、ワイモバイル等SoftBank回线转网不享受通常特典；ベストプランV的2万円档须至开通月6个月后仍不换套餐；PayPay积分码发到My Menu登记邮箱，收到后30天内充值，逾期不补；需日本住址与本人确认文件，纯eSIM或实体SIM均可。
 steps:
-- 在 linemo.jp 选ベストプランV（30GB／2,970円）或ベストプラン，选eSIM或实体SIM
+- 在活动页选ベストプランV（30GB／2,970円）或ベストプラン，选eSIM或实体SIM
 - 申込时选他社转网（MNP）或新号码，注意SoftBank系回线转网不享受通常特典
 - 在申込月次月底前完成开通，事务手续费3,850円会在首月账单自动抵扣
 - 开通月所属月份的7个月后上旬，PayPay积分码发到My Menu登记的邮箱（不是短信）；收到后30天内充值
@@ -45,7 +45,7 @@ conditions_en: Apply for Best Plan or Best Plan V by port-in or new number and a
 risk_en: 'The reward is PayPay points, not cash; the code goes to the email registered in My Menu and must be topped up within 30 days, with no replacement; ports from SoftBank-group lines miss the bonus; a Japanese address and ID are required; monthly fees still apply and the ¥20,000 is a rebate.'
 body_en: 'LINEMO''s 5th-anniversary campaign, fourth week: apply Nov 23 - Dec 6, 2026 and activate by the end of the month after applying. The standard perk pays PayPay JPY 12,000 on Best Plan V by port-in (JPY 10,000 on Best Plan; JPY 6,000 / JPY 3,000 for a new number), and this week adds a limited JPY 8,000 on Best Plan V or JPY 4,000 on Best Plan, for up to JPY 20,000 on Best Plan V and JPY 14,000 on Best Plan by port-in. The JPY 3,850 activation fee is waived and deducted on the first bill; Best Plan V is 30GB for JPY 2,970 a month and Best Plan starts at 3GB for JPY 990.'
 steps_en:
-- On linemo.jp choose Best Plan V (30GB, JPY 2,970) or Best Plan, with eSIM or a physical SIM
+- On the offer page choose Best Plan V (30GB, JPY 2,970) or Best Plan, with eSIM or a physical SIM
 - Apply by port-in (MNP) or with a new number, remembering SoftBank-group port-ins lose the usual benefit
 - Activate by the end of the month after applying; the JPY 3,850 activation fee is deducted on the first bill
 - In the early part of the seventh month after activation, the PayPay code is emailed to the address in My Menu (not by SMS); charge it within 30 days

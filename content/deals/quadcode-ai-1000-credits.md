@@ -18,9 +18,9 @@ start: ''
 end: ''
 conditions: 注册 Quadcode AI 账号即可（桌面端仅 macOS/Windows）；promo code 需已注册并私信官方审核；未公布活动截止日与 credits 计价标准，按官网为准。
 steps:
-- 到 quadcode.ai 注册账号并下载 macOS/Windows 桌面端
+- 到活动页注册账号并下载 macOS/Windows 桌面端
 - 登录后确认账户里有 1,000 credits 和 7 天 $0 试用
-- 想多拿 1,000 credits 就到 promo.quadcode.ai 按提示通过 LinkedIn/Telegram 私信申请
+- 想多拿 1,000 credits 就到活动页按提示通过 LinkedIn/Telegram 私信申请
 - 在新建的项目目录里试用，别把含密钥的目录交给 agent
 risk: 官方没给 credits 单价、有效期与每日额度，能产出多少内容未知；promo code 需人工审核，不保证发放；桌面端 agent 能读写本地文件并调用 shell，权限很大，别在含凭证或客户资料的目录里运行；试用结束后的定价以官网为准。
 source_url: https://promo.quadcode.ai/
@@ -36,9 +36,9 @@ conditions_en: Register a Quadcode AI account (the desktop app is macOS/Windows 
 risk_en: No published credit price, validity period or daily allowance, so how much output 1,000 credits buys is unknown; the extra promo code is manually approved and not guaranteed; the desktop agent can read and write local files and run shell commands, so keep it out of folders holding credentials or client data; pricing after the trial is set on the site.
 body_en: 'Quadcode AI is an agent-driven creative workspace with 12 model providers and more than 110 step-by-step guides: agents read and write directly in your project folder, spawn Claude Code, shell scripts and local CLIs, and drive Figma, Unity and Blender over MCP, so full-stack code, design, video and audio sit in one workflow. The site says new accounts get 1,000 credits and the desktop app is $0 for 7 days, and the promo page offers an extra 1,000 credits through a promo code that requires a private message on LinkedIn or Telegram and a manual review. Quadcode has not published a credit price, a daily cap or an end date.'
 steps_en:
-- Register at quadcode.ai and download the macOS or Windows desktop app
+- Register at the offer page and download the macOS or Windows desktop app
 - Confirm the account shows 1,000 credits and the 7-day $0 trial
-- For another 1,000 credits, follow the instructions on promo.quadcode.ai to message the team on LinkedIn or Telegram
+- For another 1,000 credits, follow the instructions on the offer page to message the team on LinkedIn or Telegram
 - Try it in a new project folder rather than one holding keys or client data
 source_en: Quadcode AI official promo page and website read on 25 November 2026 (1,000 credits at sign-up, 7 days at $0, extra 1,000-credit promo code with manual review) + promotional post on X (24 November 2026)
 ---

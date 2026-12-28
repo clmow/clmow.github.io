@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 新账号Free档自动给$50 credits，7天内用完即止；每个成员仅一次试用；有对外副作用的动作（发邮件、改工单、发消息）默认需人工批准；Free档标价$0，注册页未提示绑卡（以实际提示为准）。
 steps:
-- 打开 lindy.ai/pricing 点 Try for free，用邮箱或 Google 注册
+- 打开活动链接，点 Try for free，用邮箱或 Google 注册
 - 在 Slack 里 @Lindy 或在网页版新建一个自动化流程
 - 连一个只读数据源（如日历 / Notion）先跑通一次
 - 7 天内把额度用在自己真需要的流程上，到期前确认没有绑卡续费
@@ -36,7 +36,7 @@ conditions_en: New accounts get $50 of free credits on the free plan, valid seve
 risk_en: The credits last only 7 days and do not roll over, so this is a one-shot trial. Tool calls and automations burn credits fast. Paid plans start at $29.99/month, so keep payment details off the account, and review approval settings before letting it touch anyone's inbox or calendar.
 body_en: An AI teammate that works when mentioned in a Slack thread, with scheduled routines, meeting notes and prep, inbox management, drafting, computer use (Pro and Max) and 3,000+ integrations plus MCP. The free plan costs $0 with $50 of credits that expire after seven days without auto-upgrading; paid plans start at Team for $29.99 a month (3,000 credits), and top-ups cost $10 per 1,000 credits.
 steps_en:
-- Open lindy.ai/pricing and choose Try for free with email or Google
+- Open the offer link and choose Try for free with email or Google
 - Mention it in Slack or build one automation in the web app
 - Connect a read-only source such as a calendar and run it once
 - Spend the credits on a workflow you actually need before the 7 days end, and confirm no card is on file

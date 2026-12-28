@@ -18,7 +18,7 @@ start: '2026-12-07'
 end: '2026-12-31'
 conditions: 需在12月7日至31日之间新升级到 Plus；Managed Agents 只在 Plus 与 Enterprise 开放，免费 Developer 档没有 Agent Server；BYOC 与自托管只对 Enterprise 开放；模型商 API key 自备或走 LLM Gateway；部署文档的模板流程列了「add a payment card」，升级页本身未走一遍。
 steps:
-- 用 Google 或 GitHub 登录 smith.langchain.com，在 Plans and Billing 把 Developer 升级到 Plus（$39/席/月）
+- 用 Google 或 GitHub 打开活动链接，在 Plans and Billing 把 Developer 升级到 Plus（$39/席/月）
 - 在 12月31日 前完成升级，首月账单少算 1 个席；免费月结束后按实际席位数从该日起按比例出账
 - 零代码路径：在 LangSmith Studio 用自然语言描述 agent，Chat 起草配置，逐项确认后保存即部署
 - 代码路径：uvx --from managed-deepagents mda init my-agent，uv sync 后填 .env，再 uv run mda deploy
@@ -37,7 +37,7 @@ conditions_en: 'Upgrade to Plus between 7 and 31 December 2026; Managed Agents i
 risk_en: 'After the first month it bills $39 per seat a month, and the free month covers one seat only, with later seats charged pro rata; model costs sit outside the seat fee and use your own provider billing by default; the two official descriptions of the promo disagree, so trust checkout.'
 body_en: 'LangChain released LangSmith Managed Agents in beta on 9 December 2026. It packages the Deep Agents harness with LangSmith Agent Server so an agent gets durable threads, memory, channels, sandboxes, schedules and tracing without you running the infrastructure, and it is available on the Plus plan and on all Enterprise plans. Upgrades to Plus made between 7 and 31 December 2026 include one free seat for the first month; from then on the invoice bills the full seat count prorated from the date the free month ends, and a Plus seat also brings 10,000 base traces a month and one Small serverless Agent Server. Model calls are separate and by default use your own provider key, while platform usage is metered in LangChain Standard Units at $1 per LSU, with Sandboxes at 8 LSU included, extra Agent Servers billed by resource time and traces past the allowance billed as they come. You can prototype in LangSmith Studio by describing the agent in plain language, or scaffold a project with the mda CLI and deploy with mda deploy; BYOC and self-hosted LangSmith need an Enterprise plan.'
 steps_en:
-- Sign in at smith.langchain.com with Google or GitHub and upgrade Developer to Plus ($39 per seat per month) under Plans and Billing
+- Sign in at the offer page with Google or GitHub and upgrade Developer to Plus ($39 per seat per month) under Plans and Billing
 - Upgrade before 31 December 2026 so the first invoice bills one seat fewer; after the free month the invoice bills the full seat count prorated from that date
 - 'No code: describe the agent in plain language in LangSmith Studio, review the configuration Chat drafts, then save to deploy'
 - 'Code: uvx --from managed-deepagents mda init my-agent, uv sync, fill in .env, then uv run mda deploy'

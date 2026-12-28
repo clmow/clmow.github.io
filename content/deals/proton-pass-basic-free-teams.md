@@ -30,7 +30,7 @@ start: '2026-12-02'
 end: ''
 conditions: 只能新用户建组织，已有 Proton 账号的人不能受邀加入（邀请 14 天过期）；已有付费套餐的不能降回 Basic；每人 1 台设备、1 个保险库、10 个别名；不含 Proton Mail / Drive / VPN；没有文件夹、暗网监测、密码健康检查、CLI 与企业支持。人数上限官方两处口径不一致：帮助文档与博客写最多 30 人，定价页与对比表写 3–10 人（待核实）。
 steps:
-- 打开 proton.me/business/pass/free-password-manager，用新邮箱注册 Proton 账号（别用已有 Proton 账号）
+- 打开活动链接，用新邮箱注册 Proton 账号（别用已有 Proton 账号）
 - 建组织（organization），选 Pass Basic，不用输卡
 - 在管理面板邀请同事：对方必须用没注册过 Proton 的邮箱，邀请 14 天内确认
 - 从旧密码管理器导出并导入，再把登录/笔记放进共享保险库
@@ -47,7 +47,7 @@ highlight_en: 'Proton Pass Basic launched on 2 December 2026 as a free-forever t
 regions_en: '[Global] Sign-up on Proton''s site for a new organization; no regional limits stated'
 conditions_en: 'Only new users can create a Pass Basic organization, and people who already have a Proton account cannot be invited (invitations expire after 14 days); a paid plan cannot move down to Basic; one device, one vault and 10 aliases per user; Proton Mail, Drive and VPN are not included; no folders, Dark Web Monitoring, password health check, CLI or business support. The user cap is inconsistent across Proton''s own pages: the help article and blog say up to 30, while the pricing and comparison pages say 3 to 10 (unconfirmed).'
 steps_en:
-- Open proton.me/business/pass/free-password-manager and sign up for a Proton account with a new email, not an existing Proton account
+- Open the offer link and sign up for a Proton account with a new email, not an existing Proton account
 - Create the organization and pick Pass Basic; no card is asked for
 - Invite colleagues from the admin panel; each needs an email never used with Proton, and the invitation expires in 14 days
 - Export from your old password manager, import into Proton Pass, then share the vault

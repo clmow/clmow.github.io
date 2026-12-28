@@ -27,7 +27,7 @@ start: ''
 end: ''
 conditions: 浏览器直接打开画廊即可；要装成 Agent Skill 需 Node／npx 与 Claude Code、Codex 等智能体；MIT 可商用，但动效名称与示例的第三方素材要逐个看；画廊界面只有英／日。
 steps:
-- 打开 showheyohtaki.github.io/motion-prompt 浏览 11 套动效
+- 打开活动链接，浏览 11 套动效
 - 点开条目看动态示例、释义与示例写法，直接复制
 - 要在智能体里用就运行 npx skills add showheyohtaki/motion-prompt
 - 中文用户到仓库 packs/ 目录取简中或繁中名称表
@@ -42,12 +42,12 @@ highlight_en: 11 sets and 264 terms for AI motion, camera moves, UI components, 
 regions_en: '[Global] Pick from the browser gallery, or install into Claude Code or Codex with npx skills add'
 conditions_en: The gallery needs only a browser; installing it as an agent skill needs Node/npx and Claude Code, Codex or a similar agent; MIT allows commercial use, but check the third-party assets in each sample; the gallery UI is English and Japanese only.
 risk_en: It is a library of names and phrasing, not a motion generator. Translations may not map exactly to the real effect. Sample assets belong to their authors, so check before commercial use. The gallery is English/Japanese only; Chinese lists are in the repo packs.
-body_en: '2,667 stars and 250 forks under the MIT license. The library holds 11 sets of 24 names, 264 in total: motion, camera, UI, landing-page effects, photo looks and styles, motion2/lp2/camera2 continuations, art styles for image generation and charts. Each name has a moving sample, a one-line meaning and an example of how to ask for it. Name lists come in English, Japanese, Spanish, Simplified and Traditional Chinese, while the gallery is in English and Japanese. Browse it at showheyohtaki.github.io/motion-prompt, or run npx skills add showheyohtaki/motion-prompt to install it as a skill for an agent.'
+body_en: '2,667 stars and 250 forks under the MIT license. The library holds 11 sets of 24 names, 264 in total: motion, camera, UI, landing-page effects, photo looks and styles, motion2/lp2/camera2 continuations, art styles for image generation and charts. Each name has a moving sample, a one-line meaning and an example of how to ask for it. Name lists come in English, Japanese, Spanish, Simplified and Traditional Chinese, while the gallery is in English and Japanese. Browse it at the offer page or run npx skills add showheyohtaki/motion-prompt to install it as a skill for an agent.'
 steps_en:
-- Open showheyohtaki.github.io/motion-prompt and browse the 11 sets
+- Open the offer link and browse the 11 sets
 - Open an entry for the moving sample, meaning and example phrasing, then copy it
 - To use it in an agent, run npx skills add showheyohtaki/motion-prompt
 - Chinese users can find Simplified and Traditional name lists under packs/ in the repo
 source_en: GitHub showheyohtaki/motion-prompt
 ---
-2,667 Stars、250 forks，MIT 协议。库里有 11 套、每套 24 个、共 264 条「名字」：motion（动效）、camera（运镜）、ui（组件）、lp（落地页与网页特效）、photo（光影与画风）、motion2／lp2／camera2（续集）、artstyle（生图画风）与图表等；每条有动态示例、一句释义和怎么向 AI 提要求的写法。名称列表有英、日、西、简中、繁中五个版本，画廊页面为英／日；在线画廊在 showheyohtaki.github.io/motion-prompt，也可 npx skills add showheyohtaki/motion-prompt 装成技能让智能体调用。
+2,667 Stars、250 forks，MIT 协议。库里有 11 套、每套 24 个、共 264 条「名字」：motion（动效）、camera（运镜）、ui（组件）、lp（落地页与网页特效）、photo（光影与画风）、motion2／lp2／camera2（续集）、artstyle（生图画风）与图表等；每条有动态示例、一句释义和怎么向 AI 提要求的写法。名称列表有英、日、西、简中、繁中五个版本，画廊页面为英／日；在线画廊在活动页，也可 npx skills add showheyohtaki/motion-prompt 装成技能让智能体调用。

@@ -18,7 +18,7 @@ start: '2026-11-26'
 end: '2026-12-08'
 conditions: 首期仅限自然科学、工程学及相关交叉学科科研人员／团队；需在线填写研究任务、数据来源、现有工作流与用量说明；12/8 前提交，可多次提交以最后一次为准；结果发到申请邮箱，是否入选与额度以评审为准。
 steps:
-- 打开 kimi.com/news/kimi-for-science-program 的申请入口
+- 打开活动链接，申请入口
 - 准备研究者信息、研究任务、数据来源、现有工作流、Kimi 用法与验证指标
 - 在线填写并在 12/8 前提交，需要改动就再提交一次
 - 等邮件评审结果，入选后按分配额度接入 API
@@ -36,7 +36,7 @@ conditions_en: The first round is limited to researchers and teams in the natura
 risk_en: Selection is by review, so ordinary users will not get it; credits are API usage rather than cash and cannot be withdrawn; a vague research plan will not be selected; the number of places and the timing of later rounds are unpublished.
 body_en: 'Moonshot AI opened the first round of Kimi for Science on 26 November for three kinds of work: improving an existing research workflow with Kimi, trying new research methods, or attacking harder scientific problems. Selected applicants receive up to CNY 150,000 of Kimi API usage (officially about 7 billion tokens, not a cash grant) sized to their research needs and the review, plus support from the Kimi team, early access to new models, curated research and community resources, and longer-term collaboration for strong teams. A good application covers the researchers, the research task, data sources, the current workflow, how Kimi would be used and the metrics for validating results, with token estimates and milestones optional. The first round closes on 8 December, further rounds follow, and a later submission replaces an earlier one.'
 steps_en:
-- Open the application entry on kimi.com/news/kimi-for-science-program
+- Open the application entry on the offer page
 - Prepare researcher details, the research task, data sources, the current workflow, planned Kimi use and validation metrics
 - Fill in the form and submit before 8 December, resubmitting if anything changes
 - Wait for the review email, then use the allocated credits through the API

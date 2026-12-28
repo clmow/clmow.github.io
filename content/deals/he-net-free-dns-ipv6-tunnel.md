@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 需注册免费 HE 账号（tunnelbroker 或 IPv6 认证账号）；隧道要求本端有公网 IPv4 且能被 ICMP Ping 通；托管 DNS 需自有域名并改 NS；不支持 DNSSEC。
 steps:
-- 到 tunnelbroker.net 注册 HE 账号（免费，密码会邮件发给你）
+- 到活动页注册 HE 账号（免费，密码会邮件发给你）
 - 登录 dns.he.net，添加自有域名并按提示到注册商把 NS 改为 HE 的服务器
 - 要 IPv6 就回 tunnelbroker.net 点 Create Regular Tunnel，填公网 IPv4、选离你近的节点
 - 按生成的示例配置路由器/服务器，隧道起来后申请 /48 前缀；Let's Encrypt 用 Dynamic TXT 做 DNS-01
@@ -41,11 +41,11 @@ highlight_en: 'Two free services from a Tier 1 carrier in one entry: dns.he.net 
 regions_en: '[Global] Free HE account; tunnel nodes worldwide'
 conditions_en: A free HE account (tunnelbroker or IPv6 certification account); the tunnel needs a public IPv4 address that answers ICMP ping; hosted DNS needs your own domain with nameservers changed; no DNSSEC.
 risk_en: dns.he.net still has no DNSSEC, so keep security-sensitive domains elsewhere; the tunnel relies on protocol 41 and ICMP, which many NATs, firewalls and ISPs block, so home connections may not work; a free service has no SLA and HE can change it; the interface is old, so read the docs before configuring.
-body_en: 'Hurricane Electric is a Tier 1 backbone carrier and gives away two things. First, dns.he.net hosted DNS: one account can hold multiple domains, answered over IPv4 and IPv6, with A, AAAA, ALIAS, CNAME, CAA, MX, NS, TXT, SRV, SSHFP, SPF and PTR records, reverse zones and slave DNS, plus Dynamic TXT for Let''s Encrypt DNS-01; the gap is DNSSEC, which the site still lists as upcoming. Second, a 6in4 tunnel from tunnelbroker.net: if your host has a public IPv4 address that answers ICMP ping, you can create a tunnel, then request your own /48 IPv6 prefix; nodes include Hong Kong, Singapore, Tokyo, Frankfurt and London, and both routers and servers can be configured.'
+body_en: 'Hurricane Electric is a Tier 1 backbone carrier and gives away two things. First, dns.he.net hosted DNS: one account can hold multiple domains, answered over IPv4 and IPv6, with A, AAAA, ALIAS, CNAME, CAA, MX, NS, TXT, SRV, SSHFP, SPF and PTR records, reverse zones and slave DNS, plus Dynamic TXT for Let''s Encrypt DNS-01; the gap is DNSSEC, which the site still lists as upcoming. Second, a 6in4 tunnel from the offer page: if your host has a public IPv4 address that answers ICMP ping, you can create a tunnel, then request your own /48 IPv6 prefix; nodes include Hong Kong, Singapore, Tokyo, Frankfurt and London, and both routers and servers can be configured.'
 steps_en:
-- Register a free HE account at tunnelbroker.net (the password arrives by email)
+- Register a free HE account at the offer page (the password arrives by email)
 - Sign in to dns.he.net, add your domain and change its nameservers at the registrar as instructed
-- For IPv6, go back to tunnelbroker.net, click Create Regular Tunnel, enter your public IPv4 and pick a nearby node
+- For IPv6, go back to the offer page, click Create Regular Tunnel, enter your public IPv4 and pick a nearby node
 - Apply the generated configuration on your router or server, then request the /48 once the tunnel is up; use Dynamic TXT for Let's Encrypt DNS-01
 source_en: 'dns.he.net home page (read 2026-12-03: free hosted DNS, multiple domains, dual stack, A/AAAA/ALIAS/CNAME/CAA/MX/NS/TXT/SRV/SSHFP/SPF/PTR, slave support, Dynamic TXT for Let''s Encrypt, DNSSEC still upcoming); tunnelbroker.net home page (free 6in4 tunnel, own /48 prefix once the tunnel is up, nodes including Hong Kong, Singapore, Tokyo), with HE forum posts and 2026 guides confirming the public, ICMP-pingable IPv4 requirement.'
 ---
