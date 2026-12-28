@@ -95,6 +95,7 @@ content:
         options:
           placeholder: 搜索或选择条目
           values:
+            - { value: "recoveryfox-wonderfox-christmas-2026", label: "[全球]RecoveryFox×WonderFox圣诞送5款正版软件：各1年授权，总值超$20… · recoveryfox-wonderfox-christmas-2026" }
             - { value: "thevibehosting-free-tier", label: "[全球]The Vibe Hosting 免费容器：免注册免绑卡，每月$0.90额度 · thevibehosting-free-tier" }
             - { value: "valyu-free-search-credits", label: "[全球]Valyu 搜索 API 免费额度：工作邮箱 2000/月、个人 1000 起 · valyu-free-search-credits" }
             - { value: "speechify-free-plan-500k-chars", label: "[全球]Speechify 免费档每月 50 万字符 TTS：免绑卡 · speechify-free-plan-500k-chars" }
@@ -134,7 +135,6 @@ content:
             - { value: "orkestr-starter-free", label: "[全球]orkestr免费档：€0，1个项目+300构建分钟 · orkestr-starter-free" }
             - { value: "fizz-free-trial-15d", label: "[加区]Fizz免费试用：15天3GB eSIM，免绑卡 · fizz-free-trial-15d" }
             - { value: "devin-free-with-chatgpt-2026", label: "[全球]Devin $0领$200额度，要连ChatGPT与GitHub · devin-free-with-chatgpt-2026" }
-            - { value: "recoveryfox-wonderfox-christmas-2026", label: "[全球]RecoveryFox×WonderFox圣诞送5款正版软件：各1年授权，总值超$20… · recoveryfox-wonderfox-christmas-2026" }
             - { value: "cmlink-qoder-lite-free-month", label: "[多区]CMLink新购SIM送1个月Qoder Lite（价值$10，2027-01-18前… · cmlink-qoder-lite-free-month" }
             - { value: "antdigital-dtmaas-free-credits", label: "[中国区]蚂蚁数科DTMaaS大模型平台：免费版1,000 Credits，调20+模型 · antdigital-dtmaas-free-credits" }
             - { value: "fusemobile-uk-free-trial-esim", label: "[英区]Fuse Mobile免费eSIM试用：500MB/7天、四大网络自动切换 · fusemobile-uk-free-trial-esim" }
