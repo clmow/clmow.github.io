@@ -30183,9 +30183,9 @@
   "geo_restriction": [
    "GLOBAL"
   ],
-  "added": "2026-12-24",
+  "added": "2026-12-28",
   "status": "expiring_soon",
-  "added_at": "2026-12-24T00:41:55+08:00",
+  "added_at": "2026-12-28T12:20:00+08:00",
   "dedup_key": "recoveryfox|software|global|wonderfox-christmas-2026"
  },
  {
