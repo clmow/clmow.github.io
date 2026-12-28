@@ -106,7 +106,6 @@ content:
             - { value: "steam-tsw7-metrolink-holiday-pack-free", label: "[全球]Steam 限免：TSW7 Metrolink 圣诞列车包（原价 $5.99，01-0… · steam-tsw7-metrolink-holiday-pack-free" }
             - { value: "oneshot-pancake-episode-free", label: "[全球]Steam 永久免费：OneShot 番外篇 The Pancake Episode · oneshot-pancake-episode-free" }
             - { value: "claude-holiday-2026-2x-usage", label: "[全球]Claude 节日用量翻倍：Pro/Max/Ultra/Team 到 2027-01-… · claude-holiday-2026-2x-usage" }
-            - { value: "steam-avatar-legends-tagah-pack-free", label: "[全球]Steam 限免：Avatar Legends 游戏 Tagah 角色包（原价 $6.… · steam-avatar-legends-tagah-pack-free" }
             - { value: "botkeep-christmas-free-3m", label: "[全球]BotKeep 圣诞免费 3 个月托管：码 CHRISTMAS2026（限 1 万名） · botkeep-christmas-free-3m" }
             - { value: "phoneproud-free-trial-esim-100mb", label: "[全球]Phone Proud 免费试用 eSIM：100MB/7 天 · phoneproud-free-trial-esim-100mb" }
             - { value: "ghostrack-25-github-trial", label: "[全球]GhostRack试用：$25额度（GitHub满90天） · ghostrack-25-github-trial" }
