@@ -18,9 +18,9 @@ start: ''
 end: ''
 conditions: 60天免费、免绑卡；1个站点+免费临时子域名，支持ASP.NET/.NET Core/Node.js/PHP与MSSQL/MySQL/PostgreSQL；到期站点停服、数据自行导出；能否反复注册试用官方未承诺；NodeSeek实测不带SSH、国内速度慢。
 steps:
-- 打开 smarterasp.net/free_trial，点 Free Trial → Continue to Registration
+- 打开活动链接，点 Free Trial → Continue to Registration
 - 用邮箱或 GitHub 注册，点验证邮件里的链接激活
-- 进控制面板新建站点，选 ASP.NET 或 Node.js，拿到 xxx.smarterasp.net 临时域名
+- 进控制面板新建站点，选 ASP.NET 或 Node.js，拿到活动页临时域名
 - 在安全设置里激活免费 SSL；代码走 GitHub 自动部署或用文件管理器上传
 risk: 只适合 Windows / .NET / Node 站点，没有 SSH 和 root；论坛实测国内访问慢，别拿来搭代理；官方写「不限空间」但第三方记录为 5 GB / 10 GB 月流量，超了可能被限；60 天到期即停服，数据要提前导出；反复注册试用有被判滥用的风险。
 source_url: https://www.free8.net/thread-291539-1-1.html
@@ -36,7 +36,7 @@ conditions_en: 60 days free with no card; one site with a free temporary subdoma
 risk_en: Windows, .NET and Node sites only, with no SSH or root. The forum measured slow access from mainland China, so it is not a proxy box. The official page says unlimited space while third-party records show 5 GB and 10 GB of monthly traffic, which may be capped. The site stops after 60 days and repeated trials risk being flagged as abuse.
 body_en: 'Running Windows hosting since 1999, it offers a 60-day free trial with no card and instant activation: register by email or GitHub, take the verification email, choose a site type in the panel and receive a temporary subdomain such as yourname.smarterasp.net, with SSL live in minutes from the panel. The trial runs ASP.NET and ASP.NET Core (the page says up to .NET 10), Node.js with auto-deploy and PHP, with MSSQL 2008-2025, MySQL and PostgreSQL; GitHub repos build on push, and ZIP uploads work through the file manager, all with 24/7 support. Wording differs: the trial page says unlimited space and bandwidth while third-party directories list the W60 trial as 5GB, 10GB a month and one site, so trust the signup page.'
 steps_en:
-- Open smarterasp.net/free_trial and click Free Trial, then Continue to Registration
+- Open the offer link and click Free Trial, then Continue to Registration
 - Register with email or GitHub and activate through the verification email
 - Create a site in the control panel, choose ASP.NET or Node.js, and get the xxx.smarterasp.net temporary domain
 - Enable free SSL in the security settings, then deploy code through GitHub or the file manager

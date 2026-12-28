@@ -26,7 +26,7 @@ start: '2026-09-01'
 end: ''
 conditions: 英国居民、18岁以上；须开Select或Reward并完成CASS全转（不能用部分转户或手工搬直扣）；60天内入金£1,250并留存24小时、登录App；你或账户上任何人此前拿过NatWest集团现金转户奖，或从NatWest/Ulster转出，均不合格；Reward月费£2。
 steps:
-- 在 rbs.co.uk 申请 Select 或 Reward 活期账户，申请时勾选「用 CASS 全转」并选好转户日期
+- 在活动页申请 Select 或 Reward 活期账户，申请时勾选「用 CASS 全转」并选好转户日期
 - 收到新账户后 60 天内累计存入 £1,250，并让这笔钱在账上停留满 24 小时
 - 同期下载并登录一次 Royal Bank 手机银行 App
 - 核对奖励：£200 在满足条件后 30 天内入账，可在 App 对账单里看到
@@ -44,7 +44,7 @@ conditions_en: UK resident, 18+; open Select or Reward with a full CASS switch (
 risk_en: NatWest Group (NatWest, RBS, Ulster) pays a cash switch incentive once per customer, so a previous NatWest £200 makes you ineligible; the Reward account has a monthly fee; opening a current account involves a hard credit search; the offer can be changed or withdrawn.
 body_en: Apply for a Select or Reward current account and switch in fully from another bank with CASS to enter the £200 offer; within 60 days of switching deposit £1,250 (in one or more payments, held on the account for 24 hours) and log into the Royal Bank app once, and £200 arrives within 30 days. The same page advertises a £500 Premier offer that needs Premier income or assets.
 steps_en:
-- Apply for a Select or Reward current account on rbs.co.uk and ask for a full switch with the Current Account Switch Service
+- Apply for a Select or Reward current account on the offer page and ask for a full switch with the Current Account Switch Service
 - Within 60 days of switching, pay in £1,250 in total and leave it in the account for at least 24 hours
 - Log in to the Royal Bank mobile app once in the same 60-day window
 - 'Check your statements: £200 is paid within 30 days of meeting the conditions'

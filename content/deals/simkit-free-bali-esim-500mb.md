@@ -26,7 +26,7 @@ start: '2026-11-10'
 end: '2026-11-13'
 conditions: 每人/每台设备限一份，试点名额发完即止；需解锁且支持 eSIM 的手机；纯流量、无号码，只能在印尼用；7 天从在印尼首次联网起算。
 steps:
-- 打开 simkit.app/free-bali-esim 填邮箱
+- 打开活动链接，填邮箱
 - 点邮件里的登录链接，领取免费 eSIM
 - 出发前在 Wi-Fi 下安装
 - 到印尼后启用 eSIM 联网
@@ -44,7 +44,7 @@ conditions_en: One per person or device while the pilot allocation lasted; an un
 risk_en: Ended, with no new claims taken; the end date follows OzBargain's 13 November expiry mark since the official page gives none; 500MB only covers maps and messages on arrival; data-only with no number.
 body_en: 'SimKit, a small Sydney travel eSIM business, posted on OzBargain as the merchant on 10 November 2026 with a pilot free Indonesia eSIM: 500MB valid for 7 days across Indonesia including Bali, Lombok and the Gili Islands, on local 4G/5G rather than Hong Kong routing. You entered an email on the site, opened the sign-in link and claimed it with no card or purchase; the 7 days started at first connection in Indonesia, and the same eSIM could be topped up with 3GB, 5GB or 10GB. It was data-only with no number and worked only in Indonesia. The official page now says the free eSIMs are all gone and new claims are closed, while claimed ones still work.'
 steps_en:
-- Open simkit.app/free-bali-esim and enter your email
+- Open the offer link and enter your email
 - Open the sign-in link in the email and claim the free eSIM
 - Install it on Wi-Fi before flying
 - Enable the eSIM after landing in Indonesia

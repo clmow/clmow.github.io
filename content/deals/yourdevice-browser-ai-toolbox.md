@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 用支持 WebGPU 的新版 Chrome/Edge 或 Safari 打开官网即可，免注册；首次加载要联网拉模型，之后可离线；大文件与超分、转写更吃显存与内存，手机端部分工具会慢或不可用；网站本身未开源，开源的只是语音引擎。
 steps:
-- 打开 yourdevice.app，按分类选工具，无需登录
+- 打开活动链接，按分类选工具，无需登录
 - 首次使用等模型下载完，之后同一浏览器可离线运行
 - 处理敏感文件时可在断网状态下操作，文件不经过服务器
 - 转写、超分这类重任务建议在桌面浏览器上跑
@@ -43,7 +43,7 @@ conditions_en: Open the site in a recent Chrome, Edge or Safari with WebGPU, no 
 risk_en: The site is closed source and only its speech engine is MIT licensed. The first load downloads models, which takes a while on slow connections. Upscaling, transcription and video conversion need GPU memory and can fail on phones. A browser update or a cleared cache means downloading the models again. The tool count and categories change with the site.
 body_en: 'YourDevice is a browser-only toolbox: on 3 Dec 2026 its site listed 79 tools in 10 groups, covering transcription and AI (Whisper transcription, subtitle translation, meeting notes, private AI chat), photo enhancement (background removal, 2x and 4x upscaling, old-photo restoration, portrait blur, SDR to HDR), privacy (PDF redaction, automatic face and plate blur, metadata removal), audio (vocal removal, voice cleanup, TTS, voice changer), 11 PDF editing and conversion tools, OCR and handwriting recognition, audio to MIDI and tuning, quick image edits, plus 16 image converters and 20 audio and video converters. The site states it is 100% free, unlimited, needs no account, never uploads files and works offline after the first load, with the work done in the browser through WebGPU, WebNN and WASM. Its speech engine, @yourdevice/engine, is open source under MIT; the site itself is a free online toolset.'
 steps_en:
-- Open yourdevice.app and pick a tool from a category; no login is needed
+- Open the offer link and pick a tool from a category; no login is needed
 - Wait for the model to download on first use, after which the same browser can run offline
 - For sensitive files, switch off the network and process them locally; nothing goes to a server
 - Run heavy jobs such as transcription or upscaling in a desktop browser

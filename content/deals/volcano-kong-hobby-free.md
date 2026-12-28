@@ -26,7 +26,7 @@ conditions: 免绑卡注册；免费档是硬上限（额度到顶资源暂停�
 steps:
 - 安装 CLI：npm i -g @volcano.dev/cli，再 volcano connect --signup（免绑卡）
 - 在你的编码 agent 里让它按 CLI 提示建项目、写函数与前端
-- 部署后打开 volcano.dev 面板看额度与日志，确认 Hobby 档没有绑定付款方式
+- 部署后打开活动链接，面板看额度与日志，确认 Hobby 档没有绑定付款方式
 - 需要上线公开流量再升 Superagent（$20/月，年付 $17/月）
 risk: 早期产品，2026-11-20 才公开发布，第三方独立测试几乎没有；免费档硬上限且资源会暂停，别拿它跑生产或公开站点；免费额度与条款官方可随时调整；自愈 LavaFlow 会往你的仓库提交修复 PR，先给小范围仓库试。
 source_url: https://volcano.dev/pricing
@@ -44,7 +44,7 @@ body_en: 'Turn Claude Code, Codex, Cursor, OpenCode or Pi into your deployer: ru
 steps_en:
 - Install the CLI with npm i -g @volcano.dev/cli, then run volcano connect --signup (no card)
 - Have your coding agent create the project, functions and frontend from the CLI prompts
-- Open the volcano.dev dashboard to check usage, logs and that Hobby has no payment method attached
+- Open the offer link dashboard to check usage, logs and that Hobby has no payment method attached
 - Upgrade to Superagent ($20 a month, $17 billed annually) once you need public traffic
 source_en: 'Volcano official pricing page (read on 25 November 2026: HOBBY $0, no credit card needed, 100K function and frontend invocations, 100K realtime events, 512MB storage, 1GB database, 5GB-hours of sandbox, 5,000 durable executions, pauses rather than billing) plus the Product Hunt launch on 20 November 2026 and the official LavaFlow page'
 ---

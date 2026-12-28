@@ -18,7 +18,7 @@ start: '2026-11-17'
 end: ''
 conditions: $1是一次性欢迎额度，且只有注册后接上agent才用得上；最低充值$10；模型token费用不含在内，由你自己的AI订阅承担；写文章、发布、索引会连续触发多个付费动作。
 steps:
-- 在 rankspot.ai 注册（免费，立刻拿 $1 欢迎额度）
+- 在活动页注册（免费，立刻拿 $1 欢迎额度）
 - 两分钟内把它的 MCP 接进 Claude 或 ChatGPT
 - 先做免费动作：读自己站点的数据、加竞品、看 AI 可见度里的建链机会
 - 要发文时先让它报价（$3/篇），确认后再跑；用你自己的 AI 改稿免费
@@ -37,7 +37,7 @@ conditions_en: The $1 is a one-time welcome credit usable only once an agent is 
 risk_en: $1 is a third of one $3 article, so a real run costs far more than the free credit. The Product Hunt copy mentions a free article with sign-up, but the pricing page lists only the $1 welcome credit — unverified. Publishing puts content on your live site and requests indexing, so test on a small scale first. Outreach sends from your own mailbox, so watch your sending-domain reputation.
 body_en: 'An SEO execution layer billed per action (second on Product Hunt''s 17 November 2026 daily chart): model costs stay on your own Claude, ChatGPT, Cursor or n8n subscription while RankSpot charges only for what it does, quoting a price before each action. The account and reading your own site''s data are free, with a one-time $1 welcome credit for paid actions; top-ups start at $10, roll over and never auto-renew. Prices: writing and publishing an indexed article $3, images at AI cost plus 30%, a Google indexing request $0.01, rewrites through MCP with your own AI free; an AI visibility check (one prompt''s answer in one AI, brands mentioned, pages cited) $0.004 with forum and link opportunities, keyword rank updates $0.15, backlink updates $0.07, competitor tracking free, email finding $0.065 each (nothing if not found), sending $0.025 a message from your own mailbox and inbox and replies free.'
 steps_en:
-- Sign up at rankspot.ai (free, with the $1 welcome credit)
+- Sign up at the offer page (free, with the $1 welcome credit)
 - Connect its MCP to Claude or ChatGPT in about two minutes
 - 'Do the free work first: read your site data, add competitors, look at the link opportunities inside AI-visibility checks'
 - Ask for a price before writing ($3 an article) and only then let it run; editing with your own AI is free

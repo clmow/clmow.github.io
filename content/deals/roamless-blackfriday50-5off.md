@@ -26,7 +26,7 @@ start: '2026-12-01'
 end: '2026-12-01'
 conditions: 仅2026-12-01当天（官方未标时区）；只在结算页填码生效，事后不能补；单笔上限$25（约消费$83打满）；不能与其他码叠加；FLEX余额连续12个月无使用会失效。
 steps:
-- 下载 Roamless App 或打开 roamless.com 并登录
+- 下载 Roamless App 或打开活动链接，并登录
 - 选好国家/地区套餐，或直接充值 FLEX 随用随充余额
 - 在 Review & Pay 页面点 Apply Promo Code，填入 CYBERMONDAY30 并确认折扣已生效
 - 付款前核对折后价与$25上限，12/1当天完成下单

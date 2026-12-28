@@ -47,7 +47,7 @@ start: ''
 end: ''
 conditions: 在结算页 Promo code 一栏填码；只对固定套餐与无限量套餐生效，Pay&Fly 不可用；一次只能用一个码；第三方码可能随时被收回；价格与币种随目的地变化。
 steps:
-- 在 yesim.app 选目的地与套餐（无限量档折后最划算）
+- 在活动页选目的地与套餐（无限量档折后最划算）
 - 结算页填 TEE20 或 DEALZEU20，确认总价减少20%
 - 已有账号想复购可试 TECHYESIM（15%）
 - 付款后在App内安装eSIM，落地即用
@@ -65,7 +65,7 @@ conditions_en: Enter the code in the promo code field at checkout; valid on fixe
 risk_en: The codes are compiled by a third party and can be withdrawn at any time; they only apply to unlimited and fixed plans, not pay-as-you-go; codes cannot be combined; unlimited plans carry fair-use throttling and speeds vary by destination; Ycoins cashback is account credit, not cash.
 body_en: 'Current Yesim travel eSIM codes, each tested at checkout on 2026-11-23: TEE20 and DEALZEU20 take 20% off unlimited plans, the largest discount of the four; TECHYESIM takes 15% on both fixed and unlimited plans and also works on an existing account, which suits repeat buyers; Yesim''s own YESIMSPECIAL10 takes 10%. About 5% Ycoins cashback applies on top. None of the codes works on Pay&Fly, the pay-as-you-go option, which has no promo code field. Plans cover more than 190 countries and regions and unlimited plans are sold by the day.'
 steps_en:
-- Pick a destination and plan on yesim.app; unlimited plans gain the most
+- Pick a destination and plan on the offer page; unlimited plans gain the most
 - Enter TEE20 or DEALZEU20 at checkout and confirm the 20% drop
 - On an existing account try TECHYESIM for 15%
 - Pay and install the eSIM in the app before departure

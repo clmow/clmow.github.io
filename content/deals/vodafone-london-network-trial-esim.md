@@ -41,7 +41,7 @@ start: '2025-05-06'
 end: '2026-09-30'
 conditions: 【已结束归档】下单须定位伦敦；须是Vodafone新客户、邮箱没用过其试用或账号；每设备一次；联系号码不能用VOXI/Vodafone号；需eSIM机型且未锁网；7天试用不能漫游；每日名额上限，表单8:00–22:00。
 steps:
-- 把设备定位（含时区）切到伦敦，用英国节点打开 vodafone.co.uk/sim-only/pay-as-you-go-sim/London
+- 把设备定位（含时区）切到伦敦，用英国节点打开活动链接
 - 在页面允许定位，选免费的 7 天试用套餐
 - 填姓名、一个非 Vodafone 体系的英国联系号码、能匹配到伦敦地址的邮编与邮箱，设置密码和 4 位 PIN
 - 提交后等 eSIM 配置文件发到邮箱，扫邮件里的二维码安装，7 天从下单当天开始算
@@ -59,7 +59,7 @@ conditions_en: 'Archived and ended: order from London; a new Vodafone customer w
 risk_en: '[Archived] A check on 2026-11-22 found the page saying the trial has ended, so do not try; Vodafone UK very often bans a phone''s real EID (the community says about 99%), and once banned neither Vodafone UK nor VOXI eSIMs install; the number is recycled at the end with no way to keep it.'
 body_en: Archived, as the official page now says the free network trial has ended. Vodafone UK's London's Best Network seven-day trial gave non-customers ordering online or scanning London street QR codes a free pay-as-you-go Plus eSIM with 50GB of UK data, 500 UK minutes and 500 texts for seven days from the order date, ending at 23:59 on day seven, without changing numbers or giving a card. Launched on 6 May 2025 and taken to Glastonbury and other festivals, it was widely reposted around August 2026 for the free +44 number that receives codes. Ordering needed the device located in London, a UK contact number that receives texts and is not on Vodafone or VOXI, a postcode matching a London address, one per device and the form open 8:00 to 22:00, with no roaming during the trial. The community warns that Vodafone UK blocks EIDs readily, so keep it off a main phone. Rechecked on 22 November 2026, the page only sells SIM-only plans now with no end date published, so the cutoff is recorded as 30 September 2026.
 steps_en:
-- Set the device location and timezone to London, then open vodafone.co.uk/sim-only/pay-as-you-go-sim/London through a UK connection
+- Set the device location and timezone to London, then open the offer link through a UK connection
 - Allow location access on the page and pick the free 7-day trial plan
 - Enter a name, a UK contact number outside the Vodafone family, a postcode that resolves to a London address and an email, then set a password and a 4-digit PIN
 - Wait for the eSIM profile in the email and install it with the QR code; the seven days start on the order date

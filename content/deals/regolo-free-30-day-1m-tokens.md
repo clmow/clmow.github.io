@@ -25,7 +25,7 @@ start: ''
 end: ''
 conditions: 需注册并领取30天试用；每天100万token上限，速率限制比付费档更严（fair usage throttling）；免费仅覆盖 Core 聊天/嵌入模型，到期后按量计费。
 steps:
-- 在 regolo.ai 注册账号，无需信用卡
+- 在活动页注册账号，无需信用卡
 - 在控制台生成 API Key
 - 客户端里把 base_url 改为 https://api.regolo.ai/v1，model 选 Core 模型
 - 在控制台看剩余天数与当日 token 用量，到期前决定是否转付费
@@ -43,7 +43,7 @@ conditions_en: Register and start the 30-day trial; 1M tokens a day with stricte
 risk_en: The trial lasts 30 days and then bills as you go, so set a budget first; a small provider with less stable capacity and slower model updates than the majors; EU hosting adds latency from Asia; zero retention is the vendor's claim, so still judge sensitive data yourself.
 body_en: 'Regolo.ai serves open models from an EU data centre over an OpenAI-compatible API, and its pricing page states the free trial terms: 30 days, 1M tokens per day, every core model and no credit card. Re-read on 2026-12-01, the core model library now lists Qwen3.8-27B, Gemma4-31B, DeepSeek V4.1 Flash, GLM-5.2, GPT-OSS-120B/20B, Qwen3.5-122B/9B, Mistral Small 4 and Apertus-70B. Point base_url at https://api.regolo.ai/v1 and use your own key. Paid plans: Core at €39 a month (70% off the first three months, 20M tokens a day), Boost €89 (50M), Pro €169 (100M) and Scale €319 (200M), plus pay-as-you-go; embedding, speech-to-text, image and OCR models are not part of the plan allowance.'
 steps_en:
-- Sign up at regolo.ai, no credit card required
+- Sign up at the offer page, no credit card required
 - Generate an API key in the console
 - In your client set base_url to https://api.regolo.ai/v1 and pick a core model
 - Watch the remaining days and daily token usage in the console and decide before the trial ends

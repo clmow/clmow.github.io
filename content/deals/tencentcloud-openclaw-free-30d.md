@@ -18,7 +18,7 @@ start: ''
 end: '2026-12-24'
 conditions: 腾讯云国内站已注册且完成企业或个人实名认证的用户均可参与（不限新老，协作者与子用户账号除外）；每人限领1次，每日100个先到先得、领完即止；30天从实例开通成功之日起算；续3个月要在迁移成功后于页面手动点「领取奖励」，不自动到账；仅上海/广州/北京三地域；活动时间即日起至2026-12-24。
 steps:
-- 打开 cloud.tencent.com/act/pro/datamigration，登录已实名的腾讯云账号
+- 打开活动链接，登录已实名的腾讯云账号
 - 在活动页点免费领取，选上海/广州/北京，开通AI型套餐（2核4G3M）
 - 按页面四步把QClaw数据迁移到新服务器
 - 迁移成功后在页面点「领取奖励」续费3个月
@@ -36,7 +36,7 @@ conditions_en: Registered users of the Tencent Cloud China site with personal or
 risk_en: 'Only 100 places a day, which run out at busy times; without migration within 30 days the extension never appears, so it is worth one month; once claimed or used it cannot be revoked or transferred; renewal follows the 90 yuan a month list price; 30 days is too short for ICP filing.'
 body_en: 'Tencent Cloud is subsidising a move for QClaw and OpenClaw users: a China-site account with personal or company real-name verification, new or existing, can claim one free lightweight cloud server on the AI-type plan with 2 vCPU, 4 GB RAM, 3 Mbps and 1,000 AI credits a month, for 30 days from when the instance is created. After the page four steps move the local agent data to the new machine, a Claim reward button appears for a further 3 months, up to 4 months in total. There are 100 units a day, first come first served, one claim per person, until 24 December 2026, and only in Shanghai, Guangzhou or Beijing. The disk and traffic sizes are not published; the purchase card shows CNY 90 a month as the regular price and 0 as the offer price, and renewal is at the official list price. A claimed or used item cannot be cancelled, transferred or claimed again and releasing the instance does not restore eligibility; Tencent Cloud may reclaim resources for hoarding, long idling or abuse; the plan cannot be resized, each server takes one ordinary public IP, and 30 days is below the three months needed for an ICP filing.'
 steps_en:
-- Open cloud.tencent.com/act/pro/datamigration and sign in with a real-name Tencent Cloud account
+- Open the offer link and sign in with a real-name Tencent Cloud account
 - Click the free claim, choose Shanghai, Guangzhou or Beijing, and open the AI-type plan (2 vCPU/4 GB/3 Mbps)
 - Follow the four steps on the page to migrate QClaw data to the new server
 - After a successful migration, click Claim reward to extend three months

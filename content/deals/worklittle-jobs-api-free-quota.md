@@ -23,7 +23,7 @@ start: ''
 end: ''
 conditions: 注册账号拿 API key（个人工作区），配额按 key 算；只有读接口免费，投递与文档按次收费；超额后要等每月 1 日 UTC 重置，不会自动转付费；同一搜索重复调用有缓存，缓存命中仍算一次配额。
 steps:
-- 到 docs.worklittle.com 注册并在控制台创建个人 API key
+- 到活动页注册并在控制台创建个人 API key
 - 调 GET https://api.worklittle.com/jobs?q=…&location=… 搜职位，注意 limit 越大消耗配额越多
 - 需要详情时调 /jobs/{id}，需要市场面调用 /jobs/stats（每月 100 次，省着用）
 - 看响应里的 meta.quota 与 /usage 控制用量，别碰 POST /v1/apply（收费）

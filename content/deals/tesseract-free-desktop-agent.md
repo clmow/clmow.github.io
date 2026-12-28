@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 彻底免费的前提是你已有Claude/ChatGPT等订阅（额度仍受该订阅限制）；没有订阅时只能用官方免费额度，次数未公布（待核实）；不提供手机端。
 steps:
-- 到 tesseract.dev 下载对应系统版本（无需信用卡）
+- 到活动页下载对应系统版本（无需信用卡）
 - 首次打开时选择已在用的智能体并登录自己的账号，或直接使用免费额度
 - 在首页 33 个引导模板里挑一个，或直接一句话描述需求，等它交付可编辑文件
 risk: 免费额度具体次数官方未公布；桌面智能体会读写本机文件与剪贴板，建议先在空目录试跑；依赖的第三方智能体 CLI 可能需要额外授权。
@@ -35,7 +35,7 @@ conditions_en: Fully free only with an existing Claude or ChatGPT subscription, 
 risk_en: The free allowance size is unpublished. A desktop agent reads and writes local files, so try it in an empty folder first. Third-party agent CLIs may need their own authorisation.
 body_en: 'A free desktop AI agent from Eightcell Labs, launched on Product Hunt on 14 November 2026. It does not chat but delivers finished work: say your bakery needs an investor deck and it returns a plan, then an editable PowerPoint or PDF; the same flow builds websites on 220+ templates and 14 themes, logos and brand kits, fonts, videos, spreadsheets and research reports, with files landing on your computer. It sells no subscription or credits, reusing the AI plan you already pay for across more than a dozen agents including Claude Code, Codex, Gemini CLI, OpenCode, Cursor Agent, Kimi Code and Qwen Code with your own login, and says usage costs nothing extra with a Claude or ChatGPT subscription; when one account''s allowance runs out it switches to the next. Those with no AI plan use a built-in free allowance that refills, with more from $10 prepaid.'
 steps_en:
-- Download the build for your OS at tesseract.dev (no credit card)
+- Download the build for your OS at the offer page (no credit card)
 - On first launch pick the agent you already use and sign in, or start on the free allowance
 - Pick one of the 33 guided makers or describe the job in one sentence and collect the editable files
 source_en: Tesseract official site and launch blog (checked 2026-11-19; Product Hunt launch 2026-11-14)

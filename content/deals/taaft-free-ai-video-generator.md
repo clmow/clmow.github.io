@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 需用 Google 或 Facebook 登录 TAAFT 账号；每天最多 100 条；单条约 8 秒；带音频或台词的视频走 Quality 模型；官方适用合理使用条款，检测到自动化或违反服务条款的使用会暂停访问。
 steps:
-- 打开 TAAFT Video generator 页面（theresanaiforthat.com/@taaft/video-generator/）
+- 打开 TAAFT Video generator 页面
 - 用 Google 或 Facebook 登录 TAAFT 账号
 - 写提示词，按需上传参考图或音频，选横屏或竖屏
 - 点 Generate 排队生成，完成后下载
@@ -43,7 +43,7 @@ conditions_en: Sign in to a TAAFT account with Google or Facebook; up to 100 vid
 risk_en: The free allowance and rules can change at any time; each clip is about 8 seconds; queues can be long at busy times; automated or bulk use is banned and gets access suspended; TAAFT notes that content made on the platform is public, so keep private or sensitive material out.
 body_en: TAAFT's official Video generator mini tool is labelled Free, 100 videos per day, sign-in required and free commercial use, and states "Generated content is 100% free to use, including commercial use." Describe a scene or upload pictures to get a clip of about 8 seconds; add up to 6 reference images (PNG, JPG or WebP up to 16MB each, used as references rather than the first frame) and one MP3 or WAV clip up to 5MB, of which the first 15 seconds are used. The Quality model handles spoken lines written in tags, and you can pick landscape or portrait and let Enhance my prompt rewrite the prompt. Jobs wait in a queue and you can leave the page until it is ready.
 steps_en:
-- Open the TAAFT Video generator page (theresanaiforthat.com/@taaft/video-generator/)
+- Open the TAAFT Video generator page 
 - Sign in to TAAFT with Google or Facebook
 - Write a prompt, add reference images or audio if needed, and choose landscape or portrait
 - Click Generate, wait in the queue and download the result

@@ -27,7 +27,7 @@ end: '2026-12-29'
 end_time: '15:59'
 conditions: 填有效邮箱解锁；每款每天限量（MediaTrans 每天 1,000 份），先到先得；多数赠品无免费升级，部分授权只有 6 或 12 个月。
 steps:
-- 电脑打开 winxdvd.com/giveaway/advent-calendar.htm
+- 电脑打开活动链接
 - 填邮箱解锁活动，挑想要的软件点领取
 - 按页面或邮件给的授权码下载安装，第三方软件按其注册页激活
 - 12/15 再回来领第二轮
@@ -44,7 +44,7 @@ conditions_en: Enter a valid email to unlock; daily limits per app (1,000 MediaT
 risk_en: Giveaway versions usually skip free upgrades; some licenses expire; you will get marketing email; Windows only.
 body_en: 'WinXDVD (Digiarty) 2026 Christmas Mega Giveaway: 22 licensed Windows apps from 13 partner brands, listed at $1,029 in total. Round 1 runs Dec 1–14 (WinX MediaTrans lifetime, Glary Utilities Pro, Ashampoo Backup Pro 26, Ashampoo Snap 17, Driver Booster, PDFolio and more, 11 apps); Round 2 runs Dec 15–28 with WinX DVD Copy Pro as the headline. The $39.95 Winxvideo AI offer on the page is a paid deal you can skip.'
 steps_en:
-- Open winxdvd.com/giveaway/advent-calendar.htm on a PC
+- Open the offer link on a PC
 - Enter your email to unlock and claim the apps you want
 - Install with the license code from the page or email; register third-party apps on their own pages
 - Come back on Dec 15 for Round 2

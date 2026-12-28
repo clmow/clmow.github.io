@@ -45,7 +45,7 @@ highlight_en: 'Not for everyone: only a personal QwenWork account that has never
 regions_en: '[China] Personal QwenWork accounts; the benefit is for individuals, not organization editions'
 conditions_en: Personal accounts that have never activated the desktop app only, where activation means starting a task in the desktop app, not just installing it; an account on an active paid membership gets 500 credits valid 30 days instead; the benefit is personal, not for organization editions; no end date is set, and QwenWork says it will announce one on the page in advance.
 steps_en:
-- Install the desktop app from qwenwork.cn/download (Windows 10+, macOS 14+, Debian-based Linux or HarmonyOS 7+)
+- Install the desktop app from the offer page (Windows 10+, macOS 14+, Debian-based Linux or HarmonyOS 7+)
 - Sign in with a personal account and follow the new-user tasks
 - If you are on a paid membership, starting any task in the desktop app switches the reward to 500 credits
 - Check the bottom-left Settings, then Subscription and usage, for the reward; it usually lands the same day, and after 7 days ask support with your account UID and subscription screenshot

@@ -18,7 +18,7 @@ start: '2026-11-11'
 end: '2026-12-31'
 conditions: 仅限联通云新客户（无大于0元的已完成订单/账单，也未开通过按量计费）；需实名认证；同一证件/手机号/设备/IP视为同一用户，限1单1份；仅预付费在线下单；不与其他优惠叠加；云桌面不含操作系统授权，试用后续用需自购；续费/升降配按目录价。
 steps:
-- 打开活动页 www.cucloud.cn/bwnnov.html 注册并完成实名认证
+- 打开活动页见活动链接 注册并完成实名认证
 - 在「免费送 · AI 云桌面 + 千问办公 + Token Plan Lite」栏点「0 元试用」
 - 配置时镜像选「OpenClaw 虾壳版」，才能拿到 Token Plan Lite
 - 确认规格 4C8G / 80G / 1 个月、金额 ¥0，提交订单并支付 0 元
@@ -37,7 +37,7 @@ conditions_en: New Unicom Cloud customers only (no completed order or bill above
 risk_en: New customers only — old accounts don't see it or can't order it; limited stock (the community says 5,000 units), first come first served; the cloud desktop has no web entry, so the client is required; the Windows licence isn't included, so it's unusable after the trial without buying one.
 body_en: 'The Double 11 compute sale includes a ¥0 AI cloud desktop bundle: a standard 4-core 8G machine with an 80GB enhanced system disk for one month, preloaded with the Qwen Office agent, normally ¥164.67. Choose the OpenClaw image at checkout and it also throws in Token Plan Lite (one month, 6 million tokens a month, sold alone at ¥15 a month). The same page offers new customers a 2-core 4G ECS at ¥11.11 for six months, two units maximum.'
 steps_en:
-- Open www.cucloud.cn/bwnnov.html, register and complete real-name verification
+- Open the offer link register and complete real-name verification
 - Click "Try for ¥0" in the "Free · AI cloud desktop + Qwen Office + Token Plan Lite" section
 - Choose the "OpenClaw shell" image in the configuration to get Token Plan Lite
 - Confirm 4C8G / 80G / 1 month at ¥0, submit the order and pay 0

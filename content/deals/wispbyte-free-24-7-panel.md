@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 免费档512MB/1GB硬盘/每账号一台、常驻不休眠，免信用卡、无续费按钮与积分要求；每14天登录面板一次保活；启动前可能出现奖励广告；2026-10-31起只在client panel管理；禁止滥用。
 steps:
-- 打开 wispbyte.com/client 注册（可用 Discord 账号快速注册，不需要付款）
+- 打开活动链接，注册（可用 Discord 账号快速注册，不需要付款）
 - 在 Dashboard 点 Create Server，填服务器名称与描述
 - 上传代码或连接 Git 仓库，设置启动命令与环境变量
 - 点 Start 运行；每 14 天登录一次面板保活
@@ -35,7 +35,7 @@ conditions_en: 512MB, 1GB of disk, one server per account, always on, with no ca
 risk_en: 512MB is a hard ceiling and heavier applications run out of memory; missing the 14-day login risks reclamation; the reward ad before Start slows boot; the October 2026 panel migration makes older tutorials and old console links obsolete; nodes are limited, so latency and stability trail paid hosts and it should not be treated as production.
 body_en: 'The site promises free hosting forever with no renewals or credits: 512MB of RAM and 1GB of disk, one server per account, always on without sleeping and restarting after crashes, with no card at signup. Staying alive only needs a panel login every 14 days, with no renewal button and no ad-watching for points, and paid plans from €4.99 a year add memory and instances. A notice of 31 October 2026 moved the platform from Pterodactyl to Wispbyte''s own client panel and closed the old one, so creating a server, uploading files and reading logs all happen in one console without egg choices. Register with Discord, create a server, upload code or connect Git, set the start command and variables, and start, sometimes seeing a rewarded ad first.'
 steps_en:
-- Register at wispbyte.com/client, where a Discord account is the fastest route and no payment is needed
+- Register at the offer page where a Discord account is the fastest route and no payment is needed
 - In the dashboard click Create Server and fill in the server name and description
 - Upload code or connect a Git repository, then set the start command and environment variables
 - Press Start to run it, and log into the panel once every 14 days to keep it

@@ -25,7 +25,7 @@ start: '2026-12-07'
 end: '2026-12-14'
 conditions: 桌面版要走一遍 $0 结账流程；iOS 版用 App Store 账号领取；扩展音色包不含在内，另行收费。
 steps:
-- 打开 synthmaster.com/synthmaster.aspx，确认价格为 $0.00
+- 打开活动链接，确认价格为 $0.00
 - 点 Buy Now 加入购物车，走完结账（无需付款）
 - 到官网 User Area 下载安装
 - iOS 用户在 App Store 搜 SynthMaster 2 免费获取
@@ -43,7 +43,7 @@ conditions_en: Desktop needs a $0 checkout; iOS is claimed with an App Store acc
 risk_en: The official post does not give a time zone for the deadline (to be confirmed); the checkout fields are not listed officially (to be confirmed); expansion packs cost extra; expect KV331 marketing email.
 body_en: SynthMaster 2 is KV331 Audio's two-layer semi-modular software synth with 2,000 factory presets and VA, additive, wavetable, FM, physical modelling and SFZ sample synthesis. It runs as VST and AAX on Windows and macOS, plus AU on Mac. KV331's news post says the desktop and iOS versions are free until 14 December; on the product page the desktop price drops from $49.00 to $0.00, so Buy Now and a checkout claim it, and the iOS app shows as free on the App Store. This is the full synth, not SynthMaster 2 Player or a demo.
 steps_en:
-- Open synthmaster.com/synthmaster.aspx and check the price shows $0.00
+- Open the offer link and check the price shows $0.00
 - Click Buy Now and complete checkout (no payment)
 - Download it from the User Area on the site
 - On iOS, get SynthMaster 2 free from the App Store

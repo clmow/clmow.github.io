@@ -25,7 +25,7 @@ geo_restriction:
 - GLOBAL
 start: '2026-12-08'
 end: '2027-01-31'
-conditions: 兑换码 PRODUCTHUNT 出自联合创始人 Jennifer 在 Product Hunt 上线帖（2026-12-08）的回复，原帖现已下架（producthunt.com/posts/wenya 返回 404，存档在 hunted.space）；帖内写「by 31 January」未标年份，按上线日推为 2027-01-31；兑换路径是 iPhone 的 App Store → 右上角头像 → Redeem Gift Card or Code，不是应用内购买页；需 iOS 26.1 或更高（iPad 要 iPadOS 26.1+，Mac 要 M1 及 macOS 26.1+）；Pro 美区标价月付 $9.99／周付 $4.99／年付 $79.99。
+conditions: 兑换码 PRODUCTHUNT 出自联合创始人 Jennifer 在 Product Hunt 上线帖（2026-12-08）的回复，原帖现已下架（producthunt.com/posts/wenya 返回 404，存档在活动页）；帖内写「by 31 January」未标年份，按上线日推为 2027-01-31；兑换路径是 iPhone 的 App Store → 右上角头像 → Redeem Gift Card or Code，不是应用内购买页；需 iOS 26.1 或更高（iPad 要 iPadOS 26.1+，Mac 要 M1 及 macOS 26.1+）；Pro 美区标价月付 $9.99／周付 $4.99／年付 $79.99。
 steps:
 - 在 iPhone（iOS 26.1 以上）装好 Wenya，并确认 App Store 登录的就是要兑换的账号
 - 打开 App Store，点右上角头像，选 Redeem Gift Card or Code
@@ -42,7 +42,7 @@ title_en: '[Global] Wenya: 3 months of Pro free with code PRODUCTHUNT'
 value_en: 3 months of Wenya Pro (worth about $30)
 highlight_en: 'Product Hunt launch offer: co-founder Jennifer posted the code PRODUCTHUNT in the thread, giving 3 months of Wenya Pro free (about $30 at $9.99 a month). Wenya is a scheduling assistant that lives in your chats: a keyboard that sends available times straight into WhatsApp, iMessage or Telegram, a wenya.link/@you booking link, and Wendy, an AI helper that finds the time for you; the free plan covers 5 confirmed meetings a month.'
 regions_en: '[Global] iPhone (iOS 26.1+), iPad (iPadOS 26.1+) and Macs with an M1 or later; no Android app yet (the site says coming soon), and the web version works today'
-conditions_en: The code PRODUCTHUNT comes from co-founder Jennifer''s reply in the Product Hunt launch thread of 8 December 2026; that page has since been taken down (producthunt.com/posts/wenya returns 404, archived on hunted.space). The thread says "by 31 January" without a year, taken here as 31 January 2027 from the launch date. Redeem in the iPhone App Store under your profile photo, then Redeem Gift Card or Code, not in the app''s own purchase screen. Needs iOS 26.1 or later (iPadOS 26.1+ on iPad, macOS 26.1+ on an M1 Mac). Pro is $9.99 a month, $4.99 a week or $79.99 a year in the US store.
+conditions_en: The code PRODUCTHUNT comes from co-founder Jennifer''s reply in the Product Hunt launch thread of 8 December 2026; that page has since been taken down (producthunt.com/posts/wenya returns 404, archived on the offer page). The thread says "by 31 January" without a year, taken here as 31 January 2027 from the launch date. Redeem in the iPhone App Store under your profile photo, then Redeem Gift Card or Code, not in the app''s own purchase screen. Needs iOS 26.1 or later (iPadOS 26.1+ on iPad, macOS 26.1+ on an M1 Mac). Pro is $9.99 a month, $4.99 a week or $79.99 a year in the US store.
 steps_en:
 - Install Wenya on an iPhone running iOS 26.1 or later and check that the App Store is signed in to the account you want to redeem on
 - Open the App Store, tap your profile photo and choose Redeem Gift Card or Code

@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 注册 Rev AI 账号并新建 API Key（免绑卡）；额度按等值 5 小时计算，用完按量计费。
 steps:
-- 到 rev.ai 注册账号（无需绑卡）
+- 到活动页注册账号（无需绑卡）
 - 在控制台新建 API Key
 - 用 5 小时额度跑要转写的音频或视频，先跑英语最省
 risk: 额度只值约 $1，量很小；Reverb 英语 $0.20/小时、外语 $0.30/小时，Whisper 与翻译另计；超出即按量扣费；免费额度是否长期保留官方没有承诺。
@@ -35,7 +35,7 @@ conditions_en: An account and an API key are enough with no card; the allowance 
 risk_en: The allowance is worth about $1, so it is small; Reverb costs $0.20 an hour for English and $0.30 for foreign languages while Whisper and translation bill separately; extra usage is charged at once; the vendor makes no promise that free credits stay.
 body_en: 'Rev AI''s pay-as-you-go column says free credits are equivalent to 5 hours of Reverb ASR and notes they work across all products. Rates: Reverb transcription at $0.20 an hour for English and $0.30 for foreign languages, Whisper Large at $0.005 a minute, forced alignment and language identification at $0.003 a minute, standard machine translation at $0.002 a minute, with sentiment and summarisation billed by word or minute. Billing rounds up to the nearest second with a 15-second minimum. Five hours works out to about $1-1.5, enough to get an ASR pipeline working before paying for volume.'
 steps_en:
-- Register at rev.ai, no card needed
+- Register at the offer page, no card needed
 - Create an API key in the console
 - Spend the five hours on the audio you need, English being the cheapest per hour
 source_en: 'Rev AI official pricing page (verified 24 November 2026: free credits equal to 5 hours of Reverb ASR, valid on all products, full rate card) + visitor submission email (24 November 2026, 09:03)'

@@ -23,7 +23,7 @@ start: ''
 end: ''
 conditions: 免费档免绑卡；750 小时按 workspace 计、不结转；免费 Web Service 15 分钟无入站流量自动休眠，下次请求唤醒约 1 分钟；免费 Postgres 每个 workspace 只能有 1 个、创建 30 天后过期删库；免费 Key Value 只有 25MB；免费档共用每月出站带宽额度，超了另算。
 steps:
-- 在 render.com 用 GitHub/GitLab 或邮箱注册
+- 在活动页用 GitHub/GitLab 或邮箱注册
 - New → Web Service（或 Static Site），选 Free 计划（$0/month）
 - 连仓库或用 Docker 镜像部署，免费档 512MB / 0.1 CPU
 - 在 Billing 里看 Free instance hours 用量：休眠不计时，别让常开服务把 750 小时吃光
@@ -42,7 +42,7 @@ conditions_en: No card needed for the free tier; the 750 hours are per workspace
 risk_en: 'The 750 hours are per workspace per calendar month and do not roll over, so one always-on service uses them all and a second one can exhaust the month early and suspend every free web service until the 1st; a free Postgres is deleted after 30 days, so it cannot hold real data; free services sleep after 15 minutes idle with about a minute of cold start, which rules out gateways and cron hosts.'
 body_en: 'Render is a PaaS: you deploy a web service, a static site, a Postgres database or a Key Value store from a repo or a Docker image. The free tier costs $0 and needs no card. A free web service gets 512MB of RAM and 0.1 CPU, and each workspace gets 750 free instance hours per calendar month, which is exactly one service running non-stop; spun-down services do not consume the hours, and once they run out every free web service is suspended until the start of the next month. A free service spins down after 15 minutes without inbound traffic and wakes on the next request. Static sites are free without limits on hours. Free Postgres is capped at one per workspace and expires 30 days after creation; free Key Value is 25MB.'
 steps_en:
-- Sign up at render.com with GitHub, GitLab or email
+- Sign up at the offer page with GitHub, GitLab or email
 - New → Web Service (or Static Site) and pick the Free plan at $0/month
 - Connect a repo or deploy a Docker image; the free plan gives 512MB and 0.1 CPU
 - 'Watch Free instance hours in Billing: spun-down time is free, so do not let an always-on service burn the 750'

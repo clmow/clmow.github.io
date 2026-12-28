@@ -44,7 +44,7 @@ start: ''
 end: ''
 conditions: 下单后30天内完成德国法定实名（eID、视频认证用身份证或护照、POSTIDENT自拍Auto-ID或邮局）；首次充值后才能使用；外国护照视频认证能否通过、下单是否需德国地址待核实；超90天未使用可被停卡。
 steps:
-- 打开 vodafone.de/freikarten/callya-classic-form 下单 CallYa Classic，在购物车选 eSIM
+- 打开活动链接，下单 CallYa Classic，在购物车选 eSIM
 - 下单后 30 天内完成实名：eID、视频认证（8–22 点，身份证或护照）、POSTIDENT 自拍 Auto-ID 或邮局
 - 实名通过后用邮件里的二维码与 ePIN 安装 eSIM
 - 首次充值后开始使用，每 90 天内至少用一次以免被停卡（何为「使用」待核实）
@@ -61,7 +61,7 @@ conditions_en: Complete German statutory ID verification within 30 days of order
 risk_en: 'Whether a foreign passport passes video verification and whether a German address is needed are unverified; 90 days unused can stop the card, with "use" undefined (unconfirmed); community posts from China report a suspended CallYa eSIM that needed German support or posted documents to restore.'
 body_en: 'Vodafone Germany''s own prepaid card CallYa Classic costs €0.00 every 4 weeks with no base fee, and the SIM or eSIM, connection and shipping are all free; nothing is prepaid at order and there is no starting credit, so costs begin with the first top-up. Usage is pay-as-you-go: data at 3 cents per MB and calls and texts within Germany at 9 cents each, with EU roaming at the same rates and Wi-Fi Calling included. The eSIM is chosen in the cart, and after identification the QR code and ePIN arrive by email. German law (since 2017) requires identification: online eID, video ident (8:00–22:00, national ID card or passport), the POSTIDENT app''s selfie Auto-ID, or a post office, within 30 days of ordering. Porting a number in adds €10 of credit (valid 12 months, not withdrawable). Keeping the number: according to the Vodafone help page as reported by third parties, a line unused for more than 90 days can be terminated after an SMS notice, with 4 weeks to object.'
 steps_en:
-- Open vodafone.de/freikarten/callya-classic-form, order CallYa Classic and choose eSIM in the cart
+- Open the offer link order CallYa Classic and choose eSIM in the cart
 - 'Complete identification within 30 days: eID, video ident (8:00–22:00, national ID card or passport), POSTIDENT selfie Auto-ID, or a post office'
 - Once verified, install the eSIM with the QR code and ePIN from the email
 - Start using it after the first top-up and use it at least once every 90 days to avoid termination (what counts as use is to be verified)

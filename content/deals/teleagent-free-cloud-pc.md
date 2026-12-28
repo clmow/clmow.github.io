@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 需注册账号（中国手机号）；免费版每月有积分额度，用完需参加福利社或购买加油包；云电脑规格与单次时长官方未在定价页公示，以登录页为准；并发任务上限3个；云电脑是限时体验、按需分配，官方未公布活动截止日，只表示若推出正式服务或付费权益会提前公告。
 steps:
-- 打开 ta.teleai.com.cn 注册/登录
+- 打开活动链接，注册/登录
 - 进入网页端，点右上角进入「云电脑」
 - 云电脑只当临时环境：装的软件和自己传进去的文件会随资源回收被清，长期文件走网页端上传或存到工作空间
 - 积分不够时到「积分福利社」领免费积分
@@ -36,7 +36,7 @@ conditions_en: An account with a Chinese mobile number; the free tier has monthl
 risk_en: 'The specs and free hours are not on the pricing page; since 12-04 resources are reclaimed, keeping only task history, the workspace and web uploads while desktop, documents, downloads and installed software are wiped; remote-control software is banned, so it cannot be a remote desktop.'
 body_en: TeleAgent (Xingshen), China Telecom's own super agent, has a free tier at ¥0 a month running three tasks at once with long-term memory, a secure sandbox, scheduled tasks, multimodal input and an official skills marketplace, plus free credits from a rewards hub. The site says the web client includes a Windows cloud PC usable straight from the browser, which community tests put at four cores, suiting occasional Windows software or a light cloud desktop. The official web manual says the machine starts and stops on demand and that long-idle resources are reclaimed — task history, the workspace and files uploaded through the web survive, while files outside the workspace, installed software and their settings are deleted. Paid personal plans start at ¥34 a month, currently 30% off.
 steps_en:
-- Open ta.teleai.com.cn, register and sign in
+- Open the offer link, register and sign in
 - On the web app, click the top-right entry for the cloud PC
 - Treat the cloud PC as temporary — installed software and files you copy in are wiped on reclamation, so keep long-term files in the workspace or upload them through the web
 - When credits run low, claim free credits from the Credits Welfare Store

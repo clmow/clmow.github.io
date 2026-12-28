@@ -25,7 +25,7 @@ end: '2026-12-25'
 end_time: '00:00'
 conditions: 需UltraPic账号（Google/Apple/邮箱）；激活码官方标注用到2026-12-31（未标时区）；赠品credit有独立有效期，以Account Settings›Credit Details为准；按个人非商用授权；上传内容视为非机密、非专有。
 steps:
-- 打开 ultrapic.com/app 用 Google、Apple 或邮箱注册并登录
+- 打开活动链接，用 Google、Apple 或邮箱注册并登录
 - 点右上角头像 → Account Setting → Enter Activation Code
 - 粘贴 9E17-BB65-F4B6-F363，确认后再次点 Activate
 - 到 Account Settings › Credit Details 核对 5000 credits 与到期日
@@ -44,7 +44,7 @@ conditions_en: An UltraPic account (Google, Apple or email); the code is adverti
 risk_en: 'The campaign page returns 403 on this network, so terms come from the gift site and in-app notes; the code may be per-person and limited, dying on expiry or when stock runs out; credits carry their own expiry; uploads are treated as non-confidential, so keep client material out.'
 body_en: 'AOMEI''s browser-based AI image tool for e-commerce shots: one-click cutout and background swap, AI-generated scenes, batches of 50, generative fill, magic eraser, watermark removal and up to 8x upscaling. Pro costs $9.99 a month for 500 credits and Pro+ $29.99 for 5,000. This giveaway is the Pro+ 5,000: after registering, click the avatar, choose Enter Activation Code, paste 9E17-BB65-F4B6-F363 and confirm twice. Usage is 1 credit per HD download, 1 per batch background removal, 5 per two AI backgrounds and 5 per 2x upscale, so up to 5,000 cutouts or 1,000 upscales.'
 steps_en:
-- Open ultrapic.com/app and sign up or sign in with Google, Apple or email
+- Open the offer link and sign up or sign in with Google, Apple or email
 - Click the profile avatar in the top right, open Account Setting and choose Enter Activation Code
 - Paste 9E17-BB65-F4B6-F363 and press Activate twice as prompted
 - Check the 5,000 credits and their expiry under Account Settings > Credit Details

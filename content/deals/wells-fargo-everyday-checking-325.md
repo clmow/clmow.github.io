@@ -42,7 +42,7 @@ conditions_en: New checking customers and primary account owners only; no Wells 
 risk_en: The site carries $325, $400 and $500 versions at the same time, so the amount depends on which page you apply from; an unwaived $15 monthly fee eats most of the bonus; the bonus is taxable income (1099-INT); closing early can claw it back; non-residents filing W-8 do not qualify.
 body_en: Open from the official offer page with at least $25 and the offer code, by 13 January 2027, then receive $1,000+ in qualifying electronic deposits within 90 calendar days for $500, paid within 30 days of qualifying. Qualifying deposits include ACH salary and government benefits, RTP and FedNow instant payments and third-party pushes to a debit card; internal transfers, mobile check deposits, Zelle and teller or ATM deposits do not count, and Early Pay Day money counts only once officially posted. The $15 monthly fee is waived with $500 in monthly electronic deposits, a $1,500 daily balance, $5,000 in combined deposits or investments, or a primary owner aged 17-24.
 steps_en:
-- Open Everyday Checking from accountoffers.wellsfargo.com/welcomebonus so the code is applied automatically
+- Open Everyday Checking from the offer page so the code is applied automatically
 - Deposit at least $25 and route payroll or other qualifying electronic deposits into the account
 - Reach $1,000 within 90 days and check for the bonus within the following 30 days
 - Pick a fee waiver that fits you so the $15 monthly fee does not eat the bonus

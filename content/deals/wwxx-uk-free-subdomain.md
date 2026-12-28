@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 邮箱注册，免费且不绑卡；每个账号最多 3 个域名（.wwxx.uk 与 .kk5.uk 合并计算）；公开注册的前缀至少 3 个字符，1–2 位短名只作积分兑换；领到后 7 天内要配好解析并给站点上 HTTPS 证书，只挂 TXT 记录或只做 NS 委派而没建站的，不算完成配置。
 steps:
-- 在 dns.wwxx.uk 用邮箱注册并完成验证，全程免费、不用绑卡
+- 在活动页用邮箱注册并完成验证，全程免费、不用绑卡
 - 在页顶查想要的前缀，选 .wwxx.uk 或 .kk5.uk，点「立即注册」，域名当场归你
 - 到「我的服务」填 A / AAAA / CNAME 记录（或提交 NS 委派），该服务的权威解析分钟级同步，全球解析器按 TTL 刷新，通常几分钟到几小时
 - 7 天内在域名指向的站点配好 HTTPS 证书；到期前 90 天内回「我的服务」免费续 1 年
@@ -45,7 +45,7 @@ conditions_en: 'Email signup, free and with no card; up to three domains per acc
 risk_en: 'A one-person site (signed WENTIAN), not a company, with rules that can change; without a live site and HTTPS certificate within 7 days it is reclaimed; selling, renting or transferring is banned and multi-accounting to pass three per account is too; do not use it as a primary domain.'
 body_en: 'wwxx.uk is a free subdomain service run by an individual operator: it offers the .wwxx.uk and .kk5.uk suffixes, signup is by email with no card, and both registration and long-term use are $0. Each account may hold three domains across both suffixes, public prefixes need at least three characters, and 1–2 character names are reserved for invite points (10 points per friend who activates a domain, 200 points for a short name). DNS supports A, AAAA, CNAME, TXT and MX records plus NS delegation, with DNSSEC signed across the zone, and because wwxx.uk is on the Public Suffix List an xxx.wwxx.uk can be added to your own Cloudflare as a separate domain: Cloudflare needs time to sync the list, so if it says the name is not a root domain, try again later, then submit NS delegation here with the two nameservers Cloudflare gives you. Registrations and first DNS setups are approved automatically; record changes and submissions that trip the anti-abuse rules go to manual review, usually within one working day.'
 steps_en:
-- Sign up at dns.wwxx.uk with an email and verify it — free, no card
+- Sign up at the offer page with an email and verify it — free, no card
 - Search the prefix you want at the top of the page, pick .wwxx.uk or .kk5.uk and click register; the domain is yours straight away
 - Add A, AAAA or CNAME records in My Services (or submit NS delegation); the service syncs within minutes and public resolvers follow their TTL, usually within minutes to hours
 - Put a valid HTTPS certificate on the site within seven days; renew free for a year from My Services within 90 days of expiry

@@ -25,7 +25,7 @@ start: ''
 end: ''
 conditions: 邮箱或 GitHub 注册即可，免绑卡；官方条款严禁代理、VPN、隧道与挖矿，违规封号；不能绑自定义域名，端口只随平台域名开放，无独立 IPv4；免费层资源小，不适合重负载或长期业务；只做单机容器，没有 root 宿主机权限。
 steps:
-- 打开 uppcoder.com 注册（邮箱或 GitHub，无需付款方式）
+- 打开活动链接，注册（邮箱或 GitHub，无需付款方式）
 - 在目录里挑模板（如 Django + PostgreSQL、n8n、WordPress）或直接说需求让 AI 生成
 - 创建后等容器起来，用平台给的二级域名访问，或在本机编辑器里用 SSH 连进去改代码
 - 确认每日备份在生效，重要数据仍自行另存一份
@@ -43,7 +43,7 @@ conditions_en: Sign up with an email or GitHub and no card; the terms ban proxie
 risk_en: A small team runs its own hardware, so the free tier can shrink or change rules at any time; without a custom domain or dedicated IPv4 it is not a long-term public service; proxies and tunnels are explicitly banned; backups live only inside the platform.
 body_en: 'Uppcoder puts dev environments and production hosting on one platform, and its pricing page says the free Spark tier has no time limit and needs no card: every stack includes a cloud editor, a terminal, SSH you can open from your own VS Code, automatically renewed TLS certificates and nightly backups (the last seven days plus one per week for four weeks). Templates deploy Django, FastAPI, Flask, Express, Next.js or Laravel with PostgreSQL, MySQL or MariaDB, and ready-made apps include WordPress, Gitea, n8n and Mattermost; each app gets a live URL on an Uppcoder subdomain. Apps answer only on the platform subdomain, with no dedicated IPv4 and no custom DNS; a community test put the first stack at about 2 GB of RAM and 2 GB of disk, and more resources need a paid plan.'
 steps_en:
-- Sign up at uppcoder.com with an email or GitHub account, no payment method needed
+- Sign up at the offer page with an email or GitHub account, no payment method needed
 - Pick a template from the catalogue (Django with PostgreSQL, n8n, WordPress and so on) or describe the app and let the builder create it
 - Open the subdomain once the container is up, or SSH in from your own editor to change code
 - Confirm nightly backups are running, and still keep your own copy of important data

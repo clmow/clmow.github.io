@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 仅限年满18岁用户作商业用途，不供个人或家用；免费额度每自然月重置、不累计；免费层不绑卡、用完即停；超出须自行升级Flex或Scale；并发与速率有限；须遵守服务条款与署名要求。
 steps:
-- 打开 app.rime.ai 用邮箱或 Google 账号注册（不要填卡）
+- 打开活动链接，用邮箱或 Google 账号注册（不要填卡）
 - 在控制台创建 API Key，把模型设成 Mist v3 / Coda v2 / Prism 之一
 - 用官方 quickstart 的 curl 或 SDK 发一段文字或音频，确认额度在 Free 层扣
 - 额度用完后按需在定价页升级 Flex 或 Scale，别在免费层硬撑
@@ -36,7 +36,7 @@ conditions_en: "Business use only, aged 18 or over, not for personal or househol
 risk_en: "Data submitted on the free plan, apart from recordings, human voices and third-party personal data, can be used permanently to improve and train Rime's models; caller audio, PHI and third-party personal data are barred; the allowance cannot be resold and extra accounts to farm free usage are prohibited; the free tier carries no SLA."
 body_en: "The free tier gives $50 of usage a month with no card, covering Prism speech-to-speech ($0.08 a minute), Coda v2 ($0.05), Mist v3 ($0.03) and Rime STT ($0.002), so $50 is about 625, 1,000, 1,667 or 25,000 minutes respectively; TTS bills per generated character (about 1,000 a minute) and STT moved from free to $0.002 a minute on 20 November 2026. Credit resets monthly without rollover and simply stops when used up, with no automatic charge; continuing means upgrading manually to Flex (per minute) or Scale ($100 a month). Rime's terms, effective 29 October 2026, limit the service to businesses: you must be at least 18 and use it for business purposes, not personal, family or household use. On the free plan, anything you submit other than recordings, human voices and third-party personal data is licensed to Rime permanently and irrevocably so it can develop, evaluate and improve the service, including training and fine-tuning its models, and caller audio, PHI and third-party personal data must not be submitted at all."
 steps_en:
-- Sign up at app.rime.ai with an email or Google account, no card
+- Sign up at the offer page with an email or Google account, no card
 - Create an API key in the console and pick Mist v3, Coda v2 or Prism
 - Send a short text or audio sample with the official quickstart to confirm usage comes off the free tier
 - Upgrade to Flex or Scale on the pricing page when the allowance runs out

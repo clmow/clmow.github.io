@@ -26,7 +26,7 @@ start: ''
 end: '2026-12-02'
 conditions: 仅限新注册账号；Free 档赠送的 50 credits 24 小时内有效；Pro/Max 的加赠随首个付费月到账且不过期；需下载桌面端或在网页端跑 agent。
 steps:
-- 打开 quadrillion.ai/pricing，在 Free 档点 Start for free 注册
+- 打开活动链接，在 Free 档点 Start for free 注册
 - 下载桌面端（macOS/Windows）或进入网页工作区
 - 新建 workspace 并跑一个任务，50 credits 随新号自动入账
 - 在 My usage 里确认余额与到期时间，24 小时内用完
@@ -43,7 +43,7 @@ conditions_en: New accounts only; the Free plan's 50 credits expire after 24 hou
 risk_en: The page does not say how much GPU time 50 credits buys, and a large task can burn through them; unused credits expire after 24 hours; some users report a phone binding step that rejects +86 numbers (unconfirmed); the Pro free month turns into $20/month unless cancelled; the free plan pauses when limits are hit.
 body_en: Qualia is Quadrillion Labs' research agent, billed by agent usage and compute credits. The Free plan is $0 forever with 4 credits, a 10 GB workspace and monthly resets; during the launch every new account also gets 50 extra credits that must be used within 24 hours, and the banner sets the cutoff at 13:00 EST on 2 December (02:00 Singapore time on 3 December). The founder's posts on X and Hacker News describe the gift as 50 GPU-hours, while the pricing page only says 50 compute credits and gives no conversion.
 steps_en:
-- Open quadrillion.ai/pricing and press Start for free on the Free plan
+- Open the offer link and press Start for free on the Free plan
 - Download the desktop app for macOS or Windows, or open the web workspace
 - Create a workspace and run a task so the bonus lands on the new account
 - Check My usage for the balance and expiry, and finish within 24 hours

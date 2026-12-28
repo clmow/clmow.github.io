@@ -28,7 +28,7 @@ start: '2026-09-20'
 end: '2026-11-21'
 conditions: 【已结束归档，现需付费】历史条件：需eSIM机型与非+86真实号码收验证码；首1GB只给新注册账号；低速免费档是另开数据包、不等于1GB高速；激活后若看不到卡等一两分钟再开App。
 steps:
-- 下载 USIMS App 或进 usims.com 注册账号
+- 下载 USIMS App 或打开活动链接注册账号
 - 用非 +86 的真实号码收验证码完成验证
 - 选目标国家/地区并激活 eSIM，领取首 1GB
 - 想要常开低速免费档的，回首页点 Activate Free Data 另开
@@ -40,13 +40,13 @@ verified: false
 draft: false
 title_en: '[Global] USIMS free first 1GB eSIM: 120+ countries (ended; a top-up is now required, non-+86 number needed)'
 value_en: ≈$5 (first GB, ended; paid packs from $9)
-highlight_en: 'Archived: the free first 1GB has ended. On 2026-11-22 the Data Plans page at usims.com listed paid bundles only, from $9 (France and UK, 10GB over 10 days) with most countries from $10, so USIMS now needs a top-up or a paid plan to use; the detail page stays for reference, with alternatives listed on top'
+highlight_en: 'Archived: the free first 1GB has ended. On 2026-11-22 the Data Plans page at the offer page listed paid bundles only, from $9 (France and UK, 10GB over 10 days) with most countries from $10, so USIMS now needs a top-up or a paid plan to use; the detail page stays for reference, with alternatives listed on top'
 regions_en: '[Global] 120+ countries including the US, UK, France, Germany, Japan, Korea, Southeast Asia and the Middle East; a non-+86 number to register'
 conditions_en: 'Archived and now paid: historically an eSIM phone and a real non-+86 number for codes; the first gigabyte only for new accounts; the low-speed tier a separate pack rather than the gigabyte; allow a minute or two before the eSIM shows.'
 risk_en: '[Archived] The free first 1GB is no longer issued and plans are now paid (the site''s cheapest is $9), so do not sign up for a free gigabyte; the slow tier runs at 128kbps, useless for video or hotspot; +86 numbers cannot register.'
 body_en: 'Archived, as the free first gigabyte is no longer issued. USIMS advertised Your First GB is On Us: install the app, register and activate an eSIM for 1GB free across 120+ countries, with sample prices of $15 for 10GB over ten days in the US, $9 for ten days in France and the UK and $10 in Germany and Spain. Tests also found an Activate Free Data button issuing a permanent low-speed tier around 128kbps, enough for text apps, maps and WhatsApp with an exit on Orange in France, plus $3 each for referrals. Rechecked on 22 November 2026, the Data Plans page sells only paid plans from $9 with no free entry point, so the free gigabyte has ended with no published end date and a recorded cutoff of 21 November 2026.'
 steps_en:
-- Download the USIMS app or sign up at usims.com
+- Download the USIMS app or sign up at the offer page
 - Verify with a real non-+86 phone number
 - Pick a destination, activate the eSIM and claim the free first GB
 - For the always-on low-speed tier, return to the homepage and tap Activate Free Data

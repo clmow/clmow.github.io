@@ -27,7 +27,7 @@ end: '2027-01-02'
 end_time: '01:00'
 conditions: '促销期到 2027-01-01 09:00 太平洋时间为止，期间所有模型在 chat 和 API 都免费，请求仍然计入 Usage 页但不扣费、不消耗额度；促销期结束后必须订阅或买额度才有用量，官方明确「there is no free plan」；付费档 Starter $20/月（含 $60 用量、每周最多用 $20）、Pro $100/月（含 $400 用量）等；模型按状态分 Live（立即应答）、Checkpointed（休眠，首个请求唤醒，通常几秒）、On demand（首个请求要等几分钟）、Coming soon（未开放）；API 走 OpenAI 兼容端点 api.hub.sybil.com/v1，模型 ID 从 GET /v1/models 取；**注册是否需要绑卡未核实**——官方文档只写「用邮箱或 Google 注册」，注册页两次打不开，没实测。'
 steps:
-- 到 sybil.com 用邮箱或 Google 注册（是否需要绑卡未核实）
+- 到活动页用邮箱或 Google 注册（是否需要绑卡未核实）
 - 在 API keys 页建 key（完整 key 只显示一次）
 - 客户端 base_url 指向 https://api.hub.sybil.com/v1，model 用 GET /v1/models 里的 ID
 - 促销期内直接调用，Usage 页能看用量但不扣费
@@ -47,7 +47,7 @@ conditions_en: 'The promotion runs until 2027-01-01 09:00 Pacific, with every mo
 risk_en: 'This is a limited promotion rather than a free tier: after 2027-01-01 09:00 Pacific you must pay, and the terms say there is no free plan; the Billing docs state that requests which are not paid for may be stored while the free promotion runs, so keep private data, company code and customer material out; whether signup needs a card is unverified, so do not assume no card is needed; most catalog models are checkpointed and wake on the first request, and on-demand models may take minutes; the counterparty is Manifold Labs, Inc., and the terms do not name a state.'
 body_en: 'Sybil serves open-weight models behind one OpenAI-compatible API, and its pricing page makes the current offer plain: usage is free until January 1, 2027 at 9:00 AM Pacific Time, and from then a plan or credits pay for usage, with no free plan. While the promotion runs every model is free in chat and from the API, and requests still appear on the Usage page so you can see what you would have spent. Two cautions matter more than the price. The Billing documentation says requests that are not paid for may be stored while the free promotion runs, so this is not a place for private data or company code. And whether signup requires a card is unverified: the docs only describe signing up with email or Google, and the signup page would not load for checking. The catalog itself is large, with over a hundred open-weight models, most of them checkpointed so the first request wakes them and on-demand ones taking minutes, which shapes what the free window is actually good for: experiments and batch work rather than latency-sensitive apps.'
 steps_en:
-- Sign up at sybil.com with email or Google, with the card question unverified
+- Sign up at the offer page with email or Google, with the card question unverified
 - Create an API key on the API keys page, which shows the full key once
 - Point your client at https://api.hub.sybil.com/v1 and use model ids from GET /v1/models
 - Call the models during the promotion, watching the Usage page without being charged

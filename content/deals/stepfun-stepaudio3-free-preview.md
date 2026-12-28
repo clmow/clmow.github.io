@@ -18,7 +18,7 @@ start: ''
 end: '2026-11-23'
 conditions: 需注册开放平台并创建API Key，个人账号用语音能力一般要先实名；免绑卡、免预充值；11月23日11:59:59之后恢复计费；TTS与独立ASR是否同样在限免内不同来源口径不一，以控制台报价为准（待核实）。
 steps:
-- 到 platform.stepfun.com 注册并完成实名认证，创建 API Key
+- 到活动页注册并完成实名认证，创建 API Key
 - 按文档调用语音模型；限免期内以控制台列出的 stepaudio-3-* 模型名为准（定价页已改用不带 -preview 的正式名），语音体验中心可先试听
 - 11-23 12:00 前把临时脚本与后台调用停掉，避免按新价扣费
 risk: 11-23 中午 12:00 起自动按新价计费，忘了停调用就会真扣钱；限免覆盖的模型范围以控制台为准；实名信息受平台条款约束。
@@ -35,7 +35,7 @@ conditions_en: Register and create an API key, with real-name verification usual
 risk_en: New prices apply automatically from noon on Nov 23, so a call left running will be charged. The exact set of free models should be confirmed in the console. Verification data falls under the platform's terms.
 body_en: 'StepFun extended the free period for its StepAudio 3 voice family to 11:59:59 Beijing time on 23 November 2026, after which the new prices apply and the preview versions give way to paid releases. The free models are stepaudio-3-realtime-preview for end-to-end realtime duplex speech with interruption, -chat-preview for voice understanding in Chat Completions, -gen-preview for sound effects and ambience from text and -music-preview for songs and instrumentals, with stepaudio-3-tts (emotive speech, second-level voice cloning, text-described voices) and stepaudio-3-asr-max (long-form transcription with timestamps) also in scope. List prices: realtime speech ¥0.65 a session minute (¥39 an hour), TTS and audio generation ¥95 per million billed characters, a voice clone or design ¥10, music ¥16 per output hour without audio input or ¥32 with, and ASR ¥7.5 an audio hour. The pricing page checked on 22 November 2026 now names the models without the -preview suffix, so follow the console.'
 steps_en:
-- Sign up on platform.stepfun.com, complete real-name verification and create an API key
+- Sign up on the offer page, complete real-name verification and create an API key
 - Call the voice models as documented; during the free window use the stepaudio-3-* names listed in the console (the pricing page now uses the final names without -preview), and audition voices in the playground first
 - Stop temporary scripts and background calls before noon on 23 November to avoid billing at the new rates
 source_en: StepFun platform API pricing page (read 2026-11-20, stating StepAudio 3 free until 11:59:59 on 11-23) + extension coverage (Cyber Egg 2026-11-17, AI Promo Radar) + X daily digest (2026-11-19)

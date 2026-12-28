@@ -18,7 +18,7 @@ start: '2026-11-18'
 end: '2026-12-02'
 conditions: SWARMSFLASH每账号限兑一次，在设置→Credits→Redeem a code输入；半价只对当前无有效订阅的账号、且仅前3个月；年付折扣仅限新订阅首年；免费token只在11/27、11/30对Pro/Premium订阅户生效；整体截至2026-12-02（太平洋时间）；免费档只有基础端点与公共模型，高级模型与五个 batch/graph 端点在免费 key 上直接 403；年付一次付清、无试用期，只对新年付首年生效。
 steps:
-- 注册/登录 cloud.swarms.world
+- 注册/打开活动链接
 - 设置 → Credits，输入 SWARMSFLASH 并兑换，$15 立即到账
 - 需要更多额度时充值，每次自动多给 20%
 - 想长期用可在黑五页开 Pro（前 3 个月 $10/月），11/27 与 11/30 安排批量任务
@@ -35,7 +35,7 @@ conditions_en: SWARMSFLASH once per account under Settings > Credits > Redeem a 
 risk_en: The free credit expires and burns fast on some models; subscriptions renew at full price, so cancel when you're done; agent, image and search fees at premium endpoints sit outside the free tokens.
 body_en: 'Five Black Friday offers: the code SWARMSFLASH gives $15 of free credit (once per account, to 2 December Pacific), and new accounts get another $5 at signup ($5.00 credit on sign-up on every plan), so $20 to start; free-plan accounts taking monthly Pro or Premium pay half for three months (Pro from $19.99 to $10, Premium from $100 to $50); new annual subscriptions take another 10% off the usual 15% (Pro $183.51 for the first year); every top-up adds 20% (pay $25, get $30); and Pro and Premium subscribers get free tokens on 27 November and 30 November (agents, images and search excluded). The two pages disagree: the Black Friday page says $15 is enough to run your first agents on any model, while the pricing page lists GPT-5.6, Claude Opus 5, Gemini 3.1 Pro and the five graph, agent batch, swarm batch, reasoning and grid endpoints as subscriber-only, where a free key gets 403; trust the pricing page, so the free credit covers public models and basic endpoints only.'
 steps_en:
-- Register or sign in at cloud.swarms.world
+- Register or sign in at the offer page
 - Go to Settings → Credits, enter SWARMSFLASH and redeem; $15 lands immediately
 - Top up if you need more — every top-up gets 20% extra
 - For longer use, take Pro on the Black Friday page ($10/mo for 3 months) and schedule batch jobs for 11/27 and 11/30

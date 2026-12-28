@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 免费版无需信用卡即可注册；听写支持Mac/Windows/iPhone/Android；Notetaker 会议记录现只支持 Mac/Windows/iPhone，Android 仍在路线图；有每周额度与会议数量上限；Pro $15/月或年付$12/月；学生5折、教育工作者4折；会议记录需麦克风权限。
 steps:
-- 打开 wisprflow.ai 下载对应平台客户端
+- 打开活动链接，下载对应平台客户端
 - 用邮箱或 Google 注册免费账号（不用绑卡）
 - 在设置里开启麦克风与辅助功能权限，绑定听写快捷键
 - 在任意输入框按住快捷键说话，文字自动落进光标位置
@@ -36,7 +36,7 @@ conditions_en: No card to register the free tier; dictation on Mac, Windows, iPh
 risk_en: 'The free tier caps weekly words and meeting counts, which heavy use hits; phones get less than desktops; Notetaker works only on Mac, Windows and iPhone, not Android; audio goes to the cloud, so read the privacy terms before sensitive recordings.'
 body_en: 'The pricing page says free on Mac, Windows, iPhone and Android: dictation plus Notetaker meeting notes with speaker labels and questions about the meeting, and MCP so notes reach Claude, ChatGPT and other tools, with the FAQ stressing you never need a credit card to start. The Notetaker itself runs on Mac, Windows and iPhone, with Android on the roadmap. The free limit is weekly usage, described only as generous, with a weekly cap on meetings shared across computer and phone, reset weekly without rollover; Pro removes limits and keeps notes longer at $15 a month or $12 annually, with 50% off for students and 40% for educators. Its difference is system-wide dictation: hold a shortcut in any input field and speech lands as text, mixing Chinese and English happily.'
 steps_en:
-- Download the client for your platform from wisprflow.ai
+- Download the client for your platform from the offer page
 - Register a free account with email or Google, no card required
 - Grant microphone and accessibility permissions and set the dictation shortcut
 - Hold the shortcut in any text field and speak; the text appears at the cursor

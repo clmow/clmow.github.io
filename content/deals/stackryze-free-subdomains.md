@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 需 GitHub 账号并点 Star 完成验证；每后缀限 1 个，总额以后台为准；有效期 1 年，到期前 60 天内手动免费续；.nx.kg 常因限流失败；只有 .indevs.in/.sryze.cc 能接 Cloudflare。
 steps:
-- 打开 domain.stackryze.com，用 GitHub 或邮箱注册并登录
+- 打开活动链接，用 GitHub 或邮箱注册并登录
 - 按后台提示给 FreeDomains 仓库点 Star，再回站点完成 GitHub 验证
 - 选一个后缀、填 3–63 位小写前缀提交，先拿到第一个域名
 - 在 My Domains 里加 A/CNAME 记录；要接 Cloudflare 就选 .indevs.in 或 .sryze.cc，并在域名到期前 60 天点 Renew
@@ -43,7 +43,7 @@ conditions_en: A GitHub account and a star on the repo to pass verification; one
 risk_en: The platform owns the free suffix and its terms say the service may stop without an SLA; miss the manual renewal and the name is deleted after 15 days of grace; .nx.kg often fails and the three non-PSL suffixes cannot be added to Cloudflare; the official quota wording conflicts, so trust the dashboard; not for production sites or important email.
 body_en: 'Stackryze Domains is a free subdomain registry run by an Indian team on PowerDNS, with authoritative nodes in New York, Frankfurt and Hyderabad. Sign in with GitHub (email also works), clear its GitHub anti-abuse check by starring the FreeDomains repo and verifying, then pick a suffix and prefix. Five namespaces are listed: .indevs.in, .sryze.cc, .ryzedns.org, .nx.kg and .ryzn.pro, one name per suffix; the official docs give both four and five as the total quota, so the dashboard is the final word. Names last one year, renew free from 60 days before expiry with the Renew button (one more year from the old expiry date), then 15 days of grace and 7 days of cooldown. WHOIS is redacted by default and up to six custom nameservers can be set; only .indevs.in and .sryze.cc are on the PSL and can be added to Cloudflare as a zone.'
 steps_en:
-- Open domain.stackryze.com and sign up with GitHub or email
+- Open the offer link and sign up with GitHub or email
 - Star the FreeDomains repo as instructed, then return and complete GitHub verification
 - Pick a suffix and a 3-63 character lowercase prefix, then register your first name
 - Add A/CNAME records under My Domains; for Cloudflare choose .indevs.in or .sryze.cc, and press Renew within 60 days of expiry

@@ -25,7 +25,7 @@ start: '2026-11-27'
 end: '2026-11-30'
 conditions: 需免费Waves账号，活动期内点「Get Rogue Pre Focus Free」；一人一枚序列号、先到先得，过期或领完不补；个人使用；安装激活须用Waves Central；不支持SuperRack与LV1。
 steps:
-- 打开 waves.com/account/free-rogue-pre-focus，登录或免费注册Waves账号
+- 打开活动链接，登录或免费注册Waves账号
 - 点「Get Rogue Pre Focus Free」领取序列号，先到先得、领完即止
 - 安装Waves Central并登录，在My Products里勾选Rogue Pre-Focus后Install & Activate
 - 在DAW里加载插件，选前级模型并推Gain调饱和，必要时对齐Output音量再A/B
@@ -43,7 +43,7 @@ conditions_en: You need a free Waves account and must click 'Get Rogue Pre Focus
 risk_en: 'Stock is limited and first come, first served: the giveaway stops when Black Friday ends or licences run out, and missed licences are not reissued. Waves Central with a signed-in account is required, so an offline machine cannot activate it, later major versions may need a paid Waves Update Plan, SuperRack and LV1 are unsupported, and this is a Black Friday giveaway rather than a permanently free version.'
 body_en: 'Waves released Rogue Pre-Focus for Black Friday 2026, and the official product page marks it ''FREE: Black Friday Only'' against a regular price of $79 (normally on sale for $34.99). The plugin packs six analog preamps into one interface: TAPE for tape-reel saturation, HEAT for transistors and high-current op amps, BODY for a strong low end, BITE for raspy high mids, SILK for clean and smooth, and IRON for transformer saturation, each modelled from a different rare hardware circuit. Switch models in the same window and push Gain for more saturation, which suits vocals, drums, bass and bus shaping. What you claim is a perpetual licence with no auto-renewal, limited to one serial per customer on a first-come, first-served basis; the giveaway stops when Black Friday ends (the site countdown points to 11/30) or when licences run out, and missed licences are not reissued. Installing and activating requires Waves Central signed in to your account.'
 steps_en:
-- Open waves.com/account/free-rogue-pre-focus and sign in or create a free Waves account
+- Open the offer link and sign in or create a free Waves account
 - Click 'Get Rogue Pre Focus Free' to claim a serial while stock lasts
 - Install Waves Central, sign in, tick Rogue Pre-Focus under My Products and click Install & Activate
 - Load the plugin in your DAW, pick a preamp model, push Gain for saturation and match Output level before A/B

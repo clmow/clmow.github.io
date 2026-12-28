@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 注册账号即可、免绑卡；10,000 credits是一次性试用额度，用完即止、不按周期刷新；Balanced研究模式需Team及以上，试用只能用Fast；单账号限流15次/分钟。
 steps:
-- 在 tabstack.ai 注册账号（无卡）
+- 在活动页注册账号（无卡）
 - 控制台创建 API Key，确认余额显示 10,000 credits
 - '调用 /extract（Markdown 或 JSON）或 /research（mode: fast）'
 - 在控制台看每个动作扣了多少 credits，用完即止
@@ -36,7 +36,7 @@ conditions_en: An account with no card; the 10,000 credits are one-time and do n
 risk_en: At the published overage rate the 10,000 credits are worth only about $3, so this is a trial rather than a lasting free tier. Research can chain several actions and bills each one, so use the console estimate before running it. Do not point production at a trial account.
 body_en: 'Mozilla''s web API for agents: the pricing page gives every new account 10,000 free credits without a card. Actions cost credits: Extract to Markdown 10, Extract to structured JSON 50, Generate 100, Automate browser actions 100, Research Fast 250 and Research Balanced 350, so 10,000 is about 1,000 Markdown extracts or 40 Fast Research runs. Search, page reading, gap checking, synthesis and citations all happen outside the model, returning a cited Markdown report, and Mozilla says it never trains on your data and is private by default. Trial accounts cannot overspend: requests stop when credits run out. Paid plans are Starter at $10 a month (100,000 credits), Team $99 and Pro $499.'
 steps_en:
-- Register at tabstack.ai with no card
+- Register at the offer page with no card
 - Create an API key in the console and confirm the balance shows 10,000 credits
 - 'Call /extract (Markdown or JSON) or /research with mode: fast'
 - Check in the console how many credits each action spent; requests stop when they are gone

@@ -22,7 +22,7 @@ start: ''
 end: ''
 conditions: 免费档无需绑卡、不是试用；额度每天00:00 UTC刷新、不结转；最多2台设备同时在线；使用别人出口不要求自己共享网络（Provide默认Never）；免费档只有HTTPS托管代理；数据双向合计，同账号设备互连也算额度。
 steps:
-- 打开 ur.io 注册：邮箱 / 手机号 + 密码、Google、Apple 或钱包登录都行，走 Instant Account 的记得保存恢复短语
+- 打开活动链接，注册：邮箱 / 手机号 + 密码、Google、Apple 或钱包登录都行，走 Instant Account 的记得保存恢复短语
 - 在手机或电脑上装对应客户端（Android / iOS / Windows / macOS / Linux），用同一个账号登录
 - 连接后保留 Best available 自动选出口，或在国家 / 城市列表里挑延迟低的节点
 - 北京时间每天 08:00 额度自动回到 30 GiB；当天用完会停，等刷新或另买一次性流量包
@@ -39,7 +39,7 @@ conditions_en: No card and not a trial; the allowance resets at 00:00 UTC withou
 risk_en: 'Exits are members'' home broadband, so availability and latency follow their uptime with no fixed node; the home IP still trips risk checks and captchas; the 30 GiB counts both directions and stops when used; the free tier allows 2 devices.'
 body_en: 'An open-source decentralised privacy network from BringYour, Inc. (Delaware) whose site counts 106,524 providers across 108 countries. The Community tier is neither a trial nor card-bound: each account gets 30GiB daily at 00:00 UTC, about 900GiB a month, without carry-over, and once used, new connections simply stop rather than throttling. Sign in with email or phone and password, Google, Apple or a wallet, or take an Instant Account that needs no details and issues a recovery phrase. Two devices can be online at once; Android, iOS, Windows, macOS, Linux and the Chrome, Edge and Firefox extensions share one account, with system clients routing all traffic and extensions only the browser. Free also includes five hosted HTTPS proxies, while SOCKS5 and WireGuard belong to Pro at $5 a month or $40 a year with 10TiB a month; an Operator API and urn_ API keys allow programmatic JWTs and exit selection.'
 steps_en:
-- Sign up at ur.io with an email or phone number and password, Google, Apple or a wallet; if you use an Instant Account, save the recovery phrase
+- Sign up at the offer page with an email or phone number and password, Google, Apple or a wallet; if you use an Instant Account, save the recovery phrase
 - Install the app on your phone or computer (Android, iOS, Windows, macOS or Linux) and sign in to the same account
 - Connect, keep Best available for automatic picking, or choose a low-latency country or city yourself
 - At 00:00 UTC the allowance resets to 30 GiB; when it runs out, wait for the refresh or buy a one-time data pack

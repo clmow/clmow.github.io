@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 免费档300MB/30% vCPU/1GB/1个MySQL/1个端口，永久€0、免信用卡、不限时长；离线超过3天自动暂停；一人一账号；无root与SSH，只能通过面板、SFTP与MySQL管理。
 steps:
-- 在 dash.waifly.com 注册账号（免费档无需信用卡）
+- 在活动页注册账号（免费档无需信用卡）
 - 进 Servers 点 Create，选 NodeJS Egg 与 FR1 / FR2 机房，免费额度自动套用
 - 上传项目（带 package.json），在 Startup 页设置入口文件与启动命令
 - 启动后在实时控制台看 npm install 与运行日志；保持服务器在线，离线 3 天会被暂停
@@ -33,9 +33,9 @@ highlight_en: 'A Pterodactyl panel host in Paris with a permanent free tier at z
 regions_en: '[Global] Register on the web panel at dash.waifly.com; servers in Paris FR1 and FR2'
 conditions_en: Free means 300MB, 30% vCPU, 1GB, one MySQL and one port at €0 forever with no card or hour limit; offline over three days pauses it; one account per person; no root or SSH, only the panel, SFTP and MySQL.
 risk_en: No root and no SSH means no system packages; 300MB is a hard ceiling, so builds and Puppeteer do not run; three days offline suspends the server, so the process must stay active; one account per person is enforced by automated checks; only Paris nodes are available, so latency from Asia is high.
-body_en: 'Free Node.js hosting from a French team: the free tier is €0 forever rather than a trial, with no expiry, no card and no monthly hour limit, so a process can run continuously. It gives 300MB of RAM, 30% of a core, 1GB of storage, one MySQL database and one port in a Pterodactyl container on Proxmox and Docker, without root or SSH but with a live console, a browser file manager with an editor, SFTP, cron jobs, backups and DDoS protection. Register at dash.waifly.com, create a server with the NodeJS egg in Paris, and a package.json triggers npm install on start, with the entry point set on the Startup page and the port supplied by environment variable. Point an A record at the server IP and register it for automatic Nginx config. Discord and Telegram bots, Express or Fastify APIs, scrapers and webhooks fit in 300MB, while Next.js builds, Puppeteer and transcoding need the €4 a month Nano tier. A server offline over three days is paused, and one account per person is enforced against duplicates.'
+body_en: 'Free Node.js hosting from a French team: the free tier is €0 forever rather than a trial, with no expiry, no card and no monthly hour limit, so a process can run continuously. It gives 300MB of RAM, 30% of a core, 1GB of storage, one MySQL database and one port in a Pterodactyl container on Proxmox and Docker, without root or SSH but with a live console, a browser file manager with an editor, SFTP, cron jobs, backups and DDoS protection. Register at the offer page, create a server with the NodeJS egg in Paris, and a package.json triggers npm install on start, with the entry point set on the Startup page and the port supplied by environment variable. Point an A record at the server IP and register it for automatic Nginx config. Discord and Telegram bots, Express or Fastify APIs, scrapers and webhooks fit in 300MB, while Next.js builds, Puppeteer and transcoding need the €4 a month Nano tier. A server offline over three days is paused, and one account per person is enforced against duplicates.'
 steps_en:
-- Register at dash.waifly.com, since the free tier needs no credit card
+- Register at the offer page, since the free tier needs no credit card
 - Open Servers, click Create, choose the NodeJS Egg and the FR1 or FR2 location, and the free limits apply automatically
 - Upload the project with its package.json and set the entry file and start command on the Startup tab
 - Start it and read the npm install output and logs in the live console; keep the server online, since three days offline suspends it

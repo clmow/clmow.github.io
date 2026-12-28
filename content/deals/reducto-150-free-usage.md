@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: Standard档注册即含$150免费用量，用完自动转按量计费；官方页未标截止日；额度有效期与是否需绑卡以控制台提示为准（社区记录多不需要）；Startup Program需申请并通过资格审核。
 steps:
-- 打开 reducto.ai/pricing 或 app.reducto.ai 注册账号
+- 打开活动链接，或（活动链接） 注册账号
 - 在控制台创建 API Key，确认 Standard 档剩余额度为 $150
 - 用 Parse 接口跑一份 PDF，确认额度按页扣减
 - 额度用完前决定是否继续充值，不想付费就不要绑卡自动扣款
@@ -36,7 +36,7 @@ conditions_en: The Standard tier includes $150 of free usage at signup and switc
 risk_en: The $150 is usage credit, not cash, and deep extraction burns it quickly. No validity period or card requirement is published, so the console is the source of truth. Parsing accuracy still needs spot checks, and confidential documents raise data-retention questions.
 body_en: 'A document platform for agents with Parse (PDFs, images, tables and scans to structured text), Extract (schema-based fields), Split, Classify and Edit endpoints, covering 30+ file types with no page limit. The Standard pay-as-you-go tier includes $150 of free usage, then bills at list rates: r-1 mini Parse $1 per 1,000 pages, r-1 Parse $10, Extract $20, Deep Extract and Deep Split $40 and Classify $7.50. A Startup Program (under $15M raised, under $3M revenue, fewer than 50 staff) adds migration credit and Growth-tier discounts.'
 steps_en:
-- Sign up at reducto.ai/pricing or app.reducto.ai
+- Sign up at the offer page or app.reducto.ai
 - Create an API key and confirm $150 of usage is available on the Standard tier
 - Parse one PDF and check that pages are deducted from the balance
 - Decide before the balance runs out; do not add a card just to keep the trial

@@ -27,7 +27,7 @@ steps:
 - 找一位 Skrill Money Transfer 老用户要推荐链接或推荐码（老用户自己先汇过一笔才能生成）
 - 通过链接注册英国 Skrill 账户，或在首笔汇款页点「Got a referral code?」填码
 - 完成 KYC：护照 + 英国地址证明（姓名地址需与账户一致）
-- 全程在 skrill.com 网页端操作：选英国 → 德国/美国/意大利/菲律宾，金额 ≥£100，用英国借记卡/信用卡付款
+- 全程在活动页网页端操作：选英国 → 德国/美国/意大利/菲律宾，金额 ≥£100，用英国借记卡/信用卡付款
 - 确认收款方到账，£10 额度出现在 My Account → Refer a Friend
 - 3 个月内在第二笔 ≥£100 的跨区汇款里抵扣；想拿卡就到 Skrill Card → Apply now，数字卡即时可用
 risk: '条款自相矛盾：3.4 写抵「下一笔」，营销页说新客首笔即可用，以下单页为准；成本不为零：卡充值 1% + 换汇 3.99%，两笔 £100 约花 £7–8；12 个月不交易按 €5/月收。'
@@ -46,7 +46,7 @@ steps_en:
 - Ask an existing Skrill Money Transfer user for a referral link or code (they must have sent a transfer themselves to generate one)
 - Register a UK Skrill account through the link, or tap "Got a referral code?" on the first transfer page and enter it
 - 'Complete KYC: passport plus UK proof of address with matching name and address'
-- 'Do everything on skrill.com: choose UK → Germany/US/Italy/Philippines, at least £100, paid with a UK debit or credit card'
+- 'Do everything on the offer page: choose UK → Germany/US/Italy/Philippines, at least £100, paid with a UK debit or credit card'
 - Once the recipient's funds are confirmed, the £10 appears under My Account → Refer a Friend
 - Spend the credit on a second cross-border transfer of £100+ within 3 months; for the card go to Skrill Card → Apply now — the virtual card is immediate
 source_en: 'Skrill Money Transfer Refer a Friend terms (skrill.com/en/footer/terms-conditions/skrill-money-transfer-raf/: UK row GBP 100 → GBP 10; when the page refused crawling, cross-checked against the same page''s 2027-02-01 version and the terms PDF, 2026-11-19) + Skrill official transfer-money FAQ (new customers get "£10 off their first transfer", KYC needs ID plus proof of address within 4 days) + Skrill Prepaid Mastercard page and terms (UK/EEA residents only, €10 annual fee, €10 issuance fee for some users, virtual card immediate) + Skrill UK fee notes of 2026-11-03 (1% card top-up, 3.99% FX, 1.75% withdrawal) + a UK user''s hands-on data point (UK card payment, instant to Germany/US/Italy/Philippines, all on the website)'

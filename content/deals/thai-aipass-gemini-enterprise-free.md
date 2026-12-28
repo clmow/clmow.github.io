@@ -25,9 +25,9 @@ start: '2026-11-03'
 end: '2026-12-03'
 conditions: 泰国国籍、15 岁以上；用 ThaID 或 ทางรัฐ App 完成实名并注册 AiPASS；12/3 前学满 1,000 积分并点确认领取；名额 500,000；不含 API Key，只能通过 AiPASS 网页/界面使用。
 steps:
-- 下载 ThaID 或 ทางรัฐ App 完成身份验证，到 aipass.go.th 注册账号
+- 下载 ThaID 或 ทางรัฐ App 完成身份验证，到活动页注册账号
 - 在 AiPASS 平台学课程积累积分，凑满 1,000 分
-- 12/3 前到 aipass.go.th/ge 点「ยืนยันรับสิทธิ์」确认领取
+- 12/3 前到活动页点「ยืนยันรับสิทธิ์」确认领取
 - 12/9 起用同一账号登录 Gemini Enterprise for AiPASS
 risk: 只对泰国公民开放，需 ThaID 实名；要先花时间学满 1,000 积分，课程量与任务要求未公布；额度为池化共用，用完即止；登记后要等 12/9 才能用；没有 API Key，不能接自己的程序。
 source_url: https://aipass.go.th/ge
@@ -43,9 +43,9 @@ conditions_en: Thai nationality and at least 15 years old; verify identity with 
 risk_en: Open to Thai citizens only and requires ThaID verification; you must first earn 1,000 points, and the course workload is not published; the daily allowance is pooled and may run out; access only starts on 9 December; there is no API key, so it cannot be wired into your own programs.
 body_en: 'Thailand''s Ministry of Digital Economy and Society (BDE) and Google run TH-AI Passport: learn on the AiPASS platform until you have 1,000 learning points, then register by 3 December for Gemini Enterprise for AiPASS, which activates on 9 December and stays free for up to 9 months. It includes Gemini 4 Argon Pro, Gemini 3.1 Pro, 3.8 and 3.5 Flash, Nano Banana 2 and Veo 3.1, with pooled daily allowances of roughly 80-200 chats, 20-40 images and 10-20 video clips, plus 50+ official agents, MCP links to Google Workspace and Microsoft 365, and Gemini Notebook. There are 500,000 places, first come first served.'
 steps_en:
-- Verify identity with ThaID or Thang Rath and register at aipass.go.th
+- Verify identity with ThaID or Thang Rath and register at the offer page
 - Work through AiPASS courses until the account shows 1,000 points
-- Confirm the entitlement at aipass.go.th/ge before 3 December
+- Confirm the entitlement at the offer page before 3 December
 - From 9 December, sign in to Gemini Enterprise for AiPASS with the same account
 source_en: AiPASS official Gemini Enterprise page read on 25 November 2026 (1,000 points, 500,000 places, activation 9 December, model list and daily pooled allowances) + BDE press release of 6 November 2026 (registration 3 November to 3 December, up to 9 months) + AiPASS project page
 ---

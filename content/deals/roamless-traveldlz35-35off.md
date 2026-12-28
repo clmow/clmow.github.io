@@ -26,7 +26,7 @@ start: '2026-11-20'
 end: '2026-12-02'
 conditions: 结算时填码才生效，事后不能补；仅 2026-12-02 当天有效；折扣只减套餐价、不减服务费；不能与其他促销码叠加；需 eSIM 兼容且无锁设备。
 steps:
-- 下载 Roamless App 或打开 roamless.com 并登录
+- 下载 Roamless App 或打开活动链接，并登录
 - 选好 Credits、数据套餐或 Unlimited 套餐
 - 在 Review & Pay 页面点 Apply Promo Code，填 TRAVELDLZ35 并确认价格已减 35%
 - 核对折后价与服务费后付款，12/2 当天完成
@@ -43,7 +43,7 @@ conditions_en: The code must be entered at checkout and cannot be applied afterw
 risk_en: The code is not published on Roamless's site and can stop working early; the discount excludes the service fee, so small orders save less than 35%; it cannot be combined with WEB101 or other codes; it expires after 2 December; an installed eSIM cannot be moved to another device.
 body_en: 'TRAVELDLZ35 is travel-dealz''s partner code for Roamless: buy Roamless Credits, a fixed data plan or an Unlimited plan and enter the code under Apply Promo Code at checkout for 35% off the price; the service fee is excluded. Roamless''s own promo page currently lists only WEB101 (10% off a first purchase) and a Cyber Monday 30% banner, so this is a third-party code valid only through 2 December 2026. New customers can still redeem TRAVELZD5 in the app for $3.75 on top of the automatic $1.25 credit, $5 in total.'
 steps_en:
-- Download the Roamless app or open roamless.com and sign in
+- Download the Roamless app or open the offer link and sign in
 - Pick Roamless Credits, a data plan or an Unlimited plan
 - On Review & Pay press Apply Promo Code, enter TRAVELDLZ35 and confirm the 35% reduction
 - Check the discounted total and service fee, then pay before the day ends

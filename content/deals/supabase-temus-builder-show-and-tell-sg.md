@@ -22,7 +22,7 @@ start: '2026-12-03'
 end: '2026-12-03'
 conditions: 仅限新加坡线下到场；在 Luma 页面报名并经主办方审核；页面已显示「We are full as the venue capacity has reached」、仅余极少数名额；credits 额度与发放方式未写明，以现场为准。
 steps:
-- 打开 luma.com/lsp2rnhf，用邮箱或 Luma 账号报名
+- 打开活动链接，用邮箱或 Luma 账号报名
 - 等主办方审核通过（页面写明 Approval Required）
 - '12/3 17:30 到 Temus（80 Pasir Panjang Rd #22-81）签到'
 - 签到领餐饮与 Supabase credits；想 demo 的现场登记
@@ -40,7 +40,7 @@ conditions_en: In person in Singapore only; register on the Luma page and pass h
 risk_en: The venue is full and registration needs approval, so you may not get in; the Supabase credit amount and delivery are unstated; it is a single evening starting at 17:30; you cannot attend from outside Singapore; demo slots are limited.
 body_en: 'AI Tinkerers Singapore, Supabase and Temus are running an evening Builder Show & Tell: check-in at 17:30, a Supabase introduction and product update at 18:00, a Temus demo of a project built with OpenAI Codex and Supabase at 18:15, food and demo prep at 18:30, community show and tell at 19:00 and networking at 20:00. Bring a prototype to join the demo list, preferably built on Supabase. Supabase sponsors food and drinks and gives Supabase credits to everyone who checks in, but the page does not state the amount.'
 steps_en:
-- Open luma.com/lsp2rnhf and register with email or a Luma account
+- Open the offer link and register with email or a Luma account
 - Wait for host approval (the page says Approval Required)
 - 'Arrive at Temus, 80 Pasir Panjang Rd #22-81, at 17:30 on 3 December'
 - Check in for food and Supabase credits, and sign up on site if you want to demo

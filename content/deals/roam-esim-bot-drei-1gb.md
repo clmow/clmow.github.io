@@ -44,7 +44,7 @@ start: ''
 end: '2026-11-22'
 conditions: 需Telegram账号；按提示先加入指定频道与讨论群（约30秒后生效）再/checkin；每天签到1分、每邀1人+1分（受邀者也要进群签到），满5分免费兑换——但库存消耗快，实际基本要靠邀1–3人或/buy 1USDT直购（/shop 6USDT选靓号）；库存有限，随时可能改规则或清零。
 steps:
-- 在 Telegram 打开干净链接 https://t.me/roam_esim_bot（带 ?start= 的链接会把邀请分记给分享者）
+- 在 Telegram 打开干净链接见活动链接 ?start= 的链接会把邀请分记给分享者）
 - 发 /checkin，按提示加入它指定的频道和讨论群，等约 30 秒回到机器人再发一次 /checkin
 - 每天签到攒 1 分，但库存掉得快，纯签到 5 天大概率来不及——现实做法是邀 1–3 人（受邀人也要进群签到）把分数凑满
 - 满 5 分后在机器人里兑换，按给出的一串 LPA 或二维码装到支持 eSIM 的手机上；不想拉人就 /buy 花 1 USDT 直购
@@ -71,4 +71,4 @@ steps_en:
 source_en: 'NodeSeek post-1072454-1 (22 November 2026: check-in and invite rules, China Unicom 4G, 91.223.100.36) + Naixi forum thread-16608 (22 November 2026: SIMlessly LPA, Drei profile) + NodeLoc topic/118938 with 2Libra, sb.sb and linux.sb threads the same day (22 November 2026: /buy 1 USDT, /shop 6 USDT, stock 1.5k to 1.6k) + the official Telegram list on weroam.xyz/join_us (rechecked 23 November 2026, bot not listed)'
 brand_en: Roam eSIM Bot
 ---
-【已归档】2026-11-23实测已无信号：装好并显示Drei的eSIM已无服务、连不上网，本条下架归档，只作查档参考。原本的玩法：Telegram机器人@roam_esim_bot发/checkin每天积1分，每邀请1人再+1分，满5分换一张eSIM——1GB在中国大陆可漫游的流量配一个奥地利+43号码；不想等可/buy用1USDT直购，/shop花6USDT挑靓号。「5分免费」名义上签到五天够，实际库存掉得很快，纯签到往往赶不上，多数人靠拉人头（邀1–3人进群签到）才凑齐。11-22晚开出时库存1,500–1,600张，几个论坛转发后几小时内掉了几十到几百张。社区此前实测：simlessly下发的LPA，装好显示Drei的eSIM，国内连上联通4G能上网，出口IP 91.223.100.36（英国）；2026-11-23复查已无信号。注意：官网weroam.xyz列的官方TG只有@WeRoamXYZ与@WeRoamCN，没有@roam_esim_bot——这是第三方拿simlessly批发额度搭的机器人，积分、库存、下发什么卡、何时停服全由运营方决定，只能当日抛测试卡用，别绑银行卡、支付、主邮箱、重要社媒验证码。
+【已归档】2026-11-23实测已无信号：装好并显示Drei的eSIM已无服务、连不上网，本条下架归档，只作查档参考。原本的玩法：Telegram机器人@roam_esim_bot发/checkin每天积1分，每邀请1人再+1分，满5分换一张eSIM——1GB在中国大陆可漫游的流量配一个奥地利+43号码；不想等可/buy用1USDT直购，/shop花6USDT挑靓号。「5分免费」名义上签到五天够，实际库存掉得很快，纯签到往往赶不上，多数人靠拉人头（邀1–3人进群签到）才凑齐。11-22晚开出时库存1,500–1,600张，几个论坛转发后几小时内掉了几十到几百张。社区此前实测：simlessly下发的LPA，装好显示Drei的eSIM，国内连上联通4G能上网，出口IP 91.223.100.36（英国）；2026-11-23复查已无信号。注意：官网见活动链接列的官方TG只有@WeRoamXYZ与@WeRoamCN，没有@roam_esim_bot——这是第三方拿simlessly批发额度搭的机器人，积分、库存、下发什么卡、何时停服全由运营方决定，只能当日抛测试卡用，别绑银行卡、支付、主邮箱、重要社媒验证码。

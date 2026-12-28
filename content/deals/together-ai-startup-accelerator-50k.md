@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: '评审制（申请制）；按已融资额分档：≤$5M最高$15K＋3小时工程、$5–10M最高$30K＋6小时、>$10M最高$50K＋10小时；额度不含Reserved GPU Clusters。'
 steps:
-- 打开 together.ai 的 Startup Accelerator 申请链接填表
+- 打开活动链接， Startup Accelerator 申请链接填表
 - 填公司、融资总额与用途，等待入选通知
 - 入选后按所属档位拿到额度与工程师小时数
 - 额度用于serverless推理、微调、专属端点与instant clusters，不含Reserved GPU Clusters
@@ -45,7 +45,7 @@ conditions_en: 'Selection-based; tiers follow funding raised: up to $5M gets up 
 risk_en: 'You apply and are selected, so signing up does not get you in; the amounts are "up to" and rise with funding raised, and Reserved GPU Clusters are excluded. The post dates from 15 October 2025 and the program stays open, but no deadline, review timeline or reason for rejection is published; the joint go-to-market, community and VC network are support, not cash or credits.'
 body_en: 'The Together AI Startup Accelerator is a selection-based program: once accepted, you get platform credits set by how much you have raised, up to $15K at $5M or less, up to $30K between $5M and $10M, and up to $50K above $10M, along with 3, 6 or 10 hours of forward-deployed engineering for the same tiers. Credits work across serverless inference, fine-tuning, dedicated endpoints and instant clusters, but do not apply to Reserved GPU Clusters. Accepted startups also join a founder community, get joint go-to-market help and reach Together''s VC network. The announcement is dated 15 October 2025 and the program stays open, with no closing date given.'
 steps_en:
-- Open the Startup Accelerator application from together.ai and fill in the form
+- Open the Startup Accelerator application from the offer page and fill in the form
 - Give your company, total funding raised and what you plan to build
 - Once selected, take the credits and engineering hours for your tier
 - Spend them on serverless inference, fine-tuning, dedicated endpoints and instant clusters; Reserved GPU Clusters are excluded

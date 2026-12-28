@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 现代浏览器（桌面体验最好）；免注册、免下载；首次加载 3D 场景需要一定网速与显卡；页面为英文／韩文；部分区域仍标「在建」。
 steps:
-- 打开 sansatemple.com，选服务器后点 Explore Sansa
+- 打开活动链接，选服务器后点 Explore Sansa
 - 电脑用点击／WASD 行走、拖动转视角、滚轮缩放；手机直接触控
 - 点右下工具条敲木鱼、数念珠、鞠躬，开声音听风声与诵经
 - 想支持就点 Support Sansa，纯参观不需要付费
@@ -43,7 +43,7 @@ conditions_en: A modern browser, best on desktop; no signup or download; the 3D 
 risk_en: The 3D scene uses GPU and bandwidth, so low-end phones may stutter and heat up. The 05:00 and 18:00 chanting runs on KST, so convert for your timezone. Same-server interaction depends on the servers and may queue when busy. Some areas are still under construction and features change between versions.
 body_en: 'Sansa (Temple village) is a browser-based 3D Zen space from a Korean team: walk from the temple gate through the courtyard and stone paths to Cheongyeondang, and explore the Reflection Courtyard, CAFE25, the lake, the bamboo grove and activity buildings under construction. On desktop you click to walk, drag to look and scroll to zoom; on mobile you use touch. The scene mixes wind, wooden drum, prayer beads and chanting, with synchronized chanting at 05:00 and 18:00 Korea time, and you can strike the drum, count beads, bow and greet visitors on the same server with joined palms. As read on 3 Dec 2026 it is free with no signup, and the only money path is a Support Sansa donation button.'
 steps_en:
-- Open sansatemple.com, pick a server and click Explore Sansa
+- Open the offer link, pick a server and click Explore Sansa
 - On desktop click or use WASD to walk, drag to look and scroll to zoom; on mobile use touch
 - Use the bottom toolbar to strike the wooden drum, count beads or bow, and turn the sound on for wind and chanting
 - Support Sansa if you want to donate; visiting costs nothing

@@ -26,7 +26,7 @@ start: '2026-12-01'
 end: '2026-12-08'
 conditions: 需注册阶跃星辰账号并安装 Step Code 桌面端（macOS 或 Windows）；福利要在客户端内的活动入口领取；免绑卡；免费额度用完或到期后转 Step Plan 计费。
 steps:
-- 从 platform.stepfun.com/step-code 下载 macOS 或 Windows 版 Step Code
+- 从活动页下载 macOS 或 Windows 版 Step Code
 - 打开客户端登录阶跃星辰账号，进入应用内的活动入口领取福利
 - 在模型列表选 Step 5，打开项目目录开始任务
 - 在客户端的用量面板确认剩余免费额度与到期时间
@@ -44,7 +44,7 @@ conditions_en: A StepFun account and the Step Code desktop app on macOS or Windo
 risk_en: The cutoff appears only in the in-app offer and not on the product page, so the date is unconfirmed; free usage has a cap that long tasks can exhaust mid-run; after expiry billing switches to Step Plan, so stop before then if you do not want to pay; Step Code is a new client with a smaller plugin and MCP ecosystem than mainstream IDEs.
 body_en: 'StepFun has deeply integrated Step 5 into its coding tool Step Code: both the desktop app and the terminal can run Step 5 for cross-file edits and long-horizon work, and one command publishes a local page as a shareable site with versions and rollback. The official Step Code page says perks can be claimed through the in-app offer and that model usage and Step Plan quota are visible inside the app; the specific end time (8 December 13:00) comes from the in-app offer and a Cyber Egg write-up rather than the product page, so treat it as unconfirmed. After the free window, usage bills against Step Plan quota.'
 steps_en:
-- Download Step Code for macOS or Windows from platform.stepfun.com/step-code
+- Download Step Code for macOS or Windows from the offer page
 - Sign in with a StepFun account and open the in-app offer entry
 - Choose Step 5 in the model list and open a project folder
 - Check the remaining free quota and expiry in the app's usage panel

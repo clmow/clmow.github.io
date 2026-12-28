@@ -40,7 +40,7 @@ start: '2026-11-22'
 end: '2026-12-02'
 conditions: 限韩国19岁以上本国人实名；须在活动页开010新号或携号转入；无合约但线路要留到12/28；月租抵扣靠福利计划积分，没做计步/签到会抵扣不足；15%券单张上限5万원。
 steps:
-- 打开 sktair-event.com/musinsa 活动页，完成本人认证
+- 打开活动链接，活动页，完成本人认证
 - 选7/15/30/71GB任一套餐，核对「보너스팩 포인트」抵扣后的实付价
 - 按提示开010新号或取MNP预约号携号转入，全程在活动页完成
 - 开通后在air App参与计步/签到等福利计划补足每月1万P抵扣
@@ -59,11 +59,11 @@ conditions_en: Korean nationals 19+ with local ID; sign up through the event pag
 risk_en: Zero won depends on points, so tasks must keep going up to the cap; the line has to stay active until 12/28 or the perks can be clawed back; coupons and the bag are limited; it only works for Korean nationals, so foreign residents cannot open the plan.
 body_en: 'SKT''s digital brand air joins Musinsa''s Black Friday event for the first time: between 22 November and 2 December, sign up only through sktair-event.com/musinsa with a new 010 number or by porting in from KT, LG U+ or an MVNO, and the 7GB (KRW 29,000), 15GB (38,000), 30GB (44,000) and 71GB (45,000) plans come to zero won a month for 12 months once bonus-pack points and the air rewards programme (step counter, check-ins, predictions, counted as up to 10,000P) are applied. The 100GB plan costs 3,900 won a month and unlimited air X 6,900 won. Buyers also get two 15% Musinsa coupons (capped at 50,000 won each), 10,000 Musinsa money for the first 300 and a foldable Boston bag for the first 2,500; there is no contract but the line must stay active until 28 December.'
 steps_en:
-- Open sktair-event.com/musinsa and complete ID verification
+- Open the offer link and complete ID verification
 - Pick the 7GB, 15GB, 30GB or 71GB plan and check the price after bonus-pack points
 - Activate a new 010 number or take an MNP code and port in through the page
 - After activation, take part in the air app's step counter and check-ins to fill the monthly 10,000P
 - Confirm Musinsa money and coupons arrive on the registered number, and keep the line to 12/28
 source_en: 'SKT air official event page (read 2026-11-28: four plans at zero won after bonus-pack points, 100GB at 3,900 won, air X at 6,900 won, Musinsa money for the first 300, two 15% coupons, 2,500 bags, 11/22-12/2, line kept to 12/28) + SK Telecom newsroom release 2026-11-22 + Musinsa event notice 2026-11-22 + Ppomppu thread 2026-11-25; re-checked 2026-12-01 19:20: the event page still shows 11/22-12/2 and up to KRW 600,000 in benefits, the 7/15/30/71GB plans at zero won, 100GB at 3,900 won and air X at 6,900 won, Musinsa money for 300, 15% coupons for 1,500, 2,500 bags, line kept to 12/28 and no foreign sign-ups, with a note that the event may end early Re-checked 2026-12-02 07:20: the page still says the offer runs 2026-11-22 to 2026-12-02, with the 7/15/30/71GB tiers at 0 KRW for 12 months, 100GB at 3,900 KRW and air X at 6,900 KRW, so it is still live today and stays with the 2 December deadline'
 ---
-SKT旗下数字通信品牌air首次参加Musinsa「무진장2026」黑五：11/22–12/2期间只能从活动页（sktair-event.com/musinsa）开010新号或从KT/LG U+/알뜰폰携号转入，7GB(月29,000)、15GB(38,000)、30GB(44,000)、71GB(45,000)四档用보너스팩积分和air福利计划（计步、签到、竞猜等，按最高1万P算）抵扣后，12个月实付月租均为0韩元；100GB档实付3,900원/月、无限量air X 6,900원/月。另送Musinsa 15%折扣券2张（单张上限5万원、限前1,500名）、前300名1万Musinsa머니、前2,500名联名可折叠波士顿包，无약정但线路须保留到12/28。
+SKT旗下数字通信品牌air首次参加Musinsa「무진장2026」黑五：11/22–12/2期间只能从活动页开010新号或从KT/LG U+/알뜰폰携号转入，7GB(月29,000)、15GB(38,000)、30GB(44,000)、71GB(45,000)四档用보너스팩积分和air福利计划（计步、签到、竞猜等，按最高1万P算）抵扣后，12个月实付月租均为0韩元；100GB档实付3,900원/月、无限量air X 6,900원/月。另送Musinsa 15%折扣券2张（单张上限5万원、限前1,500名）、前300名1万Musinsa머니、前2,500名联名可折叠波士顿包，无약정但线路须保留到12/28。

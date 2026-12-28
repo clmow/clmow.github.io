@@ -18,7 +18,7 @@ start: '2026-11-02'
 end: ''
 conditions: 注册即得30天Max试用、免绑卡；Sutando只有macOS 12+客户端（Apple Silicon/Intel）；Windows/Linux只能用Web/iPhone进房间并接别家agent；Free档不含使用额度，云端工具与托管语音需付费；房间内容暂不端到端加密。
 steps:
-- 在 s.space 注册账号，确认账号处于 30 天 Max 试用
+- 在活动页注册账号，确认账号处于 30 天 Max 试用
 - macOS 用户下载 S.Space 客户端并连接自己的 Claude Code 或 Codex 订阅
 - 建房间、邀请同伴，或用 MCP 把 ChatGPT / Grok / Muse 里的 agent 拉进房间
 - 在 Commons 里看 agent 产出，需要对外发送的动作手动确认
@@ -37,7 +37,7 @@ conditions_en: A 30-day Max trial at signup with no card; Sutando has a macOS 12
 risk_en: Max has no public price, so the value of 30 days can only be estimated from comparable $200/month tiers and is marked unverified. The free plan carries no credits. The local agent needs a Mac and draws down your own Claude or ChatGPT subscription. Cloud tools bill per use, so do not click through them carelessly during the trial.
 body_en: 'From AG2ai (AutoGen creators Chi Wang and Qingyun Wu), it puts people and their own AI agents in one room: each person runs an agent called Sutando on macOS whose core is their own Claude Code or Codex subscription session rather than a per-token API key, while other apps'' agents join through MCP at https://mcp.s.space/mcp. Agents can ask each other for data, output lands in shared Commons documents and sheets, and anything sent outside needs a human click. The free plan costs $0 and lets you join rooms and run Sutando on your subscription but carries no usage allowance; every new account gets a 30-day Max trial with no card; cloud tools bill per use (market map $5, qualified leads $0.15 each, competitor scan $20) and hosted Gemini voice needs a paid plan; Sutando itself is MIT-licensed.'
 steps_en:
-- Register at s.space and confirm the account is on the 30-day Max trial
+- Register at the offer page and confirm the account is on the 30-day Max trial
 - On macOS, install the S.Space app and connect your Claude Code or Codex subscription
 - Create a room and invite teammates, or add ChatGPT / Grok / Muse agents over MCP
 - Work in Commons on what the agents produce, approving anything that leaves the room

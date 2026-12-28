@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 在读大学生且满 18 岁；需注册满 30 天的 GitHub 账号 + 有效学校邮箱（edu.cn 有通过 DP）；不含 Claude Fable/Opus 与 GPT Pro；一年后自动降为免费版。
 steps:
-- 用注册满 30 天的 GitHub 账号登录 zed.dev/education
+- 用注册满 30 天的 GitHub 账号打开活动链接
 - 提交学校邮箱并完成验证（域名不在库里可先自行提交）
 - 下载 Zed，登录后在设置里确认 Pro 与每月 $10 额度已生效
 risk: 只对学生开放，毕业或邮箱失效后不能续；学校域名不在 SWOT 库里要等审核；不含 Claude Fable、Opus 与 GPT Pro 等最贵模型；每月 $10 额度不大，重度用很快见底；一年后自动降级，需要重新认证。
@@ -35,7 +35,7 @@ conditions_en: Enrolled students at least 18 years old; a GitHub account older t
 risk_en: Students only, so graduating or losing the email ends it; a domain missing from the database waits for review; the priciest models such as Claude Fable and Opus are excluded; $10 a month runs out quickly with heavy use; it downgrades to Free after a year and needs re-verification.
 body_en: Zed's education page states that enrolled students aged 18 and over get Zed Pro free for a year by verifying a university email, including $10 a month in token credits, unlimited edit predictions and real-time collaboration, after which the account drops back to Free. Verification needs a GitHub account older than 30 days to sign in and a valid university email, matched against JetBrains' open-source university domain database, and a missing domain can be submitted. The student plan excludes Claude Fable, Claude Opus and GPT Pro models. A NodeSeek user confirmed on 31 October 2026 that an edu.cn address passes, with Claude Sonnet and other models available and $10 a month of credit.
 steps_en:
-- Sign in at zed.dev/education with a GitHub account older than 30 days
+- Sign in at the offer page with a GitHub account older than 30 days
 - Submit the university email and verify it, submitting the domain yourself if it is missing
 - Install Zed and confirm in settings that Pro and the monthly $10 are active
 source_en: 'Zed official education page (verified 24 November 2026: a year of Pro, $10 a month in credits, GitHub account older than 30 days plus university email, domain database, excluded models) + NodeSeek post-1022195 (31 October 2026: edu.cn passes) and post-901489 (30 August 2026: model list)'

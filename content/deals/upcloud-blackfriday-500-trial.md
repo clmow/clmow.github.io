@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 仅限新账号，注册后365天内激活试用；需信用卡与匹配的账单地址通过$0/$1预授权；额度30天到期作废不结转；想保留服务器要在试用结束前一次性充值不少于10美元（或等值）。
 steps:
-- 打开 upcloud.com/global/black-friday/ 点 Claim offer，用邮箱注册新账号并验证
+- 打开活动链接，点 Claim offer，用邮箱注册新账号并验证
 - 登录控制台，在 Billing 填账单地址与信用卡，完成 Verify & Start Trial
 - 确认面板显示 $500 / 30 天试用后，在 2核4GB 配额内开 Cloud Server 或 Kubernetes
 - 试用结束前把要留的数据备份下来；要保留机器就至少充 10 美元升级
@@ -36,7 +36,7 @@ conditions_en: New accounts only, with the trial activated within 365 days of si
 risk_en: The credit is gone after 30 days, so it is not a long-term free server; trial quotas are only 2 vCPU and 4 GB with 60 GB per storage type; resources are deleted if you do not top up and upgrade by the end; a rejected card blocks the trial; no end date is published, so the offer can close at any time; the trial firewall is locked and port 25 is blocked, so some services will not work.
 body_en: 'UpCloud''s 2026 Black Friday page: new accounts can claim $500 in trial credits valid for the first 30 days, usable on Cloud Servers, managed Kubernetes, block and object storage, and managed databases. UpCloud states the card is not charged before, during or after the trial; only a $0 or $1 temporary pre-authorisation is made. Trial quotas are 2 vCPUs and 4 GB RAM in total, up to 60 GB per storage type, 2 IPv4 and 2 IPv6 addresses, with a locked firewall that blocks port 25; Windows, on-demand GPU and Private Cloud plans are excluded. One-time top-up of at least 10 units of your account currency before the trial ends keeps deployed resources, otherwise they are deleted and only the account remains. The European site shows EUR 500 for the same offer, and UpCloud publishes no end date.'
 steps_en:
-- Open upcloud.com/global/black-friday/ and click Claim offer, then sign up with an email address and verify it
+- Open the offer link and click Claim offer, then sign up with an email address and verify it
 - Sign in to the control panel, fill in billing address and card details under Billing, and complete Verify & Start Trial
 - Once the panel shows the $500 / 30-day trial, deploy a Cloud Server or Kubernetes inside the 2 vCPU / 4 GB quota
 - Back up anything you need before the trial ends; to keep machines running, top up at least 10 USD to upgrade

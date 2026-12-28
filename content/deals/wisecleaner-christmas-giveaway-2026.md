@@ -26,7 +26,7 @@ start: '2026-12-01'
 end: '2027-01-02'
 conditions: 需先点 Facebook 或 X 分享活动页，再选当期软件填邮箱；每款只在自己的 3 天窗口内可领；部分授权为 1 年版，需在指定日期前激活。
 steps:
-- 打开 wisecleaner.com/cp/christmas2026/xmasgw.html
+- 打开活动链接
 - 点 Facebook 或 X 按钮分享活动页
 - 选当期可领的软件，填邮箱收授权
 - 每 3 天回来领下一款，收到后按邮件期限激活
@@ -43,7 +43,7 @@ conditions_en: Share the page via Facebook or X first, then pick the live app an
 risk_en: Each app has only a 3-day window; some licenses are 1-year and need timely activation; requires a social share; Windows only.
 body_en: 'WiseCleaner 2026 Christmas Giveaway: 11 paid Windows apps from 11 partner brands, listed at $435.63 in total. A new app goes live every 3 days and can only be claimed in its own window: Ashampoo Snap 17 (Dec 1–3), Hasleo WinToUSB (Dec 4–6), then Magic Recovery Key, AOMEI Backupper, VideoProc Converter AI and more. Licenses arrive by email.'
 steps_en:
-- Open wisecleaner.com/cp/christmas2026/xmasgw.html
+- Open the offer link
 - Share the page with the Facebook or X button
 - Pick the app that is live and enter your email to get the license
 - Come back every 3 days for the next app and activate before the deadline in the email

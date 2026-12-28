@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 注册Together AI账号并创建API Key（端点 Prism-ML/Ternary-Bonsai-27B）；用OpenAI兼容的 /v1/chat/completions 调用；官方未写免费次数上限、限流与结束日期，随时可能调整。
 steps:
-- 在 together.ai 注册并创建API Key
+- 在活动页注册并创建API Key
 - 把请求发到 https://api.together.ai/v1/chat/completions，model填 Prism-ML/Ternary-Bonsai-27B
 - 长文档/代码库直接吃262K上下文，需要结构化输出时开JSON模式
 - 上线前先压测免费档的限流，重要任务留付费模型兜底
@@ -36,7 +36,7 @@ conditions_en: Create a Together AI account and API key (endpoint Prism-ML/Terna
 risk_en: The free price comes with no end date, quota or rate limit published, so the platform can change or withdraw it; ternary quantisation still loses about 5% quality, so verify complex maths and long chains yourself; free serverless capacity is shared and queues at peak; do not put the free tier on a critical production path.
 body_en: 'Together AI serves PrismML''s Ternary Bonsai 27B on serverless inference with input, cached input and output all priced Free under the model ID Prism-ML/Ternary-Bonsai-27B. It is a ternary low-bit build of Qwen3.6 27B: every language weight takes one of three values with an FP16 scale per group of 128, measuring 1.71 bits per weight and roughly 9.4x smaller than FP16, and it claims 95% of the original quality (80.49 average over 15 thinking-mode benchmarks, with MATH-500 99.20, AIME 2025 90.84 and HumanEval+ 93.90). It carries a 262K context, a 4-bit vision tower for images and documents, JSON mode and tool calling, with recommended temperature 0.7, top_p 0.95 and top_k 20. Other models on the same platform are billed by usage (GLM-5.3 at $1.40 per million input tokens).'
 steps_en:
-- Sign up at together.ai and create an API key
+- Sign up at the offer page and create an API key
 - Send requests to https://api.together.ai/v1/chat/completions with model Prism-ML/Ternary-Bonsai-27B
 - Load long documents or repositories straight into the 262K context and turn on JSON mode for structured output
 - Test the free tier's rate limit before relying on it and keep a paid model as a fallback

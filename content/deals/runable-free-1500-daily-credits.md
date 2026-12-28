@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 注册即可用免费档；credits 每天重置、不累积；$50 广告额度是限时活动，细则在账户内，可能只对特定地区广告账户生效；旗舰模型排队情况不定。
 steps:
-- 打开 runable.com/pricing，点 Get Free 注册
+- 打开活动链接，点 Get Free 注册
 - 在聊天框或 App Builder 里用掉当天额度
 - 要做广告的去账户内看 $50 Ad credits 是否可用
 - 额度每天重置，长任务当天做完
@@ -35,7 +35,7 @@ conditions_en: Sign up and use the free plan; credits reset daily and do not rol
 risk_en: Daily credits do not accumulate, so long jobs have to finish in the day; the ad credit is a promotion with no published end date or regional detail; how reliably the free plan reaches flagship models depends on the queue.
 body_en: 'Runable''s pricing page puts the Free plan at no subscriptions needed with 1,500 credits daily: Notetaker for meetings, Flow voice input, websites and app building, slides, images, document and research work, multi-modal chat and 3,000+ plugins, all marked Max Performance even on the free tier. The model list covers GPT 6 Astra, Opus 5.5, Sonnet 5.5 and GLM 5.3 among others. The same card also carries $50 in free ad credits, limited time. Pro costs $20 a month for 25,000 credits monthly on top of the same 1,500 a day.'
 steps_en:
-- Open runable.com/pricing and hit Get Free to sign up
+- Open the offer link and hit Get Free to sign up
 - Spend the day's credits in chat or the App Builder
 - Check the account for the $50 ad credit if you run ads
 - Credits reset daily, so plan long jobs for the same day

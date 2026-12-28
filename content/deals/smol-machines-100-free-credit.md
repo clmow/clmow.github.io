@@ -28,7 +28,7 @@ start: ''
 end: ''
 conditions: '新号一次性 $100，用完不补、不按月重置；免绑卡，但无卡账号同时最多 4 台运行、单机最多 4 vCPU（官方 API 报错示例另写 16 GB 内存 / 50 GB 磁盘），加卡并「已付过款或建号满一天」才升到套餐上限 20 台 / 8 vCPU，预付卡或别的账号用过的卡要付款后才升；邮箱密码注册验证邮箱前额度不发放、不能建机；同一天同域名或同网络批量注册，后注册的要先付款才发额度；standard 月费 $0；费率 base $0.04/机器小时 + $0.05/vCPU 小时 + $0.0162/GB 小时 + 磁盘 $0.0001/GB 小时 + 出网 $0.05/GB，每台最低计 1 分钟；须 18 岁以上。'
 steps:
-- 用邮箱密码或 Google 在 smolmachines.com/console 注册（邮箱注册先点验证邮件，不验证不发额度）
+- 用邮箱密码或 Google 在活动页注册（邮箱注册先点验证邮件，不验证不发额度）
 - 在 console 的 API Keys 建一把 key 并保存（只显示一次）
 - 照官方示例调 api.smolmachines.com/v1/machines 建机，首次 exec 会自动开机
 - 在 /console/usage 看余额与用量，用完前决定是否充值
@@ -46,7 +46,7 @@ conditions_en: 'One-time $100 for a new account, not replenished and not reset m
 risk_en: 'Credit is held until the email is verified, and same-domain or same-network sign-ups on one day get it only after a payment; mining and multi-account credit farming are banned; a stopped machine still pays for disk; free credit may expire sooner.'
 body_en: 'smol machines sells hardware-isolated Linux microVMs: each machine runs its own kernel rather than sharing the host as a container does, and the same engine is open source as smolvm on GitHub under Apache-2.0. A new account gets a one-time $100 credit that lands in its prepaid balance and is not reset monthly. Rates are metered separately: $0.04 per running machine-hour with a one-minute minimum, $0.05 per active vCPU-hour, $0.0162 per GB-hour of memory in use, $0.0001 per GB-hour of disk and $0.05 per GB of egress; on a fully loaded 1 vCPU and 1 GB that is $0.1062 an hour, so the $100 is roughly 941 machine-hours, about 39 days of one always-on machine, before disk and egress, and because CPU and memory bill on actual use a lighter workload stretches further; the standard plan is $0 a month with 20 machines at 8 vCPU and 16 GB each, but without a card an account can run only 4 machines at once and up to 4 vCPU per machine (a stopped machine does not count among those 4 running ones, while the plan total counts every state, so a stopped machine still takes one of the 20 until it is deleted), and adding a card lifts the caps to the plan limits once the account has paid or is a day old; stopping a machine stops the base, CPU and memory charges while its disk keeps billing, so deleting it is what ends the cost. It is a beta service whose terms also let idle machines with published services be stopped and woken on the next request, so it is not a guarantee of an always-on server, and it is run by smol machines, inc. in the US with data processed there, under an AUP that requires export-control compliance and bans mining and multi-account credit farming.'
 steps_en:
-- Sign up at smolmachines.com/console with email and password or Google; an email sign-up gets no credit until the address is verified
+- Sign up at the offer page with email and password or Google; an email sign-up gets no credit until the address is verified
 - Create an API key under API Keys in the console and save it, since it is shown once
 - Create a machine through api.smolmachines.com/v1/machines as in the docs; the first exec starts it
 - Watch the balance and usage at /console/usage and decide whether to top up before it runs out

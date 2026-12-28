@@ -25,7 +25,7 @@ start: '2026-11-23'
 end: '2026-11-30'
 conditions: 需美国居民身份开X Money（SSN与身份验证），持有X Card虚拟或实体卡；消费须落在指定MCC且11/30前授权、12/15前入账；礼品卡、转账与被退款撤销的交易不算；返现只能在X Money账户内消费或转出，不能提现。
 steps:
-- 在x.com/i/money开X Money，完成美国身份验证
+- 在活动页开X Money，完成美国身份验证
 - 领虚拟X Card（也可申请实体卡），给储值账户充值
 - 在指定类目商户（电子、服饰、百货等）消费，总额控制在$1,000以内
 - 每周在App里看返现入账；交易要在12/15前结算完成才算
@@ -43,7 +43,7 @@ conditions_en: Open X Money as a US resident with SSN and ID verification and ho
 risk_en: US residents only with SSN and ID checks, so a remote or foreign account does not work; only the listed MCCs qualify, while groceries, dining, fuel and subscriptions mostly fall outside; the 5% does not stack on the usual rate; cashback is not cash and has to be spent from the X Money balance; settlement is weekly and can arrive after the promotion ends; the stored-value account is run by X Payments LLC and is not a bank deposit.
 body_en: 'X Payments'' official terms: from 00:00 PT on 23 November to 23:59 PT on 30 November 2026, purchases with the physical or virtual X Card at eligible merchant category codes earn 5% back on the first $1,000, capped at $50, and no direct deposit is required. The 5% replaces rather than adds to the usual 1-3% rate, and spending above $1,000 returns to the standard rate. Eligible MCCs cover marketplaces and general merchandise, electronics, clothing and shoes, home, sporting goods, toys and gifts, and beauty and pets; tax payments, rent, tuition and utilities do not count. Purchases must be authorised by 11/30 and settle before 00:00 PT on 15 December, and cashback is credited to the X Money account on the weekly cycle.'
 steps_en:
-- Open X Money at x.com/i/money and complete US identity verification
+- Open X Money at the offer page and complete US identity verification
 - Get the virtual X Card, or order the physical card, and top up the stored-value balance
 - Spend at merchants in the eligible categories such as electronics, clothing or general merchandise, keeping the total at $1,000 or less
 - Check the cashback line in the app weekly; purchases must settle before 12/15 to count

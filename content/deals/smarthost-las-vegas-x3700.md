@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 年付$13.95为限时价，续费价与截止时间原帖未注明，须在结算页确认；未标注大陆优化；需自备支付方式；库存与价格以官网为准。
 steps:
-- 进 smarthost.net 找到 VPS - KVM - Ryzen 的拉斯维加斯机型
+- 打开活动链接找到 VPS - KVM - Ryzen 的拉斯维加斯机型
 - 核对 1C／1G／20G NVMe／2T 与年付 $13.95，看清续费价
 - 下单后先测回程与晚高峰，确认能接受再做长期用途
 risk: 原帖带推广链接，续费价与截止时间都没写，第二年可能涨价；无大陆优化，不适合当回国机房；冷门小商家，跑路与工单慢的风险自担；IPv4 为普通机房 IP，部分流媒体会拦。
@@ -35,7 +35,7 @@ conditions_en: The $13.95 is a limited-time price, with renewal price and deadli
 risk_en: The forum post carries an affiliate link and states neither renewal price nor deadline, so year two may cost more; no China optimisation makes it a poor proxy for mainland users; a small provider where shutdowns and slow tickets are your risk; an ordinary data-centre IPv4 that some streaming services block
 body_en: 'A limited-time price from a forum post: SmartHost VPS on KVM Linux with NVMe and Ryzen, 1 core, 1G, 20G, 2T a month at 500Mbps, IPv4 and IPv6, $13.95 a year in Las Vegas X3700, with ITdog network tests, route traces, IP quality and streaming screenshots attached. It is a budget international-route box: Ryzen and NVMe give decent I/O and 2T a month is generous at the price, but there is no CN2 or 9929 return optimisation, so mainland latency is ordinary US-west. Suits backups, uptime monitoring, Telegram bots, static sites and small scraping jobs.'
 steps_en:
-- Find the VPS KVM Ryzen Las Vegas plan on smarthost.net
+- Find the VPS KVM Ryzen Las Vegas plan on the offer page
 - Check 1 core, 1GB, 20GB NVMe and 2TB at $13.95 a year, and read the renewal price
 - Benchmark the return route and evening peak before committing it to real work
 source_en: Naixi forum cloud-board post of 20 November 2026, the SmartHost official site, and a visitor submission received 20 November 2026 at 23:39

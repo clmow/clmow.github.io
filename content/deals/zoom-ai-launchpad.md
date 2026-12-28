@@ -27,7 +27,7 @@ start: ''
 end: ''
 conditions: '审批制：要公司邮箱、LinkedIn、公司注册号与公司地址，以及能演示的原型/产品/路线图；页内 T&C 要求维持有效付款方式；额度 12 个月有效；档位由 Zoom 单方决定；含 20 分钟面谈，录取后 48 小时入账，一个项目只能申请一次。'
 steps:
-- 打开 zoom.ai/ai-launchpad，点申请
+- 打开活动链接，点申请
 - 填公司邮箱、LinkedIn、公司注册号与公司地址，介绍产品与用法
 - 等 Zoom 审阅，通常会有一次 20 分钟面谈
 - 通过后 48 小时额度入账，12 个月内用完
@@ -46,7 +46,7 @@ conditions_en: 'Application-based: a company email, LinkedIn, company registrati
 risk_en: 'This is a grant by application, not open to all, and it does not guarantee $150,000; the tier names disagree in two official places (Seed/Growth/Scale versus Tier 1/2/3, matching on amount but not name); usage past the credit bills monthly, and the terms require a valid payment method.'
 body_en: 'Zoom AI Launchpad is Zoom''s credit programme for startups: applications are open worldwide, credits go up to USD 150,000, and whatever is granted stays valid for 12 months from issuance. The tier is decided by Zoom in its sole discretion and the page says spots are limited, so treat the headline figure as a ceiling rather than an amount you will receive. The application asks for a company email, LinkedIn, company registration number and company address, and Zoom looks for a prototype, shipped product or clear roadmap; accepted teams usually have a 20-minute interview and see credits about 48 hours after acceptance. Above the credit, usage is billed monthly in arrears, and the terms require a valid payment method on file. One project can only apply once.'
 steps_en:
-- Open zoom.ai/ai-launchpad and start an application
+- Open the offer link and start an application
 - Fill in your company email, LinkedIn, registration number and address, and describe the product and how you will use Zoom
 - Wait for review; expect a short 20-minute interview
 - Once accepted, credits land within 48 hours and run for 12 months

@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 8折价$4/月、官方结算页价格待核实；Premium长期缺货、补货后几十分钟到1小时卖完；必须选「流量计费」才分到伪家宽IP；带宽30Mbps偏小（4837 ISP款1Gbps）；新商家/一人团队，跑路风险自担；开机24小时内用量<10GB可全额退。
 steps:
-- 打开 shandun.net，或先从库存监控确认哪一款有货
+- 打开活动链接，或先从库存监控确认哪一款有货
 - 选 US Premium China Route / 9929 高防 / 4837 ISP，注意「流量计费」下单方式
 - 结算确认 8 折 $4/月再付款
 - 开机后 24 小时内跑晚高峰测速，不满意按退款政策退
@@ -36,7 +36,7 @@ conditions_en: The $4 price is 20% off with the official checkout price unverifi
 risk_en: Evening throttling and packet loss recur across reviews, with 4 dollars 200M and poor at peak as a direct quote; the provider is new and run by one person, so it could disappear; Premium restocks sell out in minutes, so missing one is normal; 30Mbps only covers personal proxying; the official price could not be read, so check the checkout page before ordering.
 body_en: 'The submission says US Premium China Route offers 1 core, 1GB, 30GB and 30Mbps with CN2, 9929 and CMIN2 optimisation at $4 a month, 20% off the $4.99 list, and the US 4837 ISP native-IP plan with 1 core, 1GB, 10GB, 1TB and 1Gbps is also $4. The official shandun.net is a JavaScript storefront that does not show prices, so third-party monitors were used: VPS Ding on 21 November 2026 recorded eight plans with five in stock, Premium at $4 and out of stock after two restocks in 30 days that sell out in about 57 minutes, with 9929 Anti-DDoS and 4837 ISP in stock at $4. Community reports describe sharp evening-peak slowdowns and packet loss (bandwidth not holding 10M, a one-person operation), alongside praise for two-way optimisation across three carriers, better-than-datacentre residential IPs, a full refund within 24 hours of activation under 10GB of use and buyable traffic packs. Choose traffic-based billing at checkout to land a residential IP range.'
 steps_en:
-- Open shandun.net, or check the stock tracker first for which plan is available
+- Open the offer link, or check the stock tracker first for which plan is available
 - Choose US Premium China Route, 9929 anti-DDoS or 4837 ISP, and use the traffic-billing checkout
 - Confirm the 20% price of $4 a month at checkout, then pay
 - Test evening speed within 24 hours and use the refund policy if it disappoints

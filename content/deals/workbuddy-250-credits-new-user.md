@@ -28,9 +28,9 @@ geo_restriction:
 - GLOBAL
 start: ''
 end: ''
-conditions: '海外个人版（workbuddy.ai，美元计价），国内版workbuddy.cn是另一套账号与套餐；用Google/GitHub/X/Apple账号授权注册，不用绑卡；250积分一次性、每账号一次，首次登录到账后14天内有效；与Free档每月100积分分开计（开通付费后Free的100不再另发）。'
+conditions: '海外个人版（美元计价），国内版workbuddy.cn是另一套账号与套餐；用Google/GitHub/X/Apple账号授权注册，不用绑卡；250积分一次性、每账号一次，首次登录到账后14天内有效；与Free档每月100积分分开计（开通付费后Free的100不再另发）。'
 steps:
-- 打开workbuddy.ai点Sign up，或下载Mac/Windows客户端后点登录
+- 打开活动链接点Sign up，或下载Mac/Windows客户端后点登录
 - 用Google、GitHub、X或Apple账号授权，勾选协议完成注册
 - 登录后进个人中心→「套餐与积分」，在平台奖励积分里确认250分到账
 - 14天内在Free档可用模型里跑任务（DeepSeek-V4.1-Flash、GLM-5.3、Kimi-K3等），积分按到期先后扣
@@ -49,7 +49,7 @@ conditions_en: "International personal plans (workbuddy.ai, priced in USD), whil
 risk_en: "The 250 credits expire if unused within 14 days, and credits expiring soonest are spent first; international edition only, as workbuddy.cn accounts and plans are separate; sign-in runs only through Google, GitHub, X or Apple, with GitHub or Apple usable from mainland China; the rules may change."
 body_en: "WorkBuddy is Tencent Cloud's AI agent for everyday office work. Its international subscription policy says new users get 250 credits on sign-up, arriving immediately at first sign-in and valid for 14 days; the credits page lists them as welcome credits of 250 for 14 days. At the official top-up price of $5 per 250 credits that is about $5, and the credits are one-off rather than monthly. No card is needed, since the FAQ says no action is required: authorise a Google, GitHub, X or Apple account and the credits appear, with the macOS 12+ or Windows client or the web app; the Free plan covers DeepSeek-V4.1-Flash, GLM-5.3, Kimi-K3 and other selected models, while GPT, Gemini and Grok are not available. Once the 14 days end, the Free plan still issues 100 credits a month plus daily check-in credits, which are separate from the welcome credit; credits expiring soonest are spent first, so the welcome credit is usually used before the monthly allowance is touched."
 steps_en:
-- Open workbuddy.ai and select Sign up, or install the macOS or Windows client and select Log in
+- Open the offer link and select Sign up, or install the macOS or Windows client and select Log in
 - Authorise a Google, GitHub, X or Apple account and accept the agreements to finish registering
 - Open Account Center, then Plan & Credits, and check the 250 credits under platform reward credits
 - Spend them within 14 days on models the Free plan offers (DeepSeek-V4.1-Flash, GLM-5.3, Kimi-K3 and others); credits expiring soonest are spent first

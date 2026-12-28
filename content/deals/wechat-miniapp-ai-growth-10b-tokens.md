@@ -18,7 +18,7 @@ start: '2026-07-01'
 end: '2026-12-31'
 conditions: 需有已注册的小程序并完成主体信息，个人与企业主体均可；类目限文娱、工具、社交、深度合成、资讯虚拟；一个小程序账号仅限一次，领取后不能改挂其他腾讯云账号或环境；额度仅限小程序前端、云函数、云托管与云开发控制台内使用。
 steps:
-- 登录 mp.weixin.qq.com，左侧「行业能力」→「小程序成长计划」
+- 打开活动链接，左侧「行业能力」→「小程序成长计划」
 - 点「参与计划」，填小程序介绍表单并提交（有云开发环境的选择要挂哪个环境）
 - 到云开发控制台或微信开发者工具「云开发→AI」核对资源包是否到账
 - 在云函数里用 ai.createModel("hunyuan-v3") 并把 model 设为 hy3 调用
@@ -37,7 +37,7 @@ conditions_en: You need a registered mini program with complete entity informati
 risk_en: The allowance is deducted only inside WeChat mini programs and CloudBase, so external tools are refused or billed at commercial rates. The older image models go offline at midnight on 1 December and hy4-preview switches to hy4 billing on 7 December. Auto-renewal may be pre-ticked at activation, so cancel it yourself, and the one-shot enrolment cannot be moved if you pick the wrong environment.
 body_en: 'Register in the WeChat Official Accounts platform under Industry Capabilities, then Mini Program Growth Plan, and submit the short form to receive the AI resource pack: 1 billion tokens and 100,000 Hunyuan image generations, valid six months from approval. Tokens cover hy3, hy4-flash, hy4 and other Hunyuan models, and developers report deepseek-v4.1-flash is also deducted from the pack. Accounts without a CloudBase environment get six months of the Personal edition; picking the development-stage free environment upgrades it to Personal edition, and any other environment earns a CNY 120 voucher instead. Each mini program account can join only once, and second-phase stock is plentiful but first come, first served.'
 steps_en:
-- Log in to mp.weixin.qq.com and open Industry Capabilities, then Mini Program Growth Plan
+- Sign in on the offer page and open Industry Capabilities, then Mini Program Growth Plan
 - Click Join and submit the short description form, choosing the CloudBase environment to attach
 - Check the AI resource pack in the CloudBase console or the AI tab of the WeChat developer tools
 - Call ai.createModel("hunyuan-v3") in a cloud function with model set to hy3

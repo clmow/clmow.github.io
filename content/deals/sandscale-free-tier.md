@@ -23,7 +23,7 @@ start: '2026-11-26'
 end: ''
 conditions: 注册即可用，免费层无需绑卡；单机最多 2 vCPU、同时 3 台、会话最长 4 小时；100 唤醒 vCPU·小时/月用完即停，超出需升级 Pro；只有 box 处于唤醒状态才计时。
 steps:
-- 在 sandscale.dev 注册免费账号（无需绑卡）
+- 在活动页注册免费账号（无需绑卡）
 - 按文档接入 SDK 或 MCP，创建 sandbox / workspace
 - 智能体跑完代码后暂停 box 以停止计费
 - 在控制台查看当月剩余唤醒 vCPU·小时
@@ -41,7 +41,7 @@ conditions_en: Sign up and use it without a card; the free tier allows at most 2
 risk_en: Launched only on Nov 26, 2026, so reliability and the long-term free allowance are unproven; the free tier is small (100 vCPU-hours a month, 2 vCPU per box, 4-hour sessions) and suits light tests only; production or long tasks need a paid plan.
 body_en: Sandscale runs Firecracker microVM sandboxes, workspaces and build hosts for coding agents such as Claude Code and Codex, with an SDK and MCP integration, billing only while a box is awake. The free tier costs $0 and includes 100 awake vCPU-hours a month, up to 3 boxes at once, 5GB of storage, one workspace, a maximum of 2 vCPU per box and a 4-hour session limit with no burst. Pro is $20 a month billed annually ($25 monthly) for 1,500 awake vCPU-hours, up to 16 vCPU, preview links and 4x burst. It launched on Product Hunt on Nov 26, 2026.
 steps_en:
-- Create a free account at sandscale.dev, no card needed
+- Create a free account at the offer page, no card needed
 - Connect through the SDK or MCP and create a sandbox or workspace
 - Pause the box when the agent finishes so billing stops
 - Watch the remaining awake vCPU-hours in the console

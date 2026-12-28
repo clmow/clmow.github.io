@@ -24,7 +24,7 @@ start: ''
 end: ''
 conditions: 充值最低 €10，加赠按单笔金额分档，须在控制台 Add credit 页看清适用档再付；赠额不能提现且有有效期；VPS 折扣走 /kvm-vps 的套餐页下单，与加赠是否同单叠加未写明。
 steps:
-- 打开 rarecloud.io 顶部黑五横幅，先看 /kvm-vps 上当前的折扣套餐与机房
+- 打开活动链接，顶部黑五横幅，先看 /kvm-vps 上当前的折扣套餐与机房
 - 注册后在控制台 Billing → Add credit 选金额，确认右侧显示的加赠档位与有效期
 - 充值到账后回 /kvm-vps 下单，或直接开按小时计费的 Cloud VM
 - 开通后测延迟与 IO，再决定是否长付；赠额优先于本金扣除
@@ -42,7 +42,7 @@ conditions_en: The smallest top-up is EUR 10 and the bonus tier depends on the a
 risk_en: Bonus credit is promotional and expires, so topping up more than you can spend in the window wastes it (60 days in the previous campaign). This is a small host with community reports of downtime and slow tickets between 2024 and 2026, so keep production elsewhere. Hourly Cloud VMs keep running and billing when the balance runs out, and the vendor does not say whether the VPS discount stacks with the top-up bonus.
 body_en: 'RareCloud''s site-wide Black Friday bar lists two offers: up to 50% off KVM VPS, from EUR 1.56 a month on a three-year term with 11 locations, NVMe storage and full root, alongside Kubernetes, S3-compatible object storage and residential proxies billed per GB; and tiered top-up bonuses marked +50%, +75% and 2x that link straight to the console Add credit page. Bonus credit is promotional: the money you pay never expires, while the bonus carries an expiry date, and the previous campaign of this kind allowed one top-up per account with bonus credit lasting 60 days. This round''s thresholds and expiry are only shown at the console checkout, so confirm them before paying.'
 steps_en:
-- Open the Black Friday bar on rarecloud.io and review the discounted plans and locations on /kvm-vps
+- Open the Black Friday bar on the offer page and review the discounted plans and locations on /kvm-vps
 - After signing up, go to Billing then Add credit, pick an amount and read the bonus tier and expiry shown beside it
 - Order from /kvm-vps once the credit lands, or spin up an hourly Cloud VM directly
 - Test latency and disk speed after activation before committing to a longer term; bonus credit is consumed before your own balance

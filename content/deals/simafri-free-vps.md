@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: '自备域名并做TXT验证（在Simafri买的域名自动验证）；提交项目说明等审核并排队，域名越老越靠前；邀请7天内激活；激活后7天内在首页挂「Hosted by Simafri」与Markleex页两个链接；一域名一台；出站25端口关闭。'
 steps:
-- 在 simafri.com 用姓名与邮箱注册，免绑卡
+- 在活动页用姓名与邮箱注册，免绑卡
 - 填要用的域名，并写几行项目说明提交审核
 - 收到通过邮件后按给的 TXT 记录做域名验证，请求进排队
 - 排到时收到7天有效的邀请，激活时选系统、填 SSH 公钥开机
@@ -46,7 +46,7 @@ conditions_en: 'Bring your own domain and pass a TXT check (automatic if bought 
 risk_en: 'Free depends on keeping two backlinks on your homepage, and removing them or mismatching the project can cost the box; 0.5 vCPU shared with 512MB cannot carry real work; outbound port 25 is closed, so mail needs a relay; approval and queuing are theirs, with no promised wait.'
 body_en: 'Simafri gives away a real Linux server: 0.5 vCPU on Xeon, 512MB of ECC RAM plus 1GB of swap, 5GB of mirrored NVMe, root over SSH, Docker and Compose, its own public IPv6 and DDoS protection, in European data centres, running Ubuntu, Debian, AlmaLinux, Rocky, Fedora, openSUSE, Alpine or Arch. Sign-up takes a name and an email, with no card, and the page says there is no end date as long as the credit stays. Getting one takes six steps: register, name the domain, describe the project, verify the domain with a TXT record and join the waiting list, activate within 7 days of an invitation, then show the "Hosted by Simafri" and Markleex links on your home page within 7 days. One VPS per domain, and mining, scanning, spam or an open proxy gets you removed.'
 steps_en:
-- Register at simafri.com with a name and email; no card is needed
+- Register at the offer page with a name and email; no card is needed
 - Enter the domain you will use and describe the project in a few lines
 - Once selected, add the TXT record the email gives you and join the queue
 - When a place opens, use the 7-day invitation to pick a system, add your SSH key and start the server

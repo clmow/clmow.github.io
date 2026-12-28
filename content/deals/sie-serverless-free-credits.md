@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 控制台OAuth登录即得$20，免绑卡；$500启动额度需在控制台提申请、官方未公布审核标准；额度一次性，用完后按用量续费。
 steps:
-- 打开console.superlinked.com，用OAuth登录（账号注册即到账$20，无需卡）
+- 打开活动链接，用OAuth登录（账号注册即到账$20，无需卡）
 - 在控制台复制API Key，用pip装sie-sdk后发一次encode请求
 - 要额度就在控制台提交$500启动额度的申请并写明用途
 - 按任务换模型（OCR/嵌入/重排等），超额度后才开始按量计费
@@ -44,7 +44,7 @@ conditions_en: Sign in to the console with OAuth to get the $20 with no card; th
 risk_en: The vendor publishes neither the expiry nor the eligible countries for the $20 and $500 credits; the $500 needs manual review with unpublished criteria and volume; usage is billed after the credits, so set a budget before batch jobs; the published benchmarks are the vendor's own, and small models trail large ones on complex reasoning; direct access from mainland China is unconfirmed.
 body_en: SIE Serverless hosts more than 20 small task-specific models, covering OCR, document-to-Markdown, reranking, sparse and multi-vector embeddings, classification, field extraction, speech to text and PII redaction, behind one API. The official launch post says a new account gets $20 with no card, worth about 530 million embedding tokens, 50,000 pages of document parsing or 10 million generated tokens, and teams can apply for $500 more in launch credits from the console. SDKs exist for Python and TypeScript along with an OpenAI-compatible endpoint and integrations for LangChain, LlamaIndex and CrewAI, and the same calls move unchanged to a self-hosted SIE Cluster; the engine is open source under Apache-2.0 and self-hosting carries no licence fee.
 steps_en:
-- Open console.superlinked.com and sign in with OAuth, which registers the account with $20 and needs no card
+- Open the offer link and sign in with OAuth, which registers the account with $20 and needs no card
 - Copy an API key, install sie-sdk and send one encode request
 - Apply for the $500 launch credits in the console and describe what you are building
 - Switch models per task (OCR, embeddings, reranking) and note that usage is billed only after the credits run out

@@ -29,7 +29,7 @@ start: '2026-11-26'
 end: '2026-11-30'
 conditions: 5折仅限当日那款、每款只卖 24 小时（AWST），错日买按7折；需无锁 eSIM 机型；澳元结算，海外卡可能加货币转换费；兑换码不过期，但二维码兑换后 60 天内要用；纯数据套餐不含号码与通话。
 steps:
-- 打开 travelkon.com.au 对应产品页，看清当天是哪一款 5 折
+- 打开活动链接，对应产品页，看清当天是哪一款 5 折
 - 选天数与流量档，加入购物车，折扣在结账时自动应用
 - 付款后邮箱立刻收到兑换码，出发前再兑换成二维码
 - 按提示把 eSIM 加到手机，落地开启数据漫游即用
@@ -47,7 +47,7 @@ conditions_en: The 50% price applies only to that day's product during its 24-ho
 risk_en: Only one product is 50% off each day and popular days can sell out. Prices are in AUD, so non-Australian cards face exchange differences and possible 3-D Secure failures. Viettel states OTP texts may not arrive and the plan has no calls or texts; Llamaya calls work only inside the EU. Installing some plans before departure starts the clock (Viettel documents this), so install on arrival. Refunds follow the store policy and poor coverage is not compensated.
 body_en: 'TravelKon''s Black Friday and Cyber Monday sale: from 26 to 30 November one eSIM is 50% off each day between 12:00am and 11:59pm AWST, and everything else on the site is 30% off, applied automatically at checkout with no code. 26 Nov Vietnam Viettel 5GB/day at A$9.50 for 7 days, A$14.50 for 15 days, A$22.50 for 30 days; 27 Nov Japan KDDI fixed plans from A$7.50 for 12GB over 4 days with true unlimited from A$9.50 for 3 days and A$59.50 for 31 days; 28 Nov Orange Global covering 180+ countries, 30 days up to 20GB for A$29.50; 29 Nov Europe Llamaya with EU calls at A$12.50 for 25GB, A$24.50 for 50GB and A$34.50 for 80GB over 28 days; 30 Nov Southeast Asia 5 (Indonesia, Singapore, Malaysia, Thailand, Hong Kong) 300GB over 30 days for A$22.50. Buy now and activate within six months; redemption codes do not expire and a redeemed QR code stays valid for 60 days. Most plans are data-only and route via Singapore or Europe, so ChatGPT and Gemini work.'
 steps_en:
-- Open the matching product page on travelkon.com.au and check which eSIM is 50% off that day
+- Open the matching product page on the offer page and check which eSIM is 50% off that day
 - Choose duration and data tier, add it to the cart; the discount is applied at checkout
 - Pay and receive the redemption code by email, then redeem it just before you travel
 - Add the eSIM to your phone and switch on data roaming when you land

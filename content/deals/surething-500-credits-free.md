@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 新注册账号即可，免绑卡；500 积分一次性到账；刷新额度只在当天使用时补足余额，每个账单周期最多 5 天；计划积分在账单周期结束时清零、不结转；官方未公布免费档截止日期。
 steps:
-- 打开 surething.io 注册（Google、Apple 或邮箱）
+- 打开活动链接，注册（Google、Apple 或邮箱）
 - 按引导连一个常用应用，建项目写下要做的事
 - 审核草稿后让 Agent 执行
 - 积分快见底时当天接着用，余额会刷新回 150（每月最多 5 天）
@@ -44,7 +44,7 @@ conditions_en: A new account is enough, no card; the 500 credits arrive once; re
 risk_en: The free plan refreshes only 5 days a month, so a few heavy tasks can use it up; credits are not refundable or redeemable for cash; the model tiers and multipliers come from third-party tests and are not stated on the official pages; Surething has not promised the free plan will stay open.
 body_en: 'The pricing FAQ says every new user receives 500 credits to get started with no credit card required. On the Free plan the balance refreshes to 150 credits on days you use Surething, up to 5 days per monthly cycle for 750 credits in total, and unused daily refresh credits expire the same day and do not roll over. Surething is an AI agent platform for business work: describe the goal and it works across 800+ apps and 2,000+ live data sources on marketing, social, sales, operations and reporting, showing an approval card before an email or post goes out. Third-party tests report four model tiers: Ultra on Fable 5.2 at 2x credits, Smart on Opus 5.5, Standard on Sonnet 5.5 at 0.5x and Lite on GPT-6 Luna at 0.05x.'
 steps_en:
-- Sign up at surething.io with Google, Apple or an email
+- Sign up at the offer page with Google, Apple or an email
 - Connect one app and create a project that states what you want done
 - Review the draft and let the agent run it
 - Come back on another day to refresh the balance to 150, up to 5 days a month

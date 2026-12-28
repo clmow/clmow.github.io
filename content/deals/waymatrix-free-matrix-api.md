@@ -24,7 +24,7 @@ start: ''
 end: ''
 conditions: 注册账号即用，免费档需保留对 OpenStreetMap（ODbL 许可）与 WayMatrix 的署名；只有北美图与 driving-car，欧洲图、卡车 profile 尚未上线；免费档不接受 avoid_borders／avoid_polygons／optimized:false 这类慢速模式请求；单请求超过 10,000 elements 会被拒。
 steps:
-- 到 waymatrix.io 注册账号，在控制台拿 API key（免费档不填卡）
+- 到活动页注册账号，在控制台拿 API key（免费档不填卡）
 - 按文档调 /matrix、/directions 或 /isochrone，注意单次 ≤10,000 elements
 - 页面上保留 OpenStreetMap 与 WayMatrix 的署名
 - 在控制台看当月 elements 用量，超了等下月或升 Starter（$29/月 50 万）
@@ -41,7 +41,7 @@ conditions_en: 'Sign up and use the free tier as-is: attribution to OpenStreetMa
 risk_en: Only North America and driving, so European or cycling routes are out; attribution is mandatory on the free tier; the beta rebuild takes the service down for a few minutes; publishing a database built from results may trigger the ODbL share-alike clause.
 body_en: 'WayMatrix''s pricing page is explicit: the Free plan is $0 with no card required and includes 25,000 elements a month, 60 requests per minute and up to 10,000 elements per request, covering matrix, directions and isochrones. Requests past the allowance are refused rather than billed, and failed 4xx or 5xx calls cost nothing. One element is one origin paired with one destination, so 200 origins against 150 destinations spends 30,000 elements however many requests you split it into. Durations and distances you compute are yours to cache and store.'
 steps_en:
-- Create an account at waymatrix.io and copy the API key; no card is needed on the free tier
+- Create an account at the offer page and copy the API key; no card is needed on the free tier
 - Call /matrix, /directions or /isochrone, keeping each request at 10,000 elements or less
 - Keep the OpenStreetMap and WayMatrix credits visible wherever you show results
 - Watch monthly element usage in the dashboard and upgrade to Starter at $29 for 500,000 if you outgrow it

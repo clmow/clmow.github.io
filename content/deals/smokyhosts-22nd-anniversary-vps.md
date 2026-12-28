@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 在商家 LET 帖里的下单向导用码 1111 拿 $11.11/年；常规 VPS 的 22% 循环折扣码 22ndAnniversary 只适用年付与三年付；付款后人工审核开通，最长 24 小时；官方写明不退款；IPv6-only 档只有 1 个 IPv6、没有 IPv4；帖内另有其它机房与档位，价格与配置以帖内和结账页为准。
 steps:
-- 打开商家官方帖 lowendtalk.com/discussion/224729/，找到「IPv6 Only Mini VPS」那一档
+- 打开商家官方帖（活动链接），找到「IPv6 Only Mini VPS」那一档
 - 点 Order Now 进购物车，选年付，结账时填优惠码 1111
 - 确认实付 $11.11、机房 Kansas、配置 1 vCPU／1GB／10GB SSD／500GB 流量
 - 付款后等人工审核，最长 24 小时开通；开通后在 Virtualizor 面板重装系统、拿 IPv6 地址
@@ -43,7 +43,7 @@ highlight_en: 'Anniversary special: an IPv6-only Mini in Kansas with 1 vCPU, 1GB
 regions_en: '[Global] Servers in Kansas, USA; the IPv6-only plan has no IPv4, so anything needing one has to go on a regular plan'
 conditions_en: Order from the vendor's LowEndTalk thread with code 1111 for $11.11 a year on the IPv6-only Mini; the 22% recurring code 22ndAnniversary applies only to yearly and triennial billing on regular VPS plans; VPS are deployed manually after payment verification, up to 24 hours; the vendor states no refunds; the IPv6-only plan includes one IPv6 address and no IPv4; other locations and plans in the thread follow its own prices and specs.
 steps_en:
-- Open the vendor's official thread at lowendtalk.com/discussion/224729/ and find the IPv6 Only Mini VPS
+- Open the vendor's official thread at the offer page and find the IPv6 Only Mini VPS
 - Press Order Now, choose annual billing and enter code 1111 at checkout
 - Confirm $11.11, Kansas, and 1 vCPU, 1GB RAM, 10GB SSD and 500GB of traffic
 - Pay and wait for manual verification, up to 24 hours; then reinstall an OS and read the IPv6 address in Virtualizor

@@ -52,7 +52,7 @@ start: ''
 end: '2027-06-12'
 conditions: 无需 TAROM 机票（官方 FAQ 仍写限 TAROM 旅客，2026-12-12 编辑实测不购票直接领到）；1GB 每人一次；首单 30% 只限第一个付费套餐、不能叠加，适用一次性与年付流量套餐；Gift 卡标 Valid until 12/06/2027（DD/MM，即 2027-06-12）；需 eSIM 兼容且未锁网的手机；纯数据、无号码。
 steps:
-- 用邮箱在 ubigi.me 或 Ubigi App 注册／登录 Ubigi 账号（官方活动页的 magic link 也进到同一处）
+- 用邮箱在活动页或 Ubigi App 注册／登录 Ubigi 账号（官方活动页的 magic link 也进到同一处）
 - 进 Rewards，Gift 里是 WORLD 1GB，点右侧下载图标领取并安装 eSIM
 - 建议登机前装好；落地后 Smart Start 自动激活
 - 要更多流量就在 App 内用 30% 折扣加购首个付费套餐
@@ -79,13 +79,13 @@ conditions_en: 'No TAROM ticket required, although the official FAQ still limits
 risk_en: 'The FAQ limits this 1GB to TAROM passengers who must book first; on 2026-12-12 a tester registered Ubigi without a ticket and the gift card appeared in Rewards, which contradicts the FAQ and may tighten at any time; the card is marked valid until 12/06/2027, i.e. 2027-06-12.'
 body_en: "A partnership between TAROM, Romania's SkyTeam carrier, and Transatel's Ubigi (live December 2025): the official copy keeps the gigabyte for TAROM travellers, whose booking confirmation, Manage My Booking and online check-in carry an eSIM entry whose magic link opens ubigi.me, where signing up unlocks 1GB of World data in Rewards once per user plus 30% off a first paid plan, which cannot be stacked.\n\nOn 12 December 2026 the site editor claimed it with no ticket: an ordinary email sign-up to Ubigi put the WORLD 1GB gift card in Rewards, marked Valid until 12/06/2027 (DD/MM, i.e. 12 June 2027), one tap to claim and install. One World profile covers 200+ destinations, with the country list published on the official plan page, activates on arrival with Smart Start, allows hotspotting and top-ups without Wi-Fi or balance.\n\nTravellers without a TAROM booking still have one route: code TAROM gives 10% off a first plan at checkout. Canadian residents cannot use World plans in Canada and UAE residents cannot use them in the UAE; Ubigi's website is blocked inside Turkey, so install the eSIM before any Turkish connection."
 steps_en:
-- Sign up or log in to Ubigi with an email address at ubigi.me or in the Ubigi app, which is where the official page's magic link leads too
+- Sign up or log in to Ubigi with an email address at the offer page or in the Ubigi app, which is where the official page's magic link leads too
 - Open Rewards, find WORLD 1GB under Gift and tap the download icon to claim and install the eSIM
 - Install it before boarding; Smart Start activates the plan on arrival
 - Buy more data in the app with the 30% code on a first paid plan
 source_en: 'TAROM official news release (2025-12-19, in Romanian, read 2026-12-12: confirms the TAROM x Ubigi partnership, 1GB free per passenger, 30% off a first plan, 200+ destinations) + TAROM x Ubigi official offer page cellulardata.ubigi.com/tarom/?sharedid=tarom-001 (read 2026-12-12: the FAQ limits the offer to TAROM travellers and puts the magic link on the confirmation page, Manage My Booking and check-in; 1GB once per user; 30% off the first purchase, no stacking, on one-off and annual plans; code TAROM gives 10% off to non-passengers) + Ubigi World 1GB plan page (read 2026-12-12: US$14 for 30 days, destination list includes China on China Telecom, Hong Kong and Macau, expires six months after purchase if not activated) + claim by the site editor on 2026-12-12 without a ticket, the WORLD 1GB gift card appearing in Rewards (Valid until 12/06/2027)'
 ---
-TAROM（罗马尼亚航空，天合联盟成员）与 Transatel 旗下 Ubigi 的合作（2025-12 上线）：官方把这份赠品写成 TAROM 旅客专属——订票后，订单确认页、Manage My Booking 与在线值机都会带 eSIM 入口，点 magic link 进 ubigi.me 注册登录，就能在 Rewards 里领 1GB World，每人一次；首个付费套餐再打 30%，不能与其他促销叠加。
+TAROM（罗马尼亚航空，天合联盟成员）与 Transatel 旗下 Ubigi 的合作（2025-12 上线）：官方把这份赠品写成 TAROM 旅客专属——订票后，订单确认页、Manage My Booking 与在线值机都会带 eSIM 入口，点 magic link 打开活动链接注册登录，就能在 Rewards 里领 1GB World，每人一次；首个付费套餐再打 30%，不能与其他促销叠加。
 
 2026-12-12 编辑实测：不买机票，直接用邮箱注册 Ubigi，Rewards 里同样出现 WORLD 1GB 的 Gift 卡，标着 Valid until 12/06/2027（DD/MM，即 2027-06-12），点一下就能领取并安装。World 一张 eSIM 覆盖 200+ 目的地，逐国清单在官方套餐页（覆盖以官方为准）；落地由 Smart Start 激活，支持热点共享、没 Wi-Fi 也能在 App 内加购。
 

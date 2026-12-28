@@ -18,7 +18,7 @@ start: ''
 end: '2026-12-01'
 conditions: 注册Suno账号即可用免费档；黑五折扣仅对年付生效且自动应用；免费档不能商用、不能下载、不能买额外credits；想长期用要在续订前决定是否保留。
 steps:
-- 打开 suno.com 注册，先用免费档每天50 credits试做
+- 打开活动链接，注册，先用免费档每天50 credits试做
 - 在定价页把计费切到Annual，选Pro或Premier
 - 确认结账页显示黑五30%额外折扣后再付款
 - 订完记好续订日，次年按时评估是否继续
@@ -36,7 +36,7 @@ conditions_en: A Suno account is enough for the free plan; the Black Friday disc
 risk_en: The discount covers the first year only and renews at full price; songs made on the free plan cannot be downloaded or used commercially, so commercial use needs a paid plan; 50 credits a day is roughly three to five songs; prices and taxes vary by region, so the checkout page is the reference.
 body_en: 'Suno turns a text description into a finished song with vocals. The free plan is $0 forever: 50 song credits a day, the free models, uploads up to 8 minutes, but a shared queue, no downloads and no commercial rights. For Black Friday, yearly plans take an extra 30% off on top of the usual annual saving until 02:00 UTC on December 1, applied automatically at checkout with no code: Pro goes from $96 to $67.20 a year (2,500 credits a month, 20 downloads, commercial rights, two stem types) and Premier from $288 to $201.60 (10,000 credits a month, 60 downloads, Suno Studio, three stem types, uploads up to 30 minutes). The discount covers the first year only, and the plan renews at full price.'
 steps_en:
-- Sign up at suno.com and try the 50 daily credits on the free plan
+- Sign up at the offer page and try the 50 daily credits on the free plan
 - On the pricing page switch billing to Annual and pick Pro or Premier
 - Check that the checkout shows the extra Black Friday 30% before paying
 - Note the renewal date and review the plan before it renews at full price

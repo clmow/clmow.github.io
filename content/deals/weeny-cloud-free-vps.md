@@ -27,7 +27,7 @@ start: ''
 end: ''
 conditions: 免绑卡、只要邮箱（验证码登录）；头 7 天 4GB 内存，之后自动降到 1GB；免费名额 subject to availability，官方名额页与首页口径不一致；自定义域名与 24 小时常驻要付费，直接开 TCP/UDP 端口需要试用或付费档；禁挖矿与未认证的公开代理，个人自用的认证代理可以经站方 HTTPS 走；重要数据自己导出，别只靠它的备份。
 steps:
-- 打开 weeny.cloud，用邮箱收验证码登录（不要手机、不绑卡）
+- 打开活动链接，用邮箱收验证码登录（不要手机、不绑卡）
 - 在控制台创建免费服务器；头 7 天是 4GB 内存，之后自动降到 1GB
 - 用 root/SSH 登录，或走官方 CLI：npx weeny-cloud create 建机、push 部署应用
 - 把要留住的数据放 $WEENY_DATA_DIR，部署与回滚都不动它
@@ -47,7 +47,7 @@ conditions_en: 'No card, only an email for the sign-in code; the first seven day
 risk_en: 'It sleeps after 30 idle minutes, so scheduled jobs, always-on bots and long connections do not run; always-on uptime is paid from $3 a month; outbound past 50GB a month is throttled to 1Mbps; the free tier has no SLA and liability is capped at fees paid in the last three months, which is nothing.'
 body_en: 'Weeny.cloud is run by Tepid Innovations, a small UK outfit that sells itself as a Linux server for AI coding agents, and the brand is less than two months old with the free plan at $0 a month forever; The server has 1 vCPU, 1GB of RAM and a 10GiB persistent disk with root, SSH, HTTPS and backups, and signing up takes only an emailed code, no card and no phone number; The first seven days run at 4GB of RAM and the box then settles at 1GB, with a paid plan keeping the larger size; Outbound traffic is 50GB a month, charged nothing beyond that but throttled to 1Mbps, while bandwidth tops out around 900Mbps up and down, shared with other servers; Its temperament is sleep, since after 30 quiet minutes the server suspends itself and the next visit spends a moment waking it, which suits a small site, a demo or a tool you open now and then rather than scheduled jobs, bots that must stay online or connections held open around the clock; Custom domains and always-on operation are paid, with the always-on plan starting at $3 a month and a 99.9% SLA, while direct TCP/UDP ports need a trial or a paid plan, and the free plan has no SLA, backups are periodic rather than guaranteed, deleting the server deletes the data, and the operator suspends first when something is actively harming others and asks afterwards, with liability capped at the fees paid in the last three months, which on a free plan is zero.'
 steps_en:
-- Open weeny.cloud and sign in with an emailed code (no phone, no card)
+- Open the offer link and sign in with an emailed code (no phone, no card)
 - Create the free server in the dashboard; it runs at 4GB for seven days and then drops to 1GB
 - 'Log in as root over SSH, or deploy with the official CLI: npx weeny-cloud create, then push your app'
 - Keep the data you want to retain in $WEENY_DATA_DIR, which deploys and rollbacks leave alone

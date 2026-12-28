@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: '不绑支付方式 = Free Tier，绑卡 = Developer Tier（60 RPM / 12,000 RPD，全模型合计每天 2,000 万 token）；免费档的限额按每个模型算，不是整个账号合计；TPD（每天 token 数）只有免费档有这一项；所有 SambaCloud 模型都标 Preview，官方写明只供评估与开发试验、不应用于生产，容量有限且可能随时被移除。'
 steps:
-- 到 cloud.sambanova.ai 注册账号，不绑支付方式（绑了就进 Developer Tier）
+- 到活动页注册账号，不绑支付方式（绑了就进 Developer Tier）
 - 在模型列表里选 gpt-oss-120b 或 gemma-4-31B-it
 - 用免费档的 key 调 API，注意每个模型每天只有 20 次请求、20 万 token
 - 响应头里的 x-ratelimit-remaining-requests 和 -day 看当天还剩多少
@@ -45,7 +45,7 @@ conditions_en: 'No payment method means the Free Tier, while a linked card means
 risk_en: 'Both models are Preview: the docs say evaluation and experimentation only, not production, with limited capacity and possible removal at short notice; the free tier allows 20 requests a day per model, so one agent run can use up a day; the 200,000-token daily cap is also per model; linking a card switches you to the Developer Tier and starts metered billing; higher limits mean contacting sales.'
 body_en: 'SambaNova Cloud splits access by whether a payment method is attached: an account with none is on the Free Tier, and one with a card is on the Developer Tier. The official rate limits page gives the free numbers per model rather than per account, at 20 requests a minute, 20 requests a day and 200,000 tokens a day, against 60 RPM, 12,000 RPD and 20 million tokens a day for the Developer Tier across all models. Only two models are listed, gpt-oss-120b and gemma-4-31B-it, and both carry the Preview label, which the docs define as evaluation and developer experimentation only, not for production, with limited capacity that may be removed at short notice. The daily ceiling is the number that matters in practice: twenty requests is one short agent run, so treat this as a way to test the API without a card rather than a working allowance.'
 steps_en:
-- Sign up at cloud.sambanova.ai without linking a payment method, since a card moves you to the Developer Tier
+- Sign up at the offer page without linking a payment method, since a card moves you to the Developer Tier
 - Pick gpt-oss-120b or gemma-4-31B-it from the model list
 - Call the API with the free key, remembering 20 requests and 200,000 tokens a day per model
 - Watch x-ratelimit-remaining-requests and -day in the response headers for what is left

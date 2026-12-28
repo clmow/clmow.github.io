@@ -44,7 +44,7 @@ start: ''
 end: ''
 conditions: 仅限新用户；年付不参加HOLIDAYHACK；一次付清、激活后不退款；降档或停服则优惠终止；年付价含税费；美国境外下单与激活容易被风控。
 steps:
-- 打开visible.com/plans/annual，选Visible+ Pro年付
+- 打开活动链接，选Visible+ Pro年付
 - 结算页填优惠码BLACKFRIDAY，确认价格由$450变为$225
 - 用eSIM或实体卡开通并激活服务
 - 第2、3年续费保持同套餐即自动按$225计价
@@ -62,7 +62,7 @@ conditions_en: New customers only; annual plans cannot use HOLIDAYHACK; paid up 
 risk_en: No published end date, so the offer can end at any time; the annual payment is not refundable; switching plans or letting service lapse forfeits the discount; orders and activations outside the US are frequently blocked; Global Pass slows to 3G after 2GB a day rather than being unlimited high speed.
 body_en: The Visible+ Pro annual plan normally costs 450 dollars a year; enter BLACKFRIDAY at checkout in this Black Friday promotion to pay 225 for the first year (about 18.75 a month), with years two and three renewing at the same rate as long as the plan is unchanged and service is not interrupted. The plan includes unlimited premium data on Verizon 5G and 4G LTE without prioritisation slowdowns, hotspot capped at 15Mbps, video up to 4K on 5G Ultra Wideband, unlimited talk and text to Mexico and Canada plus roaming there, 500 monthly minutes to more than 85 countries, unlimited texting to more than 200, 24 Global Pass days a year across 140 countries (speed drops to 3G after 2GB a day), an included smartwatch line and 15 dollars a month off Home Internet. A parallel monthly code HOLIDAYHACK takes 6 dollars a month off (Visible 25 to 19 for 12 months, Visible+ 35 to 29 for 36 months, Visible+ Pro 45 to 39 for 60 months) and does not apply to annual plans.
 steps_en:
-- Open visible.com/plans/annual and choose the Visible+ Pro annual plan
+- Open the offer link and choose the Visible+ Pro annual plan
 - Enter BLACKFRIDAY at checkout and confirm the price drops from 450 to 225 dollars
 - Activate service with an eSIM or a physical SIM
 - Keep the same plan at renewal to stay at 225 dollars in years two and three

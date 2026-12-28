@@ -25,7 +25,7 @@ start: ''
 end: ''
 conditions: 每人只能有 1 个账号，禁止用工具批量注册；90 天未通过 DevilWEB 面板或 SSH 登录将自动删号、数据不可恢复；只能用于网站、邮件和代码仓库托管；禁止代理、VPN、隧道软件、Alist、Nezha、Hikka、游戏 fastdownload 文件、随机或与软件不符的二进制文件名；禁止违反波兰与欧盟法律的内容（warez、色情、P2P）和网络攻击；官方可不说明理由封禁或删除账号；注册即同意接收营销邮件。
 steps:
-- 打开 serv00.com 的 Register account，选择国家、回答验证问题并接受条款
+- 打开活动链接， Register account，选择国家、回答验证问题并接受条款
 - 等待人工审核（数小时到 72 小时），收到邮件后登录 DevilWEB 面板
 - 在面板里添加网站、数据库和 SSL；需要常驻程序时用 SSH 和 devil 命令，注意 15 个进程上限
 - 设置提醒，至少每 90 天登录一次面板或 SSH，防止删号
@@ -42,7 +42,7 @@ conditions_en: One account per person and no automated sign-ups; accounts not lo
 risk_en: The account cap is nearly reached (167,675 of 170,000), so registration could close at any time; 90 days without login deletes the account for good; the operator can delete accounts without explanation; common uses such as proxies, VPNs, tunnels and Nezha probes are banned and get accounts blocked; support is forum-only with no SLA; the homepage's 170,000 active users figure and the counter measure different things, so trust the counter.
 body_en: 'Classic shared hosting with the DevilWEB panel and SSH, not a container PaaS: processes keep running and do not sleep, within process and memory caps. Free account: 3 GB SSD, unlimited monthly transfer, 100 websites, 10 MySQL, 3 PostgreSQL and 3 MongoDB databases, 3 Git/SVN/Mercurial repositories, 3 TCP/UDP ports, 3 PHP interpreters, 15 system processes, 512 MB RAM, 7 days of backups, EU servers, a free login.serv00.net subdomain, forum-only support and no SLA; SSH and SSH tunneling, remote database access, Let''s Encrypt certificates, PHP 5.6 to 8.5, Node.js, Python, Ruby, Java, Go, Rust and more, with a 180-second PHP execution limit. Sign-up asks a check question and is then reviewed by hand, usually within a few hours and up to 72. The site''s counter showed 167,675 of a 170,000 account limit on 6 December 2026, so registration is open but places are limited. Operator: ADMIN.NET.PL S.C. (a partnership of Tomasz Rzepka and Arkadiusz Nowara in Tarnow, Poland), whose paid brand is hostUNO.com.'
 steps_en:
-- Open Register account on serv00.com, pick your country, answer the check question and accept the terms
+- Open Register account on the offer page, pick your country, answer the check question and accept the terms
 - Wait for manual review (a few hours to 72 hours), then sign in to the DevilWEB panel from the email
 - Add websites, databases and SSL in the panel; use SSH and the devil command for long-running programs within the 15-process cap
 - Set a reminder to sign in to the panel or SSH at least every 90 days so the account is not deleted

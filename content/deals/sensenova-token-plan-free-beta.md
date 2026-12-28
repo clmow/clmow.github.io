@@ -24,7 +24,7 @@ start: ''
 end: ''
 conditions: 需中国大陆手机号并完成实名认证；仅平台支持的地区可注册；同一账号最多 20 把 API Key，Key 只显示一次；免费档只含官方页面列出的模型，其他模型按控制台实际计费口径；积分按滚动窗口恢复，不是每天清零重发。
 steps:
-- 在 platform.sensenova.cn 注册并完成实名，进入控制台 API Keys 建一把 sk- 开头的 Key（先存好，只显示一次）
+- 在活动页注册并完成实名，进入控制台 API Keys 建一把 sk- 开头的 Key（先存好，只显示一次）
 - 打开官方 Token Plan 页确认 Free 档 ¥0/月 与可用模型清单
 - 把 OpenAI SDK 的 base_url 改为 https://token.sensenova.cn/v1，model 填 sensenova-6.8-flash-lite 等官方模型 ID
 - 发一次 chat.completions 请求，到账户页核对积分扣减与剩余额度
@@ -42,7 +42,7 @@ conditions_en: A mainland Chinese mobile number and real-name verification are r
 risk_en: Beta benefits can close at any time, as SenseTime says paid tiers are coming soon, so do not put production on it; the official FAQ and API docs disagree on limits, one quoting 1,500 calls per model every five hours and the other credit pools, so trust what the console deducts; the free tier is Lite and U1 Fast, not the flagship; peak hours may throttle or return 429; real-name data stays with a mainland platform.
 body_en: 'SenseTime''s SenseNova Token Plan keeps its Free tier at CNY 0 a month during the public beta. Register with a mainland Chinese number, complete real-name verification, then create an API key in the console at platform.sensenova.cn, up to 20 keys per account. The free tier officially lists SenseNova 6.8 Flash Lite and SenseNova U1 Fast. Endpoints are OpenAI compatible, so you set base_url to https://token.sensenova.cn/v1 and change the model name, and an Anthropic Messages compatible endpoint lets OpenClaw, Hermes Agent or OpenCode plug in directly. Usage draws on rolling credit pools: a general pool of 120,000 credits per rolling five hours and 1.2 million per week, plus a Flash-Lite pool of 60,000 and 600,000 that spills into the general pool when exhausted. SenseTime says beta rules can change with advance notice.'
 steps_en:
-- Register at platform.sensenova.cn, pass real-name verification and create an sk- key under API Keys, saving it immediately as it is shown once
+- Register at the offer page, pass real-name verification and create an sk- key under API Keys, saving it immediately as it is shown once
 - Check the official Token Plan page for the CNY 0 Free tier and the model list it covers
 - Point the OpenAI SDK at https://token.sensenova.cn/v1 and set the model to an official ID such as sensenova-6.8-flash-lite
 - Send one chat.completions request and check credit usage and remaining balance in the console

@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 注册 VideoDB 账号即可（免绑卡）；Claude/ChatGPT 侧需在插件目录添加并授权一次；$20 为一账号一次性额度，用完按量付费。
 steps:
-- 到 videodb.io 注册，进 console.videodb.io 拿到 API Key
+- 到活动页注册，打开活动链接拿到 API Key
 - Claude 或 ChatGPT 里从插件目录添加 VideoDB 并点授权（或用 MCP 地址 mcp.videodb.io/mcp）
 - 贴一段视频链接或上传文件，让智能体找片段并剪好
 - 在控制台盯用量，别跑视频生成类任务烧额度
@@ -36,7 +36,7 @@ conditions_en: A VideoDB account is enough, with no card; the Claude or ChatGPT 
 risk_en: The $20 is one-off and burns by usage, and generation at $0.5 a second empties it fast; the vendor makes no promise that the allowance stays; media sits in its cloud (or your own bucket) so confirm before deleting; the plugin authorisation reads your Claude or ChatGPT account details.
 body_en: 'VideoDB treats video as a queryable database: upload a file or paste a link and the AI agent finds moments, edits them and returns a playable link. The official agents and pricing pages state that new accounts get $20 of credits with no credit card, connected either as a Claude or ChatGPT plugin from the plugin directory (added and authorised once) or as the MCP server at https://mcp.videodb.io/mcp, which also works in Claude Code and Cursor. Credits burn by usage: uploads $0.09 per GB, transcoding $0.004 a minute for SD and $0.009 for HD, transcription $0.01 a minute, search $1.50 per thousand queries, storage $0.03 per GB a month, while generation is the expensive part at $0.5 a second for video and $0.15 a minute for audio. The $20 covers roughly 200 minutes of HD transcoding plus a number of edits and searches, and generation drains it quickly.'
 steps_en:
-- Register at videodb.io and take an API key from console.videodb.io
+- Register at the offer page and take an API key from the offer page
 - Add VideoDB from the plugin directory in Claude or ChatGPT and authorise it, or point an MCP client at mcp.videodb.io/mcp
 - Paste a video link or upload a file and ask the agent for the moment you want
 - Watch usage in the console and stay away from video generation to keep the credits

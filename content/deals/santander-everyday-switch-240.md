@@ -23,7 +23,7 @@ start: '2026-10-27'
 end: '2026-12-09'
 conditions: 英国居民；2026-01-01当天未持有Santander活期账户，且本人（含联名任一人）从未拿过Santander转户奖励；须CASS整户转户并关闭旧户；60天内2个指定家庭直扣+存£1,500+Regular Saver存£200；联名只发一笔；礼品卡须从MSE指定链接申请，2026-11-25 15:00前提交。
 steps:
-- 在 santander.co.uk 开 Everyday Current Account（或已有则直接用）
+- 在活动页开 Everyday Current Account（或已有则直接用）
 - 申请时选择用 Current Account Switch Service 整体转入，填对旧账户信息
 - 60 天内把旧账户的家庭类 Direct Debit（手机、宽带、水电煤、市政税等）切过来，至少 2 个
 - 60 天内往新账户存入合计 £1,500，并往本人 Regular Saver 存入 £200
@@ -42,7 +42,7 @@ conditions_en: UK residents; no Santander current account on 1 January 2026 and 
 risk_en: The headline £240 needs the switch, 2 household Direct Debits, £1,500 of deposits and £200 into a Regular Saver — miss one and there's nothing; the £1,500 and £200 are your own money (you can take them back out, but they must still be there on payout day); the switch closes your old account, so check salary and subscriptions can move; the bank can withdraw the offer at any time (applications already submitted are still paid if eligible).
 body_en: 'Apply for the switch from 27 October 2026: within 60 days complete a full CASS switch (the old account closes), hold at least two household Direct Debits (council tax, mobile, landline, broadband, pay TV, utilities and other designated payees), deposit at least £1,500 into the Everyday Current Account and at least £200 into your own Santander Regular Saver. Eligibility is checked on day 60 and £240 follows within 30 days, about 90 days in, provided both accounts and the two active household Direct Debits remain on payout day. Apply through the MoneySavingExpert link by 15:00 on 25 November 2026 and the same criteria also earn a £25 Amazon.co.uk gift card (£265 in total), with instructions emailed within 120 days of qualifying and 30 days to claim.'
 steps_en:
-- Open an Everyday Current Account at santander.co.uk (or use the one you have)
+- Open an Everyday Current Account at the offer page (or use the one you have)
 - Choose a full switch through the Current Account Switch Service and enter the old account details correctly
 - Move at least 2 household Direct Debits (mobile, broadband, utilities, council tax) across within 60 days
 - Deposit a total of £1,500 into the new account and £200 into your Regular Saver within 60 days

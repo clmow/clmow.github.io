@@ -22,7 +22,7 @@ geo_restriction:
 - GLOBAL
 conditions: '邮箱注册；官方 Personal 档写「$150 in credit, one time. No card required.」；额度按页/按文件计费、用完为止，充值最低 $50；用官方 API（Python/TS SDK 或 HTTP）接入'
 steps:
-- 打开 unstructured.io 注册账号
+- 打开活动链接，注册账号
 - 在 Personal 档确认额度到账（官方写 $150、一次性）
 - 按官方文档调用解析 API：PDF、扫描件、图片、音视频转结构化 JSON
 - 额度用完前不用绑卡，要续用再充值（最低 $50）
@@ -41,7 +41,7 @@ conditions_en: 'Sign up with an email; the Personal tier reads "$150 in credit, 
 risk_en: 'The credit is one-time and does not refresh; the free allowance still has rate and page limits; once it is gone you need a card to top up; parsing quality varies a lot by file type, so test a small sample before trusting a big batch'
 body_en: 'Unstructured turns messy files into structured data: send PDFs, scans, images, audio or video to the API and get clean JSON chunks back, which is what RAG pipelines and document workflows want. The Personal tier gives a new account $150 in credit, one time, with no card required; usage is metered until the credit runs out, and you can top up from $50 whenever you want to keep going.'
 steps_en:
-- Sign up at unstructured.io
+- Sign up at the offer page
 - Check that the Personal tier shows the $150 credit
 - Call the parsing API per the docs, turning PDFs, scans, images, audio and video into structured JSON
 - No card is needed until the credit runs out; top up from $50 to continue

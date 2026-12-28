@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 免费层要自带各家服务的OAuth凭据（Scalekit不代申请）；额度按自然月重置；超出需升Growth或按量付费；SSO、SCIM、BYOK、HIPAA BAA、VPC/on-prem只在Enterprise。
 steps:
-- 在 scalekit.com 注册开发者账号并创建 environment
+- 在活动页注册开发者账号并创建 environment
 - 在 dashboard 里选要开放的连接器（GitHub、Slack、Google Drive…），填入自己的 OAuth 凭据
 - 建一个 Virtual MCP Server，只挂这个 agent 需要的工具，拿到 MCP 地址
 - 把地址填进 Claude / Cursor / 自建 agent，按用户授权跑通一次调用
@@ -37,7 +37,7 @@ conditions_en: The free tier needs your own OAuth credentials for each service (
 risk_en: 'The page contradicts itself: the Free card says 10,000 tool calls a month while the comparison table says 5K, so trust the console after sign-up (unconfirmed); the free tier needs your own OAuth credentials for each service; overage bills at $0.50 per thousand.'
 body_en: 'An MCP gateway for agents heading to production: 1,100+ connectors and 55,000+ tools including Salesforce, GitHub, Slack and Google Drive behind one gateway, with AgentKit handling OAuth and integration and every action running as the user who asked, within the scopes they granted. Virtual MCP Servers give each agent only the tools it needs, custom connectors bring in internal APIs, Triggers start an agent the moment an email arrives and every call is logged. Free is $0 a month with 10,000 tool calls, 10,000 trigger events, unlimited connected accounts, your own credentials and community and email support. Growth at $99 a month gives 100,000 calls plus $0.50 per extra 1,000 and 50,000 events plus $3 per 1,000.'
 steps_en:
-- Sign up at scalekit.com and create an environment
+- Sign up at the offer page and create an environment
 - Pick the connectors you need in the dashboard (GitHub, Slack, Google Drive…) and enter your own OAuth credentials
 - Create a Virtual MCP Server carrying only the tools this agent needs and copy its MCP address
 - Add the address to Claude, Cursor or your own agent and complete one authorised call end to end

@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 需Chrome桌面浏览器并安装扩展；只录浏览器标签页里的会议（网页版Meet/Zoom/Teams/Webex）；300分钟免费额度、免绑卡；超出后按官方定价订阅。
 steps:
-- 打开 Product Hunt 上线页或 spellar.ai 安装 Chrome 扩展
+- 打开 Product Hunt 上线页或（活动链接） 安装 Chrome 扩展
 - 用邮箱注册并确认 300 分钟免费额度已到账
 - 在 Settings 里选 Claude / GPT / Gemini 与笔记推送目标
 - 在 Chrome 里开会议网页版，点开始记录

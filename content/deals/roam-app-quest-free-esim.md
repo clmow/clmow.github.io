@@ -70,4 +70,4 @@ steps_en:
 source_en: 'Official Roam eSIM Launchpad announcement (22 September 2025: 500MB at signup, 100MB first check-in, 100MB first ad, 1GB per invited friend who tops up, path Menu then Quest) + official Global eSIM page and user.weroam.xyz/app (rechecked 23 November 2026) + Premium eSIM launch release (17 July 2025: Austrian +43 number, $20 balance, $2 fee, KYC)'
 brand_en: Roam
 ---
-Roam（weroam.xyz）的官方App Quest：新用户注册礼500MB（平时50MB）、首次在任意Roam/OpenRoaming热点打卡100MB（平时5MB）、首次看完一条广告100MB、邀请好友注册并首充满$1每人再送1GB。前两项加广告一次约700MB，180+国共用一张Global eSIM、纯数据无号码，不用绑卡、不用KYC。免费流量走Smart Data Management：先扣赠送额度、扣完才动充值余额，官方称不过期。App里带奥地利号码的Premium eSIM不是免费的——要余额充到$20以上（开卡另扣$2手续费）并过KYC。
+Roam的官方App Quest：新用户注册礼500MB（平时50MB）、首次在任意Roam/OpenRoaming热点打卡100MB（平时5MB）、首次看完一条广告100MB、邀请好友注册并首充满$1每人再送1GB。前两项加广告一次约700MB，180+国共用一张Global eSIM、纯数据无号码，不用绑卡、不用KYC。免费流量走Smart Data Management：先扣赠送额度、扣完才动充值余额，官方称不过期。App里带奥地利号码的Premium eSIM不是免费的——要余额充到$20以上（开卡另扣$2手续费）并过KYC。

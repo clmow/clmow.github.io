@@ -27,7 +27,7 @@ start: ''
 end: ''
 conditions: '线上注册即领$100额度；免绑卡出自官方定价页的页面描述原句，12个月有效出自定价页FAQ；免费档实时并发2路；额度用完API暂停，不自动扣费。'
 steps:
-- 打开 speechmatics.com/pricing，点 Start free 进 portal.speechmatics.com/signup 注册
+- 打开活动链接，点 Start free 打开活动链接注册
 - 注册后在控制台建 API Key
 - 选模型调用：预录用 Melia 1 / Enhanced，实时用 Melia 1 / Enhanced
 - 在账单页看剩余额度，用完前决定是否充值
@@ -47,7 +47,7 @@ risk_en: 'The $0.16 an hour applies only with model-training opt-in; without it,
 body_en: |
   The Speechmatics pricing page offers new accounts $100 in credits under its Start free banner, its page description reads Start with $100 in free credits, no card required, the FAQ says sign-up bonus credits last 12 months, and the self-serve comparison lists real-time concurrency of 50, of which 2 on the free tier; rates depend on the model and on the model-training opt-in, so pre-recorded Melia 1 is $0.16 per hour with the 33% opt-in discount against a $0.24 base rate, Enhanced is $0.50, real-time runs $0.27 for Melia 1 and $0.54 for Enhanced, and at $0.16 an hour the $100 covers roughly 625 hours of pre-recorded transcription; the opt-in is the catch, since it grants Speechmatics permission to use your audio and transcripts to improve its models, while without it real-time inputs and outputs are never stored, pre-recorded data is deleted within 7 days, your data is not used for training, and API access is paused rather than charged when the credits run out.
 steps_en:
-- Open speechmatics.com/pricing and press Start free to sign up at portal.speechmatics.com/signup
+- Open the offer link and press Start free to sign up at the offer page
 - Create an API key in the console
 - 'Pick a model: Melia 1 or Enhanced for pre-recorded, Melia 1 or Enhanced for real-time'
 - Watch the remaining credits in billing and decide whether to top up

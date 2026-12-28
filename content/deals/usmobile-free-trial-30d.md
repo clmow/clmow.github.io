@@ -27,7 +27,7 @@ start: ''
 end: ''
 conditions: '仅限 US Mobile 新客户，且必须把现有号码转入（port in）才符合资格；试用 30 天、含 30GB 数据与无限通话短信；激活时要留一张信用卡，官方博客写试用期内不扣费；试用结束不转正，这条线就失效；官方 /esim 页写最多可转入两个号码，/plans 的 FAQ 写一个，以结算页为准。'
 steps:
-- 在 usmobile.com 选「Try for free」，选 Warp 5G 或 Dark Star 网络
+- 在活动页选「Try for free」，选 Warp 5G 或 Dark Star 网络
 - 用邮箱注册，填一张信用卡（试用期内不扣费）
 - 按提示把现有美国号码转入，扫二维码装 eSIM
 - 试用期内决定要不要转正，不想留就在结束前改计划或退出
@@ -46,7 +46,7 @@ conditions_en: 'New US Mobile customers only, and you must port in an existing n
 risk_en: 'The first thing to know: the official FAQ on /esim and /plans says that after the trial the line automatically renews on the monthly Unlimited Premium plan ($32.50 a month on the plans page), while the official blog says you are not charged during the trial and that the profile just expires if you walk away; the two pages disagree, so what gets charged follows the checkout page; the trial requires porting your own number, which ends your current carrier cycle early and generally forfeits the remainder; if you do not convert, the line is gone; without a US number to port you do not qualify (US Mobile has a separate $15/month new-number promotion, which is not this trial).'
 body_en: 'US Mobile runs a 30-day free eSIM trial with 30GB of 5G data and unlimited talk and text, on either the Warp 5G or Dark Star network. It is genuinely free while it runs, but two conditions decide whether it is usable: you must port in an existing US number, and you must leave a card at activation. The port-in is the real catch, because moving your number ends your current carrier cycle early and whatever is left of it does not come back. The second catch is what happens on day 31: the FAQ says the line automatically renews on the monthly Unlimited Premium plan, while the blog says the profile simply expires if you do not convert, so treat the checkout page as the answer and change the plan or walk away before the trial ends.'
 steps_en:
-- Pick Try for free on usmobile.com and choose the Warp 5G or Dark Star network
+- Pick Try for free on the offer page and choose the Warp 5G or Dark Star network
 - Sign up with an email and add a credit card, which is not charged during the trial
 - Port your existing US number in as instructed and install the eSIM from the QR code
 - Decide before the trial ends whether to convert; change the plan or walk away if not

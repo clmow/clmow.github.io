@@ -45,7 +45,7 @@ start: '2026-12-07'
 end: '2026-12-17'
 conditions: 新客户，或已是 Tello 客户再加一条新线；12/17 23:59 EST 前（北京/新加坡 12-18 12:59）；前 3 个月每月 $15，不用预付三个月；3 个月后自动按 $25/月续；期间改套餐、降级或取消就失去促销价；50GB 高速后限速不限量、热点 10GB、未用完的高速流量可结转（每月最多结转 50GB，单月高速总量不超过 100GB），但改套餐、取消或被停机就不再结转；无合约（FCC 标签 Length of contract 写 N/A）、提前解约 $0（同一标签 Early termination fee 一栏）；下单要一个有效的美国地址（官方写所有订单需有有效美国地址报税），eSIM 还要人在美国才能激活。
 steps:
-- 打开 tello.com 选 Unlimited 套餐，结账页会显示 $15/mo first 3 mo、$25 going forward
+- 打开活动链接，选 Unlimited 套餐，结账页会显示 $15/mo first 3 mo、$25 going forward
 - 注册账号下单：要 eSIM 就在 App/网页里装，要实体卡就填美国地址（首重 USPS $0）
 - 人在美国境内、连着美国基站时完成 eSIM 首次激活（在境外激活不会成功）
 - 3 个月内别改套餐或降级；不想按 $25 续费，就在试用期结束前改计划或取消
@@ -64,7 +64,7 @@ conditions_en: 'New customers, or existing Tello customers adding a new line; be
 risk_en: 'This is a three-month discount on a paid plan, not free; the eSIM only activates inside the United States and physical SIMs ship to US addresses only; changing, downgrading or cancelling during the promo voids it and the rolled-over data; then it is $25 a month plus a surcharge and tax.'
 body_en: 'Tello''s Christmas deal puts its Unlimited plan at $15 a month for the first three months instead of the usual $25, with no upfront payment: 50GB at full 5G speed that is then throttled rather than cut off, 10GB of hotspot, unlimited talk and text, and unused high-speed data rolling over, up to 50GB a month and 100GB the most a line can hold in any month. It is open to new customers and to existing Tello customers adding a new line until 11:59pm EST on 17 December, which is 12:59 on 18 December in Singapore and Beijing, after which the plan renews at $25 a month unless you change or cancel it; changing, downgrading or cancelling during the three months ends the discount and the rollover, and the broadband label shows no contract, a $0 early termination fee and Cost Recovery at up to 30 cents, while the terms compute $0.09 plus 1% of invoiced charges, about $0.24 at $15 and $0.34 at $25. The catch is location: the help centre says the eSIM has to be activated while you are physically inside the United States and connected to a US cell tower, activation abroad will not work, the terms add that eSIMs may only be activated by individuals physically in the country and that the service is only for persons located within the United States, the physical SIM ships to US addresses only, and every order needs a valid US address for tax. Under Account Integrity Tello may also ask for a government-issued ID through Persona. Coverage is US only, video is optimised to about 480p off Wi-Fi, and hotspot use above 10GB may be limited.'
 steps_en:
-- Open tello.com, pick the Unlimited plan and check the basket reads $15/mo for the first 3 months and $25 going forward
+- Open the offer link, pick the Unlimited plan and check the basket reads $15/mo for the first 3 months and $25 going forward
 - 'Create an account and order: install the eSIM in the app or web page, or enter a US address for a physical SIM (USPS First-Class is $0)'
 - Activate the eSIM for the first time while physically in the US and connected to a US cell tower; activation abroad will not work
 - Leave the plan alone for three months; to avoid the $25 rate, change or cancel before the promotional period ends

@@ -27,7 +27,7 @@ start: '2025-04-11'
 end: ''
 conditions: 须从官网专用页申込并确认优惠码WTPRMI20261008已带入（页面外或Rakuten Link内申込不适用）；备乐天ID、本人确认文件与本人名义信用卡/银行账户；申込月次月底前开通并打满10秒；每人每契约1次；数据专用プラン与Rakuten Turbo不属对象。
 steps:
-- 用本人乐天ID打开官网三木谷专用页（network.mobile.rakuten.co.jp/campaign/rakuten-employee/entry/vip/）
+- 用本人乐天ID打开官网三木谷专用页
 - 申込Rakuten最強プラン或Rakuten最強U-NEXT，选新号码或他社转网，确认结算页显示优惠码WTPRMI20261008
 - 选择SIM卡或eSIM并完成本人确认与支付方式登记
 - 申込月次月底前完成开通，用Rakuten Link拨打10秒以上国内电话（回拨、0570等特番、♯与prefix发信不算）

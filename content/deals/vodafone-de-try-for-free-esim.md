@@ -38,7 +38,7 @@ start: ''
 end: ''
 conditions: 18岁以上、每人一次；需能过 idNow 实名（非欧盟公民要有效居留卡）；官网FAQ说现有Vodafone客户也可参加，官方说明文却写需当前无有效Vodafone手机合约；仅eSIM、仅德国境内。
 steps:
-- 打开 connect.vodafone.com/tbyb，先选手机型号确认支持eSIM
+- 打开活动链接，先选手机型号确认支持eSIM
 - 填个人资料并在 idNow 完成视频或证件实名
 - 接收下发的 eSIM（直接推送到手机或邮件收QR）并安装
 - 在德国连网使用30天，到期自动结束，无需取消
@@ -53,13 +53,13 @@ highlight_en: '€0 and eSIM only: unlimited 5G/4G data in Germany plus a flat f
 regions_en: '[DE] Germany only, no EU roaming; a German or EU ID or residence permit is needed'
 conditions_en: 18 or over, once per person; you must pass idNow verification (non-EU citizens need a valid residence permit); the FAQ says existing Vodafone customers can join while the official article says no active Vodafone mobile contract; eSIM only, Germany only.
 risk_en: 'Only realistic for people in Germany who can pass verification: non-EU citizens need a residence permit, so tourists mostly cannot. The FAQ and the official article disagree on existing Vodafone customers, so the order page governs. Some users report no QR email after verification; re-running the signup with the same details often helps. The device list is dated, so pick a newer listed model to continue. The QR PDF is password-protected with your birthday (DD.MM.YYYY). No SMS sending and no roaming.'
-body_en: 'Vodafone Germany''s Try For Free is a 30-day network test: €0, no contract and eSIM only, with unlimited data in Germany (5G, falling back to 4G/LTE Max) and a flat for calls to German landlines and mobiles; it ends automatically on day 30 with nothing to cancel and cannot be continued as a paid plan. Order online at connect.vodafone.com/tbyb by choosing your phone model and entering your details, then verify with idNow by video or ID; the eSIM is pushed to the phone or sent by email as a QR code. It can also be ordered in a German Vodafone shop. You cannot send SMS (receiving works), there is no roaming abroad, and premium and special numbers are excluded.'
+body_en: 'Vodafone Germany''s Try For Free is a 30-day network test: €0, no contract and eSIM only, with unlimited data in Germany (5G, falling back to 4G/LTE Max) and a flat for calls to German landlines and mobiles; it ends automatically on day 30 with nothing to cancel and cannot be continued as a paid plan. Order online at the offer page by choosing your phone model and entering your details, then verify with idNow by video or ID; the eSIM is pushed to the phone or sent by email as a QR code. It can also be ordered in a German Vodafone shop. You cannot send SMS (receiving works), there is no roaming abroad, and premium and special numbers are excluded.'
 steps_en:
-- Open connect.vodafone.com/tbyb and pick your phone model to confirm eSIM support
+- Open the offer link and pick your phone model to confirm eSIM support
 - Enter your details and verify with idNow by video or ID document
 - Receive the eSIM (pushed to the phone or as a QR code by email) and install it
 - Use it in Germany for 30 days; it ends automatically with no cancellation
 source_en: 'Vodafone Germany Try For Free page and official FAQ (read 2026-12-01: €0, eSIM only, unlimited data in Germany plus a German calls flat, automatic end after 30 days, open to everyone including Vodafone customers once per person, supported devices) + Vodafone official article of 22 May 2026 (18+, once per person, no active Vodafone mobile contract, SMS/roaming/premium excluded) + Vodafone help page (non-EU citizens need a valid residence permit)'
 brand_en: Vodafone
 ---
-Vodafone 德国 Try For Free 是30天网络测试：0€、无合约、仅eSIM，含德国境内无限流量（5G，无5G处4G/LTE Max）和打德国固话/手机的Flat，第30天自动结束，不用取消，也不能续成付费套餐。线上在 connect.vodafone.com/tbyb 选机型、填资料，用 idNow 视频或证件完成实名，eSIM 直接下发或邮件发QR；也可到德国 Vodafone 门店办理。不能发短信（可收），无境外漫游，Premium与特殊号码另计。
+Vodafone 德国 Try For Free 是30天网络测试：0€、无合约、仅eSIM，含德国境内无限流量（5G，无5G处4G/LTE Max）和打德国固话/手机的Flat，第30天自动结束，不用取消，也不能续成付费套餐。线上在活动页选机型、填资料，用 idNow 视频或证件完成实名，eSIM 直接下发或邮件发QR；也可到德国 Vodafone 门店办理。不能发短信（可收），无境外漫游，Premium与特殊号码另计。

@@ -27,7 +27,7 @@ start: '2026-11-27'
 end: '2026-12-01'
 conditions: 只有新订的年付个人Pro、Pro+与Teams Pro能用码；月付、Max、Teams Pro+以及现有订阅升级、改计费周期都不参加；一单只能用一个码，不能与学生折扣或推荐返佣叠加。
 steps:
-- 打开 raycast.com/pricing，把计费切到 Yearly
+- 打开活动链接，把计费切到 Yearly
 - 在 Pro 或 Pro+ 卡片点 Choose Plan 进入结账
 - 点 Add promotion code，填 BFPRO（个人Pro/Teams Pro）或 BFPROPLUS（Pro+）并应用
 - 确认总价显示 $67.20 / $100.80 / $163.20 再付款；走联盟链接会隐藏优惠码框
@@ -45,7 +45,7 @@ conditions_en: Only new annual Individual Pro, Pro+ and Teams Pro subscriptions 
 risk_en: The discount covers the first year only and renews at list price. Existing subscribers cannot apply it, and an affiliate link can hide the promo-code field at checkout. Pro comes with a fixed monthly AI credit allowance and top-ups cost extra, and the free plan already covers the launcher and extensions, so do not subscribe just to save $28.
 body_en: 'Raycast''s official Black Friday post (November 27) discounts new annual subscriptions only: Individual Pro drops from $96 to $67.20 and Teams Pro from $144 to $100.80 per seat with code BFPRO at checkout, while Individual Pro+ goes from $192 to $163.20 with BFPROPLUS. Pro includes monthly AI credits, unlimited clipboard history, Cloud Sync, dictation and translation; the free plan keeps the launcher, extensions, snippets and window management, and the free individual and team plans do not expire. The offer runs until 23:59 UTC on December 1, 2026 (07:59 Beijing time on December 2).'
 steps_en:
-- Open raycast.com/pricing and switch billing to Yearly
+- Open the offer link and switch billing to Yearly
 - Click Choose Plan on the Pro or Pro+ card to reach checkout
 - Click Add promotion code and apply BFPRO (Individual or Teams Pro) or BFPROPLUS (Pro+)
 - Check the total shows $67.20, $100.80 or $163.20 before paying; arriving via an affiliate link can hide the promo-code field

@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 邮箱注册即得、无需绑卡；仅AI产品可用，语音/短信需升级并身份验证；Pretrial不可充值，额度用完停止；升级后$25变$5通用额度；额度有有效期，以后台剩余天数为准。
 steps:
-- 打开 telnyx.com/sign-up，用邮箱或 Google/微软账号注册
+- 打开活动链接，用邮箱或 Google/微软账号注册
 - 点邮件里的 Magic Link 登录（不用设密码）
 - 在控制台确认 $25 AI 额度与 1 个美国号码已到账
 - 建 API Key，把 base URL 指向 https://api.telnyx.com/v2/ai/openai
@@ -37,7 +37,7 @@ conditions_en: An email signup with no card; AI products only, with voice and SM
 risk_en: The credit expires and Pretrial cannot be topped up, so long jobs may cut out; upgrading drops you to $5, so do not verify identity early; AI and communications products do not share the balance; some community reports say it has lapsed, so check the console balance at sign-up.
 body_en: New accounts start in Pretrial with $25 of AI credit and a US local number, no card needed, usable for Inference (OpenAI-compatible at api.telnyx.com/v2/ai/openai) and AI Assistants with Kimi K3, GLM-5.3, DeepSeek V4.1 Flash, MiniMax-M3 and others. Tokens bill at about $0.135 per million input and $0.45 output for GLM-5.3 Flash, $0.30 and $1.20 for DeepSeek V4.1 Flash and $2.70 and $13.50 for Kimi K3. Upgrading to a full account (needing LinkedIn or GitHub verification) swaps the $25 for $5 of general credit, so hold off to use more AI; Pretrial cannot be topped up and simply stops.
 steps_en:
-- Open telnyx.com/sign-up and register with an email or Google/Microsoft account
+- Open the offer link and register with an email or Google/Microsoft account
 - Click the magic login link in the email (no password needed)
 - Confirm $25 of AI credits and one US number in the console
 - Create an API key and point the base URL at https://api.telnyx.com/v2/ai/openai

@@ -19,7 +19,7 @@ end: '2026-12-25'
 end_time: '00:00'
 conditions: 免费Vps-Mini：1核/2GB/6GB/root SSH/公网IPv6，免信用卡；需面板手动续期，停机3天被删除；免费槽位先到先得，官网当前显示欧洲与亚洲均已满；注册须用注册满30天以上的GitHub账号登录。
 steps:
-- 打开 vyce.cloud，用注册满 30 天以上的 GitHub 账号登录（不需要信用卡）
+- 打开活动链接，用注册满 30 天以上的 GitHub 账号登录（不需要信用卡）
 - 在 Choose your server 里选免费的 Vps-Mini，创建服务器
 - 等约 2 分钟后用 SSH 或浏览器终端登录 root
 - 在面板里按期续期，避免停机 3 天被删除
@@ -36,7 +36,7 @@ conditions_en: Free Vps-Mini with 1 core, 2GB, 6GB, root SSH and IPv6 without a 
 risk_en: Free capacity currently shows full, so you may not get one; renewal is manual and a server stopped for three days is deleted; only 6GB of disk and IPv6, so services needing IPv4 need a workaround; a small provider's stability and long-term policy are uncertain, so keep no important data and do not treat it as production.
 body_en: 'A small VPS provider built around a free start: Vps-Mini is $0 with no card and logs in about two minutes after ordering, with 1 core, 2GB of RAM, 6GB of disk, root and SSH, a public IPv6 address and a browser terminal, plus a dedicated SSH port and 19 more for apps. Free machines are not permanent: renew manually in the panel, and one left to lapse shuts down with files kept for a restart, while three days shut down deletes it for the next person, with slots first come. Paid Vps-Plus at $1.99 a month (2 cores, 4GB, 20GB) and Vps-Pro at $3.99 (4 cores, 8GB, 40GB) buy 30 days without renewal. Our check on 21 November 2026 found both Europe and Asia marked Full right now, so free slots are exhausted.'
 steps_en:
-- Open vyce.cloud and sign in with a GitHub account at least 30 days old, with no card needed
+- Open the offer link and sign in with a GitHub account at least 30 days old, with no card needed
 - Under Choose your server pick the free Vps-Mini and create the server
 - After about two minutes, log in as root over SSH or in the browser terminal
 - Renew in the dashboard on schedule so the server is not stopped for three days and deleted

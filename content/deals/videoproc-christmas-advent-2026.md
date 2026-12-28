@@ -26,7 +26,7 @@ start: '2026-12-01'
 end: '2026-12-27'
 conditions: 成年即可，全球可领；每个赠品填有效邮箱并勾选接收邮件；部分礼品限量 200–1,500 份、先到先得；同一邮箱重复领取会被取消资格。
 steps:
-- 打开 videoproc.com/campaign/adventscalender.htm
+- 打开活动链接
 - 在想要的软件卡点 Get It Now，填有效邮箱并勾选同意接收邮件
 - 到邮箱收下载链接、激活码，按邮件里的版本安装
 - Converter AI 记得装 V7.8 赠品版，最新版要付费才解锁新 AI 模型
@@ -43,7 +43,7 @@ conditions_en: Adults worldwide; enter a valid email and accept marketing mail f
 risk_en: 'The Converter AI giveaway only has V7.8 features: the newest image and audio AI models and all updates are excluded; some daily gifts already show as expired; claiming requires marketing consent; licence codes are usually tied to one machine.'
 body_en: 'VideoProc (Digiarty) opened its 2026 Christmas calendar: a batch of partner apps unlocks each day and all 26 are claimable now, advertised at $1,340 in total. The headline gift is its own Converter AI giveaway build V7.8, which converts, compresses, records, downloads and runs the older AI models for upscaling and frame interpolation; Ashampoo WinOptimizer 28, Wise Care 365, Registry Cleaner and Data Recovery, DearMob iPhone Manager, Donemax NTFS for Mac and TTSFree AI come along. Press Get It Now, enter an email, and the download link and licence code arrive by mail; some gifts are capped at 1,000 to 1,500 copies.'
 steps_en:
-- Open videoproc.com/campaign/adventscalender.htm
+- Open the offer link
 - Press Get It Now on the app you want, enter a valid email and accept marketing mail
 - Collect the download link and licence code from your inbox and install that version
 - For Converter AI install the V7.8 giveaway build; newer AI models need the paid version

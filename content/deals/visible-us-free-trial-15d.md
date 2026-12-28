@@ -27,7 +27,7 @@ start: ''
 end: ''
 conditions: 仅限从未用过Visible、且过去12个月不是Visible用户的美国新客；须在美国境内用eSIM手机注册；到期不转会直接停，不扣费。
 steps:
-- 打开 visible.com/free-trial 查手机IMEI是否兼容
+- 打开活动链接，查手机IMEI是否兼容
 - 填姓名、邮箱、美国邮编，不填支付方式
 - 下载Visible App登录，核对IMEI尾号后激活eSIM
 - 记下临时美国号，试用期内可随时结束
@@ -63,7 +63,7 @@ body_en: |
 
   ## Step-by-step activation
 
-  1. Open visible.com/free-trial and tap Start Free Trial, then enter your IMEI in the compatibility checker.
+  1. Open the offer link and tap Start Free Trial, then enter your IMEI in the compatibility checker.
   2. Tap Set up free trial and create an account with your first name, last name, email and password. No payment method is requested.
   3. Continue to the Next Steps screen, which shows a QR code, and scan it with your phone.
   4. Download the Visible app from the link on the free trial page, open it and sign in.
@@ -84,7 +84,7 @@ body_en: |
 
   Still comparing US options? See our [free eSIM trials guide](/en/guides/free-esim-trials/), [all eSIM deals](/en/category/esim/), [T-Mobile's 30-day free trial](/en/d/tmobile-trial-30d/) and [AT&T's 30-day free trial](/en/d/att-us-free-trial-30d/). Checked 16 December 2026 against Visible's official Free Trial page, help center and eSIM Network Trial terms.
 steps_en:
-- Open visible.com/free-trial and pass the IMEI compatibility check on the compatibility checker
+- Open the offer link and pass the IMEI compatibility check on the compatibility checker
 - Create an account with your name, email and password; no payment method is asked for
 - Scan the QR code on the Next Steps screen, download the Visible app and sign in
 - Enter your ZIP code when the app asks for a number, then finish installing the eSIM
@@ -99,7 +99,7 @@ faq_en:
   - q: "Can I try Visible for 15 days for free?"
     a: "Yes, if you qualify. You must not be a current Visible member, must not have had Visible service in the past 12 months, and must not have used a Visible trial in the past 12 months. You also need to be located in the United States with a compatible eSIM phone, and your IMEI has to pass Visible's compatibility check."
   - q: "How do I get Visible for free?"
-    a: "The free option is Visible's 15-day Network Trial through an eSIM: unlimited data, talk, text and hotspot on Verizon 5G and 4G LTE, with no credit card. Sign up at visible.com/free-trial, pass the IMEI check, create an account, scan the QR code and sign in to the Visible app. After 15 days the service stops unless you pay for a Visible or Visible+ plan."
+    a: "The free option is Visible's 15-day Network Trial through an eSIM: unlimited data, talk, text and hotspot on Verizon 5G and 4G LTE, with no credit card. Sign up at the offer page pass the IMEI check, create an account, scan the QR code and sign in to the Visible app. After 15 days the service stops unless you pay for a Visible or Visible+ plan."
   - q: "What happens after the Visible free trial ends?"
     a: "The trial service stops after 15 days unless you subscribe to a paid Visible or Visible+ plan, and there is no charge if you do nothing. Your account login stays accessible for up to 60 days to join by selecting Join now, after which the account is terminated. If you join, you can keep the trial number on the phone used for the trial or port your existing number."
   - q: "What is the downside of Visible?"

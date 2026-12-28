@@ -26,10 +26,10 @@ start: ''
 end: ''
 conditions: 须是真实注册、已获融资的初创公司并通过公司信息与融资核实；用与公司官网同域名的工作邮箱、免费的 x.ai Team ID 和 LinkedIn 提交；个人、学生与无融资项目不适用；额度不可提现转售，具体数额以审核结果为准。
 steps:
-- 在 x.ai 免费建一个团队，记下 Team ID（与应用同一团队邮箱）
-- 打开 x.ai/startups 点 Apply as a startup，填写公司名、官网、Team ID、工作邮箱、LinkedIn 与城市国家
+- 在活动页免费建一个团队，记下 Team ID（与应用同一团队邮箱）
+- 打开活动链接，点 Apply as a startup，填写公司名、官网、Team ID、工作邮箱、LinkedIn 与城市国家
 - 提交后等邮件结果：xAI 会核实公司与融资、按阶段核定额度，通过当天第一批额度即到账
-- 在 x.ai 控制台确认余额后开始用；产生真实用量后剩余 80% 会自动解锁
+- 在活动页控制台确认余额后开始用；产生真实用量后剩余 80% 会自动解锁
 risk: 申请制，要公司资质与融资背景，个人拿不到；官方未公布具体额度，金额以审核结果为准；80% 要等真实用量才解锁，被认定刷量可能不予发放；额度不可提现或转售，单个额度池用完即止。
 source_url: https://x.com/xleeking/status/2126930658970972638
 source: xAI 官方 Grok for Startups 页（2026-11-29 实读：额度覆盖 Grok／Grok Build／Grok Bot／Grok API／Cursor、目标 6–12 个月用量、获批先发 20% 其余 80% 自动解锁、申请需公司域名邮箱与 Team ID、核实公司与融资）｜X 实测评述 @xleeking（2026-11-29 14:46 北京时间：首次额度当天可到账）
@@ -44,8 +44,8 @@ conditions_en: A real, funded startup that passes company and funding verificati
 risk_en: Application-based, so individuals without a funded company cannot get it; xAI does not publish amounts and the actual figure depends on the review; the 80% only unlocks with genuine usage and suspected volume farming may be refused; credits are neither cashable nor transferable and the balance is finite.
 body_en: 'Grok for Startups gives startups credits rather than a discount: a single balance usable across Grok, Grok Build, Grok Bot, the Grok API and Cursor, instead of juggling separate grants. The amount is sized to your funding stage and current usage, with the official target of six to twelve months of real usage; 20% lands when you are approved and the remaining 80% is released automatically once you are up and running. The application asks for company name, website, an x.ai Team ID, a work email on the company domain, LinkedIn and your city and country. xAI verifies the company and its funding first, and approved applicants can get their first credits the same day, with hands-on onboarding and a direct line to the startups team. Investors and accelerators can apply separately as partners.'
 steps_en:
-- Create a free team at x.ai and note the Team ID that matches the email you will apply with
-- Open x.ai/startups, press Apply as a startup and fill in company name, website, Team ID, work email, LinkedIn and location
+- Create a free team at the offer page and note the Team ID that matches the email you will apply with
+- Open the offer link, press Apply as a startup and fill in company name, website, Team ID, work email, LinkedIn and location
 - 'Wait for the email decision: xAI verifies the company and funding and sizes the credits, and the first batch can land the same day'
 - Confirm the balance in the x.ai console and start building; the remaining 80% unlocks automatically once real usage appears
 source_en: 'xAI official Grok for Startups page (read 2026-11-29: credits across Grok, Grok Build, Grok Bot, the Grok API and Cursor; 6-12 month target; 20% on approval and 80% later; company-domain email and Team ID required; company and funding verified) + hands-on thread by @xleeking on X (2026-11-29)'

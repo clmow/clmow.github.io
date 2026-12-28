@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 仅.com首年新注册；结账时在购物车总额上方点Add promo code填COM67；一单一张码；溢价/高级域名不参与；续费不享折扣，约$10.38/年起。
 steps:
-- 打开 spaceship.com 搜索想要的 .com 域名并加入购物车
+- 打开活动链接，搜索想要的 .com 域名并加入购物车
 - 在订单总额上方点 Add promo code，输入 COM67
 - 确认总价变成 $3.60/年再付款
 - 记下续费价格，长期持有按原价做预算
@@ -36,7 +36,7 @@ conditions_en: New .com registrations in year one only; click Add promo code abo
 risk_en: Only the first year is cheap; renewals return to $10 or more. Older codes in the thread may have expired, so trust the official promo page at checkout. Premium domains are excluded and the offer can change at any time.
 body_en: The official promos page checked on 21 November 2026 lists .com at $3.60 for the first year with code COM67 (crossed-out $10.38, about 65% off, limited time) and .si at $6.48 a year with SIREGSPS26; the forum's COMPROS at about $2.90 is gone. Terms limit it to first-year registrations with renewals at list price, one code per order and per domain, no premium domains, and the checkout price governs.
 steps_en:
-- Search for the .com you want on spaceship.com and add it to the cart
+- Search for the .com you want on the offer page and add it to the cart
 - Click Add promo code above the order total and enter COM67
 - Confirm the total drops to $3.60 for the year before paying
 - Note the renewal price and budget for the regular rate

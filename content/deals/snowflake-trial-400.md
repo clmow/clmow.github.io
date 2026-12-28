@@ -24,7 +24,7 @@ start: ''
 end: ''
 conditions: 需有效邮箱注册，一人一次；30天或$400用尽即止；AI功能需先绑卡（绑卡不等于升级）；试用账号不支持外部网络访问、混合表与Openflow；到期未升级账号停用、余额作废。
 steps:
-- 到 snowflake.com 试用页点 Start for free，用工作邮箱注册
+- 到活动页试用页点 Start for free，用工作邮箱注册
 - 选云平台、区域与版本（注册后不可改），接受自助按需条款
 - 邮件激活账号、设置用户名密码，进入 Snowsight
 - 看左侧剩余额度，用 XS 小仓库练习，别开大仓库空转
@@ -42,7 +42,7 @@ conditions_en: Sign up with a valid email, one trial per person; ends after 30 d
 risk_en: AI features stay off until a card is added; trials lack some features such as external network access; the account is suspended and the balance expires at the end; adding a card and upgrading starts metered and threshold billing.
 body_en: 'Snowflake''s self-service trial needs only a valid email and no credit card: $400 of usage over 30 days, deducted by the actual consumption of virtual warehouses and storage, ending when either runs out. You pick the cloud platform (AWS, Azure or GCP), region and edition at signup and cannot change them later. The account can load data from S3, Azure or GCS, run SQL and Snowpark, host Streamlit apps and connect BI tools. AI features are off by default until a card is added; external network access, hybrid tables and Openflow are not available on trials. Without an upgrade the account is suspended when the trial ends and leftover credit expires.'
 steps_en:
-- Open the trial page on snowflake.com and choose Start for free with a work email
+- Open the trial page on the offer page and choose Start for free with a work email
 - Choose cloud platform, region and edition (fixed after signup) and accept the self-service terms
 - Activate the account from the email, set a username and password, and enter Snowsight
 - Watch the remaining balance in the left navigation and practise on an XS warehouse

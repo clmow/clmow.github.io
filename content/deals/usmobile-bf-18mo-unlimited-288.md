@@ -30,7 +30,7 @@ end: '2026-12-01'
 conditions: 仅新客且须携号转入，VoIP号不算；每户限4份套餐、1台手机；$288一次付清，18个月后按$390/年续费；优惠在11/30 23:59 ET截止。
 steps:
 - 先确认手里有可转出的非VoIP号码（90天内没在 US Mobile 用过）
-- 11/30 23:59 ET（北京时间 12/1 12:59）前打开 usmobile.com/plans 或黑五页，选 Unlimited Premium 18 个月档
+- 11/30 23:59 ET（北京时间 12/1 12:59）前打开活动链接，或黑五页，选 Unlimited Premium 18 个月档
 - 结账时一起挑 Pixel 11 Pro（$299），一次付清$288+手机款
 - 收卡后按提示激活并完成携号转入
 risk: 只有12小时且手机库存极少，抢不到很正常；套餐是预付款，18个月后价格翻倍；手机锁网12个月；促销版Dark Star热点限50GB（常规版不限）；携号失败可能拿不到促销价。
@@ -48,7 +48,7 @@ risk_en: The window is only 12 hours and phone stock is extremely limited, so mi
 body_en: 'Official Black Friday and plans pages: Unlimited Premium is $288 paid up front for 18 months, about $16 a month with taxes and fees included (regular $32.50 a month, $390 a year, a saving of $297), with unlimited priority data, 50GB of hotspot, 20GB of roaming in 180+ countries, a free smartwatch plan on Warp and all three networks (Verizon, AT&T, T-Mobile); it renews at $390 a year after the term. The sale was originally set for 11/27 11:00-23:59 ET, but the page now says "Extended through Cyber Monday" with a countdown to 11/30 23:59 ET (1 December 04:59 UTC); the written offer terms still end at 11/30 23:59 ET. The Pixel 11 Pro (256GB) is $299 with a new annual or 18-month plan, $399 without one, locked to US Mobile for 12 months, one per household and in extremely limited supply; the Pixel 11 Pro XL is $679 and the Pixel 11 Pro Fold $1,299. The second-network add-on is half price at $67.50 for 18 months.'
 steps_en:
 - Check you hold a portable non-VoIP number that has not been on US Mobile in the last 90 days
-- Be on usmobile.com/plans or the Black Friday page before 11/30 23:59 ET and pick the 18-month Unlimited Premium option
+- Be on the offer page or the Black Friday page before 11/30 23:59 ET and pick the 18-month Unlimited Premium option
 - Add the Pixel 11 Pro ($299) at checkout and pay $288 plus the phone price
 - Activate the SIM or eSIM and complete the port-in
 source_en: 'US Mobile official Black Friday and Pixel promo pages read on 26 Nov 2026 (11/27 11:00-23:59 ET, $288 for 18 months, $299 Pixel, port-in limits, renewal price) + BestMVNO (25 Nov 2026) and PrepaidCompare (25 Nov 2026) coverage + re-check on 1 December 2026 of usmobile.com/plans and black-friday-deals: the Black Friday block says "Extended through Cyber Monday" with a countdown of about 3h38m left (to 11/30 23:59 ET = 1 December 04:59 UTC), $16/mo including taxes, $288 for 18 months, Pixel 11 Pro $299, limit 4 per household (the earlier terms said 3)'

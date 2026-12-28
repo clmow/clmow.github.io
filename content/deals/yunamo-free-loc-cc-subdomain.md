@@ -21,7 +21,7 @@ start: '2026-12-03'
 end: '2026-12-03'
 conditions: 需 Yunamo 账号（GitHub/Google/NodeLoc/邮箱登录）；12-03 当天用码 FORFREEDOM、实付 0 才下单；名字 3–63 字符；一个账号能领几个以活动页为准；免费不等于永久，滥用或长期不解析会被收回；邀请码可选，不填同样能注册、不影响免费额度。
 steps:
-- 打开 yunamo.com 的注册链接（带邀请码 619a25a1e0d48a89 会自动预填「邀请码（可选）」），用 GitHub / Google / NodeLoc 或邮箱注册登录
+- 打开活动链接，注册链接（带邀请码 619a25a1e0d48a89 会自动预填「邀请码（可选）」），用 GitHub / Google / NodeLoc 或邮箱注册登录
 - 搜索框输入想要的 3–63 字符名字，后缀选 .loc.cc
 - 下单时填优惠码 FORFREEDOM，确认实付 0 再提交
 - 在面板加 A/AAAA/CNAME 记录，或把 NS 指到 Cloudflare
@@ -39,7 +39,7 @@ conditions_en: A Yunamo account (GitHub, Google, NodeLoc or email login); on 3 D
 risk_en: 'FORFREEDOM worked only on 12/3 and afterwards costs 100 energy a year; a free domain is not permanent and long-unresolved or abusive ones are reclaimed; loc.cc is a subdomain, not a real .cc; NodeLoc logins and energy have occasional faults.'
 body_en: Yunamo, the free subdomain platform formerly at domain.nodeloc.com and run by the NodeLoc team, normally charges 100 energy a year for loc.cc (1,000 for lifetime), but on 3 December 2026 code FORFREEDOM registers any of its three suffixes, loc.cc, abc.sd and vvpp.cc, without energy. Sign in with GitHub, Google, NodeLoc or email, search a name and place the order only at zero cost; a registration link carrying invite code 619a25a1e0d48a89 prefills the optional invite code field and the three social logins carry the same code, though the reward goes only to the inviter and both sides must verify email, with no effect on the free quota. loc.cc is on the PSL and Cloudflare already pulls it, so it can be hosted on Cloudflare or with your own nameservers, with A, AAAA, CNAME, MX, TXT and other records plus DNSSEC, and names are 3 to 63 characters.
 steps_en:
-- Open the yunamo.com registration link (invite code 619a25a1e0d48a89 is prefilled in the optional field) and sign in with GitHub, Google, NodeLoc or email
+- Open the offer link registration link (invite code 619a25a1e0d48a89 is prefilled in the optional field) and sign in with GitHub, Google, NodeLoc or email
 - Search for a 3-63 character name and choose the .loc.cc suffix
 - Enter coupon FORFREEDOM at checkout and confirm the amount due is zero before submitting
 - Add A, AAAA or CNAME records in the dashboard, or point the nameservers at Cloudflare

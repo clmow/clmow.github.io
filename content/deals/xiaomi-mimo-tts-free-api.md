@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 需注册小米MiMo开放平台并创建API Key（国内站需国内手机号）；「限时免费」由官方单方设定与结束、未公布结束日期；音色复刻与设计不得用于未经授权的他人声音；商用与合规责任在调用方；流式调用需指定pcm16以便拼接。
 steps:
-- 在 mimo.mi.com 注册开放平台账号并创建 API Key
+- 在活动页注册开放平台账号并创建 API Key
 - 用 OpenAI SDK 指向 base_url https://api.xiaomimimo.com/v1，model 填 mimo-v2.5-tts（或 -voicedesign / -voiceclone）
 - 把待合成文本放进 role=assistant，风格要求放进 role=user，audio 里指定格式与音色
 - 在控制台「账单明细」核对用量仍为 0，确认限时免费仍生效
@@ -36,7 +36,7 @@ conditions_en: Register on Xiaomi's MiMo platform and create an API key (a mainl
 risk_en: The free period can end or switch to per-use billing at any time with no committed end date, so check the pricing page before building on it; RPM 100 limits concurrency and long texts queue; voice cloning raises consent issues and may face extra review; the domestic site needs a mainland phone number and the overseas site bills in USD with separate quotas.
 body_en: 'Xiaomi''s MiMo platform lists three MiMo-V2.5-TTS models as free for a limited time: mimo-v2.5-tts synthesises preset premium voices including a singing mode, -voicedesign creates a new voice from a text description and -voiceclone reproduces a target voice from a few audio samples. The API pricing page, updated 18 November 2026, still says the TTS series is free for a limited time, and the usage FAQ of 19 November says the whole TTS line consumes no plan credits. Each model takes 8K tokens of context, outputs up to 8K, runs at 100 RPM and 10M TPM. The API is OpenAI-compatible at https://api.xiaomimimo.com/v1, with text to speak in the assistant role and a user message for style such as speed, emotion or role-play.'
 steps_en:
-- Register on mimo.mi.com and create an API key
+- Register on the offer page and create an API key
 - Point the OpenAI SDK at base_url https://api.xiaomimimo.com/v1 with model mimo-v2.5-tts (or -voicedesign / -voiceclone)
 - Put the text in role=assistant and style instructions in role=user, and set format and voice under audio
 - Check the console billing detail to confirm usage still bills at zero, i.e. the promotion is still live

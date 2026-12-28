@@ -24,7 +24,7 @@ start: ''
 end: ''
 conditions: 需注册账号并创建API Key；免费额度按账号累计、用完即转按量计费，不按月重置；只做embedding与rerank，不含生成式对话；是否需绑卡以控制台实际流程为准。
 steps:
-- 到 voyageai.com 用邮箱或GitHub注册，创建API Key
+- 到活动页用邮箱或GitHub注册，创建API Key
 - pip install voyageai，用 voyage-4 或 voyage-4-lite 调 embed() 建向量
 - 检索重排再加 rerank-3；在用量页确认还剩多少免费tokens
 risk: 免费额度一次性、不重置，跑大规模索引很容易用完；超出自动按量计费，需自己设预算；嵌入模型不能当对话模型用；暂无社区实测DP，实际限速与是否要绑卡以控制台为准。
@@ -41,7 +41,7 @@ conditions_en: Register and create an API key; the allowance is cumulative per a
 risk_en: The free allowance is one-time, so a large index can burn through it; overage bills automatically, so set a budget; embedding models cannot answer questions; no community DP yet on rate limits or card requirements.
 body_en: Voyage AI's pricing page states the first 200 million tokens are free for every account on voyage-4-large, voyage-4, voyage-4-lite, voyage-context-4 and voyage-code-4; voyage-finance-2 and voyage-law-2 get 50 million. The multimodal voyage-multimodal-3/3.5 models add 200M text tokens and 150B pixels free, and rerank-3/rerank-3-lite also start with 200M free tokens. Past that you pay per token ($0.02 for lite, $0.06 for voyage-4, $0.12 for 4-large per million). These are embedding and reranking models for RAG, semantic search and deduplication, not chat models.
 steps_en:
-- Sign up at voyageai.com and create an API key
+- Sign up at the offer page and create an API key
 - pip install voyageai and call embed() with voyage-4 or voyage-4-lite
 - Add rerank-3 for search quality, and watch remaining free tokens in the usage page
 source_en: 'Voyage AI official pricing page (read 2026-11-28: first 200M tokens free per account on the voyage-4 family, 50M on finance-2/law-2, 200M text tokens plus 150B pixels on multimodal, 200M on rerank-3) + X @vanedotai 2026-11-28'

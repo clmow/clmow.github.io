@@ -25,7 +25,7 @@ start: ''
 end: ''
 conditions: 需先注册Roro账号（邮箱即可，QQ邮箱也行）并主动找在线客服申请，名额有限先到先得；手机支持eSIM或可写小白卡；纯流量、无号码、不能收验证码；同一张eSIM支持约10次换机。
 steps:
-- 在 roroesim.com 注册账号（可先把界面切成中文）
+- 在活动页注册账号（可先把界面切成中文）
 - 滑到底部点「联系我们」→ 在线聊天，跟客服说「申请测试」
 - 拿到二维码后扫码安装，激活后查看套餐是否为 800 天
 - 长期不用也行，仅作应急备用，使用时开数据漫游
@@ -43,7 +43,7 @@ conditions_en: Register a Roro account (any email, QQ included) and ask live sup
 risk_en: This is test data handed out by support, not a public campaign, so it can stop at any time; replies already report being given a QR code someone else had used, or support going quiet; 300MB is only for emergencies, not main data; the code in the original post earns the poster a referral, so ask support directly if that bothers you.
 body_en: 'Roro eSIM, run by Sweden''s DDUP Business Service AB across 190+ countries, gives 300MB of test data: register and ask live support for a test, and they issue a 300MB global pack valid 800 days after activation on China Mobile Hong Kong''s CMLink network with a Hong Kong exit IP, a good long-term emergency backup. A forum post on 27 October 2026 carried screenshots, several replies followed the same route and a friendly chat can add more.'
 steps_en:
-- Register at roroesim.com (the interface can be switched to Chinese)
+- Register at the offer page (the interface can be switched to Chinese)
 - Scroll to the bottom, click Contact us → live chat and ask for a test
 - Install the QR code you're given and check the plan shows 800 days after activation
 - It can sit unused as an emergency backup; turn on data roaming when you use it

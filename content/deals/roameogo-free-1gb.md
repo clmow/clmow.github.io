@@ -29,7 +29,7 @@ start: ''
 end: '2026-12-21'
 conditions: 仅限新客，一客一次（多渠道申请会被拒）；需邮箱验证码与可用的 eSIM 手机；申请到发放有 12–24 小时审核期。
 steps:
-- 打开 roameogo.com/free-esim，填邮箱并选目的地
+- 打开活动链接，填邮箱并选目的地
 - 输入邮件里的六位验证码提交申请
 - 等 12–24 小时审核，通过后收 eSIM 安装信息
 - 出发前装好，流量到 1GB 即停，可自愿加购
@@ -47,7 +47,7 @@ conditions_en: New customers only, one starter each; an email code and an eSIM-c
 risk_en: The manual review can miss a flight booked at short notice; the page says approval decides, so submitting is not a guarantee; coverage is limited to selected destinations, so check the list first.
 body_en: RoameoGo gives new customers a free 1GB/7-day eSIM without asking for a card or PayPal, only an email address and a six-digit code. Pick a destination, apply, and a manual review takes 12 to 24 hours before the setup details arrive. One free starter per customer, and applying again with another email is not allowed. Data stops at 1GB, and an optional top-up on the same eSIM costs extra with no automatic charge. It is worth applying before the trip, since the review needs time.
 steps_en:
-- Open roameogo.com/free-esim, enter an email and choose a destination
+- Open the offer link enter an email and choose a destination
 - Enter the six-digit code from the email and submit the application
 - Wait 12 to 24 hours for the review and the setup details
 - Install before flying; data stops at 1GB with optional paid top-ups

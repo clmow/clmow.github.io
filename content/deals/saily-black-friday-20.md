@@ -24,7 +24,7 @@ geo_restriction:
 vowifi: n/a
 start: '2026-11-23'
 end: '2026-11-29'
-conditions: 须在saily.com或App结账页手动输入Sailybf26，系统不会自动打折；折扣按原价计算、每单一个码，不与推荐码及账户余额叠加；购买后须在180天内激活，逾期自动启用；Ultra为订阅，扣费与取消按其条款。
+conditions: 须在活动页或App结账页手动输入Sailybf26，系统不会自动打折；折扣按原价计算、每单一个码，不与推荐码及账户余额叠加；购买后须在180天内激活，逾期自动启用；Ultra为订阅，扣费与取消按其条款。
 steps:
 - 在Saily官网或App选好目的地与套餐
 - 点「Go to checkout」，再点「Got a coupon?」
@@ -44,7 +44,7 @@ conditions_en: Type Sailybf26 manually at the saily.com or app checkout, since t
 risk_en: This is 20% off, not free, and the code must be typed manually or you pay full price; an unactivated plan starts by itself after 180 days and its data then expires; Ultra is a recurring subscription; no community DP yet on the discounted prices or device compatibility.
 body_en: 'Saily''s official Black Friday sale (2026-11-23 to 11-29): enter Sailybf26 at checkout for 20% off the list price on all eSIM plans, covering country, regional and cruise plans plus the Ultra subscription, for new and existing users, one code per order. Prepaid plans can be activated within 180 days of purchase, so you can stock up now: United States 1GB/7 days $3.99 to $3.19, Japan 10GB/30 days $17.99 to $14.39, Europe regional 10GB/30 days $35.99 to $28.79. A plan not activated within 180 days activates automatically and its validity starts then.'
 steps_en:
-- Pick a destination and plan on saily.com or in the app
+- Pick a destination and plan on the offer page or in the app
 - Click Go to checkout, then Got a coupon?
 - Enter Sailybf26, apply it and confirm the price drops by 20% before paying
 - Install the eSIM before you travel and activate it within 180 days

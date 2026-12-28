@@ -46,7 +46,7 @@ start: ''
 end: ''
 conditions: 线上付款需国际卡（VISA实测可过，部分卡被风控）；套餐含荷兰号码可接听收短信，去电去短信需先充值；有效期自首次连网起算、不自动续费；保号须每6个月至少一次付费使用或充值；需eSIM兼容且未锁网手机；无需上传证件；Wi-Fi Calling需荷兰IP、海外不可用；中国漫游收短信免费、发€0.60。
 steps:
-- 在 act.vodafone.nl/prepaid-esim 选 7/14/30 天套餐并付款
+- 在活动页选 7/14/30 天套餐并付款
 - 用确认页或邮件里的激活链接 / 二维码安装 eSIM
 - 需要拨打电话或发短信时先给预付账户充值
 - 每 6 个月做一次付费动作（充值或发一条 €0.15 短信）保号
@@ -58,13 +58,13 @@ verified: true
 draft: false
 title_en: '[Netherlands] Vodafone NL prepaid eSIM: EUR 14, Dutch number, no monthly fee, keep alive every 6 months'
 value_en: From EUR 14 (7 days unlimited data plus a Dutch number)
-highlight_en: 'Buy a prepaid eSIM on act.vodafone.nl: 7 days of unlimited data for EUR 14 (down from EUR 24), 14 days for EUR 24, 30 days for EUR 44, including a Dutch number that can receive SMS. Afterwards there is no monthly fee, and one paid use or top-up every 6 months keeps the number.'
+highlight_en: 'Buy a prepaid eSIM on the offer page: 7 days of unlimited data for EUR 14 (down from EUR 24), 14 days for EUR 24, 30 days for EUR 44, including a Dutch number that can receive SMS. Afterwards there is no monthly fee, and one paid use or top-up every 6 months keeps the number.'
 regions_en: '[NL] A +31 number bought online with no ID; 2GB a day roaming in the EU'
 conditions_en: Pay online with an international card (VISA passes in tests, some cards are blocked); the pack's Dutch number takes calls and texts, while outgoing needs a top-up; validity runs from first connection without auto-renewal; keep it alive with paid use or a top-up every six months; an unlocked eSIM phone; no ID upload; Wi-Fi calling needs a Dutch IP and does not work abroad; incoming texts are free on China roaming, outgoing cost €0.60.
 risk_en: 'The €14 is a promo (list €24) that moves with campaigns; this is a travel data pack, so keeping the number long-term needs separate top-ups under the 6-month rule; texts in mainland China are free but sending costs €0.60, and VoWiFi needs a Dutch IP; foreign cards may be declined.'
-body_en: 'Order at act.vodafone.nl/prepaid-esim and get an activation link or QR code, connect straight away and receive a Dutch number that takes calls and texts; calling or texting out needs a top-up on the prepaid account first. Prices are €14 for seven days of unlimited data (down from €24), €24 for 14 days and €44 for 30, with 25GB a day fair use in the Netherlands and 2GB a day roaming in the EU. Validity starts at the first data connection and ends at 23:59 Dutch time on day 7, 14 or 30 without auto-renewal. Keeping the number depends on the prepaid account: paid use or a top-up keeps the balance and number, only six months with no paid activity starts a restriction period (calls and texts still arrive for two months) before the number closes; texts cost €0.15.'
+body_en: 'Order at the offer page and get an activation link or QR code, connect straight away and receive a Dutch number that takes calls and texts; calling or texting out needs a top-up on the prepaid account first. Prices are €14 for seven days of unlimited data (down from €24), €24 for 14 days and €44 for 30, with 25GB a day fair use in the Netherlands and 2GB a day roaming in the EU. Validity starts at the first data connection and ends at 23:59 Dutch time on day 7, 14 or 30 without auto-renewal. Keeping the number depends on the prepaid account: paid use or a top-up keeps the balance and number, only six months with no paid activity starts a restriction period (calls and texts still arrive for two months) before the number closes; texts cost €0.15.'
 steps_en:
-- Choose the 7, 14 or 30 day bundle on act.vodafone.nl/prepaid-esim and pay
+- Choose the 7, 14 or 30 day bundle on the offer page and pay
 - Install the eSIM from the activation link or QR code on the confirmation page or email
 - Top up the prepaid account before making calls or sending texts
 - Do one paid action every 6 months, such as a top-up or a EUR 0.15 text, to keep the number

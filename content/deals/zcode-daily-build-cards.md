@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 需安装ZCode客户端（3.10以下没有领取入口）；所有登录用户可领，免费账号亦可、无需绑卡；每天19:00发卡、23:00生效、次日09:00清零；领取后须切到Global Building通道并选GLM-5.3-Flash；产品内额度、不能导出为API；并发上限3个任务。
 steps:
-- 从 zcode.z.ai 下载并更新到最新版 ZCode
+- 从活动页下载并更新到最新版 ZCode
 - 登录后点左下角 GLOBAL BUILD 卡片领取当天的卡
 - 等到 23:00 额度自动到账
 - 在模型设置里把通道切到 Global Building、模型选 GLM-5.3-Flash
@@ -37,7 +37,7 @@ conditions_en: Install the ZCode client (no claim entry below 3.10); any signed-
 risk_en: Only covers the ten hours overnight, so nothing in the daytime; the tokens cannot be exported as an API; the wrong channel charges your paid plan; Zhipu publishes no public campaign page, so the card in the client governs and can change at any time; peak hours bring queues and rate limits, so keep important changes on a Git branch.
 body_en: 'Since 27 October ZCode hands out a GLOBAL BUILD card every night: claim it in the client''s bottom-left from 19:00, it takes effect at 23:00 and clears at 09:00 next day (weekend cards carry 500M and last until Monday 09:00), and unclaimed, unused or stacked cards are void. After claiming, switch the channel to Global Building (the Start Plan provider) and the model to GLM-5.3-Flash, or the paid plan''s quota is charged instead. The documentation also gives new users five days of Free Trial Quota after connecting BigModel with 3M GLM-5.3 and 5M GLM-5.3-Flash tokens a day. All of it is in-product credit that cannot become an API key or plug into Cursor or Claude Code.'
 steps_en:
-- Download and update ZCode from zcode.z.ai
+- Download and update ZCode from the offer page
 - Sign in and claim the day's GLOBAL BUILD card in the lower-left corner
 - Wait for the tokens to land at 23:00
 - Switch the model channel to Global Building and pick GLM-5.3-Flash

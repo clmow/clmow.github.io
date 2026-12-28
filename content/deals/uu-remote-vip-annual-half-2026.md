@@ -18,7 +18,7 @@ start: '2026-11-19'
 end: '2026-11-30'
 conditions: 优惠只发给2026-12-01 VIP上线前注册成功的账号，需在客户端「消息中心」领取，端内没入口可找客服登记；年卡一次性付清，五折仅限首年，续费按官方价；4K/144帧/500Mbps/副屏等只在VIP及以上，免费版仍1080P 30帧、约8Mbps。
 steps:
-- 在官网 uuyc.163.com 下载 Windows／macOS 客户端并注册登录（手机号或微信）
+- 在官网见活动链接 下载 Windows／macOS 客户端并注册登录（手机号或微信）
 - 升级到最新版客户端，打开「消息中心」查看 VIP 上线通知与年卡五折券
 - 点领取后按 ¥119 支付 VIP 年卡；不付费则继续用免费版
 - 需要跨境／全球节点时再考虑 SVIP ¥758/年
@@ -36,7 +36,7 @@ conditions_en: Only accounts registered before the 1 December 2026 launch, claim
 risk_en: The 4K and 144fps benefits only matter if you pay; the free tier already covers ordinary office remote control. The voucher lives in the in-app message center, so older clients may not show it. The annual plan is paid in full and the refund policy is not published. Only SVIP has global nodes.
 body_en: 'NetEase UU Remote''s notice of 19 November 2026 launches VIP and SVIP tiers on 1 December while keeping basic remote control free: unlimited connections and hours, no queue and no ads, with 1080p at 30fps. It says accounts registered before launch can claim a half-price annual pass, and NetEase''s V2EX reply puts VIP at ¥119 a year after the discount, about ¥9.9 a month, claimed from the client''s message centre. VIP lists at ¥238 a year (¥30 a month) with 4K, 144fps, 500Mbps, true colour, HDR, wireless second screens and multi-screen control, and SVIP at ¥758 a year (¥98 a month) adds global relay nodes.'
 steps_en:
-- Download the Windows or macOS client from uuyc.163.com and register with a phone number or WeChat
+- Download the Windows or macOS client from the offer page and register with a phone number or WeChat
 - Update to the latest client and open the message center for the VIP launch notice and the half-price voucher
 - Claim it and pay 119 yuan for the VIP annual plan, or keep using the free tier
 - Consider SVIP at 758 yuan a year only if you need global relay nodes

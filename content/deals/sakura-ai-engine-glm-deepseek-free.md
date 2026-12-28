@@ -19,7 +19,7 @@ start: '2026-11-18'
 end: ''
 conditions: 需さくら会员ID、さくらのクラウド项目、电话认证与信用卡登记；每月3,000次是Chat Completions合计；免费层超额是限流429、不自动扣费；公共预览无SLA，可能随时停止或改价；免费层有人数上限。
 steps:
-- 到 ai.sakura.ad.jp 申请「基盤モデル無償プラン」，用日本手机号接电话认证
+- 到活动页申请「基盤モデル無償プラン」，用日本手机号接电话认证
 - 登记信用卡（免费层不扣费），建一个クラウド项目并开通 AI Engine
 - 在请求里把 model 设成 preview/GLM-5.3-Flash 或 preview/DeepSeek-V4.1-Flash-1017
 - 按 OpenAI 兼容格式调 Chat Completions，注意每月 3,000 次的总量
@@ -37,7 +37,7 @@ conditions_en: A Sakura member ID, a Sakura Cloud project, phone verification an
 risk_en: A Japanese number and card make sign-up awkward from abroad; the 3,000 requests are shared across models rather than granted per model; previews have no SLA and historically rotate fast, with Kimi-K2.6 lasting about half a year; exceeding the free plan returns 429; sign-ups are capped
 body_en: Sakura Internet's notice of 18 November 2026 and AI Engine page added two public preview models, GLM-5.3-Flash and DeepSeek-V4.1-Flash-1017, on the Chat Completions endpoint with 3,000 free requests a month on the free plan (shared across both, not 3,000 each), then ¥0.4 per 10,000 input tokens and ¥4.0 per 10,000 output. The free tier also gives 10,000 embeddings calls and 50 each for speech transcription and synthesis. GLM is a 320B-parameter, 18B-active multimodal MoE reading images and video, and DeepSeek is the 1017 revision of its multimodal Flash; both are open-weight and run locally in Japan, keeping data in the country. The previous preview, Kimi-K2.6, retired on 9 November 2026 and was swapped on 18 November.
 steps_en:
-- Apply for the free foundation-model plan at ai.sakura.ad.jp and verify by phone with a Japanese number
+- Apply for the free foundation-model plan at the offer page and verify by phone with a Japanese number
 - Register a card (not charged on the free plan), create a cloud project and enable AI Engine
 - Set the model to preview/GLM-5.3-Flash or preview/DeepSeek-V4.1-Flash-1017 in each request
 - Call Chat Completions in OpenAI-compatible form and watch the 3,000 monthly total

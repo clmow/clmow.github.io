@@ -43,7 +43,7 @@ conditions_en: Open to individuals with a new Ultimate or Preferred Package cheq
 risk_en: 'The $700 needs four months of real payroll or pension deposits, so students and people without Canadian pay do not qualify; the bonus arrives about 7–8 months later; the C$30.95 monthly fee needs C$6,000 in daily balances or C$100,000 overall to waive, or it eats the bonus.'
 body_en: 'Scotiabank''s Cash Bonus Bundle runs from 2026-10-30 to 2027-03-04. Open a new Ultimate or Preferred Package chequing account, set up and receive at least one recurring payroll or pension direct deposit for 4 consecutive months within 60 days, and complete one of: a pre-authorized debit of at least C$50 recurring for 4 months, an online bill payment of at least C$50, or 5 Visa Debit purchases (online or in store outside Canada) for C$700. Add a new RRSP, TFSA or FHSA within 60 days for C$200, and an approved Scotiabank credit card with one purchase for C$100.'
 steps_en:
-- Open an Ultimate or Preferred Package chequing account on scotiabank.com during the offer period
+- Open an Ultimate or Preferred Package chequing account on the offer page during the offer period
 - Set up payroll or pension direct deposits within 60 days and keep them for 4 months, plus one of the pre-authorized debit, bill payment or 5 Visa Debit purchases
 - Within the same 60 days open an RRSP, TFSA or FHSA and apply for an eligible Scotiabank credit card with one purchase
 - Keep the accounts in good standing and wait about 7 months for the $700 and 8 months for the $200 and $100

@@ -24,7 +24,7 @@ start: ''
 end: ''
 conditions: GitHub 账号登录即建号并装 GitHub App 勾仓库；开源 100 万额度要求公开 GitHub 仓库+OSI 许可+项目设 public，自动认定、无需申请；CLI 限 Linux／macOS／Windows Git Bash，CI 里用项目 token；Free 档额度用完当月即停比对、不转欠费。
 steps:
-- 打开 visualci.com，用 GitHub 登录 app.visualci.com/github/install（登录即建账号），勾选要测的仓库
+- 打开活动链接，用 GitHub 打开活动链接），勾选要测的仓库
 - 把 https://mcp.visualci.com/mcp 加进编码 Agent（Claude Code 可 claude mcp add --transport http visualci …）并登录
 - 在项目 Tokens 页建 vci_ 项目 token，存进 CI 的 VISUALCI_TOKEN，在测试步骤后加 visualci upload
 - 第一次 build 自动成为基线；之后有变化时让 Agent 用 get_build、get_snapshot 读 diff，再 review 批准或改码重推
@@ -43,7 +43,7 @@ conditions_en: Signing in with a GitHub account creates the account, then the Gi
 risk_en: 'A new product, with the card requirement unverified; credits burn by change volume, 10 per image diff and 20 per PDF page when building a baseline, so a big suite eats twenty-five thousand at once; once spent, no comparisons until the reset on the 1st.'
 body_en: 'VisualCI is visual and snapshot regression testing built for AI coding agents. The PDFs, browser and mobile screenshots and JSON, HTML or text snapshots your tests produce are compared with an approved baseline, and a change does not fail CI: the build passes, the GitHub check waits, and the coding agent reads the base, head and diff images over MCP, then either approves the change as the new baseline or fixes the code and pushes again. One upload command takes everything your tests emit, and GitHub Actions, CircleCI, GitLab, Jenkins, Buildkite, Bitbucket, TeamCity, Semaphore, Travis CI and others are supported. The Free plan gives 25,000 credits a month, renewed at midnight UTC on the 1st, with a snapshot check at 1 credit, a text diff at 5, an image diff at 10 and a drawn PDF page at 20, and an unchanged group of a run of 500 or more snapshots at 1. Open source projects get another 1,000,000 credits a month per organization. Team is $29 a month for 1,000,000 credits, with packs at $15 per 500,000. The server, the CLI and the fingerprint library are Apache-2.0 and can be self-hosted with Postgres, an S3-compatible bucket and a machine for the renderers. It comes from DocSpring, the PDF form filling API company, whose GitHub organization holds the VisualCI source, and the product itself is still new.'
 steps_en:
-- Open visualci.com and sign in at app.visualci.com/github/install with GitHub, which creates the account, then pick the repositories to test
+- Open the offer link and sign in at the offer page with GitHub, which creates the account, then pick the repositories to test
 - Add https://mcp.visualci.com/mcp to your coding agent and sign in
 - Create a vci_ project token on the project's Tokens tab, save it as VISUALCI_TOKEN in CI and add visualci upload after your tests
 - The first build becomes the baseline automatically; when something changes, have the agent read the diff with get_build and get_snapshot, then approve it or fix the code

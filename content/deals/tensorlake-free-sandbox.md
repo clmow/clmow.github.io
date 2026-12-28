@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 'Free 档 $0、无期限：同时只能跑 1 个沙箱，规格 1 vCPU / 1 GB 内存 / 10 GB 盘，单次会话最长 2 小时，会话次数不限，数据留存 7 天；要并发或更大规格就买 $5 起的预付费 credits（$0.01/CU，最高 100 并发）。'
 steps:
-- 在 tensorlake.ai 注册并拿到 API key
+- 在活动页注册并拿到 API key
 - 用官方 SDK 起沙箱，跑 agent 的代码或任务
 - 单次任务控制在 2 小时内，跑完就销毁
 - 需要并发或更大内存时买预付费 credits
@@ -46,7 +46,7 @@ conditions_en: 'The Free plan is $0 with no time limit: one sandbox at a time at
 risk_en: 'The free tier runs one sandbox at a time with a 2-hour session cap, so long jobs have to be split and resumed; data is kept 7 days and is not storage; the 1 vCPU and 1 GB size will not carry heavy work; any concurrency at all needs paid credits.'
 body_en: 'Tensorlake runs agent sandboxes on Firecracker microVMs, and its free plan is a permanent $0 tier rather than a trial: one sandbox at a time with 1 vCPU, 1 GB of RAM and 10 GB of disk, sessions of up to two hours, unlimited sessions and 7-day retention. That is enough to run an agent that writes and executes code, or to try the API before committing, as long as each job fits in a two-hour window and the 1 GB of memory. Prepaid usage credits start at $5 and cost $0.01 per CU, lifting the limits to 100 concurrent sandboxes and up to 16 vCPU with 24-hour sessions, with no postpaid overage. The service is SOC 2 Type II audited and encrypts storage.'
 steps_en:
-- Sign up at tensorlake.ai and take an API key
+- Sign up at the offer page and take an API key
 - Start a sandbox through the official SDK and run the agent code or job
 - Keep each job inside the 2-hour session window and destroy the sandbox when done
 - Buy prepaid credits when you need concurrency or a larger size

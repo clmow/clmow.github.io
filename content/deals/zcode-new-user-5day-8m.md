@@ -24,7 +24,7 @@ start: ''
 end: ''
 conditions: 仅限新用户、仅在首次连接账号后5天内；每日额度当天刷新，不能把5天总量一次用完；额度只在ZCode客户端内可用，接自己API Key不享受；5天后自动失效、不会自动扣费；官方未公布活动总截止日。
 steps:
-- 到 zcode.z.ai 下载客户端（Mac / Windows / Linux）并登录
+- 到活动页下载客户端（Mac / Windows / Linux）并登录
 - 首次启动欢迎页选「连接 BigModel」（国内）或「连接 Z.ai」（海外）完成授权
 - 开始使用即进入 5 天体验，在供应商页面查看今日余额与消耗
 - 5 天内把想试的任务跑完，到期前再决定是否买编程套餐
@@ -42,7 +42,7 @@ conditions_en: New users only, within five days of first connecting; daily quota
 risk_en: Five days is short and setting up a project can eat half of it; the documentation gives no end date, so the offer can change at any time; the quota cannot leave the client or be used with other tools; do not confuse it with the nightly token giveaway.
 body_en: 'Zhipu''s coding client for GLM-5.3 documents a free trial allowance: a new user who downloads the client and connects a BigModel account gets 8 million tokens a day for five days from first use, split into separate quotas of 3 million GLM-5.3 and 5 million GLM-5.3-Flash, each refreshing daily, about 40 million in total. Overseas users connecting a Z.ai account get the same daily flagship allowance through the same flow; the documentation says no payment is required, with no card and no mention of real-name checks. It is separate from the nightly card giveaway.'
 steps_en:
-- Download the ZCode client from zcode.z.ai (Mac, Windows or Linux) and sign in
+- Download the ZCode client from the offer page (Mac, Windows or Linux) and sign in
 - On the first-run welcome page connect BigModel in China or Z.ai elsewhere and authorise
 - Start using it to enter the five-day trial and watch today's balance and usage on the provider page
 - Finish the tasks you want to try within five days, then decide about a coding subscription

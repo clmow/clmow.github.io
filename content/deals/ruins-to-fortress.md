@@ -28,7 +28,7 @@ end: '2026-12-13'
 conditions: 要一个免费 Steam 账号；在商店页点「Add to Library」即入库，不结账、不绑卡。截止口径有两套官方说法：12 月 9 日的公告写「Free until 13 December 2026. On 14 December Steam switches Ruins to Fortress to paid」，商店页「关于本游戏」又写「Free until 1.0 on 15 December 2026. Played before 1.0? It stays free for you.」——一个说 12-13 截止、一个说免费到 12-15 的 1.0，且后者把条件写成「1.0 前玩过」。最稳的做法是两手都做：12-13 前领进库，并且启动一次。之后 12-15 出 1.0，售价 $6.99；只列 Windows 与 Linux，Linux 要求页写明不支持 Steam Deck。
 steps:
 - 登录或注册 Steam 账号（免费）
-- 打开 store.steampowered.com/app/2585860 商店页
+- 打开活动链接，商店页
 - 确认按钮是「Add to Library / 添加到库」而不是价格，点它
 - 领进库后启动一次游戏；12-13 前完成，之后随时下载
 risk: '截止口径自相矛盾：公告说 12-13 前领、12-14 起收费，商店页仍写免费到 12-15 的 1.0；想稳就在 12-13 前领进库并启动一次；1.0 后标价 $6.99；DLC 只是外观。'
@@ -47,7 +47,7 @@ risk_en: 'The official deadlines contradict each other: the announcement says cl
 body_en: 'Ruins To Fortress is a survival crafting game: you land on a post-apocalyptic island, gather, craft and grow a shack into a fortress, then hold it against players and bots that raid the way you do, alone or in co-op, PvE, PvP or deathmatch. NimbleBeasts, the two-person studio behind it, has kept it free through Early Access since 13 December 2024, and the two official places now say different things about the end. The announcement of 9 December reads "Free until 13 December 2026. On 14 December Steam switches Ruins to Fortress to paid, and 1.0 follows on 15 December at $6.99. Claim it before the switch and it stays in your library, free, for good." About This Game on the store page still reads "Free until 1.0 on 15 December 2026. Played before 1.0? It stays free for you." and adds that everyone who played before 1.0 keeps it free. With both statements official, claim the game into your library and launch it once before 13 December, which satisfies either reading. The $4.99 Survivor''s Pack is cosmetic only, and 1.0 is where the studio adds two larger features it has not yet shown.'
 steps_en:
 - Sign in to a Steam account, or create one for free
-- Open the store page at store.steampowered.com/app/2585860
+- Open the store page at the offer page
 - Check that the button reads Add to Library rather than a price, and press it
 - The game lands in your library; launch it once before 13 December and it can be installed at any time afterwards
 source_en: 'Steam store page and the developers'' announcements (read 11 December 2026: "Free until 13 December 2026. On 14 December Steam switches Ruins to Fortress to paid, and 1.0 follows on 15 December at $6.99. Claim it before the switch and it stays in your library, free, for good."; the 0.9.3 post reads "Play before 1.0 and it stays free for you."; the posts describe "an indie team of just 2 people"; the same page''s About This Game section reads "Free until 1.0 on 15 December 2026. Played before 1.0? It stays free for you." and "Everyone who played before 1.0 keeps it free.") + the Steam appdetails endpoint read the same day (appid 2585860: is_free true, no price_overview, type game, developer and publisher NimbleBeasts, Early Access since 13 December 2024, Windows and Linux, Linux requirements read Ubuntu or equivalent (No Steamdeck), rated 16 in Germany and 14 in Brazil, content notes describe pixel-art blood and unclothed characters without visible genitalia) + the same endpoint for the DLC (appid 3103100 Survivor''s Pack: $4.99, not free, described as looks only)'

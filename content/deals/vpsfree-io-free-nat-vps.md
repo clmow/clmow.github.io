@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 邮箱注册并验证，免绑卡、免KYC；每10天做一次赞助步骤续期，否则服务器到期消失；禁止端口扫描、攻击、挖矿等滥用，违规直接封号。
 steps:
-- 到 vpsfree.io 用邮箱注册并收验证邮件
+- 到活动页用邮箱注册并收验证邮件
 - 在控制台选免费192MB NAT VPS，选阿姆斯特丹或法兰克福开机
 - 用给的IP与20个NAT端口里的SSH端口登录（root可用密码或ED25519公钥）
 - 到期前回到面板做一次赞助步骤续期，或付$0.29跳过
@@ -34,9 +34,9 @@ highlight_en: 'A Dutch LXC box you sign up for with an email and no card or KYC:
 regions_en: '[Global] Sign-up with any email; servers only in Amsterdam and Frankfurt'
 conditions_en: Register and confirm an email address; no card and no KYC. Complete the sponsor step every 10 days to renew, or the server expires. Port scanning, attacks, mining and other abuse get the account closed.
 risk_en: Shared NAT IPv4 with only 20 ports and no IPv6, so anything needing full fixed ports will not work. A new platform with no SLA and no support, so keep nothing important on it. The renewal step sends you through an ad page. Only two European locations.
-body_en: 'The free tier at VPSFree.io is a small LXC server in Amsterdam: 1 vCPU at 30% (EPYC 7402P), 192MB of RAM plus 64MB swap, 3GB of NVMe, a 30Mbit port and 100GB of monthly traffic, with L3/L4 DDoS protection. You get root over SSH (port 20000 in the example), Ubuntu 24.04 or Debian 12, Docker and Nginx, and a `vpsfree` menu once logged in. Networking is a shared IPv4 NAT with only 20 ports, and the free plan has no IPv6; the site showed 38 free slots when checked. Sign-up is email only, with no card and no KYC. A short sponsor step every 10 days renews it for free, or $0.29 per 30 days skips the ads. No support and no SLA on the free plan.'
+body_en: 'The free tier at the offer page is a small LXC server in Amsterdam: 1 vCPU at 30% (EPYC 7402P), 192MB of RAM plus 64MB swap, 3GB of NVMe, a 30Mbit port and 100GB of monthly traffic, with L3/L4 DDoS protection. You get root over SSH (port 20000 in the example), Ubuntu 24.04 or Debian 12, Docker and Nginx, and a `vpsfree` menu once logged in. Networking is a shared IPv4 NAT with only 20 ports, and the free plan has no IPv6; the site showed 38 free slots when checked. Sign-up is email only, with no card and no KYC. A short sponsor step every 10 days renews it for free, or $0.29 per 30 days skips the ads. No support and no SLA on the free plan.'
 steps_en:
-- Register at vpsfree.io with an email and confirm the message
+- Register at the offer page with an email and confirm the message
 - In the console pick the free 192MB NAT VPS and start it in Amsterdam or Frankfurt
 - Log in with root over SSH on the IP and one of the 20 NAT ports (password or your own ED25519 key)
 - Return to the panel before expiry to renew through the sponsor step, or pay $0.29 to skip it

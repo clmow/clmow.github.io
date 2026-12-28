@@ -18,7 +18,7 @@ start: '2026-11-16'
 end: '2026-11-30'
 conditions: 需下载WorkBuddy客户端并注册登录；限免只在客户端内生效，额度不能导出成API Key；每日免费额度用尽后转积分；不适用于生图/生视频等切换后的多模态模型。
 steps:
-- 打开 workbuddy.cn（或国际版 workbuddy.ai）下载客户端并注册登录
+- 打开活动链接下载客户端并注册登录
 - 在模型列表里把模型切到 Hy4 flash（带「限时免费」标记）
 - 11/30 23:59 前正常对话、读材料、做 PPT、写前端都不扣积分
 - 额度用完想继续用，注意页面提示的重置时间；要站外 API 调用请走腾讯云 TokenHub 或 OpenCode hy4-flash-free
@@ -36,7 +36,7 @@ conditions_en: Download and sign into the WorkBuddy client; the exemption applie
 risk_en: The exact daily allowance is shown in the client and is not unlimited; peak hours queue; the quota cannot be used from Claude Code or Cursor; billing returns to credits after Nov 30.
 body_en: 'Tencent''s Hunyuan Hy4 flash launched on 16 November 2026 with same-day support in both WorkBuddy editions, free to use from 16 to 23:59 Beijing time on 30 November: the model list marks Hy4 flash free at a 0.00 multiplier, so conversations cost no credits during the period. Hy4 flash has 224B total parameters including 64B EnGram and 12B active, understands images and offers about 300K to 1M of context in the client, per the app. The free allowance arrives daily and resets the same day, after which credits are charged, and image or video generation switches to other multimodal models billed as usual. The same announcement notes that the released Hy4''s free period has ended and Hy3 has left the model list.'
 steps_en:
-- Download the client from workbuddy.cn (or workbuddy.ai) and register
+- Download the client from the offer page  and register
 - Switch the model picker to Hy4 flash (marked limited-time free)
 - Chat, read documents, build slides or simple front-end code without spending credits until 23:59 Nov 30
 - For API access outside the client, use Tencent Cloud TokenHub or OpenCode's hy4-flash-free tier

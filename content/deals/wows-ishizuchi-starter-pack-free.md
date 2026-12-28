@@ -29,7 +29,7 @@ end_time: '02:00'
 conditions: 需 Steam 账号，先把免费的《World of Warships》基础游戏入库；商店页显示 Free / $0.00 时点「添加至账号」；每账号限领一次；韩国区商店未上架该包。
 steps:
 - 登录 Steam，把免费的《World of Warships》加入游戏库
-- 打开 store.steampowered.com/app/844890/，确认价格显示 Free
+- 打开活动链接，确认价格显示 Free
 - 点「添加至账号」免费入库，无需付款信息
 - 进游戏在港口查收 Ishizuchi、6 技能点舰长与涂装
 risk: 官方只写「before Dec 25 @ 10:00am」，是太平洋时间（18:00 UTC、新加坡 12/26 02:00），按当地 25 日整天算会漏；韩国区未上架；已拥有 Ishizuchi 或重复领取不补偿；SteamDB 显示该促销包禁用交易卡；限期结束后恢复 $24.20。
@@ -46,7 +46,7 @@ risk_en: 'The page only says "before Dec 25 @ 10:00am" Pacific (18:00 UTC, 02:00
 body_en: 'Ishizuchi is a Tier IV Japanese premium battleship, and the pack adds the ship with a 6-point commander and a Port slot, Main Armaments Mod I, Damage Control System Mod I, three Asian Lantern permanent camouflages, and 15 each of Commander XP +100%, Credits +20%, Ship XP +100% and Free XP +300% bonuses. It is a Steam DLC, so the free World of Warships base game has to be in your library first; one claim per account, with no compensation if you already have the ship.'
 steps_en:
 - Add the free World of Warships base game to your Steam library
-- Open store.steampowered.com/app/844890/ and check the price shows Free
+- Open the offer link and check the price shows Free
 - Press Add to Account to claim it free, with no payment details
 - Launch the game and find Ishizuchi, the 6-point commander and the camouflages in port
 source_en: 'Steam store page read 2026-12-08: the title reads "Save 100% on World of Warships — Starter Pack: Ishizuchi", the page states "Free to keep when you get it before Dec 25 @ 10:00am", the purchase options list "Limited Free Promotional Package - Dec 2026" at $0.00 next to "$24.20", and it is marked as requiring the World of Warships base game; SteamDB package 1919031 records ExpiryTime 2026-12-25 18:00 UTC and no price in South Korea; the Steam community announcement of 2026-12-03 covers the same giveaway'

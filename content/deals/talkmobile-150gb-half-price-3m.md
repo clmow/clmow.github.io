@@ -27,7 +27,7 @@ start: ''
 end: ''
 conditions: 英国地址与英国银行卡；新开12个月SIM-only合约，需通过信用检查；半价仅前3个月，2027-02-20起按£9.95（100GB）/£11.95（150GB）计费；中途解约需付剩余月费；EU漫游47国、流量5GB公平使用上限。
 steps:
-- 打开 talkmobile.co.uk 的 SIM-only 页面，选 12 个月合约的 150GB（或 100GB）档
+- 打开活动链接， SIM-only 页面，选 12 个月合约的 150GB（或 100GB）档
 - 填写英国地址与支付信息，通过信用检查
 - 收到 eSIM 二维码或实体 SIM 后激活使用
 - 前 3 个月按 £5.97 计费，2027-02-20 起恢复 £11.95
@@ -45,7 +45,7 @@ conditions_en: UK address and bank card; a new 12-month SIM-only contract passin
 risk_en: It is a 12-month contract, so leaving early means paying the remaining months; the half price only covers three months and the standard price is ordinary; a UK address, UK card and credit history are required, so overseas users cannot sign up; EU roaming data is capped at 5GB under fair use.
 body_en: 'Vodafone-owned Talkmobile''s SIM-only plans: 150GB on a 12-month contract costs £5.97 for the first three months, then £11.95 (the page says from 20 February 2027), and 100GB costs £4.98 then £9.95. Both include unlimited calls and texts, support eSIM, roam in 47 EU countries on local allowances (5GB fair use) and switch automatically between Vodafone and Three. Over three months that saves £17.94 on 150GB or £14.91 on 100GB, suiting a short UK stay or heavy data use.'
 steps_en:
-- Open the SIM-only page on talkmobile.co.uk and choose the 12-month 150GB (or 100GB) plan
+- Open the SIM-only page on the offer page and choose the 12-month 150GB (or 100GB) plan
 - Enter a UK address and payment details and pass the credit check
 - Activate the eSIM QR code or the physical SIM
 - Pay £5.97 for three months, then £11.95 from 20 February 2027

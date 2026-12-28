@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 注册 Viktor 账号即可（免费档不绑卡）；要发挥全部能力需授权自己的代码仓库与 Slack/Teams/Discord；$100 是 credits 上限，官方未写明新账号实际到账数与发放规则。
 steps:
-- 到 viktor.com/code 注册免费账号，确认账户里有 credits 且未绑卡
+- 到活动页注册免费账号，确认账户里有 credits 且未绑卡
 - 连上 GitHub/GitLab/Bitbucket 仓库与 Slack/Teams/Discord
 - 先派一个几小时量级的明确任务（例如补测试、改定价页），看 PR 质量再决定是否付费
 - 留意 credits 消耗，免费额度用完即转 Team 付费
@@ -36,7 +36,7 @@ conditions_en: Just register (no card on the free plan); full use needs access t
 risk_en: The site says "up to $100" but not what a new account actually gets or any conditions; credits burn per task (100-300 for simple tasks), so big jobs use them fast; the agent writes to your repositories and opens pull requests, so start with a small repo; Slack/Teams integrations are limited by the permissions you grant.
 body_en: 'Viktor is a coding agent that knows your company''s context: connect a GitHub, GitLab or Bitbucket repo plus Slack, Teams or Discord and your support or billing data, give it a business outcome, and it splits the work into technical and non-technical tasks, opens pull requests, writes the customer-facing notes and hands them back for review. The official pricing page says the Free plan is $0 a month with up to $100 in credits at sign-up, no credit card and no sales call, every feature and integration unlocked, and free credits that never expire; the Team plan is $100 a month for 40,000 credits. Viktor''s own guide puts a simple task at 100-300 credits.'
 steps_en:
-- Register a free account at viktor.com/code and confirm the credit balance with no card attached
+- Register a free account at the offer page and confirm the credit balance with no card attached
 - Connect GitHub/GitLab/Bitbucket and your Slack, Teams or Discord workspace
 - Start with a clearly scoped task of a few hours (tests, a pricing page change) and judge the pull request
 - Watch credit burn - once the free credits are gone it moves to the paid Team plan

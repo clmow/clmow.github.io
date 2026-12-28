@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 年付一次性付款；库存与机房按批次变动、卖完即止；老用户续费同价但仅限同套餐；需国际线路可用、无备案需求的场景。
 steps:
-- 打开 racknerd.com/BlackFriday/ 选 1 GB 或 2.5 GB 档
+- 打开活动链接，选 1 GB 或 2.5 GB 档
 - 下单时选机房（洛杉矶 DC03 / 圣何塞等），确认 $15.98/年
 - 付款后用邮件里的 root 密码登录，先跑一遍系统更新
 - 需要流量翻倍就在工单里申请（NodeSeek 有 DP）
@@ -36,7 +36,7 @@ conditions_en: Annual billing paid up front; stock and datacentres vary by batch
 risk_en: Cheap annual boxes are oversold, so neighbours can slow heavy workloads; international routing is unstable at peak, so anyone needing CN2 should look elsewhere; stock sells out between batches, so confirm the location and spec before paying.
 body_en: 'The 2026 Black Friday page lists five KVM VPS tiers: 1GB/20GB SSD/3TB at $15.98 a year, 2.5GB/30GB/6TB at $27.98, 4GB/60GB/10TB at $47.98, 6GB/85GB/15TB at $74.98 and 8GB/140GB/20TB at $94.98, all on 1Gbps with a dedicated IPv4, full root and custom ISOs. The FAQ calls these specials lifetime recurring at the same renewal price, adds a Clientexec licence (retail $16.95 a month) and notes the control panel''s one-click AdminBolt, Ollama, AnythingLLM, LibreChat and n8n images. On 20 November RackNerd posted to NodeSeek that hardware shortages rule out any Black Friday flash sale this year, so these are the year''s lowest prices with tight stock; replies complain that $15.98 is dearer than past years. Checked 2026-12-01: the same page also lists Dallas shared hosting (Shared-35GB $9.49/yr, 90GB $21.99, 200GB $49.88, AdminBolt panel, no root or Docker), collected as a separate entry.'
 steps_en:
-- Open racknerd.com/BlackFriday/ and pick the 1 GB or 2.5 GB tier
+- Open the offer link and pick the 1 GB or 2.5 GB tier
 - Choose a location at checkout (Los Angeles DC03, San Jose and others) and confirm $15.98 a year
 - Log in with the root password from the email and run a system update first
 - Open a ticket to ask for doubled bandwidth, as NodeSeek reports

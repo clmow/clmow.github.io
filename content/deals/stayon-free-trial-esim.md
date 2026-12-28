@@ -29,7 +29,7 @@ start: ''
 end: '2026-12-07'
 conditions: 原活动限无 StayOn 付费记录的新客（常规邮箱，临时邮箱不算）；eSIM 兼容且未锁网手机＋App；一人一机一张、每日限量；纯流量无号码；不含中国大陆。现已下架：免费试用入口只剩跳转到购买页，新客不再能领。
 steps:
-- （以下为下架前的流程，仅作查档）在 getstayon.com 免费试用页选目的地并留邮箱，收邮件里的链接
+- （以下为下架前的流程，仅作查档）在活动页免费试用页选目的地并留邮箱，收邮件里的链接
 - 手机上打开链接（电脑上就扫页面二维码），装 StayOn App
 - 用同一邮箱登录，点 Get free eSIM；App 会校验一次设备
 - 按提示安装 eSIM，出发前用 Wi-Fi 装好；落地首次连网才开始7天计时
@@ -47,7 +47,7 @@ conditions_en: 'The old trial was for new customers with no StayOn purchase (a r
 risk_en: 'The offer is gone, so do not follow old posts: the trial page now redirects to the /en/esim shop with no trial entry; no closure date was announced, so it is archived as of the day before the last check (2026-12-07); the only route now is a paid plan from €2.99.'
 body_en: 'StayOn used to give customers with no paid purchase one free eSIM: 500MB for 7 days, or 1GB for 7 days in Turkey, data only with no number, no card and no subscription; it simply stopped, with nothing charged. Claiming meant picking a destination on the website, installing the app and signing in with the same email, with the 7 days starting at the first connection in the destination. As of 8 December 2026 the free-trial page redirects to the ordinary eSIM purchase page, the final page carries nothing free, and the trial is gone; paid plans from €2.99 can go onto the same eSIM.'
 steps_en:
-- (The pre-shutdown flow, kept for reference) Pick a destination on getstayon.com's free-trial page and enter an email to get the link
+- (The pre-shutdown flow, kept for reference) Pick a destination on the offer page's free-trial page and enter an email to get the link
 - Open the link on your phone and install the StayOn app
 - Sign in with the same email and tap Get free eSIM
 - Install the eSIM over Wi-Fi before the trip; the 7 days started at the first connection in the destination

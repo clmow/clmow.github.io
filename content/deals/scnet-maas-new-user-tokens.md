@@ -18,7 +18,7 @@ start: '2026-08-13'
 end: '2026-12-31'
 conditions: 仅2026-08-13至12-31期间首次注册的新用户；需手机号注册并实名；赠送Token到账起30天内有效、不结转；同一自然人多个账号按合并判定，重复领取算违规；¥0.1秒杀每天10:00开抢、库存有限。
 steps:
-- 手机号注册并登录 scnet.cn（活动期内首次注册才算新客）
+- 手机号注册并打开活动链接（活动期内首次注册才算新客）
 - 进「MaaS 特惠专场」活动页，先领「新客尝鲜」1000 万 Token 量包
 - 每天 10:00 可再抢 ¥0.1 的 5000 万 Token 量包
 - 控制台 → 模型服务 → API Key 管理创建 Key（只显示一次）
@@ -37,7 +37,7 @@ conditions_en: First-time registrations between 13 August and 31 December 2026; 
 risk_en: The welcome tokens expire after 30 days, so claim them when you will use them; the model granted can change with supply; when gifted tokens run out the platform charges your cash balance without a prompt, so be careful if you have topped up; the daily ¥0.1 stock is limited.
 body_en: 'The National Supercomputing Internet''s MaaS sale, with its third phase extended to 31 December 2026, gives new users a 10M-token starter pack from the campaign page, shown on GLM-5.3-Flash with 1024K context, credited instantly and valid 30 days, once per account first come. A first-order offer opens at 10:00 daily for ¥0.1 packs: 50M DeepSeek-V4.1-Flash-1017 tokens (list ¥20.50), 50M GLM-5.3-Flash (¥17.00), 20M DeepSeek-V4.1-Flash or 10M Qwen3.8-Flash, one purchase per account in total. The API is OpenAI-compatible at api.scnet.cn/api/llm/v1 and Anthropic-compatible, working with Claude Code, Cursor, Cline, RooCode, OpenCode, Codex and OpenClaw.'
 steps_en:
-- Register and sign in at scnet.cn with a phone number (first registration during the campaign)
+- Register and sign in at the offer page with a phone number (first registration during the campaign)
 - Open the MaaS campaign page and claim the 10M-token welcome pack
 - Optionally grab a ¥0.1 50M-token pack at 10:00 each day
 - Create an API key under Console → Model Service → API Key management (shown once)

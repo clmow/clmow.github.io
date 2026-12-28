@@ -24,7 +24,7 @@ start: ''
 end: ''
 conditions: 要在读学生身份，用学校邮箱（.edu 一类）申请并提交在读证明，审核通过才发放；额度最高 $200，不是人人都满额，以审核结果为准；额度 12 个月有效，过期作废；页面未写活动截止日。
 steps:
-- 打开 wiro.ai/student，点申请，填学校邮箱
+- 打开活动链接，点申请，填学校邮箱
 - 按提示提交在读证明，等审核通过
 - 审核通过后额度进账户，在 Studio 或 API 里直接花
 - 需要接自己项目时，把 base URL 换成 llm.wiro.ai/v1，沿用 OpenAI SDK
@@ -41,7 +41,7 @@ regions_en: '[Global] No regional limits stated; whether your school email recei
 conditions_en: You must be an enrolled student and apply with a school-issued email plus proof of enrolment; credits are granted after review, up to $200 rather than a flat $200, and are valid for 12 months. The page publishes no end date.
 risk_en: The page says "up to $200" and the actual grant follows the review, so a full $200 is not guaranteed; credits expire after 12 months and are not paid out; a school-issued email and proof of enrolment are required and a personal address alone will not do; no deadline is published.
 steps_en:
-- Open wiro.ai/student and apply with your school email
+- Open the offer link and apply with your school email
 - Submit proof of enrolment and wait for approval
 - Spend the credits in Studio or through the API once approved
 - To use them in your own project, point the base URL at llm.wiro.ai/v1 with the OpenAI SDK

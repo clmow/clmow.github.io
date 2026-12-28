@@ -24,7 +24,7 @@ start: ''
 end: '2026-12-30'
 conditions: 需 SSN/ITIN 与美国地址；12/30 前经官方页面开户；90 天内 2 笔以上工资/政府福利直存；90 天内注册网银/App；现有客户或 12 个月内拿过 U.S. Bank 个人开户奖的不可重复；纽约、佛州等无网点州需已有关系。
 steps:
-- 在 usbank.com 的 Smartly Checking 页面点 Apply 开户，最低存入 $25
+- 在活动页的 Smartly Checking 页面点 Apply 开户，最低存入 $25
 - 90 天内把工资或政府福利直存改到该账户，累计 2 笔以上
 - 同期注册 U.S. Bank 网银或 App
 - 达标后奖金在完成当月结束后的 60 天内入账，按 1099-INT 报税
@@ -42,7 +42,7 @@ conditions_en: An SSN or ITIN and a US address are required; apply through the o
 risk_en: The $250/$350/$450 tiers need two or more payroll or government-benefit deposits within 90 days, and other ACH transfers, Zelle and P2P payments do not count; a lower total only earns the lower tier; the $12 monthly fee needs a balance, deposits or an age group to waive; states without a branch need an existing relationship; the bonus is taxable interest.
 body_en: 'U.S. Bank''s personal checking bonus: apply for Smartly Checking through the official page by 30 December 2026 with at least $25, then make two or more qualifying direct deposits (payroll or government benefits via ACH) within 90 days totalling $2,000-4,999.99 for $250, $5,000-7,999.99 for $350 or $8,000+ for $450, and enrol in online banking or the app within 90 days. The $12 monthly fee is waived for the first two statements, then waived by a $1,500 average balance, $1,500 in monthly direct deposits, age 13-24 or 65+, military service or another qualifying group. The bonus is reported as interest on a 1099-INT.'
 steps_en:
-- Apply on the Smartly Checking page at usbank.com and deposit at least $25
+- Apply on the Smartly Checking page at the offer page and deposit at least $25
 - Move payroll or government benefits into the account within 90 days for two or more deposits
 - Enrol in U.S. Bank online banking or the app in the same window
 - The bonus lands within 60 days after the month you qualify and is reported on a 1099-INT

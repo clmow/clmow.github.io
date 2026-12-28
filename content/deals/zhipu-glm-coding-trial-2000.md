@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 从未订阅过 GLM Coding Plan 的账号；每人限领一次；领取后 7 天内有效，积分到期作废；只能配 Coding Plan 支持的工具，标准 API 不可用；不可提现、转赠、兑换。
 steps:
-- 登录 bigmodel.cn，打开活动页点「立即领取」
+- 打开活动链接，打开活动页点「立即领取」
 - 到「个人套餐-套餐概览」创建 API Key
 - 选一个支持的工具（Claude Code / Codex / Cursor / ZCode 等），按官方配置文档填入 API Key
 - 在「个人套餐-用量统计」看积分消耗，7 天内用完
@@ -43,7 +43,7 @@ conditions_en: Never subscribed to GLM Coding Plan; once per person; 7 days from
 risk_en: The page only says limited time, so it can end any day; 2,000 credits vanish quickly in heavy tools like Claude Code; the credits only work through the Coding Plan channel and fail against the ordinary API; they expire instead of accumulating.
 body_en: 'Zhipu''s BigModel campaign page gives a Coding Plan trial card: 2,000 experience credits, active immediately, valid until the seventh day after claiming, with unused credits expiring then. It is limited to accounts that have never subscribed to GLM Coding Plan, once per person, and the page only says the offer is for a limited time. The credits may only be used in tools and models the plan supports — Zhipu lists ZCode, AutoClaw, Claude Code, Codex, WorkBuddy, TraeWork, CodeBuddy, TraeCode, Cursor and OpenClaw — and cannot be used for standard API calls, cashed out, transferred or exchanged. To use them, create an API key under Personal plan > Plan overview, then paste it into the config docs of the tool you picked.'
 steps_en:
-- Sign in at bigmodel.cn and press claim on the campaign page
+- Sign in at the offer page and press claim on the campaign page
 - Create an API key under Personal plan > Plan overview
 - Pick a supported tool (Claude Code, Codex, Cursor, ZCode and so on) and paste the key into its official config
 - Watch usage under Personal plan > Usage statistics and spend the credits within 7 days

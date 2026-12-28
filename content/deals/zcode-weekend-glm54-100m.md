@@ -18,7 +18,7 @@ start: '2026-12-04'
 end: '2026-12-07'
 conditions: 装最新版 ZCode 客户端并登录；一号领一次、数量有限（大量用户反馈领不到）；额度只在客户端内用；领取后须切到 Start Plan 才走赠送额度。
 steps:
-- 从 zcode.z.ai 下载或更新到最新版 ZCode
+- 从活动页下载或更新到最新版 ZCode
 - 登录后在弹窗点领取本周末的 token
 - 生效后把 provider 切到 Start Plan、模型选 GLM-5.4
 - 12/7 09:00（新加坡）前用完，剩的作废
@@ -36,7 +36,7 @@ conditions_en: Latest ZCode client and a signed-in account; one claim per accoun
 risk_en: The window is very short and unused tokens vanish after 09:00 SGT on 7 December; the announcement says while supplies last and most community reports found no pop-up; tokens cannot leave the client, and the wrong channel charges the paid plan.
 body_en: ZCode announced on 4 December that each account can claim 100 million GLM-5.4 tokens this weekend, starting 11:00 UTC while supplies last. They go live at 15:00 UTC on 4 December and work until 01:00 UTC on 7 December, which is 09:00 Singapore time, and anything left expires. Update the client, sign in, claim from the pop-up, then switch the provider to Start Plan and pick GLM-5.4. The tokens only work inside the ZCode client and cannot be exported as an API key; it is one claim per account, consumable tokens rather than a quota reset.
 steps_en:
-- Download or update ZCode from zcode.z.ai
+- Download or update ZCode from the offer page
 - Sign in and claim the weekend tokens from the pop-up
 - Switch the provider to Start Plan and pick GLM-5.4
 - Use them up before 09:00 SGT on 7 December

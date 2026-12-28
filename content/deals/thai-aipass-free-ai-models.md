@@ -20,7 +20,7 @@ end: '2027-08-31'
 conditions: 仅泰国国籍、登记日年满15岁；需ThaID/ทางรัฐ App实名，本人登记不可代领；名额500万；项目期免费；11-30前登记才有头30天最高等级，之后需每月≥100学习积分；模型按平台额度调用，不是各家官方账号。
 steps:
 - 在手机装好 ThaID 或 ทางรัฐ App 并完成实名
-- 用 Google / Microsoft / Apple 邮箱在 aipass.go.th 或 AiPASS App 建号
+- 用 Google / Microsoft / Apple 邮箱在活动页或 AiPASS App 建号
 - 同意使用条款与 PDPA，用 ThaID 完成身份核验
 - 填个人资料后开始用；11 月 30 日前登记可享头 30 天最高等级
 risk: 需要泰国身份证与 ThaID 实名，外国人、游客、在泰工作的中国人都参加不了；名额 5,000,000 先到先得；头 30 天最高等级之后要靠学习积分维持；模型是在平台内调用而非各家官方账号；官方模型清单与媒体宣传有出入，以官网为准。
@@ -34,10 +34,10 @@ highlight_en: 'Thailand''s Ministry of Digital Economy and Society runs AiPASS: 
 regions_en: '[Thailand] Thai citizens 15+ with ThaID verification; 5 million places'
 conditions_en: Thai citizens only, 15+ on the registration date; verify in the ThaID or ทางรัฐ app yourself, as nobody can register for you; 5 million places; free for the project period; the top first 30 days need registration by 30 November, then 100+ learning points a month; models run on platform quota rather than as official vendor accounts.
 risk_en: Requires a Thai national ID and ThaID verification, so foreigners, tourists and Chinese nationals working in Thailand cannot join; 5,000,000 places are first come first served; the top-tier first 30 days must then be maintained with learning points; the models are platform calls rather than official vendor accounts; the official model list differs from media reports, so trust the site.
-body_en: 'A nationwide AI access programme run by BDE under Thailand''s Ministry of Digital Economy and Society, at aipass.go.th and its app, free from 31 August 2026 to 31 August 2027 for 5 million Thai citizens aged 15 and over. Sign-up needs the ThaID (or ทางรัฐ) app, a Google, Microsoft or Apple email and a connected device: create the account with an email, accept the terms and PDPA, verify with ThaID, then fill in the profile. The official model list is Alibaba Cloud, DeepSeek, Meta AI, MiniMax, Mistral AI, Moonshot AI, Pathumma ThaiLLM, SpaceXAI and Z.ai; Claude, ChatGPT, Gemini and Perplexity mentioned in Thai media are subject to that list and run inside the platform on project quota, not as paid accounts with each vendor. Registering by 30 November 2026 gives the top tier for 30 days from first use, after which at least 100 learning points a month keep it; quota resets daily with no five-hour or weekly caps, and user data is not used for training and is protected under the PDPA.'
+body_en: 'A nationwide AI access programme run by BDE under Thailand''s Ministry of Digital Economy and Society, at the offer page and its app, free from 31 August 2026 to 31 August 2027 for 5 million Thai citizens aged 15 and over. Sign-up needs the ThaID (or ทางรัฐ) app, a Google, Microsoft or Apple email and a connected device: create the account with an email, accept the terms and PDPA, verify with ThaID, then fill in the profile. The official model list is Alibaba Cloud, DeepSeek, Meta AI, MiniMax, Mistral AI, Moonshot AI, Pathumma ThaiLLM, SpaceXAI and Z.ai; Claude, ChatGPT, Gemini and Perplexity mentioned in Thai media are subject to that list and run inside the platform on project quota, not as paid accounts with each vendor. Registering by 30 November 2026 gives the top tier for 30 days from first use, after which at least 100 learning points a month keep it; quota resets daily with no five-hour or weekly caps, and user data is not used for training and is protected under the PDPA.'
 steps_en:
 - Install the ThaID or Thang Rat app on your phone and complete identity verification
-- Sign up at aipass.go.th or in the AiPASS app with a Google, Microsoft or Apple email
+- Sign up at the offer page or in the AiPASS app with a Google, Microsoft or Apple email
 - Accept the terms and PDPA consent and verify with ThaID
 - Fill in your profile and start using; registering by 30 November gives the top tier for the first 30 days
 source_en: 'AiPASS official homepage (checked 21 November 2026: eligibility, places, programme period, model list and the top tier for registrations by 30 November) + The Standard (6 November 2026 on the Gemini Enterprise add-on) + SV News and MGR Online launch coverage'

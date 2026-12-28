@@ -44,7 +44,7 @@ conditions_en: Android 8.0+ (minSdk 26); the official APK is arm64-v8a only, and
 risk_en: 'The README warns that many off-site forks exist, which may leak data or demand extra permissions, so install only from the site, GitHub Releases or Play; model and search costs are yours; Phone Use needs accessibility access, so do not grant it to payment apps yet.'
 body_en: 'A native Android LLM client written in Kotlin and Jetpack Compose (AGPL-3.0, 9,130 stars on 2026-11-23). v3.3.1 shipped on 2026-11-21: the site and GitHub Releases serve a 15.69 MB arm64-v8a APK, and Google Play lists the same app with 10,000+ downloads and 4.6 stars. Connect OpenAI, Google, Anthropic or any compatible base URL, and move provider setups between phones by QR code; it also ships a root-free proot Linux workspace, Phone Use that taps your phone through the accessibility service, MCP and Skills, web search, and SillyTavern character card import. No in-app purchases and no ads; funded by donations.'
 steps_en:
-- Install only from rikka-ai.com/download, GitHub Releases or Google Play (the README warns that outside forks may ask for excessive permissions)
+- Install only from the offer page GitHub Releases or Google Play (the README warns that outside forks may ask for excessive permissions)
 - Open Settings, then Providers, add OpenAI, Google, Anthropic or a custom base URL with your key; a QR code can import a provider setup
 - Start a chat and pick a model (providers are switchable and thinking depth adjustable); for web search, add an Exa or Tavily key in the search settings
 - Turn on the workspace (root-free proot Linux with a terminal) or Phone Use (accessibility access) when you want it to act, starting with low-risk tasks

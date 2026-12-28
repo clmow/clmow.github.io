@@ -23,7 +23,7 @@ start: ''
 end: ''
 conditions: 免绑卡；1个项目/3个服务、每服务≤1 vCPU/0.5GB内存、0.5GB卷存储；闲置会休眠，Hobby起才常驻；自定义域名、定时任务、多区域仅试用期可用，Free只有2个服务域名；构建超时10分钟。
 steps:
-- 打开 railway.com 注册（免绑卡），新号先进入 30 天试用
+- 打开活动链接，注册（免绑卡），新号先进入 30 天试用
 - 从 GitHub 仓库、Docker 镜像或 Railway CLI 部署服务
 - 试用结束后在 Plans 页降到 Free，按 1 个项目 / 3 个服务的限额重新部署
 - 服务闲置会休眠、靠下次请求唤醒；需要常驻再升级 Hobby
@@ -41,7 +41,7 @@ conditions_en: No card; 1 project with 3 services, up to 1 vCPU and 0.5 GB RAM p
 risk_en: 'It is not always-on: 5–10 minutes without outbound traffic puts it to sleep and the first request waits for a wake; the trial ending or credit running out stops running deployments, which must be moved to Free and redeployed; logs last 3 days; Free has no managed database.'
 body_en: 'Railway is a PaaS (you deploy a code repo or Docker image; it is not a VPS and gives no root). The Free plan costs $0 a month with $5 of usage credits every month, no credit card and no expiry; 1 project with up to 3 services, up to 1 vCPU and 0.5 GB RAM per service, 0.5 GB of volume storage and 1 GB of ephemeral disk, with one-click Postgres, Redis, MySQL and MongoDB. Services sleep after 5 to 10 minutes without outbound traffic and wake on the next request. New accounts start with a 30-day trial: a one-time $5 credit and higher limits; when the trial ends or the credit runs out, deployments stop and you downgrade to Free on the Plans page and redeploy.'
 steps_en:
-- Sign up at railway.com (no card); new accounts start on a 30-day trial
+- Sign up at the offer page (no card); new accounts start on a 30-day trial
 - Deploy a service from a GitHub repo, a Docker image or the Railway CLI
 - When the trial ends, downgrade to Free on the Plans page and redeploy within 1 project and 3 services
 - Idle services sleep and wake on the next request; upgrade to Hobby if you need always-on

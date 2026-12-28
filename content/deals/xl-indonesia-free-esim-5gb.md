@@ -44,7 +44,7 @@ start: ''
 end: ''
 conditions: 需印尼实名登记（NIK或KITAS/护照，视渠道而定）；新用户/新开卡；免费额度7天有效、不累积；手机须支持eSIM且未锁网。
 steps:
-- 打开 xl.co.id/esim-trial，点 Ambil Disini
+- 打开活动链接，点 Ambil Disini
 - 用邮箱登记并选择号码
 - 按邮件/短信指引完成实名与 eSIM 安装
 - 7 天内用完 5GB，之后可在 myXL 里买套餐续用
@@ -59,12 +59,12 @@ highlight_en: An Indonesian-number eSIM gets 5GB free for 7 days, plus Gemini 3.
 regions_en: '[ID] Indonesian XL network and number; Indonesian real-name registration required'
 conditions_en: Indonesian real-name registration (NIK, or KITAS or passport depending on channel); new customers and new lines; the free data lasts seven days without rollover; an unlocked eSIM phone.
 risk_en: An Indonesian real-name record is needed to open the line, so tourists have to use the passport route on specific channels (to be confirmed); 5GB lasts only 7 days and is local data; the 50GB and 1TB figures in social posts don't match the official page.
-body_en: XL Axiata's eSIM Gratis gives an Indonesian-number eSIM ordered online with 5GB free for seven days plus Gemini 3.1 Pro and 400GB of Google storage and other digital perks; the page also mentions bonus quota, with the exact extra shown at signup. Apply by email at xl.co.id/esim-trial and install after picking a number following the emailed steps. Social posts showing 50GB or even 1TB usually reflect different tiers or handset bundles (unverified).
+body_en: XL Axiata's eSIM Gratis gives an Indonesian-number eSIM ordered online with 5GB free for seven days plus Gemini 3.1 Pro and 400GB of Google storage and other digital perks; the page also mentions bonus quota, with the exact extra shown at signup. Apply by email at the offer page and install after picking a number following the emailed steps. Social posts showing 50GB or even 1TB usually reflect different tiers or handset bundles (unverified).
 steps_en:
-- Open xl.co.id/esim-trial and tap Ambil Disini
+- Open the offer link and tap Ambil Disini
 - Register with email and choose a number
 - Follow the email or SMS to complete real-name checks and install the eSIM
 - Use the 5GB within 7 days, then buy a plan in myXL to continue
 source_en: 'XL Axiata official eSIM Gratis page (read 2026-11-19: kuota 5GB / 7 hari + Gemini 3.1 Pro + 400GB Google Storage)'
 ---
-XL Axiata的eSIM Gratis活动：在线申请一张带印尼号码的eSIM，可免费获得5GB、7天有效的主流量，同时解锁Gemini 3.1 Pro与400GB Google存储等数字权益；页面另提到「bonus kuota」，具体加赠额度以开卡页为准。用邮箱在xl.co.id/esim-trial领取，选号后按邮件指引安装。社交平台上有人晒到50GB甚至1TB，多属不同档位或买机捆绑（待核实）。
+XL Axiata的eSIM Gratis活动：在线申请一张带印尼号码的eSIM，可免费获得5GB、7天有效的主流量，同时解锁Gemini 3.1 Pro与400GB Google存储等数字权益；页面另提到「bonus kuota」，具体加赠额度以开卡页为准。用邮箱在活动页领取，选号后按邮件指引安装。社交平台上有人晒到50GB甚至1TB，多属不同档位或买机捆绑（待核实）。

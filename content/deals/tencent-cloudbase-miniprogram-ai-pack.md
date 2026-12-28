@@ -27,7 +27,7 @@ end: '2026-12-31'
 conditions: 需微信小程序账号（个人主体可办），在微信公众平台「行业能力→小程序成长计划」报名；一个小程序号限一次，报名后不能换绑腾讯云账号或云开发环境；额度只在小程序端、云函数/云托管与云开发控制台抵扣，12/1起旧生图模型下线需手动适配。
 steps:
 - 准备一个微信小程序账号（没有就到公众平台免费注册，个人主体即可）
-- 用小程序管理员登录 mp.weixin.qq.com，走「行业能力 → 小程序成长计划」报名，选择要绑定的微信云开发环境
+- 用小程序管理员打开活动链接，走「行业能力 → 小程序成长计划」报名，选择要绑定的微信云开发环境
 - 确认后AI资源包自动下发到该环境，资源不够的话先按文档把腾讯云环境转成微信云开发环境
 - 在小程序端或云函数/云托管里调用模型，到云开发控制台「AI模型用量」查看额度与消耗
 risk: '额度不能当通用大模型 API 用：在 AI 工具、Web 端 SDK、第三方 API 或直接 HTTP 调用会改扣套餐，违规还可能被暂停资源包权限；仅限中国内地微信生态。'
@@ -45,7 +45,7 @@ risk_en: 'The credit is not a general LLM API: using AI tools, the web SDK, thir
 body_en: 'Tencent CloudBase and the WeChat Mini Program console run a growth plan whose phase 2 (sign up July 1 to Dec 31, 2026) grants an AI resource pack: 1 billion text tokens and 100,000 image generations, valid six months from approval. Accounts without a cloud environment also get a six-month personal environment; accounts that already have one get a CNY 120 CloudBase voucher instead. Credit covers hy4, hy4-flash, hy3, deepseek-v4.1-flash and Hunyuan image models, and can only be spent from the mini-program client or cloud functions/cloud run.'
 steps_en:
 - Register a WeChat Mini Program account on the WeChat public platform (free, individuals accepted)
-- Log into mp.weixin.qq.com as the mini program admin and apply under Industry Capabilities -> Mini Program Growth Plan, choosing the WeChat cloud environment to bind
+- Sign in on the offer page as the mini program admin and apply under Industry Capabilities -> Mini Program Growth Plan, choosing the WeChat cloud environment to bind
 - Confirm; the AI resource pack lands in that environment automatically (convert a Tencent Cloud environment to a WeChat cloud environment first if needed)
 - Call the models from the mini-program client or cloud functions, and watch usage under AI model usage in the CloudBase console
 source_en: 'Tencent CloudBase official docs ''Mini Program Growth Plan'' (read Nov 28, 2026: phase 2 runs Jul 1-Dec 31, 1B tokens and 100,000 images, six months from approval, application path and limits, phase-1 users get 900M tokens and 90,000 images auto-topped up) plus the official enforcement notice (from Nov 24 only the mini-program base library, cloud functions/cloud run and the CloudBase console may consume the pack) and the official introduction page'

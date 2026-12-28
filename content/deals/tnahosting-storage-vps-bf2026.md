@@ -18,7 +18,7 @@ start: ''
 end: '2026-11-30'
 conditions: 官网直接下单、无需优惠码；一年起付、续费同价；流量翻倍须下单后联系商家领取，非自动到账；黑五活动按第三方口径至美中时间11月30日23:59。
 steps:
-- 打开 tnahosting.net/storage-vps/ 选2TB／4TB／8TB／12TB档
+- 打开活动链接，选2TB／4TB／8TB／12TB档
 - 核对配置：KVM整机、1 IPv4+IPv6、SolusVM 2，年付结账
 - 下单后到商家帖或开工单申请黑五流量翻倍
 - 交付后先跑磁盘与网络测试，仓储盘别当生产数据库
@@ -36,7 +36,7 @@ conditions_en: Order directly, no coupon code; annual billing with the same rene
 risk_en: The traffic doubling is a third-party claim the official page does not state, so a ticket may be refused; these are bulk storage machines with no IO or bandwidth guarantees, unsuitable for production databases or busy sites; no China-optimized routing; one year prepaid, so vendor risk sits with you.
 body_en: TNAHosting's Chicago storage VPS line currently lists 2TB for $35 a year (1 vCPU, 1GB RAM, 4TB monthly traffic), 4TB for $60 a year (1 vCPU, 2GB, 8TB), 8TB for $109 and 12TB for $139 — all full KVM virtual machines rather than containers, with the SolusVM 2 panel, one IPv4 and IPv6, aimed at backups, archives and media libraries. A third-party deal post says Black Friday orders can request doubled traffic (2TB tier to 8TB/month, 4TB tier to 16TB/month, kept on renewal) by replying to the vendor thread or opening a ticket; the official page does not mention it.
 steps_en:
-- Open tnahosting.net/storage-vps/ and pick the 2TB, 4TB, 8TB or 12TB tier
+- Open the offer link and pick the 2TB, 4TB, 8TB or 12TB tier
 - 'Check the specs: full KVM, 1 IPv4 + IPv6, SolusVM 2, annual billing'
 - After ordering, request the Black Friday traffic doubling by ticket or vendor thread
 - Run disk and network tests before trusting it with anything important

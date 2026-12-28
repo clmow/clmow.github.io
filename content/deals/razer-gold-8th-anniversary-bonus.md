@@ -43,7 +43,7 @@ start: '2026-11-16'
 end: '2026-12-20'
 conditions: 必须用Razer Gold钱包支付；按单笔金额算档，多笔不能合并；每档每人限一次；账号需完成验证；只有上述20个注册地区参与；Bonus Gold到账后2个月内用完。
 steps:
-- 登录 gold.razer.com，确认账号注册地在本轮 20 个地区内并完成验证
+- 打开活动链接，确认账号注册地在本轮 20 个地区内并完成验证
 - 进活动页（日区 /promotions/8thanni-bonusgold）确认自己所在区的档位
 - 用钱包余额单笔支付达到档位，Bonus Gold 自动到账
 - 分批做四档时每笔单独结算，别把金额合并到一笔
@@ -60,7 +60,7 @@ conditions_en: Pay with the Razer Gold wallet; tiers count per single payment, n
 risk_en: The reward is Bonus Gold usable only inside the Razer Gold ecosystem, expiring after two months and not withdrawable. You have to spend first for roughly 9-10% back, so topping up extra to chase the rebate loses money. Tiers and currencies differ by account region, so do not copy someone else's screenshot. Razer can change the terms at any time, and some categories such as Steam are excluded depending on the region.
 body_en: 'From 12:00 on 16 November to 24:59 on 20 December 2026 (Japan time; terms say to 00:59 on 21 December), single Razer Gold wallet payments earn Bonus Gold by tier: in Japan ¥4,488 pays 448, ¥7,688 pays 688, ¥10,888 pays 988 and ¥14,088 pays 1,288, once each for ¥3,412 across all four; the US has five tiers up to $21. Bonus Gold lasts two months, cannot be transferred or cashed out. Partner events run alongside for Honor of Kings (1,200 or 4,000 tokens for chests), Arena Breakout (top 15 spenders get 3,000 cosmetic vouchers) and iQIYI (3, 6 or 12 months buys seven days of Standard).'
 steps_en:
-- Sign in at gold.razer.com and confirm your account region is one of the 20 and that it is verified
+- Sign in at the offer page and confirm your account region is one of the 20 and that it is verified
 - Open the campaign page for your region (/promotions/8thanni-bonusgold) and check your local tiers
 - Pay from the wallet in a single transaction at or above a tier; Bonus Gold lands automatically
 - When clearing several tiers, keep the payments separate instead of merging the amounts

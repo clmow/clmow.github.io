@@ -19,7 +19,7 @@ end: '2026-12-30'
 conditions: 仅「产品首单」新用户（该账号从未买过轻量应用服务器，含已退款/释放），同一实名主体限1次；不可与优惠券/代金券叠加；60分钟内需付款；不属续费同价，次年按刊例价续费；活动到2026-12-30。
 steps:
 - 确认账号已完成实名且从未购买过轻量应用服务器
-- 打开 cloud.tencent.com/act/pro/lhsale 抢 4 核 4G 3M 档位
+- 打开活动链接，抢 4 核 4G 3M 档位
 - 选地域（北京/上海/广州）与系统镜像，确认 109 元/年再付款
 - 开通后在控制台配好防火墙与快照，到期前想好是否按刊例价续费
 risk: 「首单」判定极严，买过任何一次轻量（含退款）就失去资格；秒杀库存有限、抢完即止；次年按刊例价续费，长期成本要自己算；3M 是峰值带宽，忙时会被限速。
@@ -37,7 +37,7 @@ risk_en: The "first order" rule is strict, so any past Lighthouse purchase (even
 body_en: A Lighthouse server with 4 cores, 4GB and 3Mbps for 300GB of monthly traffic costs ¥109 for the first year as a new customer's first order (one unit); other tiers are 2 cores/2GB/3Mbps at ¥68 a year, 2 cores/4GB/6Mbps at ¥199 a year with the same price on renewal (once), and 2 cores/2GB/4Mbps at ¥99 a year with three months free. The official price list puts entry 2-core/4GB/5Mbps at ¥65 a month (about ¥663 a year), so ¥109 for a year of 4 cores and 4GB saves roughly ¥550 in year one. A separate Thursday community flash sale offers 2 cores/2GB/5Mbps at ¥129 a year (list ¥660, open to existing customers too) every Thursday at 18:00.
 steps_en:
 - Confirm the account passed real-name verification and has never bought Lighthouse
-- Open cloud.tencent.com/act/pro/lhsale and take the 4-core 4 GB 3 Mbps tier
+- Open the offer link and take the 4-core 4 GB 3 Mbps tier
 - Choose a region (Beijing, Shanghai or Guangzhou) and an image, then confirm 109 yuan a year
 - Set up the firewall and a snapshot, and plan whether to renew at list price
 source_en: Tencent Cloud official Lighthouse sale page and price list (read 2026-11-20) + NodeSeek Thursday community flash-sale thread (2026-11-19/20) + Telegram channel vpsuu (2026-11-19 18:00 round)

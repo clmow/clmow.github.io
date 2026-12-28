@@ -25,7 +25,7 @@ start: ''
 end: ''
 conditions: 注册账号建 Key 即可，免绑卡；俄罗斯、伊朗、白俄罗斯、叙利亚、古巴、朝鲜不开放；免费路由有速率限制，额度与可用模型随时调整；只走 openai 与 openai-response 端点。
 steps:
-- 在 tokenrouter.com 注册并用邮箱验证，进 Console 生成 API Key
+- 在活动页注册并用邮箱验证，进 Console 生成 API Key
 - 把 base_url 设为 https://api.tokenrouter.com/v1（OpenAI 兼容）
 - model 填 deepseek/deepseek-v4.1-flash-1017-free
 - 调完看 Console 用量页确认计费为 0，避免误用付费模型
@@ -43,7 +43,7 @@ conditions_en: Sign up and create a key, no card needed; sign-ups from Russia, I
 risk_en: A small gateway whose free routes can be pulled or repriced at any time; requests pass through a third party, so avoid sensitive content; free routes carry no SLA and may throttle at peak, so keep production traffic off them; the site also sells credit top-ups, so don't top up by mistake.
 body_en: 'TokenRouter, PaleBlueDot AI''s OpenAI-compatible gateway, lists a free route for DeepSeek V4.1 Flash: the model id deepseek/deepseek-v4.1-flash-1017-free bills $0 for input and output, and existing accounts only change the model name without a new endpoint or key. stealth/union-alpha and nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free are also zero-priced in the same default group; everything else is metered. The vendor gives no end date, so the route can return to paid pricing at any time.'
 steps_en:
-- Register at tokenrouter.com, verify the email and create an API key in the console
+- Register at the offer page, verify the email and create an API key in the console
 - Set base_url to https://api.tokenrouter.com/v1 (OpenAI compatible)
 - Set the model to deepseek/deepseek-v4.1-flash-1017-free
 - Check the console usage page after the first calls to confirm the billing is zero

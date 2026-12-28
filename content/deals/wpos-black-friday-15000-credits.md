@@ -18,7 +18,7 @@ start: '2026-11-11'
 end: '2026-11-30'
 conditions: 须在11月11日至30日之间新建WPOS账号（老账号不补发差额）；自带WordPress站点（任意主机、任一主流页面构建器）；免费额度免绑卡，升级才需要付费。
 steps:
-- 打开 wpos.ai/black-friday/，点注册并用邮箱建一个新账号
+- 打开活动链接，点注册并用邮箱建一个新账号
 - 在账号里连接自己的WordPress站，安装WPOS插件
 - 直接在站内让它建页面或改版，额度消耗在账号页可查；要升级时结账填 FRIDAY50
 risk: '顶部倒计时加载不全、静态文案写「The sale has ended」，实际起止以正文 11–30 Nov 为准；注册后只显示 5,000credits 就说明已收口。'
@@ -35,7 +35,7 @@ conditions_en: Create a new WPOS account between 11 and 30 November; existing ac
 risk_en: 'The countdown at the top fails to load and the static text says the sale has ended, so trust the body''s 11–30 Nov dates; if the account page shows only 5,000 credits after sign-up, the offer has closed; credits follow its own task rates, not dollars.'
 body_en: 'WPOS is an AI agent that builds and edits WordPress sites from inside WordPress. Its official Black Friday page says accounts created between 11 and 30 November start with 15,000 credits instead of the usual 5,000, with no card required. By WPOS''s own count across 573 real tasks, 15,000 credits buy roughly 27 full page builds, 83 new sections or pages, 214 single edits, or 500 audits and answers. Upgrading in the sale takes code FRIDAY50: 50% off site licences for the first two months for new paying customers, then $25 a site a month ($22 from 10 sites, $20 from 50, $19.50 from 100), and any credit pack adds 25%. The stated deadline is 30 November at 23:59 Pacific time, which is 15:59 on 1 December in Beijing.'
 steps_en:
-- Open wpos.ai/black-friday/, sign up with an email and create a new account
+- Open the offer link sign up with an email and create a new account
 - Connect your WordPress site and install the WPOS plugin
 - Build or redesign pages from inside the site and watch the credit balance in your account; at checkout for an upgrade enter FRIDAY50
 source_en: 'WPOS official Black Friday page (read 24 November 2026: 11 to 30 November, 15,000 credits for a new account, no card, FRIDAY50, 23:59 PT deadline) plus the aifree.dev free-deals list, which checked it on 20 November'

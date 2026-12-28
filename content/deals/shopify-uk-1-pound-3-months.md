@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: shopify.com/uk新商家；3天免费试用无需信用卡，但开店收款须选付费计划并绑卡；前3个月£1/月，之后按标准价（Basic月付£25/年付£19）计费；试用期内结账关闭、不能接真实订单；促销期费用不退款，试用不能延长。
 steps:
-- 打开 shopify.com/uk 免费试用页，用邮箱注册店铺（3 天免费、免绑卡）
+- 打开活动链接，免费试用页，用邮箱注册店铺（3 天免费、免绑卡）
 - 在试用期内搭好商品、主题、运费与税费设置
 - 选 Basic 计划并绑定信用卡，前 3 个月按 £1/月计费
 - 第 4 个月起按 £25/月（或改年付 £19/月）续费，不想继续就在 Settings > Plan 里取消
@@ -36,7 +36,7 @@ conditions_en: New shopify.com/uk merchants; the three-day trial needs no card, 
 risk_en: You cannot sell during the trial, and going live means binding a card; promotional fees are non-refundable so yearly billing inside the window is risky; the price jumps to £25 a month after three months; third-party payment providers add transaction fees; forgetting to cancel keeps the monthly charge running.
 body_en: For new shopify.com/uk merchants, Basic is £25 a month or £19 billed annually, Grow £65 or £49, Advanced £344 or £259 and Plus from £1,800, with the first three months at £1 before list price resumes. The three-day trial needs no card, but opening a real shop that takes payments means choosing a paid plan, which is when the card is added. During the trial the store is private and checkout is off, so real orders need a paid plan; promotion-period fees are not refunded, so avoid annual billing for convenience, and the trial cannot be extended. Against Basic at £25 a month, three months at £1 saves £72 (about $94).
 steps_en:
-- Open the shopify.com/uk free trial page and create a store with your email, no card needed
+- Open the offer link free trial page and create a store with your email, no card needed
 - Set up products, theme, shipping and taxes during the trial
 - Choose the Basic plan and add a card, billed £1 a month for three months
 - From month four it bills £25 a month (or £19 on yearly); cancel in Settings > Plan if you do not want it
