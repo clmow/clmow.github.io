@@ -974,24 +974,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://clmow.github.io/d/recoveryfox-wonderfox-christmas-2026/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/recoveryfox-wonderfox-christmas-2026/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/recoveryfox-wonderfox-christmas-2026/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/recoveryfox-wonderfox-christmas-2026/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/recoveryfox-wonderfox-christmas-2026/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/recoveryfox-wonderfox-christmas-2026/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/recoveryfox-wonderfox-christmas-2026/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/recoveryfox-wonderfox-christmas-2026/"/>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://clmow.github.io/d/webull-sg-singsaver-260/</loc>
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/webull-sg-singsaver-260/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/webull-sg-singsaver-260/"/>
@@ -1024,6 +1006,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/tencent-cloudbase-miniprogram-ai-pack/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/tencent-cloudbase-miniprogram-ai-pack/"/>
     <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/d/recoveryfox-wonderfox-christmas-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/recoveryfox-wonderfox-christmas-2026/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/recoveryfox-wonderfox-christmas-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/recoveryfox-wonderfox-christmas-2026/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/recoveryfox-wonderfox-christmas-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/recoveryfox-wonderfox-christmas-2026/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/recoveryfox-wonderfox-christmas-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/recoveryfox-wonderfox-christmas-2026/"/>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

@@ -95,7 +95,7 @@ content:
         options:
           placeholder: 搜索或选择条目
           values:
-            - { value: "recoveryfox-wonderfox-christmas-2026", label: "[全球]RecoveryFox×WonderFox圣诞送5款正版软件：各1年授权，总值超$20… · recoveryfox-wonderfox-christmas-2026" }
+            - { value: "recoveryfox-wonderfox-christmas-2026", label: "[全球]RecoveryFox×WonderFox圣诞第二轮3/5款可领：各1年授权，总值超$… · recoveryfox-wonderfox-christmas-2026" }
             - { value: "thevibehosting-free-tier", label: "[全球]The Vibe Hosting 免费容器：免注册免绑卡，每月$0.90额度 · thevibehosting-free-tier" }
             - { value: "valyu-free-search-credits", label: "[全球]Valyu 搜索 API 免费额度：工作邮箱 2000/月、个人 1000 起 · valyu-free-search-credits" }
             - { value: "speechify-free-plan-500k-chars", label: "[全球]Speechify 免费档每月 50 万字符 TTS：免绑卡 · speechify-free-plan-500k-chars" }
