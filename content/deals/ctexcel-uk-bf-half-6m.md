@@ -44,7 +44,7 @@ start: '2026-11-25'
 end: '2026-12-16'
 conditions: 新用户专享，老用户不能叠加、只能开新卡；£4.9 档不参加半价；结算页必须填 CTEXCEL50，最多 6 个月；首次激活需英国/欧盟网络或拉起 WiFi Calling 后拨 888，激活后 10 天内要有使用记录；支持 eSIM 与实体卡，无合约。
 steps:
-- 打开 ctexcel.com/uk 的「免费领卡」页，选「中英通套餐」22GB 档（£9.9/30 天）
+- 打开活动链接，「免费领卡」页，选「中英通套餐」22GB 档（£9.9/30 天）
 - 选 eSIM 或实体卡、选 6 个月用量，结算时在优惠码栏填 CTEXCEL50，确认价格变为 £4.95/30 天、合计 £29.70
 - 付款后用邮箱里的二维码装 eSIM（或等实体卡寄到），装卡前先准备好英国/欧盟 IP 或可拉起 WiFi Calling 的环境
 - 插卡/启卡后在 WiFi Calling 状态下拨 888 激活，收到激活邮件即完成，随后 10 天内发条短信或打一通电话留使用记录
@@ -62,7 +62,7 @@ conditions_en: New customers only; existing lines cannot take the discount and a
 risk_en: 'Its exit IP is flagged as a foreign dynamic proxy pool by some databases; there is only 4G and roaming is slow; activation through Wi-Fi Calling is a hard gate (some iOS 26 builds need a fake location); a new device costs £3; renewal is £9.90 per 30 days.'
 body_en: 'China Telecom Europe''s UK brand has a Black Friday code: new customers enter CTEXCEL50 at checkout for half price on the UK-China plan, up to six months, excluding the GBP 4.9 tier. The 22GB plan normally costs GBP 9.90 per 30 days; half price is GBP 4.95, or GBP 29.70 for six months, including 22GB shared between the UK and mainland China (5GB of it usable in Europe), 500 UK minutes and unlimited UK texts. It runs on EE with 4G only. First activation must happen on a UK or EU network, or by pulling up WiFi Calling and dialling 888, and the line needs usage within 10 days. Keeping the number takes any billable action within 180 days, such as one GBP 0.1 text. The 365-day China annual plan was withdrawn in September 2026.'
 steps_en:
-- Open the free-SIM page on ctexcel.com/uk and choose the UK-China 22GB plan at GBP 9.9 per 30 days
+- Open the free-SIM page on the offer page and choose the UK-China 22GB plan at GBP 9.9 per 30 days
 - Pick eSIM or a physical card and six months of service, then enter CTEXCEL50 at checkout and confirm the price becomes GBP 4.95 per 30 days, GBP 29.70 in total
 - After paying, install the eSIM from the email QR code (or wait for the card), with a UK/EU IP or a WiFi Calling-capable setup ready first
 - Once the line is on, dial 888 over WiFi Calling to activate; the activation email confirms it, then send a text or make a call within 10 days

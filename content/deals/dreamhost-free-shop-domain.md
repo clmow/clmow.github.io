@@ -45,7 +45,7 @@ conditions_en: 'You must already be an active DreamHost customer; one per accoun
 risk_en: 'Free for the first year does not mean free afterwards: the announcement says renewal is $34.99 a year while the promotion terms say the then-current list price ($29.95), so trust checkout; being an existing active customer is a hard gate; the offer is while supplies last.'
 body_en: 'DreamHost is giving its existing customers a .SHOP domain: claim it in the panel between 1 December 2026 and 31 January 2027, free for the first year, no promo code, one per account, renewing at $34.99 a year from the second year. The announcement also points out that you do not have to move anything: if you already sell on another platform, the free redirect under Websites > Manage Websites, on the domain''s Settings tab, points the .SHOP at the shop you already run. The catch is that this is a customer perk, not an open giveaway, so people without a DreamHost account cannot use it, and opening hosting to get a free domain does not pay off.'
 steps_en:
-- Sign in to the DreamHost panel at panel.dreamhost.com
+- Sign in to the DreamHost panel at the offer page
 - Pick a .SHOP name at the domain registration screen and check that the first year shows $0, with no code to enter
 - Turn off auto-renew before you check out, or deal with it before the renewal date
 - If you already have a shop elsewhere, use the free redirect under Websites > Manage Websites, on the domain's Settings tab

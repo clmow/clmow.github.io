@@ -19,7 +19,7 @@ end: ''
 conditions: 必须是 ahamo、eximo、eximo ポイ活、ドコモ MAX 等对象套餐的在网用户；需用 Stella AI 账号与 dアカウント 连携申请；JALモバイル powered by ahamo 不适用；折扣是月额相当减免、不是现金，换套餐或解约即失效；12/1 改定后价格与额度可能变。
 steps:
 - 确认自己的 ahamo／eximo 套餐在对象名单内
-- 在 stella-ai.net 用 dアカウント 连携创建 Stella AI 账号
+- 在活动页用 dアカウント 连携创建 Stella AI 账号
 - 选档（ライト／スタンダード／プレミアム），首月自动免费
 - 次月起 11 个月自动按セット割减免，不用手动领券；到期前留意是否续订
 risk: 要有付费 ahamo 回线才用得上，本质是套餐附加权益；不是现金，解约或换套餐即失去；12/1 起价格改定，实际减免按改定后价格算；AI 额度按回数计（同一线程追问也算 1 次）；必须做 dアカウント 连携。
@@ -37,7 +37,7 @@ risk_en: A paid ahamo line is needed, so this is a plan perk rather than a free 
 body_en: 'Docomo and SUPERNOVA run a Stella AI set discount for ahamo and other eligible plans: the first month of Stella AI is free and the following 11 months carry a credit equal to the monthly fee, which adds up to a full year at no cost, worth up to about JPY 32,736 on the Premium tier at JPY 2,728 a month. Stella AI offers the latest models including ChatGPT, Deep Research (about 150 runs a month on Premium) and the Stella Extension for browsers and Office, with usage counted in credits: 250, 1,000 and 3,000 a month across the three tiers. The official page notes a price revision from 1 December 2026, so tier prices and credit allowances after that date follow the published revision.'
 steps_en:
 - Confirm the ahamo or eximo plan is on the eligible list
-- Create a Stella AI account at stella-ai.net by linking a d ACCOUNT
+- Create a Stella AI account at the offer page by linking a d ACCOUNT
 - Pick a tier (Light, Standard or Premium) and the first month is free automatically
 - From month two the set discount applies for 11 months without a code; check before it ends whether to keep the subscription
 source_en: 'ahamo official campaign page (read 2026-11-27 17:02: eligible plans, first month free plus 11 months of set discount, three tiers and their credits, 2026-12-01 revision notice) + Stella AI official sign-up page (eligible plans and the JAL Mobile exclusion) + K-tai Watch, ITmedia and Mynavi coverage (2024-11-22) of how the set discount works'

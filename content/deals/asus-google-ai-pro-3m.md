@@ -23,7 +23,7 @@ steps:
 - 进 User Center 的 Member Exclusive Coupons（Armoury Crate 为 Redemption），找到该权益点 Redeem Now
 - 按提示输入机身 S/N 与 Check Number 验证资格
 - 在跳转的 Google 礼品页登录 Google 账号、绑定支付方式并点 Subscribe 开通
-- 试用到期前在 one.google.com 或 Google One App 取消，避免按标准月费自动续订
+- 试用到期前在活动页或 Google One App 取消，避免按标准月费自动续订
 risk: '试用必须绑卡，到期不取消按月自动续费（AI Pro $19.99、AI Plus $4.99）；序列号绑给首个注册账号，二手机名额可能已被占；购机地与账号地区不在名单就领不了，中国大陆不在名单内。'
 source: ASUS 官方 ASUS×Google 活动页（2026-11-29 实读：Promotion 2026-08-10 至 2027-08-10，Redeem by 2027-09-10；AI Pro $19.99/月含 5TB、AI Plus $4.99/月含 400GB）；条款页 faq/1057238（Promotion/Redemption Period、每台序列号限领一次、到期自动续费）；机型清单 faq/1057239（AI Pro 188 款、AI Plus 487 款）
 last_verified: '2026-11-29'
@@ -42,7 +42,7 @@ steps_en:
 - Go to Member Exclusive Coupons in User Center (Redemption in Armoury Crate) and tap Redeem Now
 - Enter the machine's S/N and Check Number to verify eligibility
 - On the Google gift page, sign in to your Google account, add a payment method and tap Subscribe
-- Cancel at one.google.com or in the Google One app before the trial ends to avoid the standard monthly charge
+- Cancel at the offer page or in the Google One app before the trial ends to avoid the standard monthly charge
 source_en: 'ASUS official ASUS × Google offer page (read 2026-11-29: promotion 2026-08-10 to 2027-08-10, redeem by 2027-09-10; AI Pro $19.99/mo with 5 TB, AI Plus $4.99/mo with 400 GB); terms page faq/1057238 (promotion/redemption periods, one redemption per serial number, auto-renewal); model list faq/1057239 (188 AI Pro models, 487 AI Plus models)'
 ---
 华硕与 Google 的品牌联名权益：持有清单内的 ASUS/ROG/ProArt/Zenbook/Vivobook 笔记本（翻新机除外），在 MyASUS App 登录 ASUS ID，进「User Center → Member Exclusive Coupons」点 Redeem Now，按提示填机身序列号 S/N 与 Check Number 验机通过后，跳转 Google 礼品页绑卡开通 3 个月 Google AI Pro（含 5TB 云盘）或 AI Plus（含 400GB 云盘），能领哪个看机型，官网清单列 AI Pro 188 款、AI Plus 487 款，ROG/TUF 游戏本改走 Armoury Crate 的「Redemption」入口。买机须在促销期内（至 2027-08-10），兑换可到 2027-09-10；已是 Google One 会员的，试用一开始即替换原套餐并退剩余费用。

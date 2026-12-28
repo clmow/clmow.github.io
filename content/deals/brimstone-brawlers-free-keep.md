@@ -27,7 +27,7 @@ end: '2026-12-19'
 conditions: '免费 Steam 账号即可，不绑卡；在商店页点「开始游戏」，或在 Steam 客户端里点「添加到库」，游戏进账号后一直留在库里；1.0 在 12-19 12:00 AEST（新加坡/北京 10:00）上线并转付费，要在此前入库；只送 Windows 版；界面只有英语；商店页那个 Founder''s Edition（$9.99 / 国区 ¥35）是支持者 DLC，不是本体，已有它的玩家不用再买 1.0。'
 steps:
 - 登录或注册 Steam 账号（免费）
-- 打开 store.steampowered.com/app/780270 商店页
+- 打开活动链接，商店页
 - 用 Steam 客户端打开这条商店页，点按钮旁的「添加到库 / Add to Library」；没有这个按钮就点「开始游戏」
 - 点「开始游戏」会进安装流程，不想下载可以取消，许可照样记在账号上
 - 回「库」里确认 Brimstone Brawlers 已经出现——以入库为准，不是以装完为准
@@ -45,7 +45,7 @@ regions_en: '[Global] The Steam store, free in China too; a free account, no car
 conditions_en: 'A free Steam account and no card; press Play Game on the store page, or Add to Library in the Steam client, and the game stays in your account; it must be in your library before 1.0 launches at 12:00 AEST on 19 December, which is 02:00 UTC, 10:00 in Singapore and Beijing, and 9 pm ET on 18 December, so claiming by 18 December is safe anywhere; Windows only; the interface is English only; the $9.99 Founder''s Edition (CNY 35 in China) is a supporter DLC, not the game, and its owners do not need to buy 1.0'
 steps_en:
 - Sign in to a Steam account, or create one for free
-- Open the store page at store.steampowered.com/app/780270
+- Open the store page at the offer page
 - In the Steam client, open that store page and press Add to Library next to the button; if there is no such button, press Play Game
 - Play Game starts the install flow; you can cancel the download and the licence still lands on your account
 - Check your library for Brimstone Brawlers - being in the library is what counts, not a finished download

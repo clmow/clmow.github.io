@@ -24,7 +24,7 @@ start: '2026-10-30'
 end: '2026-11-30'
 conditions: 仅限新开Premium Savings（已有PSA不可参加）；开户时必须填SAVE200；30天内净新资金≥$20,000；维护期45天平均余额达标；每人每类bonus一次、同一时间只能参加一个PSA现金奖励；历史最多两次；非美国居民不适用；bonus属利息收入会出1099-INT。
 steps:
-- 打开 us.etrade.com/promo/savings，点开户并填入优惠码 SAVE200
+- 打开活动链接，点开户并填入优惠码 SAVE200
 - 开户后 30 天内从外部银行转入 ≥$20,000 新资金（别从 Morgan Stanley / E*TRADE 自家账户转）
 - 存款期结束后再保持 45 天平均余额不掉
 - 约开户后第 105 天查收 $200 现金 bonus；6 个月内别提前关户
@@ -41,7 +41,7 @@ conditions_en: A newly opened Premium Savings account, with existing ones exclud
 risk_en: Roughly $20,000 is tied up for about 75 days, so weigh the opportunity cost; the bonus takes about three and a half months to arrive; the 4.25% APY only holds six months; non-US residents cannot open the account; closing early or dropping the balance forfeits the bonus.
 body_en: 'E*TRADE, part of Morgan Stanley, offers new Premium Savings customers $200: open with code SAVE200 by 30 November 2026, deposit $20,000 or more of net-new funds within 30 days (money moved from E*TRADE or Morgan Stanley accounts does not count) and hold a 45-day average balance after the deposit window, with the bonus arriving within 30 days of that, around day 105. The same account locks 4.25% APY for six months, applying automatically to Premium Savings opened and funded between 22 September and 30 November 2026 before reverting to the base rate. Note that the $400 Max-Rate Checking offer with code MAXRATE26 went offline on 16 November 2026. Deposits sit at Morgan Stanley Private Bank, N.A. under FDIC insurance as deposits rather than investments.'
 steps_en:
-- Open the account at us.etrade.com/promo/savings and enter promo code SAVE200
+- Open the account at the offer page and enter promo code SAVE200
 - Move at least $20,000 from an outside bank within 30 days, not from your own Morgan Stanley or E*TRADE accounts
 - Keep the average balance for 45 days after the funding period
 - Collect the $200 around day 105 and keep the account open through the six-month rate period

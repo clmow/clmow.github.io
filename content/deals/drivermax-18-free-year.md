@@ -27,7 +27,7 @@ start: ''
 end: ''
 conditions: 填姓名与邮箱即可，无需付款；须勾选数据同意与营销邮件同意；免费版不含技术支持与更新；活动页未写截止日期；序列号只发到所填邮箱。
 steps:
-- 打开 drivermax.de 的 Snapfrog 活动页，填名字、姓氏与邮箱并勾选同意
+- 打开活动链接， Snapfrog 活动页，填名字、姓氏与邮箱并勾选同意
 - 点「Absenden」提交，到邮箱收序列号（没收到查垃圾箱）
 - 安装 DriverMax 18，用邮件里的序列号激活一年完整版
 - 不要点页面下方的 €19.99 升级，除非确实想再要两年
@@ -44,7 +44,7 @@ conditions_en: Name and email only, no payment; both consent boxes must be ticke
 risk_en: Submitting signs you up to marketing mail (unsubscribe later); the free version has no updates, so an ageing driver database has to be handled by hand; the €19.99 button is a paid upgrade, not a claim step; no end date is stated, so it can disappear any day.
 body_en: 'DriverMax 18 updates Windows drivers automatically. Snapfrog''s Adventskalender 2026 page gives a one-year full version: fill in first name, last name and email, tick the data and marketing consents and submit, and the serial number is emailed to you (check spam if it has not arrived in five minutes). Per the page, the free version comes with no free technical support and no updates, and activating the software starts a customer relationship with PohlMedia Distribution GmbH, which will send product and update marketing. The €19.99 offer at the bottom is a paid three-year upgrade (two extra years after the free one) and is not needed to claim.'
 steps_en:
-- Open the Snapfrog campaign page on drivermax.de and fill in first name, last name and email, ticking both consents
+- Open the Snapfrog campaign page on the offer page and fill in first name, last name and email, ticking both consents
 - Submit with Absenden and collect the serial from your inbox (check spam)
 - Install DriverMax 18 and activate the one-year full version with that serial
 - Ignore the €19.99 upgrade unless you actually want two more years

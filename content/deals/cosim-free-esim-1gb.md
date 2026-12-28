@@ -27,7 +27,7 @@ start: ''
 end: ''
 conditions: 需有效银行卡做一次验证（$0 验卡不扣款，不订阅）；仅限新用户；每个目的地限领一次；须30天内安装，激活后7天有效；纯流量，无号码、收不了短信。
 steps:
-- 打开 cosim.io 对应目的地的免费eSIM页（如 /free-esim/th）
+- 打开活动链接，对应目的地的免费eSIM页（如 /free-esim/th）
 - 登录后点领取，结账填邮箱与银行卡验证（金额$0）
 - 邮件收到二维码与安装说明，出发前装好
 - 落地开启该线路自动连当地网络，7天/1GB用完可在同卡充值
@@ -45,7 +45,7 @@ conditions_en: One valid bank card for a $0 verification with nothing charged an
 risk_en: The card check shows $0 but some issuers send a zero-value authorisation SMS; one claim per destination; the free allowance only covers maps and ride-hailing on arrival; no number, so verification texts cannot be received; some currencies round a few cents at checkout.
 body_en: 'co:sim''s free trial: new users claim a 1GB / 7-day data-only eSIM per destination from its Free eSIM pages, with $0 due at checkout and only a valid bank card needed for verification at no charge, no passport or KYC. The eSIM can be installed within 30 days and the 7 days start when it first connects to a local network. Thailand, Malaysia, Singapore, Indonesia, Japan, Korea, Hong Kong, Turkey and most European countries each have their own page, one claim per destination, and top-ups can be added to the same eSIM afterwards.'
 steps_en:
-- Open the free eSIM page for your destination on cosim.io (for example /free-esim/th)
+- Open the free eSIM page for your destination on the offer page (for example /free-esim/th)
 - Sign in, claim the eSIM and enter an email plus card for the $0 checkout
 - Install from the QR code and instructions in the email before you fly
 - Switch the line on after landing to connect locally, and top up the same eSIM after 1GB or 7 days

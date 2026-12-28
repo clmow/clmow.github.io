@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 注册账号并创建API Key；免绑卡；免费档只受每分钟请求数限制、不公布每日额度；视频$0为限时促销，文本/图片Flash目前标为长期$0；Agent Plan与Token Plan套餐额度不享受模型级免费。
 steps:
-- 在 agnes-ai.com 注册账号（中国站同价）
+- 在活动页注册账号（中国站同价）
 - 控制台创建免费 API Key，记下 base_url
 - 按 OpenAI 兼容格式调用 agnes-2.5-flash / agnes-3.0-flash / agnes-image-*-flash / agnes-video-2.5-flash
 - 在控制台看 RPM 与用量，超限就等下一分钟
@@ -36,7 +36,7 @@ conditions_en: Register and create an API key; no card; the free tier is limited
 risk_en: Free access is gated by RPM limits that the provider says may change, so do not build a production SLA on it. Free video is a limited-time promotion that can close without notice. The provider publishes no end date. Free and paid keys use separate pools.
 body_en: The official price page checked on 20 November 2026 shows $0 Angel User Trial pricing for cached input, input and output on agnes-2.5-flash and agnes-3.0-flash (list prices $0.005, $0.05 and $0.15 per million tokens); images from agnes-image-2.0-flash, 2.1-flash and 2.5-flash are $0 for 1K-4K output and reference images from the fourth onward (list $10-$24 per 1,000); and video from agnes-video-2.5-flash is $0 per second at 720P (list $0.025). agnes-video-2.5 and agnes-2.5-pro still charge. The API is OpenAI-compatible with a key from a registered account, about 512K of text context, tool calls and image input; the FAQ calls the core models free long-term with RPM limits only, and free and paid rate pools are separate. Measured limits are roughly 10-20 RPM for text, 1-20 for images and 1 for video, whose $0 price is a time-limited promotion.
 steps_en:
-- Register at agnes-ai.com (the China site is also ¥0)
+- Register at the offer page (the China site is also ¥0)
 - Create a free API key in the console and note the base_url
 - Call agnes-2.5-flash, agnes-3.0-flash, agnes-image-*-flash or agnes-video-2.5-flash with OpenAI-compatible requests
 - Watch RPM and usage in the console and wait out the minute when limited

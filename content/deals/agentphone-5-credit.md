@@ -30,7 +30,7 @@ start: ''
 end: ''
 conditions: '新账号自动获得 $5 额度；号码 $3/个/月（美国与加拿大本地号，语音与短信都可用），语音 $0.13/分钟（由 AgentPhone 托管 agent 时 $0.22/分钟）、短信 $0.02/条、彩信 $0.03/条、通话录音 +$5/月；开号码要绑定银行卡并开启自动充值，额度用完后按量扣费；删号即停止月费。官方页面未写活动截止日。'
 steps:
-- '在 agentphone.ai 注册账号，确认余额里有 $5'
+- '在活动页注册账号，确认余额里有 $5'
 - '在控制台绑定银行卡并开启自动充值（开号码的前置条件）'
 - '通过 API 或控制台开一个美国或加拿大本地号码，$3 从额度里扣'
 - '接 webhook 或用控制台收发短信、接打电话；不想继续就删号，月费停止'
@@ -49,7 +49,7 @@ conditions_en: 'New accounts receive $5 of credit automatically; a number costs 
 risk_en: 'The $5 covers one month of a number only, after which usage is billed, and auto-recharge means the card is charged automatically, so set a cap or delete the number; numbers exist only for the US and Canada and whether a given service accepts them for verification depends on its own checks; the pricing page requires a card on file, so this is not a zero-cost permanent number.'
 body_en: 'AgentPhone is a telephony API aimed at agents and gives every new account $5 of credit. A US or Canada local number costs $3 a month with voice and messaging enabled, voice runs 13 cents a minute, 22 cents when AgentPhone hosts the agent, SMS costs 2 cents a segment, MMS 3 cents and call recording adds $5 a month. The $5 therefore covers about a month of a number plus a little traffic. Opening a number requires a card on file with auto-recharge, so charges start once the credit is used up, and deleting the number stops the monthly fee. The pricing page lists no end date for the signup credit.'
 steps_en:
-- 'Sign up at agentphone.ai and check that the balance shows $5'
+- 'Sign up at the offer page and check that the balance shows $5'
 - 'Add a card and enable auto-recharge in the console, which opening a number requires'
 - 'Create a US or Canada local number through the API or console, with $3 taken from the credit'
 - 'Point a webhook or use the console to send and receive SMS and calls, and delete the number to stop the monthly fee'

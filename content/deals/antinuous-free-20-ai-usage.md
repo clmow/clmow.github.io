@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: '免费档和 Pro 试用都要已验证邮箱 + 已验证手机号，官方限定一个手机号一个账号；Pro 试用要绑卡，1 周后自动按 $20/月 续订，官方称结束前一天发邮件提醒，每账号一次试用；免费档不含算力与 GPU，只能选开源权重模型。'
 steps:
-- 在 antinuous.com 注册并验证邮箱与手机号，免费档立即生效，每月 $20 额度按周发放
+- 在活动页注册并验证邮箱与手机号，免费档立即生效，每月 $20 额度按周发放
 - 想试 Pro：在计费设置里加卡开 1 周试用，拿到每月 $100 额度、全部模型和免费沙箱
 - 不想续订就在试用结束前于计费设置里取消，账号退回免费档
 - 额度每周重置、当周不用作废；超了可以等下周，或在付费档买预付费额度（provider 原价、不加价）
@@ -46,7 +46,7 @@ conditions_en: 'The free tier and the Pro trial both need a verified email and a
 risk_en: 'The free tier is open-weights models only, with no compute and no GPUs, so simulation or GPU work needs Max at $100 a month or Ultra at $200; the Pro trial takes a card and converts to $20 a month automatically, with only a one-day email warning, and the trial excludes GPUs too; allowances reset weekly, do not carry over and have no cash value, and failed, stopped or retried requests still count; one mobile number allows one account, and the terms forbid disposable email addresses and extra accounts to get around limits; the company describes the Free plan and the trial as offered at its discretion, so either can change.'
 body_en: 'Antinuous is a Y Combinator Spring 2026 company building autonomous research agents for experiments, simulations and literature work, and it meters plans in dollars of AI usage rather than requests. The free tier carries $20 a month of that usage, released weekly so roughly $5 a week, open-weights models only, with no compute and no GPUs and no card at signup. Pro costs $20 a month for $100 a month in usage plus all models, a free sandbox and CPU jobs, and a new account can run Pro free for a week by adding a card, after which it renews at $20 unless cancelled. The gate is a mobile number: the free tier and the trial both need a verified one, limited to a single account per number, while paid plans skip it. The privacy policy states plainly that prompts, files and outputs are not used for training and that the company holds zero data retention agreements with every inference provider. Allowances reset weekly and do not carry over, and usage past the allowance needs prepaid credits at provider list prices with no markup.'
 steps_en:
-- Sign up at antinuous.com, verify the email and mobile number, and the free tier starts with $20 a month in usage released weekly
+- Sign up at the offer page, verify the email and mobile number, and the free tier starts with $20 a month in usage released weekly
 - To try Pro, add a card in billing settings and start the one-week trial for $100 a month in usage, all models and the free sandbox
 - Cancel in billing settings before the week ends if you do not want the $20 a month subscription, and the account drops back to Free
 - Usage resets each week and does not roll over; past the allowance either wait for the reset or buy prepaid credits at provider list prices

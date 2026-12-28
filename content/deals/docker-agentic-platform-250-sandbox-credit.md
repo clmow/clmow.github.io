@@ -26,7 +26,7 @@ start: '2026-09-22'
 end: '2027-01-31'
 conditions: 须用有效信用卡注册（官方写明额度用完才扣卡）；每用户、每账号限一次；注册须在 2026-09-22 至 2027-01-31 23:59 PT 之间；额度领取后 6 个月过期、不结转、无现金价值；只抵 sandbox 算力，模型 API 与 agent 订阅另付；部分地区不可用（Void where prohibited）。
 steps:
-- 在 docker.com 注册 Docker Agentic Platform，填有效信用卡
+- 在活动页注册 Docker Agentic Platform，填有效信用卡
 - 注册后领一次性 $250 云 sandbox 算力额度
 - 按任务选规格（Micro 到 XL）起 sandbox，跑完就停，别让 idle 计费
 - 6 个月内用完，没用完的部分到期作废
@@ -44,7 +44,7 @@ conditions_en: Sign up with a valid credit card, with the card charged only for 
 risk_en: A valid card is required, and while Docker says it charges only beyond the credit, an expired card, extra usage or a forgotten sandbox can still cost money; idle time and retries bill; the credit is forfeited 6 months after you claim it; the $250 covers sandbox compute only, while model APIs and agent subscriptions are paid separately; Docker may change or end the offer at any time; not available everywhere.
 body_en: 'Docker''s offer terms: an account that signs up between September 22, 2026 and January 31, 2027 11:59 PM PT gets a one-time $250 cloud sandbox compute credit in place of the standard $25, limited to one per user and account. The credit covers sandbox compute only, billed by the second from start to stop, with setup, idle time and retries all counting; model API usage and agent subscriptions are billed separately by their providers. Rates: Micro 1 vCPU 2GB $0.070 an hour, about 3,570 hours on $250; Small 2 vCPU 4GB $0.140; Medium 4 vCPU 8GB $0.280; Large 8 vCPU 16GB $0.560; XL 16 vCPU 32GB $1.118, about 225 hours. Each sandbox is a microVM with its own kernel, so agents keep running after you close your laptop.'
 steps_en:
-- Sign up for Docker Agentic Platform at docker.com with a valid credit card
+- Sign up for Docker Agentic Platform at the offer page with a valid credit card
 - Claim the one-time $250 cloud sandbox credit
 - Start a sandbox at the size the task needs, Micro to XL, and stop it when done so idle time does not bill
 - Use it within 6 months; whatever is left is forfeited at expiry

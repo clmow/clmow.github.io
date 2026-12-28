@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: '官方卡片原文是「Free offer」「Free with ChatGPT」「$0 · No card needed」「Devin powered by ChatGPT plan」「$200 Cloud credit for 30 days」，条目另写 Requires connected GitHub；官方没有写哪些 ChatGPT 套餐够格，所以不能据此推断 ChatGPT 免费版一定能领；官方页面也没有截止日期。'
 steps:
-- 打开 devin.ai/pricing，找到 Free offer 卡（标题 Free with ChatGPT）
+- 打开活动链接，找到 Free offer 卡（标题 Free with ChatGPT）
 - 点 View offer，会跳到 app.devin.ai/auth/signup
 - 连一个 ChatGPT 账号，再连 GitHub
 - 按页面提示拿 $200 云额度，30 天内用掉；够不够格以注册时页面为准
@@ -45,7 +45,7 @@ conditions_en: 'The card reads "Free offer", "Free with ChatGPT", "$0 · No card
 risk_en: 'Eligibility is not spelled out: the card says only "Free with ChatGPT" and never confirms that a ChatGPT Free account qualifies, so do not treat that as settled; the credit expires after 30 days; token sharing, which bills GPT usage to your ChatGPT plan, is not available on the Devin Free plan (it needs Devin Pro, Max or Teams plus ChatGPT Go, Plus, Pro or Business); the "3 January" date circulating online belongs to the Devin for Startups holiday extras, not to this offer.'
 body_en: 'Cognition''s pricing page carries a Free offer card: "Free with ChatGPT", "$0 · No card needed", "Devin powered by ChatGPT plan" and "$200 Cloud credit for 30 days", with Devin Bots, a standard Linux machine and "Requires connected GitHub". Two things are clear and one is not. Clear: it costs $0 with no card, and you have to connect both a ChatGPT account and GitHub. Not clear: which ChatGPT plans qualify. The headline says only "Free with ChatGPT", and the docs that discuss ChatGPT plans cover token sharing, the feature that bills GPT usage to your own plan, which needs a ChatGPT Go, Plus, Pro or Business plan and a Devin Pro, Max or Teams seat; they never say this $200 offer is open to ChatGPT Free. The pricing page also states no end date, and the 3 January date in coverage belongs to the separate Devin for Startups holiday extras.'
 steps_en:
-- Open devin.ai/pricing and find the Free offer card (headline "Free with ChatGPT")
+- Open the offer link and find the Free offer card (headline "Free with ChatGPT")
 - Press View offer, which goes to app.devin.ai/auth/signup
 - Connect a ChatGPT account, then connect GitHub
 - Follow the page to pick up the $200 of cloud credit and use it within 30 days; eligibility is whatever the signup page shows

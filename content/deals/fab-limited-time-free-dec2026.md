@@ -26,7 +26,7 @@ start: '2026-12-02'
 end: '2026-12-15'
 conditions: 需 Epic 账号登录 Fab；每款素材要单独加购结账；截止 2026-12-15 09:59 ET（北京时间 12/15 22:59）；授权以各素材页为准。
 steps:
-- 打开 fab.com/limited-time-free，确认本轮 3 款素材与倒计时
+- 打开活动链接，确认本轮 3 款素材与倒计时
 - 用 Epic 账号登录，逐个进入素材页点 Add to cart
 - 结账时确认价格为 $0 并完成领取
 - 在 Fab 的 My Library 里确认已入库，之后随时下载导入 UE 或 Unity
@@ -44,7 +44,7 @@ conditions_en: An Epic account is needed to sign in to Fab; each asset must be a
 risk_en: The free batch rotates weekly and reverts to full price after the deadline, so do not leave items in the cart unchecked out; some packs include only demo scenes without full projects or third-party plugins; commercial use follows each asset's own licence rather than one blanket permit.
 body_en: 'Fab, the store formed from the Unreal Engine Marketplace and Sketchfab, lists three items under Limited-Time Free this round: Toy Maker''s Workshop Environment by Switchboard Studios, NPC Eyes Sight System PRO by BitProtectStudio (NPC vision with light, shadow and body-point detection) and Modular Subway Tunnels by Abandoned World. All three work in Unreal Engine and Unity projects, with commercial use set by each asset''s licence. Checking out before 9:59 AM ET on 15 December costs $0 and the assets stay in your library permanently.'
 steps_en:
-- Open fab.com/limited-time-free and check this round's three assets and the countdown
+- Open the offer link and check this round's three assets and the countdown
 - Sign in with an Epic account and open each asset page to add it to the cart
 - Complete checkout after confirming the price is $0
 - Verify the items in My Library and download them into UE or Unity whenever needed

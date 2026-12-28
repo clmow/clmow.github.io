@@ -24,7 +24,7 @@ start: ''
 end: ''
 conditions: Hobby 档 2 个并发任务、单任务最长 30 分钟、1 个项目、2 名成员，不能加购积分；注册赠送只给新建组织，积分用完新任务不启动、不产生费用；每日积分当天 UTC 零点作废，不累计。
 steps:
-- 打开 cloud.agenta.ai 注册，选 Hobby 免费档，不用绑卡
+- 打开活动链接，注册，选 Hobby 免费档，不用绑卡
 - 新组织自动到账 500 积分，在 Settings > Credits 查看余额
 - 用内置 Gemini 模型或接入自己的 API Key 搭 Agent
 - 每天第一次使用会再到账 75 积分，每月最多 10 天
@@ -41,7 +41,7 @@ regions_en: '[Global] No regional limits stated'
 conditions_en: Hobby allows 2 concurrent tasks, 30 minutes per task, 1 project and 2 members, and cannot buy credits; the signup bonus is for new organizations only; when credits run out new tasks don't start and nothing is charged; daily credits expire at midnight UTC and don't roll over.
 risk_en: Credits cover both models and runtime; Agenta's own examples put a short summary at about 3 credits, a research report at about 16 and an hour of runtime at about 50, so 500 doesn't go far. Built-in model prices in credits double from 1 January 2027, and the free allowance may change.
 steps_en:
-- Sign up at cloud.agenta.ai and pick the free Hobby plan; no card needed
+- Sign up at the offer page and pick the free Hobby plan; no card needed
 - New organizations get 500 credits; check the balance under Settings > Credits
 - Build agents with the built-in Gemini models or your own API key
 - Each day you use it adds 75 credits, on up to 10 days a month

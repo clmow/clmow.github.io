@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 仅全日制在校大学生，需用学校邮箱走学生验证；一人限一个Azure for Students账号；$100额度12个月内有效，不能用于Azure Marketplace第三方商品；额度用尽不自动扣费，需手动升级；免费服务额度按每月重置、不累计。
 steps:
-- 打开 azure.microsoft.com/free/students，点 Activate
+- 打开活动链接，点 Activate
 - 用学校邮箱登录 Microsoft 账号并完成学生验证（收邮件验证码）
 - 在 Azure 门户创建资源，优先选永久免费与 12 个月免费额度内的规格
 - 额度快用完时按邮件提示决定是否转按量付费
@@ -36,7 +36,7 @@ conditions_en: Full-time university students verifying with a school email; one 
 risk_en: Verification fails if the school has reclaimed the email or the school is not listed; the $100 lasts 12 months only; going past the free allowances requires a paid upgrade; multiple accounts per person can trigger fraud checks.
 body_en: 'No card is needed: $100 of credit for 12 months, monthly free allowances on 20+ popular services for 12 months (new Azure customers only) and 65 always-free services, renewable each year while enrolled. Typical free sizes are 750 hours a month each of B1s, B2pts v2 and B2ats v2 on Linux or Windows, 100,000 vCore seconds of Azure SQL a month and AI access through Azure OpenAI, Foundry and AI Search. Running out of the $100 never charges you automatically; the service stops and an email asks whether to switch to pay-as-you-go.'
 steps_en:
-- Open azure.microsoft.com/free/students and click Activate
+- Open the offer link and click Activate
 - Sign in with a Microsoft account using the school email and complete student verification with the emailed code
 - Create resources in the Azure portal, preferring always-free and 12-month free tiers
 - When the credit is nearly gone, use the email notice to decide whether to move to pay-as-you-go

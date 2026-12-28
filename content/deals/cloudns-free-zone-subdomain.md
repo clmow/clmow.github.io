@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 邮箱注册即可；免费档 1 个 DNS 区、50 条记录、50 万次查询/月；免费后缀由建区下拉列表决定，不能自选其他后缀；Free Zone 不能改自定义 NS。
 steps:
-- 到 cloudns.net 用邮箱注册并激活账号
+- 到活动页用邮箱注册并激活账号
 - 进 DNS Hosting 点 create zone，类型选 Free zone
 - 填想要的前缀，在下拉列表里选 .abrdns.com 或 .cloud-ip.cc，点 CREATE
 - 在区里加 A/CNAME/MX 等记录；动态 IP 就开一条 Dynamic DNS 主机名
@@ -43,7 +43,7 @@ conditions_en: Email signup; the free tier gives one DNS zone, 50 records and 50
 risk_en: ClouDNS decides the free suffixes and rotates them (the list has changed repeatedly), so the name is not yours; no Cloudflare and no custom nameservers, only its unicast servers; 50 records and 500K queries are not enough for a busy site; long-established but without an SLA, so do not make it the only home of an important site.
 body_en: 'ClouDNS calls its free plan a Free Zone: sign up with an email, open DNS Hosting and create zone, choose Free zone, enter a prefix and pick one of the free suffixes in the official dropdown to get a subdomain you can point anywhere (the 2026 list is still .abrdns.com and .cloud-ip.cc). The free tier includes one DNS zone, 50 records, 500,000 queries a month, one dynamic DNS hostname, one mail forward and four unicast nameservers; A, AAAA, CNAME, MX, TXT, SRV and the usual records are supported, with DDNS updates. It is DNS only and hosts no website, so content stays on your own server or GitHub Pages; a Free Zone cannot use custom nameservers, which is why it cannot be moved to Cloudflare.'
 steps_en:
-- Sign up at cloudns.net with your email and activate the account
+- Sign up at the offer page with your email and activate the account
 - Open DNS Hosting, click create zone and choose the Free zone type
 - Enter the prefix you want, pick .abrdns.com or .cloud-ip.cc from the dropdown and click CREATE
 - Add A/CNAME/MX records; for a changing IP enable a Dynamic DNS hostname

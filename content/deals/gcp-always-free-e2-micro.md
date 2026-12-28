@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 需有效且状态良好的Cloud账单账户（新客经$300试用开户时须绑信用卡或其他付款方式，部分国家还要验证银行账户，会有$0–1临时授权）；签了议价合同的账户不适用；e2-micro只能开在us-west1、us-central1、us-east1；免费额度按账单账户计、每月重置不累计。
 steps:
-- 打开 console.cloud.google.com/freetrial，用 Google 账号注册并建账单账户（需绑卡验证）
+- 打开活动链接，用 Google 账号注册并建账单账户（需绑卡验证）
 - 在 Compute Engine 新建实例，机型选 e2-micro，区域选 us-west1、us-central1 或 us-east1
 - 启动盘选标准永久磁盘，总容量控制在 30GB 以内
 - 在结算报告的「Other savings」列确认免费额度抵扣，超出部分按标准价计费
@@ -44,7 +44,7 @@ conditions_en: An active billing account in good standing (new customers opening
 risk_en: The free usage only applies to the exact regions, machine type and disk type, so a different region, machine type or an SSD or balanced disk is billed normally; egress is only 1GB a month and excludes China and Australia, with overage billed; whether an external IPv4 address is charged is not stated on the free program page (unverified); if the $300 trial ends without upgrading to a paid account, the billing account closes, resources stop and they are deleted after a 30-day grace period.
 body_en: 'The Google Cloud Free Tier has no end date and is counted per billing account each month: one non-preemptible e2-micro free by time (up to the hours in the month, combined across the three regions), 30 GB-months of standard persistent disk and 1GB of egress from North America to all destinations except China and Australia. It also covers 5 GB-months of Cloud Storage (us-east1, us-west1 and us-central1 only), 2 million Cloud Run requests, 1 TiB of BigQuery queries and 10 GiB of storage, 5GB of Cloud Shell disk and more; GPUs and TPUs are excluded. Allowances do not roll over, usage above them is billed at standard rates, and Google can change the offer with 30 days'' notice.'
 steps_en:
-- Open console.cloud.google.com/freetrial, sign up with a Google account and create a billing account (card verification required)
+- Open the offer link sign up with a Google account and create a billing account (card verification required)
 - Create a Compute Engine instance with machine type e2-micro in us-west1, us-central1 or us-east1
 - Choose a standard persistent disk as the boot disk and keep the total within 30GB
 - Check the Other savings column in billing reports to confirm the free usage; anything above it is billed at standard rates

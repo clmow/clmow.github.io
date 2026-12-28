@@ -22,7 +22,7 @@ start: '2026-09-17'
 end: '2027-01-08'
 conditions: 英国居民；必须是新开的合格账户（把已有Lloyds账户改成Club不算）；转户须含3个有效直扣；不能从Halifax/Bank of Scotland转入；2023-01-01起拿过Lloyds/BoS/Halifax转户奖者不可参加；联名账户只发一笔。
 steps:
-- 在 lloydsbank.com 或 App 新开 Club Lloyds（或 Silver/Platinum/Premier）
+- 在活动页或 App 新开 Club Lloyds（或 Silver/Platinum/Premier）
 - 申请时选择用 Current Account Switch Service 整体转入别家账户
 - 确认旧账户上至少 3 个有效期内的 Direct Debit 随转户迁移（转户开始后再设的不算）
 - 转户完成后 14 个工作日内查收 £200；Club 的 £5 月费月存 £2,000 可退回
@@ -39,7 +39,7 @@ conditions_en: UK residents; a newly opened eligible account (converting an exis
 risk_en: You need 3 genuinely active Direct Debits — salary alone isn't enough; Club Lloyds charges £5 a month (refunded with £2,000 of deposits) and Silver/Platinum cost more; Halifax / BoS customers can't switch in; the bank can withdraw the offer early.
 body_en: Open a new Club Lloyds (£5 a month, waived with £2,000 deposited monthly), Club Lloyds Silver (£11.50), Club Lloyds Platinum (£22.50) or Lloyds Premier online, in branch or by phone between 17 September 2026 and 8 January 2027 and switch in from another bank with CASS bringing at least three active Direct Debits (ones set up after the switch starts, standing orders and subscriptions do not count); no set deposit is needed. The £200 lands in cash within 14 working days of qualifying.
 steps_en:
-- Open Club Lloyds (or Silver/Platinum/Premier) at lloydsbank.com or in the app
+- Open Club Lloyds (or Silver/Platinum/Premier) at the offer page or in the app
 - Choose a full switch through the Current Account Switch Service when applying
 - Confirm at least 3 valid Direct Debits move across with the switch (ones set up after it starts don't count)
 - Check for the £200 within 14 working days of the switch completing; Club's £5 fee is refunded with £2,000 of monthly deposits

@@ -25,7 +25,7 @@ start: ''
 end: ''
 conditions: 申请要填要指向的 IPv4/IPv6 记录，人工审核可能被拒；不支持任意 NS（仅 PSL 后缀可自定 NS），其余由注册局代答；子域与记录改动需人工复核；上游 cc/ci 注册局政策变化会影响后缀。
 steps:
-- 打开 freedns.my/request.php，选后缀（推荐已进 PSL 的 us.ci 或 pvf.cc）
+- 打开活动链接，选后缀（推荐已进 PSL 的 us.ci 或 pvf.cc）
 - 填域名、要指向的 IPv4/IPv6 与邮箱提交，等待人工审核（数天）
 - 通过后在 manage 页加子域与 CNAME/TXT，PSL 后缀可改自己的 NS
 - 把域名接到 Cloudflare 等解析或直接指向服务器
@@ -43,7 +43,7 @@ conditions_en: The request needs the IPv4/IPv6 records to publish and a human ma
 risk_en: These are second-level names that depend on upstream registries, and small cc/ci suffixes have been reclaimed before; review and record checks are run by a very small team, so responses can be slow; do not use them for important services or mail; a free service promising permanence can change its mind, so keep a paid domain for anything that matters.
 body_en: 'freedns.my runs its own free registry: 16 zones are open for requests, kz.ci, pvf.cc, xyz.ci, nl0.net, vc.ci, asia.ci, us.ci, de5.net, ddns.ge, l.cd, cc.cd, cn.mt, new.tg, ccwu.cc, bbroot.com and bot.cd. Registration and renewal are both free, no advertising is inserted, and the source is open. Give the A/AAAA records the name should publish and a human reviews the request, usually within a few days; once active you can add sub-names such as www plus CNAME and TXT records yourself, each change reviewed by an operator. For zones on the Public Suffix List such as us.ci and de5.net you can point the name at your own name servers and the change applies immediately. The operator says there is no per-account limit and 12,108 names are currently active.'
 steps_en:
-- Open freedns.my/request.php and pick a zone, preferably a PSL one such as us.ci or pvf.cc
+- Open the offer link and pick a zone, preferably a PSL one such as us.ci or pvf.cc
 - Fill in the name, the IPv4/IPv6 it should point to and your email, then wait for manual review (a few days)
 - Once approved, add sub-names and CNAME/TXT records on the manage page; PSL zones can switch to your own NS
 - Point the domain at Cloudflare or directly at your server

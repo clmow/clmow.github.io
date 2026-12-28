@@ -65,7 +65,7 @@ conditions_en: New AT&T customers only; an unlocked eSIM phone (iPhone XR or lat
 risk_en: You need a US network environment and US account details, so non-US users may fail eligibility; the eSIM needs an unlocked phone and carrier-financed handsets usually don't qualify; the trial number can't be ported out and service stops when the trial ends; AT&T can change or end the trial at any time.
 body_en: 'New customers check handset compatibility in the app and activate a trial eSIM, keeping their existing number while using AT&T for 30 days: 100GB of data, 25GB of hotspot, unlimited calls and texts between the US, Canada and Mexico, unlimited texts from the US to 200+ countries and full 5G access. AT&T says no credit card is needed, and you can switch or stop at any time during the trial.'
 steps_en:
-- Download the myAT&T app from the App Store or Google Play (or scan the code at att.com/wireless/free-trial/)
+- Download the myAT&T app from the App Store or Google Play (or scan the code at the offer page)
 - Tap "Start your trial" and confirm the phone is unlocked and eSIM-compatible
 - Create a simple profile and activate the trial eSIM, noting the trial number assigned
 - Set the AT&T line as the data and calling line in your phone settings to use the 100GB plus 25GB hotspot

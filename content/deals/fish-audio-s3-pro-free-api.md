@@ -41,7 +41,7 @@ conditions_en: A Fish Audio developer account and API key; send model s3-pro-fre
 risk_en: Fair-use limits are not published; there is no official end date, and third parties describe it as free for about a month (to be confirmed), so it can be withdrawn; no low-latency mode makes live conversation harder; calls to other models draw on your API balance.
 body_en: 'Fish Audio''s official docs and price table list the text-to-speech model s3-pro-free at $0.00 per million UTF-8 bytes; it is the same model as the paid s3-pro ($15 per million UTF-8 bytes), offered under fair-use limits for testing, prototyping and development, and it does not support latency: "low". Pay-as-you-go accounts ($0 a month) can run 5 requests at once, with 429 returned beyond that. New developer accounts may also receive a one-time free API credit of an unstated amount. The site also lists free audio models through Vercel AI Gateway; this entry is Fish Audio''s own API.'
 steps_en:
-- Sign up at fish.audio and create an API key in the developer console
+- Sign up at the offer pagedio and create an API key in the developer console
 - Set model to s3-pro-free on text-to-speech calls
 - 'Do not send latency: "low", which the free model does not support'
 - Keep concurrency at 5 or below and back off exponentially on 429

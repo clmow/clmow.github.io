@@ -49,7 +49,7 @@ start: ''
 end: ''
 conditions: 需 Telegram 账号并绑定 CodSIM 账户，签到在官方华语群发 /checkin（群声明仅供非大陆居民身份的华语用户）；没有使用中的 eSIM 时签到有日/周/月上限，买过才解除；一人一号，档位与库存看 App。
 steps:
-- 从 codsim.cc 下载 Android 安装包（APK）安装，用邮箱注册并登录
+- 从活动页下载 Android 安装包（APK）安装，用邮箱注册并登录
 - 进「福利中心」绑定 Telegram 账号，按提示加入官方华语群
 - 每天在群里发 /checkin 或「签到」领 MB（没有使用中的 eSIM 时日/周/月有上限）
 - 攒够后回「福利中心」选档兑换，eSIM 进「我的 eSIM」并发到邮箱
@@ -67,7 +67,7 @@ conditions_en: A Telegram account linked to your CodSIM account, with the daily 
 risk_en: 'The operator alone can change the check-in rules, daily megabytes, point rate and stock, so treat it as no steady income and redeem early; the official group says non-mainland residents only; do not use your main email or bind payment details, as a shutdown leaves no recourse.'
 body_en: 'CodSIM (codsim.cc, prepaid travel eSIMs for 190+ countries, with China, Japan, Singapore, Malaysia and Thailand from $0.49) runs this as a first-party reward: sign in, link your Telegram account, then send /checkin in its official Chinese-language group once a day to bank MB, and exchange them in the Rewards centre for a real eSIM that lands in My eSIMs and arrives by email. The tiers in the owner''s app screenshots: China 100MB/7 days, 500MB/7 days, 1GB/30 days on China Telecom or China Unicom with a Singapore exit, 1GB with no expiry listed at 3650 days, Asia 12 countries 1GB/7 days, and China 10GB/30 days on China Mobile. At CodSIM''s own prices the no-expiry 1GB tier sells for $4.99 and 10GB for 3 days for $5.99, which puts the top tier at roughly $6. With no eSIM in use, check-ins are capped daily, weekly and monthly until you buy one; a referral gives both sides data, but the invitee''s share usually waits for a first order and the referrer''s can also be a percentage of the friend''s orders. There is no end date; it is a standing programme.'
 steps_en:
-- Download the Android APK from codsim.cc, install it, and register with your email
+- Download the Android APK from the offer page, install it, and register with your email
 - Open the Rewards centre, link your Telegram account and join the official group as prompted
 - Send /checkin in the group each day to bank MB, within the daily, weekly and monthly caps while no eSIM is in use
 - Once the balance covers a tier, exchange it in the Rewards centre; the eSIM goes to My eSIMs and your email
@@ -75,4 +75,4 @@ steps_en:
 source_en: 'CodSIM site codsim.cc, read 7 December 2026: 190+ countries; China, Japan, Singapore, Vietnam, Malaysia, Thailand and South Korea from $0.49 and Canada from $1.49; China 100MB for 7 days at $0.49, 1GB with no expiry (3650 days) at $4.99 and 10GB for 3 days at $5.99; China plans on China Telecom, China Unicom and China Mobile with a Singapore or Hong Kong exit; Android only as an APK (v1.0.8) with the App Store marked coming soon. The account-area strings in both languages describe the Rewards centre (check-ins and invites both earn free data to exchange for an eSIM), the daily /checkin in the group, daily, weekly and monthly caps while no eSIM is in use that lift after buying one, the invitee''s data arriving after a first order, and referral rewards that move from pending to credited or are cancelled when an order is refunded. The group t.me/+uY6R4ekVJTk1MTQ9 is CodSIM''s Chinese-language community, links codsim.cc and states it is for non-mainland-resident Chinese speakers. Tier list from the owner''s app screenshots.'
 brand_en: CodSIM
 ---
-CodSIM（codsim.cc，190+ 国预付费旅行 eSIM，中国/日本/新马泰 $0.49 起）的签到福利：登录后绑定 Telegram，每天在官方华语群发 /checkin 领 MB，攒够到「福利中心」兑换 eSIM，直接进「我的 eSIM」并发邮箱。六档（App 内截图）：China 100MB/7天、500MB/7天、1GB/30天（China Telecom/Unicom，出口新加坡）、1GB 无有效期（3650 天）、Asia 12 国 1GB/7天、China 10GB/30天（China Mobile）；按官网单价最高档约 $6。账号里没有使用中的 eSIM 时签到有日/周/月上限，买过才放开；邀请注册双方各得流量，被邀请方那份多在首单后到账。无截止日期。
+CodSIM（190+ 国预付费旅行 eSIM，中国/日本/新马泰 $0.49 起）的签到福利：登录后绑定 Telegram，每天在官方华语群发 /checkin 领 MB，攒够到「福利中心」兑换 eSIM，直接进「我的 eSIM」并发邮箱。六档（App 内截图）：China 100MB/7天、500MB/7天、1GB/30天（China Telecom/Unicom，出口新加坡）、1GB 无有效期（3650 天）、Asia 12 国 1GB/7天、China 10GB/30天（China Mobile）；按官网单价最高档约 $6。账号里没有使用中的 eSIM 时签到有日/周/月上限，买过才放开；邀请注册双方各得流量，被邀请方那份多在首单后到账。无截止日期。

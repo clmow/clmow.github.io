@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: '免费档每月 1,000 credits，2 并发、速率限制低；抓页面或 PDF 记 1 credit、搜索记 2 credits（1,000 页或 500 次搜索）；不需要信用卡；想加量按 $5 / 2,500 credits 买。'
 steps:
-- 在 firecrawl.dev 注册并生成 API key
+- 在活动页注册并生成 API key
 - 调 /v1/scrape 抓页面、/v1/search 做搜索，或用官方 SDK
 - 在控制台看 credits 余额，每月自动重置
 - 超出就买加量包，或换更省的抓取方式
@@ -46,7 +46,7 @@ conditions_en: 'The free plan carries 1,000 credits a month at 2 concurrent requ
 risk_en: 'The free plan allows only 2 concurrent requests and low rate limits, so batch jobs slow down noticeably; credits are counted per page and complex pages can cost more; without a card the allowance simply fails when spent rather than renewing; check the current expiry on top-up packs.'
 body_en: 'Firecrawl turns pages into clean Markdown for agents and keeps a free plan with 1,000 credits a month and no card. The accounting is simple: a page or PDF costs one credit, a search costs two, so the allowance is about 1,000 pages scraped or 500 searches. The free tier runs two concurrent requests with low rate limits, which is enough for a prototype or a daily job but not for a crawl across a site, and extra credits cost $5 per 2,500. The allowance resets each month, so the practical approach is to schedule work rather than burst it.'
 steps_en:
-- Sign up at firecrawl.dev and create an API key
+- Sign up at the offer page and create an API key
 - Call /v1/scrape for pages and /v1/search for search, or use the official SDKs
 - Watch the credit balance in the console, which resets each month
 - Buy a top-up pack when the allowance runs out, or trim the pages you fetch

@@ -31,7 +31,7 @@ start: '2026-10-19'
 end: '2027-01-07'
 conditions: 需免费注册并登录 Chroma Awards 账号，领取按钮写的是 Sign in to claim；Meshy、Reactor、Adobe 还要关联 Facebook 或 Apple 账号过风控，FAL 需先加账单信息，VEED 走表单、24 小时内邮件发码；码量有限，页面标 out of credits／FULLY CLAIMED 即已无码；18 岁以上、非 OFAC 制裁地区。
 steps:
-- 打开 submit.chromaawards.com/pack，注册或登录免费的 Chroma Awards 账号
+- 打开活动链接，注册或登录免费的 Chroma Awards 账号
 - 按需点各合作方条目的 Claim，Meshy／Reactor／Adobe 等先关联 Facebook 或 Apple 账号过风控
 - 把拿到的专属码拿去对应平台兑换：LTX 在 Balance→Top Off→Buy more 填码，Meshy 在侧栏礼物图标里 Redeem，Reactor 在 Billing 加 promo code
 - 注意各码有效期：Meshy 须 2027-01-01 前兑换、Hyper3D 须 2026-12-31 前兑换，一账号一码
@@ -50,7 +50,7 @@ conditions_en: Create and sign in to a free Chroma Awards account; the claim but
 risk_en: 'Codes are limited and counted per partner, so a bundle can turn out of credits at any time; credits are spent in-platform only and cannot be withdrawn, with Meshy needing redemption by 2027-01-01; FAL requires billing details, possibly a card; most items are discounts, not credit.'
 body_en: 'Chroma Awards is ElevenLabs'' AI film and media competition, now in Season 2 with submissions open from 19 October 2026 12:00 PT to 7 January 2027 23:45 PT. Its partner promotions page is open to anyone 18 or older outside OFAC-sanctioned regions with no purchase required. Credits on offer right now: FAL $100, Reactor $150, LTX $75 in LTX Explore credits, VEED $50 in API credits, Hyper3D one month of Creator ($30) and Meshy one month of Pro ($20, marked NEW CODES), about $425 in all, plus 100 Adobe three-month Firefly Pro Plus vouchers. Discounts include ElevenCreative 55% off annual plans, CapCut up to 60% off, Floyo 50%, Creatify 50%, Astorie 60%, Luma 50%, Rosebud $30 off and SpriteCook 30%. Runware''s $50 and PixVerse''s month of Pro are gone, marked out of credits and fully claimed, while Kling, Dreamina, Magnific, TapNow and Bolt are still coming soon. The page headline claims over $1M in trial value, but the credits you can actually claim come to about $425.'
 steps_en:
-- Open submit.chromaawards.com/pack and sign up for or sign in to a free Chroma Awards account
+- Open the offer link and sign up for or sign in to a free Chroma Awards account
 - Press Claim on the partners you want; Meshy, Reactor and Adobe first ask you to link a Facebook or Apple account for fraud checks
 - 'Redeem each code on its own platform: LTX under Balance, Top Off, Buy more; Meshy under the gift icon with Redeem; Reactor under Billing with a promo code'
 - 'Watch the expiry dates: Meshy codes by 1 January 2027 and Hyper3D by 31 December 2026, one code per account'

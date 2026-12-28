@@ -49,9 +49,9 @@ end: ''
 conditions: 需持墨西哥本地号码并完成携号转网：先买Bait SIM/eSIM，发NIP短信到051取授权，5天内转网；手机需支持eSIM（拨*#06#查IMEI）且原运营商不使用Altán网络；需按墨西哥规定登记线路；转出Bait即失去后续权益。
 steps:
 - 确认手机支持eSIM（拨*#06#查IMEI），原号码所在运营商不是Altán网络
-- 在mibait.com买Bait SIM或eSIM，并选$100的Portabilidad套餐充值
+- 在活动页买Bait SIM或eSIM，并选$100的Portabilidad套餐充值
 - 用原号码发短信NIP到051（或拨051）取得携号授权
-- 在mibait.com/haz-tu-portabilidad填号码、NIP、IMEI与个人资料提交转网
+- 在活动页码、NIP、IMEI与个人资料提交转网
 - 转网成功后按墨西哥规定登记线路；30天内用9GB与社媒无限，之后每月续$100延续
 risk: '不是免费：$100 是套餐充值，置换 eSIM 另收 $100 且不含套餐；转网要在激活后 5 天内完成，否则权益延到下次充值；每月都得续 $100，社区有人只拿到 5GB/15 天。'
 source_url: https://www.descuento.com.mx/mibait/gratis-esim-bait-con-9-gb-y-redes-ilimitadas-por-30-dias-al-hacer-portabilidad-651763
@@ -68,10 +68,10 @@ risk_en: 'This is not free: the $100 is the plan top-up, and the eSIM swap costs
 body_en: 'Bait, the Mexican operator owned by Walmart and running on the Altán network, sells a port-in plan: get a Bait SIM or eSIM, top up MXN 100 on Mi Bait $100 Portabilidad and port your existing Mexican number in, and for 30 days you get 9,216 MB of full-speed data, unlimited data on seven social apps in Mexico (WhatsApp, Telegram, Messenger, Facebook, Instagram, Snapchat and X), calls and SMS within Mexico and to the US and Canada, plus a small US and Canada roaming allowance. Renewing at MXN 100 each month keeps the benefits for another 11 months, and renewing at MXN 200 raises the allowance to 36 GB. The official terms give no end date; the 22 December date on the community post is that site''s own listing expiry. Some third-party sales pages (baitesim.mx, whose backend is dalefon-omv and which takes OpenPay payments, not the official mibait.com) cross out the $100 eSIM fee and show $0 with the line Te regalamos una eSIM, but the footnote still says it applies only after a successful port-in: the $0 covers the eSIM card fee, while Bait''s official fair-use policy still requires a MXN 100 top-up on the SIM to activate the 9 GB plan.'
 steps_en:
 - Check that the phone supports eSIM (dial *#06# for the IMEI) and that the current carrier does not run on the Altán network
-- Buy a Bait SIM or eSIM at mibait.com and choose the MXN 100 Portabilidad top-up
+- Buy a Bait SIM or eSIM at the offer page and choose the MXN 100 Portabilidad top-up
 - Text NIP to 051, or call 051, from the number being ported to get the authorisation
-- Submit the number, NIP, IMEI and personal details at mibait.com/haz-tu-portabilidad
+- Submit the number, NIP, IMEI and personal details at the offer page
 - After the port completes, register the line as required in Mexico; use the 9 GB and unlimited social data for 30 days and renew at MXN 100 to continue
 source_en: 'Bait''s official Politica de Uso Justo at mibait.com/politica-de-uso-justo (read 3 December 2026: Mi Bait $100 Portabilidad for 30 days, unlimited data on seven social apps, calls and SMS in Mexico and to the US and Canada, activated by a MXN 100 top-up plus a successful port-in, benefits continuing for 11 more months, Altán-network users excluded, no end date given) + Bait''s official eSIM purchase page (the MXN 100 pack is quoted as 5 GB; a replacement eSIM costs MXN 100 and explicitly excludes plan benefits) + the authorised reseller M4PRO product page (9,216 MB, port within five days, MXN 200 for 36 GB, read 3 December 2026) + the descuento.com.mx post (dated 22 December 2026 5:59, headlined Gratis though the plan costs MXN 100) + the Promodescuentos thread from 21 September 2026 and its comments (9,216 MB; one user reports renewals giving only 5 GB for 15 days); baitesim.mx (read in a browser on 3 December 2026: $100 struck through to $0, 9 GB*/30 days, IMEI form, footnote Aplica al completarse la portabilidad con éxito; a React SPA with a dalefon-omv backend and OpenPay payments, with no company or privacy page, judged a third-party sales page rather than official Bait, and baitesim.mx is already on this site''s do-not-source list)'
 ---
-Bait（墨西哥运营商，Walmart旗下，走Altán红网）的携号转网套餐：先有Bait SIM/eSIM，再充$100的「Mi Bait $100 Portabilidad」，把原有墨西哥号码转入，30天内给9,216MB（约9GB）高速流量、7款社媒在墨西哥无限流量（WhatsApp、Telegram、Messenger、Facebook、Instagram、Snapchat、X）、墨西哥境内及拨打美加的通话短信，另含少量美加漫游。之后每月续$100可连享11个月，续$200则升到36GB。官方条款未写截止日，社区帖标注的12/22只是发帖站自己的有效期。部分第三方销售页（baitesim.mx，后端 dalefon-omv、OpenPay 收款，非 mibait.com 官方）把 eSIM 的 $100 划掉标 $0 并写「Te regalamos una eSIM」，但脚注仍写「完成携号转网后适用」——$0 指的是 eSIM 卡费，官方 PUJ 仍要求 SIM 带 $100 充值才激活 9GB 套餐。
+Bait（墨西哥运营商，Walmart旗下，走Altán红网）的携号转网套餐：先有Bait SIM/eSIM，再充$100的「Mi Bait $100 Portabilidad」，把原有墨西哥号码转入，30天内给9,216MB（约9GB）高速流量、7款社媒在墨西哥无限流量（WhatsApp、Telegram、Messenger、Facebook、Instagram、Snapchat、X）、墨西哥境内及拨打美加的通话短信，另含少量美加漫游。之后每月续$100可连享11个月，续$200则升到36GB。官方条款未写截止日，社区帖标注的12/22只是发帖站自己的有效期。部分第三方销售页（后端 dalefon-omv、OpenPay 收款，非 mibait.com 官方）把 eSIM 的 $100 划掉标 $0 并写「Te regalamos una eSIM」，但脚注仍写「完成携号转网后适用」——$0 指的是 eSIM 卡费，官方 PUJ 仍要求 SIM 带 $100 充值才激活 9GB 套餐。

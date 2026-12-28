@@ -27,7 +27,7 @@ start: '2026-12-03'
 end: '2026-12-14'
 conditions: '免费报名；点活动页的 Join the hackathon、用 GitHub 或 Google 登录，$100 直接入账；额度 1 个月有效；12-14 23:59 PT（新加坡 12-15 15:59）截止；入围 9 个奖要在截止前满足 Nice List 四条（用 Archil、公开仓库、演示视频、X 帖）。'
 steps:
-- 打开 archil.com/holiday-hackathon，点 Join the hackathon
+- 打开活动链接，点 Join the hackathon
 - 用 GitHub 或 Google 登录，官方 FAQ 写这一步就会把 $100 记进账号
 - 一个月内用它建东西；想拿奖就交公开仓库、演示视频和 X 帖
 risk: '11:59pm PT 截止，即新加坡 12-15 15:59，卡上 12-14 是 PT 日期；$100 报名就到手，不交项目也有；额度 1 个月就过期；9 个奖要交项目且四条齐全。'
@@ -45,7 +45,7 @@ conditions_en: 'Entry is free; press Join the hackathon and sign in with GitHub 
 risk_en: 'The deadline is 11:59pm PT on 14 December, which is 15 December 15:59 in Singapore, so the card''s date is the PT one; the $100 lands on sign-up without a submission; the credit expires in one month; the nine prizes need a submission meeting all four Nice List items.'
 body_en: 'Archil''s holiday hackathon is free to enter and gives every participant USD 100 in Archil credits, valid for one month, with no project required to receive them. Pressing Join the hackathon and signing in with GitHub or Google adds the credit, which the FAQ describes as what puts you on the list and adds your $100. Submissions close on 14 December at 23:59 PT, which is 15:59 on 15 December in Singapore, and nine prizes are announced on 22 December: a Mac mini, three pairs of headphones and USD 10,000 in credits. Only the prizes need a submission, and to make the Nice List a project needs all four: built on Archil, a public GitHub repository with a README, a public YouTube demo (unlisted is fine) and a post on X tagging @archildata with #ArchilHolidayHack.'
 steps_en:
-- Open archil.com/holiday-hackathon and press Join the hackathon
+- Open the offer link and press Join the hackathon
 - Sign in with GitHub or Google from that button; the FAQ says this step adds your $100 in credits
 - Build something within the month; for the prizes, submit a public repo, a demo video and an X post
 source_en: 'Archil holiday hackathon page archil.com/holiday-hackathon read on 11 December 2026 ("Everyone who joins gets $100 in credits, and we''re giving away 9 prizes: 1 Mac mini, 3 pairs of headphones and $10,000 in credits."; FAQ "Does it cost anything? No. Entry is free, and everyone who joins gets $100 in Archil credits to build with. They last a month."; schedule "Dec 14 — Submissions close — Your post needs to be live on X by 11:59pm PT" with prizes on 22 December; the four prize criteria are Archil plus a public GitHub repo with a README, a public YouTube demo, and an X post tagging @archildata and #ArchilHolidayHack; joining runs through the join button and a GitHub or Google sign-in)'

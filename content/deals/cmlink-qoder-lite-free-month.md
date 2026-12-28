@@ -39,16 +39,16 @@ draft: false
 meta_desc: 'CMLink 官网新购 SIM 送 1 个月 Qoder Lite（价值 $10），活动至 2027 年 1 月 18 日，2027 年 1 月 20 日起自动开通、不自动续费。'
 title_en: 'CMLink x Qoder: 1 month Qoder Lite ($10) with a SIM'
 value_en: One month of Qoder Lite ($10)
-highlight_en: 'Buy a new CMLink SIM on its official site and get a month of Qoder Lite (worth $10, 1,000 credits a month); it activates automatically from 20 January 2027, register at qoder.com with the same email, and it does not auto-renew'
+highlight_en: 'Buy a new CMLink SIM on its official site and get a month of Qoder Lite (worth $10, 1,000 credits a month); it activates automatically from 20 January 2027, register at the offer page with the same email, and it does not auto-renew'
 regions_en: '[Multi-region] The CMLink sites for the UK, Japan, Singapore, Thailand, Italy, Malaysia, the US, Canada and Australia; the campaign page of the site you buy from governs'
 conditions_en: 'You must buy a new SIM on the CMLink official site during the promo period; new Qoder users only, so the purchase email must never have had a Qoder account; the membership activates automatically from 20 January 2027 with an email notice; it runs 30 days and does not auto-renew; quantities are limited.'
 risk_en: 'The SIM and its plan cost money while Qoder Lite is worth only $10, so don''t buy a card you won''t use for the gift; a new email is required and existing Qoder accounts are out; activation waits until 20 January 2027; supplies are limited.'
-body_en: 'Qoder and China Mobile International''s CMLink are running a cross-promotion: buy a new SIM on the CMLink official site during the promo period, which runs through 18 January 2027, and you get one month of Qoder Lite, worth $10 and including 1,000 credits a month. Nothing needs claiming — the membership activates automatically from 20 January 2027 and an email tells you when it is ready; register at qoder.com with the same address you used to buy the SIM, and the month runs 30 days without auto-renewing.'
+body_en: 'Qoder and China Mobile International''s CMLink are running a cross-promotion: buy a new SIM on the CMLink official site during the promo period, which runs through 18 January 2027, and you get one month of Qoder Lite, worth $10 and including 1,000 credits a month. Nothing needs claiming — the membership activates automatically from 20 January 2027 and an email tells you when it is ready; register at the offer page with the same address you used to buy the SIM, and the month runs 30 days without auto-renewing.'
 steps_en:
 - Buy a new SIM on the CMLink site for your country before 18 January 2027
-- Register at qoder.com (international) with the same email you used to buy the SIM
+- Register at the offer page (international) with the same email you used to buy the SIM
 - Watch for the activation email from 20 January 2027
 - Use the month within its 30 days; no action is needed to avoid renewal
 source_en: 'The official Qoder forum announcement, read 2026-12-23: "buy a new CMLink SIM on the official website during the promo period and get a free Qoder Lite monthly membership (worth US$10)", "Now through January 18, 2027", "activated automatically from Jan 20, 2027"'
 ---
-Qoder 和中国移动国际的 CMLink 在做联名活动：活动期内（到 2027 年 1 月 18 日）在 CMLink 官网新买一张 SIM，就送 1 个月 Qoder Lite，价值 $10、每月 1,000 Credits。不用领，2027 年 1 月 20 日起自动开通并发邮件通知；用购卡时的同一个邮箱到 qoder.com 注册就能用，30 天有效、不自动续费。
+Qoder 和中国移动国际的 CMLink 在做联名活动：活动期内（到 2027 年 1 月 18 日）在 CMLink 官网新买一张 SIM，就送 1 个月 Qoder Lite，价值 $10、每月 1,000 Credits。不用领，2027 年 1 月 20 日起自动开通并发邮件通知；用购卡时的同一个邮箱到活动页注册就能用，30 天有效、不自动续费。

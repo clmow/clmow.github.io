@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: '用 GitHub 登录注册即发 $25 试用额度（当前值），30 天有效；GitHub 账号需满 90 天，一个 GitHub 账号一生一次；试用期最多 3 台实例、每台共享 IP、只能用 GhostRack 自家主机和不超过 2 vCPU 的第三方机型；账户需保留 $5 保护余额（默认值，可设 $1–$10,000，不能关）；每建一台实例另收一次性创建费 $0.01；加钱后限制解除。'
 steps:
-- 用 GitHub 账号在 ghostrack.io 注册（账号需满 90 天）
+- 用 GitHub 账号在活动页注册（账号需满 90 天）
 - 确认账户里的 $5 保护余额，再用 ghost CLI 或网页建实例
 - 试用期最多 3 台实例、共享 IP，选自家主机或 ≤2 vCPU 的第三方
 - 30 天内用完额度；要长期用就充值，充够后押金改由余额承担
@@ -46,7 +46,7 @@ conditions_en: 'Signing up with GitHub issues a $25 trial credit, currently, val
 risk_en: 'The $25 is not all burnable: the $0.01 creation fee per instance, a hold of 30 days of the base price, dedicated IP and gateway fees and hosted backups do not come out of trial credit, and the account still needs its $5 protected balance; the hold returns only when the instance is deleted; if the trial ends without funds, instances are deleted without a final backup; the protected balance starts at $1 and cannot be turned off.'
 body_en: 'GhostRack rents Linux VMs and containers billed by the second, and it hands a trial credit to people who sign up with GitHub. The credit is currently $25 and lasts 30 days, one per GitHub account ever, and only for accounts at least 90 days old. It is not free money: the account also keeps a protected balance of $5 by default, adjustable between $1 and $10,000 and impossible to switch off, every instance carries a one-time creation fee of $0.01 and a refundable hold of 30 days of its base price, and dedicated IPs, gateways and hosted backups are billed separately. Until funds are added the trial is capped at 3 instances with shared IPs and only GhostRack hosts or third-party sizes up to 2 vCPU. Adding enough to cover the hold moves it onto the balance and frees the credit again; a trial that ends without funds deletes its instances without a final backup.'
 steps_en:
-- Sign up at ghostrack.io with a GitHub account at least 90 days old
+- Sign up at the offer page with a GitHub account at least 90 days old
 - Check the $5 protected balance on the account, then create an instance with the ghost CLI or the website
 - Stay within 3 instances, shared IPs and hosts of your own or third-party sizes up to 2 vCPU
 - Use the credit within 30 days; to keep going, add funds so the balance covers the hold

@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 自托管需自己部署（Docker 等），免费但自负服务器；云端 Basic 免费即可用，无需绑卡；AFFiNE AI 与团队协作增值项另收费；编辑器为 MIT，后端为 source-available（非纯 MIT）。
 steps:
-- 到 affine.pro 下载桌面/移动端，或用云端 Basic 免费版注册
+- 到活动页下载桌面/移动端，或用云端 Basic 免费版注册
 - 自托管：按文档用 Docker 拉起后端，客户端填自己的服务器地址
 - 把文档、白板与任务放进同一工作区，按需邀请成员
 - 需要 AI 功能再单独开 AFFiNE AI 附加包
@@ -44,7 +44,7 @@ conditions_en: Self-hosting means deploying it yourself (Docker and similar) and
 risk_en: The backend is source-available rather than pure MIT, so read the licence before commercial use or redistribution; the free cloud tier caps members and storage; self-hosting means maintaining backups and upgrades yourself; AI features are billed separately.
 body_en: 'AFFiNE is an open-source alternative to Notion plus Miro: the same content flips between a document view and an infinite whiteboard (Edgeless), local-first and offline-capable, with a backend you can self-host to keep the data. The GitHub repo has 78,400 stars and 5,719 forks and was still being pushed on 2026-11-26. The pricing page states: self-hosted FOSS is free with unlimited workspaces and members; cloud Basic is free with 100GB of storage, 100MB per file, up to 10 members per workspace and 30 days of version history; Team is $10 per seat per month and the AFFiNE AI add-on starts at $8.9 per month.'
 steps_en:
-- Download the desktop or mobile app from affine.pro, or sign up for the free cloud Basic
+- Download the desktop or mobile app from the offer page, or sign up for the free cloud Basic
 - To self-host, bring up the backend with Docker per the docs and point the client at your server
 - Keep docs, whiteboards and tasks in one workspace and invite members as needed
 - Add the AFFiNE AI add-on only if you want the AI features

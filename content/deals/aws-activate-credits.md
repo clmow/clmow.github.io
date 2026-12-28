@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: B轮前、成立10年内并有官网或公开资料；AWS账号须升级Paid Tier（Free plan不能领）；Portfolio需Activate Provider的Org ID，每个Org ID只能用一次；同一时间只能有一份申请；再次申请须高于已获批金额、只补差额且不超终身上限，不是每年固定可领。
 steps:
-- 打开 aws.amazon.com/startups/credits，点 Apply now 用工作邮箱建 AWS Builder ID
+- 打开活动链接，点 Apply now 用工作邮箱建 AWS Builder ID
 - 自筹资金选 Activate Founders；有加速器或投资机构背书的，向其索取 Org ID 申请 Activate Portfolio
 - 填写产品、融资阶段与公司资料，关联已升级 Paid Tier 的 AWS 账号后提交
 - 等 5–10 个工作日的邮件结果，通过后在账单控制台查看额度与到期日
@@ -44,7 +44,7 @@ conditions_en: Pre-Series B, founded within 10 years, with a website or public p
 risk_en: 'The account must be on the paid tier first, as the free plan cannot claim; usage after the credit is billed normally, and neither the expiry nor the lifetime cap is published (unconfirmed); it cannot pay for Marketplace, Route 53 domains, reserved-instance prepayments or mining.'
 body_en: 'AWS Activate gives promotional credits by funding stage: Activate Founders is for self-funded startups, starting at $1,000 with up to $5,000 for some; Activate Portfolio needs an Org ID from an Activate Provider (accelerator, angel investor, VC and so on) and goes up to $200,000; beyond Portfolio there are invite-only AWS Credits for AI Startups ($200,000+). Common requirements: pre-Series B (Series A included), founded within 10 years, a working website or public profile, and an AWS account on the Paid Tier plan. You create an AWS Builder ID, complete the Activate profile, link an AWS account and submit; AWS says to expect an answer within 5-10 business days. Credits have expiration dates and cover most AWS services plus third-party models on Bedrock.'
 steps_en:
-- Open aws.amazon.com/startups/credits, press Apply now and create an AWS Builder ID with your work email
+- Open the offer link, press Apply now and create an AWS Builder ID with your work email
 - 'Self-funded: choose Activate Founders; backed by an accelerator or investor: ask them for an Org ID and apply for Activate Portfolio'
 - Fill in your product, funding stage and company details, link an AWS account already on the Paid Tier and submit
 - Wait 5-10 business days for the email decision, then check the credit amount and expiry in the billing console

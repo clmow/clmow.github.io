@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 注册 platform.fortytwo.network 账号、建 API Key 即可，不用绑卡；免费档限额按账号共享，按滚动 60 秒 / 60 分钟窗口计算；超出返回 429 并带 Retry-After；官方写明可随时更改或撤下免费模型。
 steps:
-- 到 platform.fortytwo.network 注册账号，邮箱即可、不用绑卡
+- 到活动页注册账号，邮箱即可、不用绑卡
 - 在控制台建 API Key
 - 模型名填 deepseek/deepseek-v4.1-flash-1017:free，调 POST /v1/chat/completions
 - 只用免费额度时不用充值，余额为 0 也能调
@@ -40,11 +40,11 @@ title_en: 'Fortytwo: DeepSeek V4.1 Flash free, $0, 1M context'
 value_en: $0 calls, works with any balance
 highlight_en: 'On Fortytwo any model whose ID ends in :free costs nothing and works with any balance: DeepSeek V4.1 Flash 1017 is free to call with a 1M-token context, and you only need to sign up and create a key, no card.'
 regions_en: '[Global] platform.fortytwo.network, sign up by email and create a key, no card'
-conditions_en: Register at platform.fortytwo.network and create an API key, no card needed; free limits are per account and shared across keys on rolling 60-second and 60-minute windows; over a limit returns 429 with Retry-After; Fortytwo may change or withdraw a free model at any time.
+conditions_en: Register at the offer page and create an API key, no card needed; free limits are per account and shared across keys on rolling 60-second and 60-minute windows; over a limit returns 429 with Retry-After; Fortytwo may change or withdraw a free model at any time.
 risk_en: Every request to a free model is collected, used to evaluate and train models and kept up to 2 years, so never send private data, company secrets, passwords or API keys; 10 requests a minute and 3 million input tokens a day run out in long sessions; the free model can be withdrawn at any time with no end date and no guarantee.
 body_en: 'The docs say a model whose ID ends in :free is free: requests cost nothing and work with any balance. deepseek/deepseek-v4.1-flash-1017:free has a 1,048,576-token context and returns up to 262,144 tokens, takes image input, calls tools, and answers on the OpenAI-compatible POST /v1/chat/completions. Free limits are per account and shared by every key: 10 requests a minute, 250 an hour, 500,000 input and 100,000 output tokens an hour, 3,000,000 input and 1,000,000 output tokens a day, and a request over a limit returns 429. Note that every request to a free model is collected and used to improve Fortytwo''s models, including training, and kept up to 2 years.'
 steps_en:
-- Register at platform.fortytwo.network with an email, no card needed
+- Register at the offer page with an email, no card needed
 - Create an API key in the console
 - Send model deepseek/deepseek-v4.1-flash-1017:free to POST /v1/chat/completions
 - Stay on the free allowance and you never need to top up, a zero balance works

@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 免费版需自备ChatGPT（Codex）/Copilot/SuperGrok订阅或API Key；只在本机跑、不含云端机器分钟；100个review credits每月重置不累计；4款免费模型按官方定价页 FAQ：Particle-1 全球可用、无广告；DeepSeek V4.1 Flash 1214、DeepSeek V4.1 Flash 1017、GLM-5.3-Flash 只在美加英澳免费，输入框上方带一张小广告卡（不进代码、PR 和回复），且只在对话线程里跑；4 款都没有零数据留存（ZDR）。
 steps:
-- 到 capy.ai/download 下载 macOS / Windows / Linux 客户端并登录
+- 到活动页下载 macOS / Windows / Linux 客户端并登录
 - Settings → Models 里接上自己的 ChatGPT（Codex）/ Copilot / SuperGrok 订阅或 API Key
 - 在 Machine 里选「自己的电脑」，新建线程把任务交给智能体；需要审查时选 Low / Medium / High
 risk: 免费版只在本机跑、依赖你自己的模型订阅，换个机器就没有云端连续性；4 款免费模型里只有 Particle-1 全球可用，另三款限美加英澳且带广告卡；这 4 款都没有零数据留存，敏感代码要么别用、要么换付费的 ZDR 模型/API Key；免费模型的名单与额度官方随时可能调整，以 App 内为准。
@@ -35,7 +35,7 @@ conditions_en: The free plan needs your own ChatGPT (Codex), Copilot or SuperGro
 risk_en: The free plan is local only and depends on your own model subscription, so nothing continues in the cloud. Of the four free models only Particle-1 works everywhere; the other three are limited to the US, Canada, UK and Australia and carry an ad card; none of the four has zero data retention, so keep sensitive code out or switch to a paid ZDR model or your own API key; Capy can change the free lineup at any time, so follow the app.
 body_en: 'A desktop AI coding agent: once installed it opens threads, writes code, runs commands and reviews code on your own machine or its cloud machines. The pricing page lists Free at $0 with the agent on your computer, your own subscriptions and keys, 100 review credits a month, unlimited members and one subscription per organisation. Low, Medium and High reviews cost 1, 5 and 10 credits, so 100 is about 20 Medium reviews. The launch post adds that Particle-1, DeepSeek V4.1 Flash and GLM 5.3 are free on every plan and a comment earns a month of Lite, neither of which is on the pricing page, so follow the app. Free uses local compute without machine minutes, and credits start only with cloud machines or hosted models (Lite: 30,000 machine minutes and $20 of model credit, $1 for the first week).'
 steps_en:
-- Download the macOS / Windows / Linux app at capy.ai/download and sign in
+- Download the macOS / Windows / Linux app at the offer page and sign in
 - Connect your ChatGPT (Codex), Copilot or SuperGrok subscription or API keys under Settings → Models
 - Pick your own computer as the machine, open a thread and hand over the task; choose Low / Medium / High when you want a review
 source_en: 'Capy official pricing page read 24 December 2026 (Free tier lists "4 unlimited free models"; FAQ: "Particle-1 is free everywhere with no ads, and DeepSeek V4.1 Flash 1214, DeepSeek V4.1 Flash 1017 and GLM-5.3-Flash are free in the United States, Canada, United Kingdom and Australia, supported by a small ad card above the composer and never in code, pull requests or replies… None of the 4 free models have zero data retention") plus the X @okeyccronald launch post (19 November 2026) as background only'

@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 需注册 Simular 账号；免费 credits 分两笔（3,000＋2,000），一般各 30 天有效，只有 2026-12-26 08:00 UTC 前发放的才是各 90 天；只含一台 4 vCPU／8GB 的 Free box；住宅 IP 与自有模型调用另扣 credits；连续休眠 14 天（免费账号）会被连文件一起删除；AI 本身仍用你自己的订阅或额度。
 steps:
-- 用 Simular 账号登录 box.simular.ai，先领 3,000 credits
+- 用 Simular 账号打开活动链接，先领 3,000 credits
 - 把 https://mcp.box.simular.ai/mcp 加为远程 MCP 服务器，或在电脑上跑 npx @simular-ai/box connect 自动配置
 - 首次连接点 Allow 授权；让 AI 调一次 box，再领 2,000 credits
 - 用完让它休眠；要保住桌面就别连续 14 天不唤醒
@@ -43,7 +43,7 @@ conditions_en: A Simular account is required; the free credits come in two parts
 risk_en: Credits burn per awake second, so an AI that leaves the window open keeps billing. The free tier is a single 4C8G box and is not enough for heavy work. A free box asleep 14 days is deleted with its files. Residential IP and box model calls cost extra. You are giving an AI a computer that can click and run commands, so watch it around accounts and payments.
 body_en: box hands your AI a real computer. Add the remote MCP server https://mcp.box.simular.ai/mcp to Claude, ChatGPT, Claude Code, Codex, Cursor, OpenCode, Hermes, OpenClaw, VS Code or DeepSeek Harness and sign in with a Simular account via OAuth on first connect, with no key to paste; apps that cannot sign in can use a cb_ key from /access. Each account gets one 4 vCPU/8GB cloud desktop that sleeps when idle and wakes on connect, with SSH support. Billing is per awake second at 200 credits an hour (about USD 0.20), with 1,000 credits equal to USD 1. New users get 5,000 credits in total (3,000 at signup plus 2,000 after the first AI call), about 25 free hours; each part is valid 30 days, or 90 days if it was granted before 2026-12-26 08:00 UTC. A box asleep for 14 days in a row is deleted (30 days if the account has paid, never on a plan), with email warnings 7 days and 1 day before.
 steps_en:
-- Sign in at box.simular.ai with a Simular account and claim the first 3,000 credits
+- Sign in at the offer page with a Simular account and claim the first 3,000 credits
 - Add https://mcp.box.simular.ai/mcp as a remote MCP server, or run npx @simular-ai/box connect on your computer to configure it
 - Click Allow on first connect, then have your AI call box once to claim the other 2,000 credits
 - Let it sleep when done, and wake it at least every 14 days to keep the desktop

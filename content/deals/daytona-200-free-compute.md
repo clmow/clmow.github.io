@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 新注册账号一次性 $200，用完不补；不绑卡也能用；免费额度不能用于 GPU 沙盒；Starter 档单次最长 24 小时、100 个并发、组织最多 3 名成员。
 steps:
-- 用邮箱或GitHub在 app.daytona.com 注册
+- 用邮箱或GitHub在活动页注册
 - 在 Wallet 页确认 $200 免费额度已到账，点「Breakdown and expiration」看有效期
 - 按官方SDK或CLI起一个 CPU 沙盒跑Agent代码
 - 在 Wallet 看剩余额度，用完前决定是否充值
@@ -36,7 +36,7 @@ conditions_en: One-time $200 for a new account, not replenished; usable without 
 risk_en: The credit is one-time and stops when exhausted; it cannot run GPU sandboxes; no expiry is published and the date only shows in the Wallet breakdown (unverified); the docs also say personal organizations get free-credit grants on first card connection and on email verification, so whether the $200 arrives in two parts is unverified; per-second billing burns fast on long jobs; limits and prices can change.
 body_en: 'Daytona runs isolated cloud sandboxes where AI agents execute code, on Linux, macOS and Windows. The Starter tier costs $0 a month and gives a one-time $200 compute credit without a card: up to 100 concurrent sandboxes, each up to 64 cores and 128 GiB, sessions up to 24 hours, with CPU and memory billed per second out of the credit and Linux ephemeral disk free. Free credits are spent before paid ones but cannot pay for GPU sandboxes, which need a top-up. Team starts at $250 a month with $100 of credit each month.'
 steps_en:
-- Sign up at app.daytona.com with email or GitHub
+- Sign up at the offer page with email or GitHub
 - Check the $200 free credit on the Wallet page and open Breakdown and expiration for its expiry
 - Start a CPU sandbox with the SDK or CLI and run agent code
 - Watch the remaining credit in Wallet and decide whether to top up

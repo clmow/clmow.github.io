@@ -52,4 +52,4 @@ steps_en:
 source_en: 'Doubao official campaign page (read 2026-12-01: titled Doubao Work onboarding gift, web view only shows "open this page in the Doubao desktop app") + third-party hands-on checks with screenshots (Cyber Egg, AI Tech, 5py, 2026-11-30: 11/30–12/13, passphrase, 1,000 credits, once per account, no card, voucher needs one invitee; the official page does not show the rules as text)'
 brand_en: Doubao Work
 ---
-豆包工作与瑞幸的联名拉新：2026-11-30至12-13，在豆包电脑版（或豆包终端）对话里发送口令「瑞幸豆包工作入职礼」，按提示领取1000豆包工作额度，每账号限一次、免绑卡。活动页 doubao.com/pc/luckin-campaign 在普通浏览器里只显示「请在豆包电脑版中打开」，领奖和邀请都要在客户端内完成。额度只能用于豆包工作产品，不是豆包通用积分或 API 额度；邀请1位豆包电脑版新用户走专属链接下载登录，并在活动页完成任一用法或工作模式对话，双方各得1张瑞幸咖啡券，每位邀请人最多邀1人。
+豆包工作与瑞幸的联名拉新：2026-11-30至12-13，在豆包电脑版（或豆包终端）对话里发送口令「瑞幸豆包工作入职礼」，按提示领取1000豆包工作额度，每账号限一次、免绑卡。活动页见活动链接 在普通浏览器里只显示「请在豆包电脑版中打开」，领奖和邀请都要在客户端内完成。额度只能用于豆包工作产品，不是豆包通用积分或 API 额度；邀请1位豆包电脑版新用户走专属链接下载登录，并在活动页完成任一用法或工作模式对话，双方各得1张瑞幸咖啡券，每位邀请人最多邀1人。

@@ -25,7 +25,7 @@ start: '2026-10-01'
 end: ''
 conditions: 需有Garuda Indonesia有效机票订单（以领取页校验为准，可能需订单号/PNR，待核实）；新用户一次；eSIM兼容且未锁网；安装需Wi-Fi，抵达后开启数据漫游。
 steps:
-- 下载 Garuda eSIM App，或打开 garuda.yoowifi.com
+- 下载 Garuda eSIM App，或打开活动链接
 - 点 Claim Complimentary eSIM，用鹰航机票信息验证资格
 - 选目的地并在出发前用 Wi-Fi 安装 eSIM
 - 抵达后开启数据漫游，7 天内用完 2GB
@@ -42,7 +42,7 @@ conditions_en: A valid Garuda Indonesia booking verified on the claim page, poss
 risk_en: You must have a Garuda ticket, so people without a booking can't claim; the 2GB lasts only 7 days and coverage depends on the destination plan; airline partnerships can end or change the rules at any time.
 body_en: 'Garuda eSIM, built with Yoowifi, advertises 2GB free for seven days: passengers holding a Garuda Indonesia booking claim one 2GB, seven-day eSIM on the Garuda eSIM app or garuda.yoowifi.com across 160+ countries, with hotspot sharing and 5G where available. More data can be added to the same eSIM, with single-country and regional packs from IDR 29,000.'
 steps_en:
-- Download the Garuda eSIM app or open garuda.yoowifi.com
+- Download the Garuda eSIM app or open the offer link
 - Tap Claim Complimentary eSIM and verify with your Garuda booking details
 - Choose the destination and install the eSIM on Wi-Fi before departure
 - Turn on data roaming on arrival and use the 2GB within 7 days

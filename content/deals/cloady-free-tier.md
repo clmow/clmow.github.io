@@ -18,7 +18,7 @@ start: '2026-11-02'
 end: ''
 conditions: 需用可正常收信的真实邮箱注册（禁临时邮箱与批量注册）；免费额度整个工作区共享，多开应用会超；超出且未绑卡会提示升级，不会自动扣费；禁止挖矿、Tor、IRC；免费层/试用区域可能随时调整。
 steps:
-- 打开 cloady.com，用常用邮箱注册并完成验证码登录
+- 打开活动链接，用常用邮箱注册并完成验证码登录
 - 系统自动建好工作区，点 Deploy 选择 GitHub 仓库 / 镜像 / 上传目录 / 模板
 - 地区选 EU1、USE1 或 USW1，资源控制在工作区免费额度内，确认页面显示 $0.00/mo
 - 部署完成后访问分配的 cloady.io 域名（Docker 镜像部署若默认端口识别不到，改用带 EXPOSE 的 Dockerfile 或 API 指定端口）
@@ -36,7 +36,7 @@ conditions_en: Register with a real mailbox that receives mail (temporary and bu
 risk_en: '"Free forever" is a community claim — the official site only promises a free tier plus free trials in some regions, and users report it becoming free for one month, so long-term availability is unclear; the free specs are tiny, so a real site will exceed them; the Japan region has workspaces but restricted free apps, so choose the region manually.'
 body_en: 'NeptoLab''s PaaS, much like Railway or Render, bills by declared CPU, RAM and SSD: a whole workspace within 0.5 vCPU, 1GB of RAM and 5GB of SSD costs $0 a month, with a card needed only beyond that. It deploys from GitHub pushes, Docker images, direct uploads or a template market (WordPress, Vaultwarden, Nginx Proxy Manager and more), gives every web app an xxx.cloady.io subdomain with TLS, and offers a REST API, CLI, Terraform and MCP. New terms apply to new accounts from 2 November 2026. Free regions are EU1 Germany, USE1 US East and USW1 US West, with Japan closed to new free apps and Singapore, the UK and India not yet open.'
 steps_en:
-- Open cloady.com, register with your usual email and complete the code login
+- Open the offer link, register with your usual email and complete the code login
 - The workspace is created automatically; click Deploy and choose a GitHub repo, image, directory upload or template
 - Pick EU1, USE1 or USW1, keep resources within the workspace's free quota and confirm the page shows $0.00/mo
 - Open the assigned cloady.io domain after deployment (if a Docker image's port isn't detected, use a Dockerfile with EXPOSE or specify the port in the API)

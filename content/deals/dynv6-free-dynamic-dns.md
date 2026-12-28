@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 邮箱注册；免费主机名只能用官方后缀，不能自带后缀；免费主机名不能改 NS 接 Cloudflare；自有域名需自己持有并改 NS 委派；无 SLA。
 steps:
-- 到 dynv6.com 注册账号（邮箱即可，免费）
+- 到活动页注册账号（邮箱即可，免费）
 - 新建 zone，挑一个官方免费后缀与前缀，得到 名字.dynv6.net 这类主机名
 - 生成 token，把 Update API 或 DynDNS 地址填进路由器/NAS/服务器脚本
 - 要 IPv6 前缀就传 ipv6prefix 参数；要证书可用 lego 等走 DNS-01
@@ -36,7 +36,7 @@ last_verified: '2026-12-12'
 verified: true
 draft: false
 title_en: '[Global] dynv6: Free Dynamic DNS, Subdomains & Setup'
-meta_desc_en: 'dynv6 (dynv6.com) is a free dynamic DNS service: email signup, a free subdomain under dynv6.net or v6.army, IPv4/IPv6 updates by URL, IPv4 via DDNS clients.'
+meta_desc_en: 'dynv6  is a free dynamic DNS service: email signup, a free subdomain under dynv6.net or v6.army, IPv4/IPv6 updates by URL, IPv4 via DDNS clients.'
 value_en: Free dynamic DNS ($0/yr)
 highlight_en: 'A long-running free DynDNS: register and pick a hostname under dynv6.net, v6.army, v6.navy, v6.rocks and other suffixes, update A/AAAA and the IPv6 prefix automatically through REST, DynDNS2, SSH or TSIG, or delegate your own domain to it.'
 regions_en: '[Global] Free hostnames worldwide; own domains by NS delegation'
@@ -44,7 +44,7 @@ conditions_en: Email signup; free hostnames use the official suffixes only; a fr
 risk_en: 'dynv6 owns the free hostname and may change suffixes and limits; it cannot be pointed at Cloudflare and only its own resolution works, with no SLA; updates use a token that must be reset if leaked; inactive accounts may be deleted.'
 body_en: 'dynv6 is a free dynamic DNS service that has been running for years: register and pick a free hostname under dynv6.net, v6.army, v6.navy, v6.rocks or the other listed suffixes, then point your home connection or VPS at it. Updates are flexible: a REST API, the dyn.com-compatible DynDNS endpoint, a dedicated Update API that changes IPv4, IPv6 and the IPv6 prefix together, SSH public-key login and RFC2136/TSIG, plus ready-made scripts for routers and NAS boxes and webhooks when the IP changes. You can also delegate a domain you own to dynv6 by pointing its nameservers there. The site states it does not offer enterprise-grade DDoS protection or an SLA, so keep critical services elsewhere.'
 steps_en:
-- Register at dynv6.com with an email address (free)
+- Register at the offer page with an email address (free)
 - Create a zone, pick an official free suffix and prefix to get a name such as yourname.dynv6.net
 - Generate a token and put the Update API or DynDNS URL into your router, NAS or server script
 - Pass ipv6prefix to update the IPv6 prefix; use lego or similar for DNS-01 certificates

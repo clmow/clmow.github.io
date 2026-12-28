@@ -27,7 +27,7 @@ start: ''
 end: '2026-11-24'
 conditions: 【已归档，无法领取】历史条件：需支持 eSIM 的手机（页面自列 iPhone XS–14、三星 S20–S23、Pixel 3–7、华为 P40 等）；流程要求先把链接分享给 1 位好友才解锁二维码；12 个目的地均不含中国大陆。
 steps:
-- 打开 esimnote.com 首页点 Claim Free 1GB，进入 claim.php
+- 打开活动链接，首页点 Claim Free 1GB，打开活动链接p
 - 选目的地（美国、欧洲 33 国、英国、德法西意、加澳日土新），点 Continue
 - 点 WhatsApp / Facebook / Messenger 分享，等 2 秒「Share Verified!」后点 Generate QR Code
 - 等 30 秒进度条走完会出一张二维码，但这只是前端画的假图，扫了装不上，不用再试
@@ -45,7 +45,7 @@ conditions_en: 'Archived and unobtainable. Historic terms: an eSIM-capable phone
 risk_en: '[Archived] The QR code is only an image drawn by api.qrserver.com holding a made-up LPA string, so nothing installs and no data arrives; the share-to-unlock step passes automatically in two seconds; do not enter personal details or pay here.'
 body_en: 'Archived: the free eSIM cannot be installed. eSimNote''s homepage pushes "Stop Paying Roaming Fees. Start with 1GB Free." and "1,000+ Free Trials Claimed Today", and claim.php offers a $0.00 "1GB Data Pack / 10 Days • 5G Speed" through three steps: pick a destination, share with one friend to unlock, scan the QR code. The 12 destinations are the US, Europe (33 countries), the UK, Germany, France, Spain, Italy, Canada, Australia, Japan, Turkey and Singapore - mainland China is missing. Reading the whole page and its inline JS on 25 November 2026: "unlockShare()" only opens a WhatsApp, Facebook or Messenger share window and after two seconds unconditionally prints "Share Verified!" and unlocks the next step; "startGeneration()" runs a fake 30-second progress bar (Allocating 5G Bandwidth... then Generating Unique ID... then Finalizing...) and its "showFinal()" is commented "// Generate Dummy QR", drawing a QR image from api.qrserver.com whose payload is "LPA:1$esimnote.com$TRIAL-<timestamp>" - an invented activation string, not a carrier profile. There is no form, fetch or backend, no email is sent, and the page still carries three AD SPACE placeholders.'
 steps_en:
-- Open esimnote.com and press Claim Free 1GB to reach claim.php
+- Open the offer link and press Claim Free 1GB to reach claim.php
 - Pick a destination (US, Europe 33, UK, Germany, France, Spain, Italy, Canada, Australia, Japan, Turkey, Singapore) and press Continue
 - Share via WhatsApp, Facebook or Messenger, wait two seconds for "Share Verified!", then press Generate QR Code
 - The progress bar finishes after 30 seconds and shows a QR code, but it is only a front-end drawing that installs nothing - there is no point retrying

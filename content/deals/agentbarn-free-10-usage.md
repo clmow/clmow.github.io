@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: Free 档需注册账号；仅 1 个 agent、只能跑在 Telegram；$10 是按模型调用计费的一次性用量，用完不补；多通道与集成须付费档。
 steps:
-- 打开 agentbarn.dev/pricing，选 Free 档注册
+- 打开活动链接，选 Free 档注册
 - 把附带的 Telegram agent 接到自己的 Telegram
 - 在控制台看剩余用量，用完即止
 - 要接 Slack/Jira 等再升 Cloud Tier 1（$20/月起）
@@ -35,7 +35,7 @@ conditions_en: Sign-up needed for the Free tier; one agent only, and it runs on 
 risk_en: The free tier is deliberately limited to a single Telegram agent and the $10 runs out for good; the product is young and its site leans on demo screens; paid tiers start at $20 a month and extra usage is prepaid.
 body_en: 'Agent Barn is an open-source AI agent control plane, and its pricing page lists the Free tier at $0: a single premade agent on Telegram, with $10 of usage included once rather than monthly. The full platform starts at Cloud Tier 1 for $20 a month, with one agent across Slack, Teams, Telegram, email and Discord, connectors for Jira, GitHub, Confluence and Gmail, agents built from versioned templates, scheduled reports, $20 of usage each month plus a one-time $10 on top. The control plane is open source and can be self-hosted for free.'
 steps_en:
-- Open agentbarn.dev/pricing and sign up on the Free tier
+- Open the offer link and sign up on the Free tier
 - Connect the bundled Telegram agent to your Telegram
 - Watch the remaining usage in the console; it is not refilled
 - Move to Cloud Tier 1 at $20/mo for Slack, Jira and the rest

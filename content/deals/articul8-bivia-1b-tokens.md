@@ -24,7 +24,7 @@ start: '2026-10-28'
 end: ''
 conditions: 注册即领，官方写明无需订阅；限前1万名、先到先得；官方口径为「最高10亿tokens」，实际到账以账户为准；有效期与截止日未公布（社区反馈约90天）；只用于Articul8/Bivia推理，超出按$0.042/百万输入、0输出计费。
 steps:
-- 打开 articul8.ai/bivia，点 Claim yours 进入注册
+- 打开活动链接，点 Claim yours 进入注册
 - 完成 Articul8 平台注册，在控制台建一个 API key，核对早鸟 token 余额
 - 按需接入：pip install bivia、npm 包，或把 MCP server 加进 Claude Code / Cursor
 - 先用小任务验证决策质量与延迟，再接到生产流水线
@@ -42,7 +42,7 @@ conditions_en: Claim at signup with no subscription per the official terms; firs
 risk_en: The wording is 'up to' a billion tokens, so a single account may get less; Bivia does not generate text, only structured decisions, so it will not replace a chat model; remaining slots, credit expiry and the deadline are unpublished, so it can run out any day; no-KYC and no-card claims come from community posts rather than the vendor page; past the free grant, input tokens are billed, so set a budget before wiring it into production.
 body_en: Intel-backed Articul8 launched Bivia, a decision model that reads text, images, documents, code, signals and audio or video and returns a structured verdict in one of nine decision types (Choice, Boolean, Score, Set, Span, Ground, Extract, Data science and others) with a real confidence score, and allow_abstain lets it decline when evidence is thin. Output tokens are free and input costs $0.042 per million, suiting routing, classification and yes/no calls at volume so larger models save capacity for code and long writing. It plugs in over HTTP POST or Python, Node, Go and Rust SDKs, as an MCP server for Claude Code, Codex, Cursor and VS Code, through macOS and Windows floating windows, Chrome and Edge extensions and a =BIVIA.DECIDE formula in Google Sheets. The launch gives the first 10,000 users up to 1 billion tokens with no subscription via Claim yours at articul8.ai/bivia, worth about $42 at input pricing. It is not a chat model and only returns fixed-shape verdicts.
 steps_en:
-- Open articul8.ai/bivia and click Claim yours to register
+- Open the offer link and click Claim yours to register
 - Finish signup on the Articul8 platform, create an API key and check the early-adopter balance
 - Connect it with pip install bivia, the npm package, or the MCP server in Claude Code or Cursor
 - Validate decision quality and latency on small jobs before putting it in a pipeline

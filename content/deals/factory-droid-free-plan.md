@@ -24,7 +24,7 @@ start: '2026-11-17'
 end: ''
 conditions: 要有 Factory 账号并能登录 ChatGPT / GitHub Copilot / OpenRouter / Vercel AI Gateway 之一，或自备兼容 API Key；免费档只免工具费，模型 token 由你自己账户额度出；模型清单与桌面/CLI/SDK 的可用范围以 $20/月 Pro 为主。
 steps:
-- 打开 factory.ai 注册账号
+- 打开活动链接，注册账号
 - 在 Free 档选登录方式：ChatGPT、GitHub Copilot、OpenRouter 或 Vercel AI Gateway，或填自己的 API Key/端点
 - 启动 Droid 智能体，先用小任务确认模型调用走的是你自己的额度
 - 觉得够用再考虑 $20/月 Pro 拿全模型与桌面/CLI/SDK
@@ -42,7 +42,7 @@ conditions_en: You need a Factory account and one of ChatGPT, GitHub Copilot, Op
 risk_en: The free tier waives the tool fee only, so heavy use drains your Copilot, OpenRouter or API balance first; the official page does not spell out whether desktop, CLI, SDK and all models are included, and missing features push you to USD 20 Pro; OpenRouter free models come with rate limits and training terms, so keep sensitive code away.
 body_en: 'Factory, an AI software engineering agent, added a Free individual tier to its pricing page: USD 0 a month, bring your own inference. Sign in with ChatGPT, GitHub Copilot, OpenRouter or Vercel AI Gateway, or connect your own API key or custom model endpoint, and the tool charges nothing while the tokens come from your existing subscription or API credit. The paid Pro tier at USD 20 a month adds the full model catalogue and desktop, CLI and SDK access; Teams is USD 60 a month plus USD 40 per person, with Business and Enterprise above that. It suits people who already have Copilot or OpenRouter credit and want to try Droid for coding.'
 steps_en:
-- Sign up at factory.ai
+- Sign up at the offer page
 - 'On the Free tier choose a sign-in: ChatGPT, GitHub Copilot, OpenRouter or Vercel AI Gateway, or enter your own API key and endpoint'
 - Start the Droid agent with a small task and confirm the calls are drawing on your own quota
 - Only move to the USD 20 Pro tier if you need the full model list and desktop, CLI and SDK

@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 免费开源（GPL-3.0），直接下载安装包即可；不需要账号；YouTube/Bilibili 下载需自带可用的登录态；Android 端为 9.0 以上，桌面 Linux 要求 glibc 2.35+。
 steps:
-- 到 gd.xychr.com 或 GitHub Releases 下载对应平台安装包（Windows/macOS/Linux/Android）
+- 到活动页或 GitHub Releases 下载对应平台安装包（Windows/macOS/Linux/Android）
 - 首次启动选下载目录，按需在设置里开浏览器接管与插件
 - 粘贴 HTTP/磁力/视频链接新建任务，或装浏览器插件在页面直接点下载
 - 需要脚本调用时在设置里打开 aria2 兼容 RPC
@@ -44,7 +44,7 @@ conditions_en: Free and open source under GPL-3.0, so just install the release; 
 risk_en: Open-source software, so compile it yourself or use the official package rather than a repack; downloading copyrighted material (Bilibili and YouTube included) is still your own compliance risk; BT downloads carry seeding and bandwidth costs; plugins come from the community and individual ones can fall out of date.
 body_en: A cross-platform downloader written in Python and Qt (PySide6), GPL-3.0, 17,300 stars on GitHub, with v4.5.11 shipped on 20 November 2026. It covers HTTP, magnet/BT, FTP, M3U8, MPEG-DASH and eD2k; YouTube and Bilibili support clip selection, any quality and subtitles, playlists and multi-part episodes, and GitHub/HuggingFace downloads get mirror acceleration. A browser extension puts a download button next to the video and carries your login state over. Smart chunking avoids file merging, bandwidth is detected automatically, real-browser TLS fingerprints get past anti-bot checks, and you can change the URL, headers or proxy mid-download. It exposes an aria2-compatible RPC for third-party tools and has a Feature Packs plugin ecosystem. No account, no ads, no card.
 steps_en:
-- Download the installer for your platform from gd.xychr.com or GitHub Releases (Windows, macOS, Linux, Android)
+- Download the installer for your platform from the offer page or GitHub Releases (Windows, macOS, Linux, Android)
 - Pick a download folder on first launch and enable browser takeover and plugins in settings if you want them
 - Paste an HTTP, magnet or video link into a new task, or install the extension and click download on the page
 - Turn on the aria2-compatible RPC in settings if scripts need to drive it

@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: '需注册蚂蚁数科账号并登录控制台（登录方式以控制台为准）；免费版额度只有 1,000 Credits，用完转按量付费；建 API Key 时注意选免费/额度类型，别选成按量计费。'
 steps:
-- 打开 maas.antdigital.com 注册并登录控制台
+- 打开活动链接，注册并登录控制台
 - 在定价/权益页领取免费版 1,000 Credits
 - 建一个 API Key，记下 OpenAI 兼容的 base URL（https://maas-api.antdigital.com/v1）
 - 用免费额度试调一个模型，用完前决定要不要转付费
@@ -45,7 +45,7 @@ conditions_en: 'Register an Ant Digital account and sign in to the console (the 
 risk_en: '1,000 credits is small — by the platform''s own examples about 2,000 conversations or 48 images — so treat it as a trial, not a lasting free API; picking the wrong billing type when creating a key sends you straight to metered pricing; third parties mention invite bonuses and in-app packages, but the official pricing page shows only 1,000, so this entry quotes only that.'
 body_en: 'Ant Digital''s DTMaaS is a model platform whose official pricing page lists a free plan of 1,000 credits marked as claimable, with paid tiers at 3,750, 27,500, 100,000 and 200,000 credits a month. One credit balance covers more than 20 models — DeepSeek, Qwen, GLM, Kimi, MiniMax and others — through an OpenAI-compatible API at maas-api.antdigital.com/v1, which means existing OpenAI SDK code works after changing the base URL and key.'
 steps_en:
-- Sign up at maas.antdigital.com and open the console
+- Sign up at the offer page and open the console
 - Claim the free plan''s 1,000 credits on the pricing or benefits page
 - Create an API key and note the OpenAI-compatible base URL (https://maas-api.antdigital.com/v1)
 - Call one model with the free credits, then decide whether to move to paid

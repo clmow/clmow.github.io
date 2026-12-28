@@ -30,7 +30,7 @@ steps:
 - 打开邀请链接领取免费周，注册 Nexus 账号
 - 安装 Nexus CLI 或 Nexus Desktop，运行 nexus login
 - 连接编程工具，模型选 Nexus Auto
-- 不想续费就在 nexus.fireworks.ai 的 Billing 里取消
+- 不想续费就在活动页的 Billing 里取消
 risk: 必须拿到别人的邀请链接；需绑卡，忘记取消会按 $8/月扣费；Pro 不含开源模型的直接选用，只能经 Nexus Auto 路由；用 Claude、ChatGPT 仍要你自己的订阅。
 source_url: https://jidan.si/free/485-fireworks-nexus-pro-free-week-trial
 source: Fireworks 官方文档 Plans and Accounts 2026-12-05 实读：Pro $8/月 1 席位；被邀请的好友得一周免费 Nexus Pro；取消后用到周期结束｜线索：赛博鸡蛋
@@ -49,7 +49,7 @@ steps_en:
 - Open it to claim the free week and create a Nexus account
 - Install the Nexus CLI or Nexus Desktop and run nexus login
 - Connect your coding tool and choose Nexus Auto
-- To avoid renewal, cancel under Billing at nexus.fireworks.ai
+- To avoid renewal, cancel under Billing at the offer page
 source_en: 'Official Fireworks docs, Plans and Accounts, read 2026-12-05: Pro $8/month, 1 seat; invited friends get a free week of Nexus Pro; cancelled plans run to the end of the period'
 ---
 Nexus 是 Fireworks 的模型路由服务，用 Nexus CLI 或 Nexus Desktop 把 Claude Code、Codex、Cursor 等编程工具接进来，选 Nexus Auto 后按任务难度自动分配模型：开源模型的轮次计入套餐内用量（滚动窗口加每月重置，用完暂停到重置），Anthropic、OpenAI 的轮次走你自己的订阅或 API 账单。Pro 个人套餐 $8/月、1 个席位。官方文档写明：好友通过邀请领取时可得一周免费 Nexus Pro。本站不提供邀请码。

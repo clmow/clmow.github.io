@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 英国或爱尔兰高等教育在读学生（需机构邮箱或学籍证明），或18–24岁英国用户（需驾照/护照验证）；6个月后自动转£4.49/月；学生最长4年、18–24岁到25岁；每人累计最多6年。
 steps:
-- 打开 amazon.co.uk 的 Prime for Students and 18-24 页面
+- 打开活动链接， Prime for Students and 18-24 页面
 - 选择学生身份（用学校邮箱验证）或 18–24 岁身份（上传驾照/护照）
 - 确认 6 个月免费试用并绑定支付方式
 - 试用到期前决定是否保留；不需要就在 Manage Your Prime Membership 里关闭自动续费
@@ -36,7 +36,7 @@ conditions_en: An enrolled higher-education student in the UK or Ireland (instit
 risk_en: Student status or age has to verify, and a failed check cancels the discounted membership; after six months it charges £4.49 a month automatically until cancelled; there is no household sharing during the trial; the discounted rate is sponsor-funded and can change.
 body_en: Amazon UK gives students and 18-24 year-olds six months of Prime free, then £4.49 a month, half the £8.99 standard price; students keep the rate while enrolled for up to four years and 18-24s until their 25th birthday, after which an un-cancelled membership becomes regular Prime at £8.99. The current rate is sponsored by Microsoft Surface and for new members only. Trial perks match Prime except for family sharing, Twitch (one month of a single channel) and the Kindle Owners' Lending Library. Each person can hold up to six years of such discounted membership in total, and six free months are worth about £53.94 at £8.99 a month.
 steps_en:
-- Open the Prime for Students and 18-24 page on amazon.co.uk
+- Open the Prime for Students and 18-24 page on the offer page
 - Verify as a student with an institutional email, or as an 18-24 with a driving licence or passport
 - Confirm the six-month free trial and add a payment method
 - Decide before the trial ends; turn off auto-renewal in Manage Your Prime Membership if you do not want it

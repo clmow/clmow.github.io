@@ -26,7 +26,7 @@ start: ''
 end: '2026-12-02'
 conditions: 仅限收到邀请链接的人；无公开注册、无价格与额度说明；无法自助申请，邀请码极难获取。
 steps:
-- 打开 airtap.ai 确认是否已开放公开注册
+- 打开活动链接，确认是否已开放公开注册
 - 若收到邀请链接，点开按提示加入
 - 加入后自行核对可用地区、价格与数据处理条款
 risk: 【已过期归档】官网仍是 invite only，没有公开入口与条款，普通用户基本用不上；产品实际能力、收费与隐私政策均无法核实；即便拿到邀请，也要自己确认数据权限与自动下单的边界。
@@ -42,7 +42,7 @@ conditions_en: Only people with an invite link; no public signup, pricing or quo
 risk_en: '[Archived as ended] The site is still invite only with no public entry or terms, so ordinary users cannot use it. Its real capabilities, pricing and privacy policy cannot be verified. Even with an invite, check data permissions and what the agent may order or book on its own.'
 body_en: 'Airtap positions itself as a personal AI that gets things done: you text it a task, it searches, books, writes and follows up, then tells you when it is done. Reading the site on 3 Dec 2026, the page only says "Airtap is invite only", with no public signup, pricing page, free tier or waitlist entry, and no statement of supported countries or languages. Because no invite could be obtained to verify its real capabilities and terms, we archive it as not yet accessible to ordinary users and will re-check when it opens signup.'
 steps_en:
-- Open airtap.ai to check whether public signup has opened
+- Open the offer link to check whether public signup has opened
 - If you receive an invite link, open it and join as instructed
 - After joining, verify supported regions, pricing and data terms yourself
 source_en: Airtap official site

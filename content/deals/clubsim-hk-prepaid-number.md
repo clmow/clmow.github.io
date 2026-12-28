@@ -47,7 +47,7 @@ start: ''
 end: ''
 conditions: 线上下单买eSIM，首单合计须满HK$50；香港本地服务必须先实名（护照或港澳通行证，不支持内地身份证），未实名不能打电话发短信；保号须365天内再买任意组合，现最低HK$15亚洲通行证；组合有独立有效期（如90天），与号码有效期分开；号码过期后缓冲期很短。
 steps:
-- 在 clubsim.com.hk 选 eSIM 与组合，首单凑够 HK$50（如内地澳门 1GB HK$38 + 亚洲通行证 HK$15）
+- 在活动页选 eSIM 与组合，首单凑够 HK$50（如内地澳门 1GB HK$38 + 亚洲通行证 HK$15）
 - 付款后收邮件里的二维码，用手机原生 eSIM 或外置 eUICC 写入
 - 装 Club SIM App，用护照或港澳通行证完成实名，审核通过后号码生效
 - 把「上笔组合日期 + 365 天」记进日历，明年提前买一次 HK$15 亚洲通行证续号
@@ -64,7 +64,7 @@ conditions_en: Order an eSIM online with a first order of HK$50+ (eSIM issuance 
 risk_en: 'A missed renewal gets the number recycled for good, so every bank tied to it must be re-registered; keeping it now costs HK$15 a year; in mainland China it receives texts but cannot call or send; real-name is required and a mainland ID is refused; plans are non-refundable.'
 body_en: 'A build-your-own prepaid card from csl: order an eSIM online without using a SIM slot, pay no monthly fee and keep the number under Hong Kong stored-value rules, where any purchase within 365 days of the last one extends validity by another year. The old HK$6 SMS pack retired on 30 June 2026 with no return planned, leaving the HK$15 24-hour Asia roaming pass as the cheapest renewal, so a year of upkeep rose from HK$6 to HK$15. New cards need a first order of HK$50 in total, with eSIM free, and the usual trick is HK$38 of mainland and Macau data for 90 days plus the HK$15 Asia pass, HK$53 on one card. Incoming texts are free worldwide, so codes arrive in the mainland without roaming; there are no calls or outgoing texts, and data needs the roaming packs (1GB for HK$38 or 3GB for HK$88 in the mainland and Macau, both 90 days). Real-name registration takes a passport or travel permit, not a mainland ID, photographed in the app, and eSIM and physical SIM can swap in the app (HK$40 per extra swap within a year).'
 steps_en:
-- On clubsim.com.hk choose an eSIM and packs totalling at least HKD 50, for example mainland and Macao 1GB at HKD 38 plus the HKD 15 Asia pass
+- On the offer page choose an eSIM and packs totalling at least HKD 50, for example mainland and Macao 1GB at HKD 38 plus the HKD 15 Asia pass
 - Install the QR code from the confirmation email on a native eSIM phone or an external eUICC
 - Open the Club SIM app and register with a passport or mainland travel permit, then wait for approval
 - Note the last pack date plus 365 days in a calendar and buy a HKD 15 pass before it comes round

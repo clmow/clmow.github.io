@@ -18,7 +18,7 @@ start: '2026-11-16'
 end: '2026-12-01'
 conditions: 仅年付（Yearly billing）享黑五价，按月无此折扣；优惠只覆盖首年，之后按恢复价自动续费；需有效支付方式；活动到2026-12-01结束（以官方页面为准）。
 steps:
-- 打开 elevenlabs.io/pricing，把计费切成「Yearly billing」
+- 打开活动链接，把计费切成「Yearly billing」
 - 在 Creator 档确认首年 $8.25/月（约 $99/年）后下单
 - 结账时确认折扣已生效再付款
 - 不打算长期用的话，在首年到期前手动取消或降档
@@ -35,7 +35,7 @@ conditions_en: The Black Friday price needs annual billing, not monthly; it cove
 risk_en: The discount is first-year only and the second year auto-renews at $18.33/mo (Creator), so forgetting to cancel costs more than double; credits are shared across products and dubbing/music burn fast; commercial use follows the official terms.
 body_en: 'The Black Friday sale runs to 1 December: Creator drops to $8.25 a month on an annual plan for the first year, about $99 (then $18.33 a month), and Pro to $37.13 a month (then $82.50). Creator includes commercial rights, professional voice cloning and 121,000 credits a month; the Free tier gives 10,000 credits a month to try first. Startup Grants offer new teams 12 months free with 33 million characters.'
 steps_en:
-- Open elevenlabs.io/pricing and switch billing to "Yearly billing"
+- Open the offer link and switch billing to "Yearly billing"
 - Confirm Creator at $8.25/mo for the first year (about $99/yr) before ordering
 - Check the discount is applied at checkout before paying
 - If you won't keep it, cancel or downgrade before the first year ends

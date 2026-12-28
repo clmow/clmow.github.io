@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 需安装Foxl 0.10.7及以上（桌面/手机）或直接用app.foxl.ai；新账号200 credits；同一网络每天最多5个新账号入账；邀请奖励要求对方在两个不同UTC日期使用过credits；用完需邀请或付费充值。
 steps:
-- 安装 Foxl（桌面端/手机端）或打开 app.foxl.ai 注册
+- 安装 Foxl（桌面端/手机端）或打开活动链接，注册
 - 确认账户已显示 200 credits
 - 在 Settings → Account → Invite friends 取邀请链接
 - 让好友用链接注册并在两天内各用一次 Foxl credits
@@ -37,7 +37,7 @@ conditions_en: Foxl 0.10.7+ on desktop or mobile, or app.foxl.ai directly; 200 c
 risk_en: 200 credits are worth little and heavy use drains them quickly; anti-abuse checks delay or block rewards from multi-accounting on one network; cloud answers without a connected computer run on Haiku 5.5 with rate limits.
 body_en: 'Release notes for v0.10.7 (13 November 2026): every new account starts with 200 credits however it signs up, and each friend who uses Foxl credits on two separate UTC days adds 100 more, with burst invites reviewed by hand and paid over several days. One network can credit at most five new accounts a day, first come from 00:00 UTC at peak times. When no computer is connected, the cloud runs Claude Haiku 5.5 against credits with hourly and daily reply limits, and running out points you to invites.'
 steps_en:
-- Install Foxl on desktop or mobile, or open app.foxl.ai and sign up
+- Install Foxl on desktop or mobile, or open the offer link and sign up
 - Confirm the account shows 200 credits
 - Get your invite link under Settings > Account > Invite friends
 - Have a friend sign up through it and use Foxl credits on two days

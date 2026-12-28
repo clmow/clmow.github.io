@@ -29,7 +29,7 @@ start: '2026-11-03'
 end: '2027-01-31'
 conditions: 近 6 个月未持有 Consorsbank Girokonto 的个人新客，每人一次，联名户只算一次；需德国地址、通过 Schufa；奖金按收入计税，不可与其他 Consorsbank 活动叠加。
 steps:
-- 在 consorsbank.de/web/Girokonto 点 Girokonto eröffnen 填申请表（2027-01-31 前）
+- 在活动页点 Girokonto eröffnen 填申请表（2027-01-31 前）
 - 完成视频/身份验证并在 2027-02-20 前开户
 - 前 4 个月内选连续 3 个月，每月从其他银行转入≥€1,500
 - 在第 3 个月前到网银「Datenschutz > Produkte」打开邮件营销同意，保持到奖金到账
@@ -46,7 +46,7 @@ conditions_en: Individual new customers with no Consorsbank Girokonto in the las
 risk_en: The three transfer months must be consecutive and each must reach €1,500; missing one voids the bonus; closing the account, converting it to a joint account or withdrawing consent can claw the money back; payment comes the month after you qualify; a failed Schufa check blocks the account; the bonus is taxable; without a German address and tax ID this is effectively out of reach.
 body_en: 'Consorsbank pays €200 to new Girokonto customers: apply from 3 November 2026 and no later than 31 January 2027, with the account opened by 20 February 2027. Within the first four months you need three consecutive months each receiving at least €1,500 from another bank, and before the end of month three you must switch on email marketing consent in online banking and keep it until the bonus arrives. The bonus is credited the month after you qualify. The account is free under 31 or with €700 monthly income, otherwise €4 a month; the Visa Card Debit is free and the girocard can be added free.'
 steps_en:
-- Press Girokonto eröffnen on consorsbank.de/web/Girokonto and submit the application by 31 January 2027
+- Press Girokonto eröffnen on the offer page and submit the application by 31 January 2027
 - Complete the identity check and open the account by 20 February 2027
 - Pick three consecutive months within the first four and transfer at least €1,500 from another bank each month
 - Before month three, switch on email marketing consent under Datenschutz > Produkte and keep it until the bonus lands

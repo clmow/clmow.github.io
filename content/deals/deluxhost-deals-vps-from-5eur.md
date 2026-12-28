@@ -27,7 +27,7 @@ start: '2026-11-30'
 end: ''
 conditions: 特价（Deal）机型固定配置，不能加 RAM/IP/存储，需要可扩的选常规套餐；年付计价、按 € 结算可能另加税；库存按档位显示，Out of stock 的档位下不了单；不限流量受合理使用条款约束。
 steps:
-- 打开 deluxhost.net/deals 看当前有货的档位与价格
+- 打开活动链接，看当前有货的档位与价格
 - 选机房（阿姆斯特丹或德国）与档位下单
 - 年付结算后邮件收 IP 与 root 密码，SSH 登录即用
 - 装系统前先看 fair use 条款，别拿它跑长期满带宽任务
@@ -44,7 +44,7 @@ conditions_en: Deal plans are fixed and cannot take extra RAM, IPs or storage �
 risk_en: The €5 tiers are 512MB with 5–10GB of disk, so panels or databases easily run out of memory; several cheap tiers show Out of stock with no restock date; deal plans cannot be upgraded, so growing means buying again; location and upstream changes affect routing, so start with a single year.
 body_en: 'DeluxHost lists its Cyber Monday deals on a separate page: ALPHA (Xeon E5) at €5.00 a year, Offer K and Offer M (10GB, DDR4/DDR5) at €5.00, BETA (Xeon Gold) and GAMMA (Xeon E5) at €5.50, and DELTA (Ryzen 9 7950X3D/9950X3D with DDR5) at €7.00, all at 1 vCore, 512MB RAM, 5–10GB NVMe or SSD and 1Gbit/s unmetered (some tiers 500Mbps). Locations are Amsterdam (Nikhef, Qupra DC1) and Germany (iNTERWERK) with always-on DDoS protection. Deal plans are fixed configurations with no add-ons.'
 steps_en:
-- Open deluxhost.net/deals and check which tiers are in stock
+- Open the offer link and check which tiers are in stock
 - Pick a location (Amsterdam or Germany) and a tier
 - Pay for a year and receive the IP and root password by email
 - Read the fair use terms before running sustained full-bandwidth work

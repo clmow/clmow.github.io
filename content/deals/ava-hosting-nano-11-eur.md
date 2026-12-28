@@ -18,7 +18,7 @@ start: '2026-11-20'
 end: '2026-12-02'
 conditions: Nano 特价与 BFAVA 不叠加——官网现已直接写明「Not valid for VPS Nano」（早前 NodeSeek 跟帖有人 €11 的款减到 €8.8 后又失效，属一次性优惠）；不限流量受公平使用约束；默认封 25 端口（社区反馈，开单可问）；摩尔多瓦机房国内直连延迟高，适合欧洲/美国访问或中转；512MB 只能跑轻量服务。
 steps:
-- 打开 ava.hosting 首页的 Nano 特价块，选 1 年账期
+- 打开活动链接ing 首页的 Nano 特价块，选 1 年账期
 - 结算页核对 €11 是否生效（BFAVA 对 Nano 时好时坏，先把码试一遍，能减再付）
 - 开通后在客户区拿 IP 与 root 密码，自己确认 SSH 与端口
 - 需要 25 端口发信就开工单申请解封
@@ -36,7 +36,7 @@ conditions_en: 'The Nano special and BFAVA do not stack: the site now says outri
 risk_en: 512MB is very small; the BFAVA overlap is inconsistent between users; unmetered traffic has a fair-use clause; latency from China is high; the company is long-established but small.
 body_en: 'AvaHost, hosting from Chisinau since 2002, has a Black Week Nano plan: 1 vCPU, 512MB, 20GB NVMe, one dedicated IPv4, 1Gbps port, unmetered traffic, EUR 11 a year; 617 of 1024 units were left and the offer runs to 2 December 2026. Other shared, VPS and dedicated plans take code BFAVA for 20% off the first payment until the same date. Regular VPS One (1 vCPU/2GB/25GB) is EUR 5 a month and dedicated servers start at EUR 85. All KVM with full root, DDoS filtering, card, crypto and bank transfer accepted.'
 steps_en:
-- Open ava.hosting and pick the Nano special with a 1-year term
+- Open the offer linking and pick the Nano special with a 1-year term
 - Try code BFAVA at checkout (it works on the Nano on and off) and only pay once the price drops
 - Get the IP and root password from the client area and check SSH and your ports
 - Open a ticket to unblock port 25 if you need to send mail

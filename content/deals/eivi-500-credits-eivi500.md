@@ -23,7 +23,7 @@ start: ''
 end: ''
 conditions: 需有 Google 账号（暂不支持邮箱等其他方式注册）；一个账号限领一次；名额与截止日期未公布，失效或领完以 Credits 页提示为准；积分不可提现、不可转让。
 steps:
-- 打开 eivi.pro，用 Google 账号关联登录完成注册
+- 打开活动链接，用 Google 账号关联登录完成注册
 - 进入 Credits（积分）页，找到 Coupon Code 输入框
 - 填入 EIVI500 并提交，确认余额增加 500 Credits
 - 在工具页先看每个模型/功能的扣分，再决定先跑什么
@@ -39,9 +39,9 @@ highlight_en: After signing up, enter EIVI500 in the Coupon Code box on the Cred
 regions_en: '[Global] Open worldwide; currently Google account sign-in only'
 conditions_en: You need a Google account, as email and other sign-up routes are not offered; one redemption per account; no cap or deadline has been published, so a used-up or expired code is only visible on the Credits page; credits cannot be withdrawn or transferred.
 risk_en: The code is not officially announced, so it can expire or run out at any time; the platform is new and keeps its model list and credit pricing opaque, and sign-up sometimes hangs; credits have no cash value and may not cover much once the campaign ends.
-body_en: 'EIVI, an AI video studio at eivi.pro, gives new users 500 credits: sign in with Google, open the Credits page, enter EIVI500 in the Coupon Code box and the credits land immediately, with no card and no purchase needed. Credits pay for video and generation tasks on the platform, and different tools burn different amounts. The site is a client-rendered single-page app, so the model list and credit costs only appear after login, and EIVI has not published the code''s expiry or cap on any public page. The linux.do post from Nov 25 and several hands-on write-ups confirm the credits arrive, while some users saw the sign-up spinner hang and got in with Google sign-in.'
+body_en: 'EIVI, an AI video studio at the offer page, gives new users 500 credits: sign in with Google, open the Credits page, enter EIVI500 in the Coupon Code box and the credits land immediately, with no card and no purchase needed. Credits pay for video and generation tasks on the platform, and different tools burn different amounts. The site is a client-rendered single-page app, so the model list and credit costs only appear after login, and EIVI has not published the code''s expiry or cap on any public page. The linux.do post from Nov 25 and several hands-on write-ups confirm the credits arrive, while some users saw the sign-up spinner hang and got in with Google sign-in.'
 steps_en:
-- Open eivi.pro and sign in with a Google account to register
+- Open the offer link and sign in with a Google account to register
 - Go to the Credits page and find the Coupon Code field
 - Enter EIVI500 and submit, then confirm the balance rose by 500 credits
 - Check what each model or tool costs before spending the credits

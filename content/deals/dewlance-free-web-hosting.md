@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 0 元档需自带域名或其子域（官方不送免费二级域名）；仅美国机房、无邮箱账户与 WordPress Manager；下单时禁用代理/VPN 且资料须真实，否则不即时开通；禁止违法内容，需自行保持程序与插件更新；免费档只有工单与社区论坛支持。
 steps:
-- 打开 dewlance.com/free-web-hosting，点 Order Free Hosting（购物车 pid=419）
+- 打开活动链接，点 Order Free Hosting（购物车 pid=419）
 - 注册账户并填真实资料，全程别挂代理或 VPN
 - 下单时绑定自己的域名或已有域名的子域，确认账单总额为 $0
 - 开通后进 DirectAdmin 传文件，或用 Softaculous 一键装 WordPress，再申请免费 SSL
@@ -36,7 +36,7 @@ conditions_en: The free plan needs a domain of your own or a subdomain of one, s
 risk_en: Free hosting is funded by paid upgrades and forum ads, so limits and terms can tighten at any time; 1GB fills up fast once WordPress and a few plugins are installed; there are no email accounts and no stated automatic backups, so keep your own copies; it is a single US location, so speed from China depends on the route; free support is tickets and a forum only, so answers are slow.
 body_en: The official Free Basic plan costs $0 and gives 1GB of disk, 50GB of traffic a month, the DirectAdmin panel, free SSL and the Softaculous one-click installer for WordPress, with no ads placed on your site and setup as soon as you order. The free plan runs only on US servers and has no email accounts or WordPress Manager; $6 a year upgrades to 3GB NVMe, 500GB of monthly traffic, email accounts, WordPress Manager and locations in the UK, the US and Australia. Dewlance states that the free plan is paid for by upgrades and by advertising on its community forum, and asks that you order without a proxy or VPN and give fully accurate details to get instant setup.
 steps_en:
-- Open dewlance.com/free-web-hosting and click Order Free Hosting (cart product id 419)
+- Open the offer link and click Order Free Hosting (cart product id 419)
 - Register an account with accurate details and stay off any proxy or VPN
 - Attach your own domain or a subdomain of it at checkout and confirm the total is $0
 - After setup, upload files through DirectAdmin or install WordPress with Softaculous, then enable the free SSL

@@ -18,7 +18,7 @@ start: '2026-11-01'
 end: ''
 conditions: Free档无需信用卡（GitHub/Google/AWS Builder ID登录）；升级付费档须绑有效信用卡并自动续费；50 credits每月重置不结转；500 trial credits限首次升级、12个月内有效；模型可用性取决于国家与供应商政策；Enterprise与GovCloud不含Free档。
 steps:
-- 在 kiro.dev 下载 Kiro IDE 或 CLI，用 GitHub / Google / AWS Builder ID 登录，自动进入 Free 档（无需绑卡）
+- 在活动页下载 Kiro IDE 或 CLI，用 GitHub / Google / AWS Builder ID 登录，自动进入 Free 档（无需绑卡）
 - Free 档每月 50 credits：试试 Claude Sonnet 4.5 与 DeepSeek 3.2 / MiniMax M2.5 / GLM-5 / Qwen3 Coder Next
 - 想用 Claude Opus 5.5 / GPT-5.6 Sol / Grok 4.7：在订阅页首次升级 Pro（需绑卡），当月免费并获得 500 trial credits
 - trial credits 在计划额度用完后自动启用，12 个月内有效
@@ -37,7 +37,7 @@ conditions_en: The free tier needs no card (GitHub, Google or AWS Builder ID sig
 risk_en: 'Upgrading requires a card, and failing to downgrade before the 1st bills from $20 a month; the free month and 500 trial credits come once, on the first upgrade; 50 monthly credits do not roll over and a full spec job drains them; multipliers are unquantified, unconfirmed.'
 body_en: 'Kiro Free is permanent: 50 credits a month, reset monthly without rollover, for Claude Sonnet 4.5 and open-weight models such as DeepSeek 3.2, MiniMax M2.5, GLM-5, MiniMax M2.1 and Qwen3 Coder Next, with rate limits; Kiro Web needs a paid plan while the IDE and CLI are free. From 1 November 2026, a first upgrade from Free to Pro is free for the rest of the month, prorated by the second with the first bill on the 1st, plus 500 trial credits (about $20) valid 12 months and spent after plan credits, unlocking Claude Opus 5.5, GPT-5.6 Sol and Grok 4.7. Upgrading to Pro+, Pro Max or Power also gets the free month, paying only the difference from the prorated Pro price. Unused trial credits survive a downgrade but only work on free-tier models.'
 steps_en:
-- Download Kiro IDE or the CLI at kiro.dev and sign in with GitHub, Google or AWS Builder ID to land on the Free tier (no card)
+- Download Kiro IDE or the CLI at the offer page and sign in with GitHub, Google or AWS Builder ID to land on the Free tier (no card)
 - Use the 50 monthly credits to try Claude Sonnet 4.5 and DeepSeek 3.2 / MiniMax M2.5 / GLM-5 / Qwen3 Coder Next
 - 'For Claude Opus 5.5 / GPT-5.6 Sol / Grok 4.7, upgrade to Pro for the first time (card required): the rest of the month is free and you get 500 trial credits'
 - Trial credits kick in after plan credits are used and stay valid for 12 months

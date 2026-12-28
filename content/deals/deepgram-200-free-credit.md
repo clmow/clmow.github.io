@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 领取与使用这 $200 不用绑卡，只有用完转按量付费才要卡；需注册Deepgram账号并创建API Key；转写按秒计费、无取整，流式Nova-3单语$0.0048/分钟（促销价）；Voice Agent标准档$0.075/分钟，消耗远快于纯转写。
 steps:
-- 在 deepgram.com 注册并进入 Console
+- 在活动页注册并进入 Console
 - 创建 API Key（可只给需要的项目权限）
 - 用官方 SDK 或 REST 接口调用 /v1/listen 转写音频
 - 在 Console 里看余额，$200 用完前决定是否绑卡续用
@@ -35,7 +35,7 @@ conditions_en: No card is needed to claim or use the $200, and one only appears 
 risk_en: The $200 is estimated against Nova-3 transcription, and TTS / Voice Agent / audio-intelligence endpoints consume it several times faster; once it's gone, a linked card is billed automatically, so prototype without one first.
 body_en: The pay-as-you-go tier gives new accounts $200 of free credit, which Deepgram says needs no card, has no minimum spend and never expires, suiting voice agents, meeting transcription and prototypes. By its own FAQ, $200 is about 43,000 minutes (700+ hours) of Nova-3 transcription; TTS (Flux and Aura bill per character) or Voice Agent (per connected minute) burn it very differently.
 steps_en:
-- Sign up at deepgram.com and open the Console
+- Sign up at the offer page and open the Console
 - Create an API key (scoped to what you need)
 - Call /v1/listen with the official SDK or REST API to transcribe audio
 - Watch the balance in the Console and decide about adding a card before the $200 runs out

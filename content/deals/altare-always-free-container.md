@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 每个team只有一份6GB/10GB池，多开账号违规（每人最多进2个team）；长时间占用（探针/挖矿）有封号DP；只能跑容器，不能挂宿主目录、不能跑特权镜像，部分端口映射受限。
 steps:
-- 打开 console.altare.gg 用邮箱注册（无需信用卡）
+- 打开活动链接，用邮箱注册（无需信用卡）
 - 连 Discord（领 bolts 与每日奖励需要）
 - 新建一台服务器，把 6 GB / 10 GB 资源集中给一台更稳
 - 选 Node / Python / Minecraft 等模板起服务，注意不要跑特权容器
@@ -36,7 +36,7 @@ conditions_en: Each team gets one 6GB/10GB pool, and extra accounts break the ru
 risk_en: The host's disk is tight and free containers can be reclaimed; running probes or staying at full load has led to bans; it is not a full VPS, so privileged images and host mounts fail; registration sometimes returns 522 and needs retrying later.
 body_en: 'A host for game servers, bots and small apps whose help centre says every team gets Always Free: 6GB (6,144 MiB) of RAM, 150% CPU (1.5 cores), 10GB of disk and four server slots shared as one pool you divide yourself, plus 10GB of U3 object storage (five buckets, ten keys) and 1GB of KV (3M reads and 300k writes a month). There is no trial, no expiry and no payment method, and idle servers do not sleep; templates cover Minecraft, Rust, CS:GO, TF2 and ARK, and Node.js, Bun and Python runtimes work. Bolts earned from daily rewards, AFK and invites buy more RAM and disk. The free tier also uses Edge Functions (ten functions, 3M requests a month), managed Postgres 17, MySQL 8.4 and Valkey, Docker apps, free game servers and voice servers (TeamSpeak, Mumble), and there is a temporary Altare Go machine (8GB, 4 CPUs, 40GB, up to 12 hours each, three at once or 15 on Plus). Eleven regions include Ashburn, Los Angeles, Frankfurt, London, Helsinki and Karlskrona.'
 steps_en:
-- Sign up at console.altare.gg with an email (no card needed)
+- Sign up at the offer page with an email (no card needed)
 - Link Discord to collect bolts and daily rewards
 - Create one server and give it the full 6 GB and 10 GB, which is steadier than splitting
 - Pick a Node, Python or Minecraft template and avoid privileged containers

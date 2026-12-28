@@ -23,7 +23,7 @@ start: ''
 end: ''
 conditions: 只限个人用途；免费档规格固定为 1 GB SSD / 256 MB 内存 / ¼ CPU；共享托管环境，不是独立 VPS；备份只保留 3 天。
 steps:
-- 打开 alwaysdata.com 价目页，在 Free 档点 Subscribe 注册
+- 打开活动链接，价目页，在 Free 档点 Subscribe 注册
 - 在后台创建站点，先用分配的 alwaysdata.net 地址测试
 - 需要时绑定自有域名并开通域名邮箱
 - 重要数据自行备份，平台只保留 3 天

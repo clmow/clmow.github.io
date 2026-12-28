@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 仅限从未开过Akamai Cloud免费试用的新客；必须绑卡或PayPal；GPU套餐不参与；额度60天过期，不结转。
 steps:
-- 打开 akamai.com/lp/free-credit-100
+- 打开活动链接
 - 用邮箱或Google/GitHub建号
 - 完成手机验证并绑卡验身份
 - 部署实例，60天内用完$100
@@ -36,7 +36,7 @@ conditions_en: New customers who have never started an Akamai Cloud trial; a car
 risk_en: A card is mandatory and verification may place a small hold; only listed products draw on the credit, while GPU and overage bill normally; the balance clears after 60 days and forgotten instances start costing money.
 body_en: 'Akamai Cloud, formerly Linode, gives new customers a $100 promotional credit: create an account with email or Google/GitHub single sign-on and add a valid payment method to verify identity, which Akamai says is not charged during the trial. The credit covers most Compute plans, object storage, block storage and NodeBalancers; GPU plans are excluded. Use it within 60 days, and anything beyond the credit is billed at list prices.'
 steps_en:
-- Open akamai.com/lp/free-credit-100
+- Open the offer link
 - Create an account with email or Google/GitHub
 - Verify your phone and add a card
 - Deploy instances and use the $100 within 60 days

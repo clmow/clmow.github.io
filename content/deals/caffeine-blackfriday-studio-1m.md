@@ -36,7 +36,7 @@ conditions_en: Accounts without a current subscription only (returning customers
 risk_en: 'A card is required and it renews at $25 a month; several community reports say the credits vanish when the subscription is cancelled, leaving about $20–27 of value; auto-recharge of credits is on by default, so switch it off too; there is one auto-routed model endpoint and no standalone API.'
 body_en: 'Since 13 November the official channels have pushed the code BLACKFRIDAY: any account without a current subscription (new or returning) enters it under the avatar''s Use Code and gets a month of Studio, 100 credits a month plus 15 welcome credits valid 30 days, so about 115 credits; Studio is $25 a month ($20 on annual billing). Redemption verifies a card (community tests pass virtual, UnionPay and Bybit cards with about a $1 pre-authorisation). The official CYBERWEEK26 offer prices the first year at $120 (from $240). In a 21 November 2026 check some accounts were told the code is unavailable, and the community replacement HALLOWEEN26 still granted a month; posters also warn to switch off the default auto top-up of credits as well as auto-renewal.'
 steps_en:
-- Sign up at caffeine.ai with Gmail, without touching a paid plan first
+- Sign up at the offer page with Gmail, without touching a paid plan first
 - Click the avatar, choose Use Code and enter BLACKFRIDAY
 - Link the card, then check the subscription page shows a one-month Studio trial
 - Use the credits, then cancel the renewal, since some accounts lose credits on cancelling

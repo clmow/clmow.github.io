@@ -18,7 +18,7 @@ start: '2026-11-16'
 end: '2027-01-11'
 conditions: 仅新用户（没订过Music Unlimited）；需美区账号与美国支付方式；3个月后自动续费$12.99/月（Prime $11.99/月），须自行取消；现有个体订阅者免费升级家庭版2个月不属本活动。
 steps:
-- 登录 amazon.com 打开 Amazon Music Unlimited 活动页
+- 打开活动链接，打开 Amazon Music Unlimited 活动页
 - 确认价格显示 $0 for 3 months 再点开通
 - 开通后立刻在「管理订阅」里记下到期日并设提醒
 - 不打算续费的话，在 2027-01-11 前取消自动续费
@@ -36,7 +36,7 @@ conditions_en: New subscribers only (no Music Unlimited before); a US account an
 risk_en: Forgetting to cancel bills $12.99 a month; new subscribers only, so existing accounts need a fresh one; US payment methods are required and foreign cards may be declined; Prime and non-Prime prices differ, so read the right line.
 body_en: New US subscribers get three months free with HD and spatial audio plus one Audible audiobook a month, worth $38.97 at the $12.99 monthly price ($35.97 for Prime at $11.99). The offer runs to 08:00 PT on 11 January 2027 and renews automatically. Kindle+ (formerly Kindle Unlimited, $11.99 a month) also gives new subscribers three free months worth $35.97 to the same deadline.
 steps_en:
-- Sign in at amazon.com and open the Amazon Music Unlimited offer page
+- Sign in at the offer page and open the Amazon Music Unlimited offer page
 - Confirm the price reads $0 for 3 months before subscribing
 - Note the end date in Manage Subscription and set a reminder
 - Cancel auto-renewal before 11 January 2027 if you do not want to pay

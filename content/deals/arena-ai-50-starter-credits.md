@@ -23,7 +23,7 @@ start: ''
 end: ''
 conditions: 邮箱注册即可、无需绑卡；$50 为一次性新手额度，用完要充值；官方文档写明直接点名单个模型需付费或推广（promotional）额度，想稳吃新手额度就走默认 Router；仍在开发者预览期，规则与模型清单可能变。
 steps:
-- 打开 arena.ai 注册账号并完成邮箱验证，进入 platform.arena.ai 控制台
+- 打开活动链接，注册账号并完成邮箱验证，打开活动链接，控制台
 - 设置页确认出现 $50.00 starter funds
 - 跑官方那条 curl 安装脚本，或手动在 Keys 页建 API key，按 OpenAI／Anthropic 兼容地址填入 Claude Code、Codex、OpenCode
 - 发一条短请求，在 Usage 页确认扣费与余额
@@ -41,7 +41,7 @@ conditions_en: An email account is enough and no card is needed; the $50 is one-
 risk_en: 'The amount is whatever your own settings page shows: some accounts start at once, others were asked to wait for review; named single models do not draw on starter credit and need the Router; policies can change during the preview; requests pass through Arena''s servers to the model vendor, so do not send confidential code.'
 body_en: Arena (arena.ai) is a gateway that fronts frontier models such as Claude, GPT and Gemini at the vendors' list prices, with its console at platform.arena.ai. A new account shows $50.00 in starter funds on the settings page, and the first request starts drawing on it without any card on file. The official Quickstart ships a curl script that finds Claude Code, Codex and OpenCode on your machine, opens a browser to approve the connection, then creates an API key and writes the model menus. The default model is coding-router-preview, where Arena Router picks a model per request; you can also connect by hand through the OpenAI-compatible https://api.arena.ai/v1 or Anthropic-compatible https://api.arena.ai endpoints.
 steps_en:
-- Sign up at arena.ai, verify the email and open the console at platform.arena.ai
+- Sign up at the offer page, verify the email and open the console at the offer page
 - Check that the settings page shows $50.00 in starter funds
 - Run the official curl setup script, or create an API key on the Keys page and point Claude Code, Codex or OpenCode at the OpenAI or Anthropic compatible base URL
 - Send a short request and confirm the charge and balance on the Usage page

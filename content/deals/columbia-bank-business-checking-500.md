@@ -24,7 +24,7 @@ start: null
 end: ''
 conditions: 须为银行新企业客户、12个月内无商业支票账户；只能柜台办理并做线下复审；仅Marketplace／Community Business／Analyzed Business Checking有效；每企业每地址限一次，不可与其他商业开户优惠叠加。
 steps:
-- 先在 columbiabank.com 找一个参与活动的加州网点，预约商业开户
+- 先在活动页找一个参与活动的加州网点，预约商业开户
 - 当天带上企业证件开户，10天内从行外转入$10,000
 - 保持每日余额$10,000满90天（或90天日均$15,000）、同期注册网银
 - 90天内约 banker 做线下 Business Wellness Review 激活促销，之后45天内查奖励入账
@@ -42,7 +42,7 @@ conditions_en: Must be a new business customer with no business checking account
 risk_en: Needs a US business entity and a California branch visit, with $10,000 tied up for 90 days; the bonus is taxable interest; the page says limited time without an end date; older terms on some trackers (60 days, five transactions) no longer match the official page.
 body_en: 'Columbia Bank, a California bank with $66 billion in assets and more than 350 branches, pays $500 to new business checking customers: open in person at a participating California branch, fund $10,000 within 10 days, keep a $10,000 daily ledger balance for 90 days or a $15,000 average daily balance over 90 days, complete an in-person Business Wellness Review within 90 days so a banker activates the offer, and enroll in online banking. The bonus arrives within 45 days and is reported on Form 1099-INT.'
 steps_en:
-- Find a participating California branch on columbiabank.com and book a business account appointment
+- Find a participating California branch on the offer page and book a business account appointment
 - Open the account in person and move $10,000 in from outside the bank within 10 days
 - Hold a $10,000 daily balance for 90 days (or $15,000 average) and enroll in online banking
 - Complete the in-person Business Wellness Review within 90 days and check for the bonus within 45 days

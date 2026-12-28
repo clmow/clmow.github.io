@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 半年付$16.88，超500GB后限速1Mbps；补货量少，价格与库存以结算页为准；中国优化主要体现在IPv6回程；只适合日本落地、轻量代理或建站，别指望晚高峰三网稳定。
 steps:
-- 打开 bytevirt.com/store/tokyo-china-optimized
+- 打开活动链接
 - 选 VPS-512-KVM-Premium-JP，机房选 DC1 或 DC3
 - 确认半年付 $16.88 与库存，付款
 - 开通后先测 IPv4/IPv6 回程和晚高峰速度，不合适在退款期内处理
@@ -36,7 +36,7 @@ conditions_en: Pay $16.88 for six months, throttled to 1Mbps past 500GB; restock
 risk_en: A plan that sells out as soon as it restocks, so it can vanish while you order; evening benchmarks show 0Mbps to parts of China and big differences between carriers; IPQualityScore flags the IP as VPN and some platforms block it; traffic over the limit drops to 1Mbps; a small provider, so long-term continuity is on you.
 body_en: 'The JP-China Optimized store lists VPS-512-KVM-Premium-JP: 1 core, 512MB, 15GB NVMe, 1 IPv4 and a /64 IPv6, 500GB a month at 500Mbps, $16.88 per six months; the same page has 1GB at $15 a quarter (two left) and 2GB at $25 a quarter up to 16GB. All are KVM with three snapshots and a backup, throttled to 1Mbps past the traffic cap. Stock comes in restocks (15:39 on 20 November with units left at 17:23, after single restocks on 18 and 19 November that sold out in hours). A community test at evening peak on 18 September 2026 identified CN2GIA, 4837 and CMIN2+CMI on the IPv6 return path but not on IPv4; Tokyo latency was 4.5ms with 100Mbps down, while at peak Shanghai Unicom saw 746ms and 0Mbps and Suzhou Mobile 304ms and 0Mbps; IPQualityScore gave 65 and flagged VPN, with Netflix and Claude blocked and Google search unusable.'
 steps_en:
-- Open bytevirt.com/store/tokyo-china-optimized
+- Open the offer link
 - Pick VPS-512-KVM-Premium-JP and choose DC1 or DC3
 - Confirm $16.88 semi-annually and the stock, then pay
 - After setup test IPv4 and IPv6 return routes and evening speed, and use the refund window if it does not fit

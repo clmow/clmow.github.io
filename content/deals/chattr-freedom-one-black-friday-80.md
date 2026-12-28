@@ -44,7 +44,7 @@ start: '2026-11-20'
 end: '2026-11-30'
 conditions: 18 岁以上；线上开户并绑卡付款，首月费用下单即扣，下一期在一个月零三天后；BLACKCHATTR80 仅首月 8 折、每单限一码、须在 11/30 前使用；£14/£13 忠诚价要求保持自动续费且不漏付；无中国大陆漫游；eSIM 须手机支持并扫码安装。
 steps:
-- 打开 chattr.co.uk/plans 选 Freedom One，点 Get Your SIM
+- 打开活动链接，选 Freedom One，点 Get Your SIM
 - 填姓名、邮箱、手机号与密码开户，结算时输入 BLACKCHATTR80
 - 付款后一小时内收邮件，用二维码安装 eSIM（在手机上打开邮件可直接下载）
 - 保持自动续费，第 6 次续费起账单自动降到 £14、第 12 次起 £13
@@ -61,7 +61,7 @@ conditions_en: Aged 18 or over; open the account online and pay by card, with th
 risk_en: 'A small operator (Kashcow Ltd, registered 2014) with about a dozen Trustpilot reviews, its Ofcom dispute-scheme membership still pending, and email or form support only; turning off auto-renew loses the loyalty price; paid services above the £5 bill cap are suspended.'
 body_en: 'A UK MVNO run by Kashcow Ltd with a single plan, Freedom One: unlimited UK data (4G/5G) plus unlimited UK calls and texts, rolling month to month with no contract and no credit check, delivered as an eSIM by default with a QR code emailed within an hour of ordering. Month one costs £15, the sixth renewal drops it to £14 and the twelfth to £13; Black Friday code BLACKCHATTR80 takes 80% off the first month, so you pay £3 and save £12, running 20 to 30 November. It runs on the O2 network, and Chattr''s own blog says customers keep O2 Priority. Roaming covers Europe Zone 1/2 only (including Switzerland and the Channel Islands) with a 25GB fair-use cap, and China is not on the list. Accounts carry a £5 bill limit by default, and hotspot use is allowed but not as a home broadband replacement.'
 steps_en:
-- Open chattr.co.uk/plans, choose Freedom One and press Get Your SIM
+- Open the offer link, choose Freedom One and press Get Your SIM
 - Enter name, email, phone number and a password, then apply BLACKCHATTR80 at checkout
 - Install the eSIM from the QR code in the email that arrives within an hour (the email link installs it directly on the phone)
 - Leave auto-renewal on and the bill drops to £14 from the sixth renewal and £13 from the twelfth

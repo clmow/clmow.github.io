@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 一次性$5，只在Micro规格、30天内有效；试用期最多2台保留沙盒；更大规格需先充值；沙盒创建受宿主容量限制；额度不可提现、转让。
 steps:
-- 在 celesto.ai 注册账号，进 Settings → Billing 领 $5 Micro 试用额度（无需信用卡）
+- 在活动页注册账号，进 Settings → Billing 领 $5 Micro 试用额度（无需信用卡）
 - 装 CLI，用 celesto computer create --cloud --size micro 建一台沙盒
 - celesto computer exec <ID> --cloud -- uname -a 试跑命令；需要环境就选 coding-agent 模板
 - 要长期保留状态就 stop 而不要 delete，停机根盘 30 天内免费
@@ -36,7 +36,7 @@ conditions_en: The one-time $5 covers Micro only and lasts 30 days; at most two 
 risk_en: $5 covers only 333 Micro hours and expires after 30 days. Stopped sandboxes still use the two-slot trial limit, so repeatedly creating and deleting can get you throttled. Runtime billing means a forgotten machine keeps spending. It is a young service, so check its stability and data-retention terms yourself.
 body_en: 'Cloud computers and CI runners for AI agents: each sandbox runs in its own microVM and can be created, entered over SSH, run commands, keep files and browser sessions for next time, and GitHub Actions only needs its runner label in runs-on, which Celesto says costs nearly 90% less per minute than GitHub''s standard runner on the same hardware. Billing is pure runtime with no monthly fee: Micro at 1 vCPU, 2GB and 20GB costs $0.015 an hour, Small $0.020, Standard $0.030, Memory $0.040, Large $0.080 and XL $0.160, with the root disk kept free for 30 days after stopping. New accounts get a one-time $5 Micro credit without a card, expiring 30 days after activation, with up to two retained Micro sandboxes during the trial (stopped ones still count) and larger sizes needing a top-up from $2.01.'
 steps_en:
-- Sign up at celesto.ai and claim the $5 Micro trial credit (no card) under Settings → Billing
+- Sign up at the offer page and claim the $5 Micro trial credit (no card) under Settings → Billing
 - Install the CLI and run celesto computer create --cloud --size micro
 - Run celesto computer exec <ID> --cloud -- uname -a to test it, or use the coding-agent template when you need common coding tools
 - Stop rather than delete a computer to keep its files; stopped root disks are free for 30 days

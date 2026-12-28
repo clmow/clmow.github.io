@@ -20,7 +20,7 @@ end: ''
 conditions: 必须是美国或加拿大可授予学位的在读大学生，领取时居住在美国或加拿大；学校或项目须属官方认可的学校类型，官方不公布名单，能否通过以 SheerID 验证为准；ChatGPT 账号为 Free/Go/Plus/Pro 之一，登录邮箱可与大学邮箱不同；每人一次、不可转让；发放后 12 个月失效；是 ChatGPT 额度，不是 API 额度。
 steps:
 - 登录自己的 ChatGPT 账号（免费版即可）
-- 打开 chatgpt.com/codex/students 点 Claim now
+- 打开活动链接，点 Claim now
 - 用大学邮箱完成 SheerID 学生认证
 - 认证通过后额度自动进个人工作区（personal workspace）
 - 到 Codex 设置 → 用量页确认出现 2,500 credits
@@ -39,7 +39,7 @@ risk_en: Usable only inside Codex, not the API; unused credits expire after 12 m
 body_en: The $100 appears as 2,500 credits on the usage page and is spent on Codex usage beyond the limits included in your plan, without changing the plan. It is not API credit and cannot be moved to other tools. Credits land in the personal workspace of the ChatGPT account used to claim, once per student, non-transferable and granted through SheerID rather than a code. The offer is open to degree-granting university students in the US or Canada who reside there when claiming, and your school or program must be an eligible school type; no list of schools is published, and whether it passes is subject to SheerID verification. The separate Back to School offer of four free months of Plus closed on 31 October 2026.
 steps_en:
 - Sign in to your own ChatGPT account (the free plan works)
-- Open chatgpt.com/codex/students and press Claim now
+- Open the offer link and press Claim now
 - Complete SheerID verification with your university email
 - Credits are added to your personal workspace automatically
 - Check the Codex usage page for 2,500 credits

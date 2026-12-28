@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 需邮箱验证领 key；免费额度每月 1,000 credits，速率 10 次/分钟、并发 2；软启动期额度与单价可能调整；抓取第三方站点需自行遵守 robots 与当地法规。
 steps:
-- 打开 crawl4ai.com，用邮箱验证领免费 API key
+- 打开活动链接，用邮箱验证领免费 API key
 - 按文档把 key 填进 API 调用或 MCP 服务器
 - 先用 scrape 抓一个普通页面（0.1 credit）验证额度与返回
 risk: 软启动期价格与免费额度随时可能变；额度每月重置不累积；速率限制低，批量抓取要排队或自托管；抓取他人站点需自行注意合规；官方 SOC 2 仍在认证中（目标 2027-01）。
@@ -35,7 +35,7 @@ conditions_en: An email verification issues the key; the free grant is 1,000 cre
 risk_en: Prices and the free grant may change while Cloud is in soft launch; the grant resets monthly and does not accumulate; the rate limit is low, so bulk scraping needs a queue or self-hosting; scraping other people's sites carries compliance duties; SOC 2 is still in progress, targeted for January 2027.
 body_en: 'Crawl4AI is the open-source crawler with 87,000 GitHub stars, and its official Cloud version now includes 1,000 free credits every month: verifying an email issues an API key without a card. Credits are spent per call, with a plain page at 0.1 credit, a page needing a real browser at 0.5 and a hard site at 2, and failed calls are not charged, so the monthly grant covers roughly 10,000 plain pages. Rate limits are 10 requests a minute with two in flight. One key reaches 109 tools: scraping and structured extraction from any page, listing a whole site and crawling it level by level, its own search plus Google''s results page, Google Maps and reviews, the Meta ad library, and structured rows from 47 sites including YouTube, Amazon, Reddit, GitHub and Hacker News, all also usable as an MCP server inside an agent. The team says Cloud is in soft launch, so prices and the free grant can change; self-hosting the open-source crawler removes the limits.'
 steps_en:
-- Open crawl4ai.com and verify an email to get a free API key
+- Open the offer link and verify an email to get a free API key
 - Put the key into the API calls or the MCP server
 - Scrape one plain page (0.1 credit) to confirm the grant and the output
 source_en: 'Crawl4AI Cloud homepage (read 2026-11-27 17:00: 1,000 free credits a month, no card, US/EU/SG regions, 109 tools over 47 sites, 87k stars) + X post by @okeyccronald (2026-11-27 16:50 Beijing, checked against the official page and self-described as not hands-on; the $0.001 credit price and the 0.1/0.5/2 charges come from that post)'

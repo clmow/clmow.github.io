@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 年付一次性付清，不是月付；库存有限、按批次补货；LA/NY同价但库存分开；$9.88档只有1核1GB，只适合轻量建站、探针、备份；不含快照/备份；退款政策下单前确认。
 steps:
-- 打开 dedirock.com/black-friday/，在 Los Angeles／New York／Storage 三个页签里选档
+- 打开活动链接，在 Los Angeles／New York／Storage 三个页签里选档
 - 确认年付价与配置（1GB $9.88、2GB $17.68、3GB $27.68）
 - 下单填资料并付款，支持支付宝；开通后先用 IP 测一下本地延迟
 - 要回国用途就自建中转，别指望它直连优化
@@ -35,7 +35,7 @@ conditions_en: Annual billing paid up front, not monthly; limited stock restocke
 risk_en: Very cheap annual boxes are oversold, so performance swings when neighbours compete and NodeSeek has reported whole batches being rebooted; the servers are in the US on ordinary international routing, so evening latency from Asia varies; reselling costs a $5 push fee, so second-hand liquidity is poor; a small host carries long-term business risk, so keep production elsewhere; stock can sell out or the price can rise.
 body_en: 'The Black Friday page lists nine annual plans at the same price in LA and NY: Promo VPS Saver at $9.88 a year (1 vCore, 1GB, 10GB SSD, 1TB, 1Gbps), Economy at $17.68 (1/2GB/20GB/2TB) and Value at $27.68 (2/3GB/40GB/3TB), plus storage boxes: Storage Promo Starter at $11.88 (256GB disk, 512MB, 1TB), Essentials at $17.68 (1TB disk, 1GB, 2TB) and Plus at $27.68 (2TB disk, 2GB, 4TB). All have one dedicated IPv4, a 1Gbps port and the Virtualizor panel, and the page states all prices are yearly plans. Hosted at ColoCrossing rather than on China-optimised routes. Last year''s $6.45-6.50 2GB box is gone, making $9.88 this year''s floor, and one thread reports every box being rebooted at some point.'
 steps_en:
-- Open dedirock.com/black-friday/ and pick a tier under the Los Angeles, New York or Storage tab
+- Open the offer link and pick a tier under the Los Angeles, New York or Storage tab
 - Confirm the annual price and the specs (1GB at $9.88, 2GB at $17.68, 3GB at $27.68)
 - Order and pay, Alipay included, then ping the IP from your own network
 - For China traffic, build your own relay rather than expecting direct optimised routing

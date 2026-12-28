@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 浏览器直接访问，无需账号；内容为英文；案例是他人经验，照抄前要自己判断合规与风险；部分案例涉及账号、支付或报税，务必人工复核。
 steps:
-- 打开 agentusecases.ai，按分类浏览或看最新案例
+- 打开活动链接，按分类浏览或看最新案例
 - 点进案例读背景、所用 Agent 与结果
 - 点 View prompt 复制 Prompt，换成自己的资料再跑
 - 涉及钱与报税的案例先小范围试，再人工核对结果
@@ -43,7 +43,7 @@ conditions_en: Open it in a browser with no account; the content is in English; 
 risk_en: Cases are self-reported by users and neither their truth nor their compliance is verified. Bill negotiation, tax filing and automated trading may break terms of service or local law. A copied prompt may not fit your account or region. The site scrapes daily, so links and content can change.
 body_en: The site scans Reddit, X, Hacker News and blogs every day for things real users finished with AI agents and sorts them by job such as money, bills and benefits, ecommerce and development. Each entry names the agent used (ChatGPT, Claude Code, Grok Bot and others), the source and date, and includes a copyable prompt. It still had 4 new cases on 2 Dec 2026, including a Grok Bot reading email to update a CRM, Claude Code building a full ecommerce store from Figma, generating resale listings from photos and extracting client data from thousands of invoices. The whole site is free, needs no login and has no paywall.
 steps_en:
-- Open agentusecases.ai and browse by category or the latest finds
+- Open the offer link and browse by category or the latest finds
 - Open a case to read the background, the agent used and the result
 - Click View prompt to copy the prompt and swap in your own details
 - For money or tax cases, test small and verify the output by hand

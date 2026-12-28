@@ -26,7 +26,7 @@ start: ''
 end: '2026-10-01'
 conditions: 个人或非营利组织；需自备 DNS 服务器或找支持 EU.org 的 DNS 托管；人工审核数天，可能被拒；禁止 spam／SEO 链接农场；建议注册 EU.org 下的子域而非直接 .eu.org。
 steps:
-- 打开 nic.eu.org，读 general policy 与开放域名列表
+- 打开活动链接，读 general policy 与开放域名列表
 - 先在一台 DNS 服务器上配好要申请的域名与解析
 - 注册账号，提交域名申请，填 nameserver
 - 等邮件通知审核结果，通过后到 DNS 处启用
@@ -43,7 +43,7 @@ conditions_en: Individuals or non-profits; you need your own DNS servers or a DN
 risk_en: 'Human review can reject the request or take a long time. Volunteers run the service, with no SLA or commercial support. Some platforms and mail services handle .eu.org poorly. Commercial abuse and SEO link farms are banned and can get the domain revoked.Approvals have practically stopped: few new domains have been granted since 2023 apart from occasional backlog clearing, and the wait is impossible to predict.'
 body_en: 'EU.org has run since 1996 to give individuals and non-profit organisations free subdomains when they cannot afford registration fees. Registration is free with no annual fee: choose an open subdomain (a second-level name under EU.org is recommended, since registering directly under .eu.org has more restrictions), configure your nameservers first, then create an account and submit a request. A human reviews it and it usually takes a few days. The policy accepts non-European sites and discourages small commercial sites, and bans spam, phishing, malware and SEO link farms. Rechecked on 2026-12-03: the application page is nominally still open, but the community reports that approvals practically stopped after 2023 apart from occasional backlog clearing, with waiting times measured in months or years and impossible to plan around, so this site has moved the entry from the live list into the archive as reference rather than recommending it as a free resource you can get now.'
 steps_en:
-- Open nic.eu.org and read the general policy and the list of open domains
+- Open the offer link and read the general policy and the list of open domains
 - Configure the domain and its records on a DNS server first
 - Create an account, submit the domain request and enter your nameservers
 - Wait for the email decision, then enable it at your DNS host

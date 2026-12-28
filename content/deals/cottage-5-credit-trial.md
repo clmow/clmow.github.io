@@ -25,7 +25,7 @@ start: ''
 end: ''
 conditions: 新账号确认邮箱后领$5，90天有效；免绑卡；App从$1.50/月起按小时从余额扣；充值$10起；服务区美东弗吉尼亚；托管式、无服务器 root/shell。
 steps:
-- 打开 cottage.host 注册并确认邮箱，$5试用金自动进余额
+- 打开活动链接，注册并确认邮箱，$5试用金自动进余额
 - 在 App 目录里选一个（如 Immich 相册或 Vaultwarden 密码库）并命名
 - 确认配置与月价后启动，约1分钟拿到独立地址与登录信息
 - 按 App 自己的界面导入数据；余额可在控制台随时充值
@@ -42,7 +42,7 @@ conditions_en: New accounts get $5 after confirming the email, valid 90 days; no
 risk_en: The trial credit expires after 90 days; $5 only runs one or two small apps for a week or two; managed hosting gives no root or shell, so custom software cannot be installed; data sits in the US east with backups on Backblaze; at zero balance apps pause (with a card saved for 72 hours or until -$5) and are deleted after 14 days paused.
 body_en: 'Cottage runs open-source apps as a managed service: new accounts get $5 of credit after confirming an email, with no card, valid for 90 days; top-ups start at $10 and purchased credit never expires. The 117 apps include Immich, Vaultwarden, Nextcloud, Paperless-ngx, Actual Budget and Ghost, priced by the CPU, memory and disk each app is given from $1.50 a month, charged hourly at the monthly price divided by 730, while a stopped app pays only for disk from $0.50 a month. Servers are in Virginia, USA, with HTTPS, custom domains and 1TB of traffic a month included, and nightly encrypted backups kept on Backblaze for 14 days. It is managed hosting with no server root or shell, so you use each app''s own interface (Git apps also take SSH pushes).'
 steps_en:
-- Sign up at cottage.host and confirm your email so the $5 credit lands
+- Sign up at the offer page and confirm your email so the $5 credit lands
 - Pick an app such as Immich for photos or Vaultwarden for passwords and name it
 - Confirm the spec and monthly price, then start it and get its address and sign-in in about a minute
 - Import your data through the app itself and top up the balance from the dashboard

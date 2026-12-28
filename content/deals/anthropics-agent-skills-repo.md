@@ -27,7 +27,7 @@ start: ''
 end: ''
 conditions: 需要 Claude Code、Claude.ai 或 API 账号；仓库内技能逐个授权（多数 Apache-2.0，少数仅演示）；官方声明仅供演示与学习，生产使用前要自行测试。
 steps:
-- 打开 github.com/anthropics/skills，读 README 并从 skills/ 目录挑需要的技能
+- 打开活动链接，读 README 并从 skills/ 目录挑需要的技能
 - Claude Code 里运行 /plugin marketplace add anthropics/skills 注册市场
 - 再运行 /plugin install document-skills@anthropic-agent-skills 或 example-skills@anthropic-agent-skills
 - 也可直接 clone，把某个技能文件夹复制进 ~/.claude/skills/
@@ -44,7 +44,7 @@ conditions_en: Needs a Claude Code, Claude.ai or API account; each skill carries
 risk_en: There is no single LICENSE for the repo; skills are licensed individually, so check each folder before commercial use. Anthropic marks them as demonstration and educational material, and behaviour may differ from Claude built-ins. The plugin marketplace and skill format are still evolving, so older skills can break.
 body_en: Launched in September 2025 and still updated on 1 Dec 2026, with 203,582 stars and 23,831 forks. The repo is split into skills/ (creative and design, development and technical, enterprise and communication, documents), spec/ (the Agent Skills specification) and template/. Every skill is a self-contained folder with a SKILL.md plus scripts and resources. The docx, pdf, pptx and xlsx skills are the production implementations behind Claude document capabilities and, like most skills here, are open source under Apache-2.0. In Claude Code, run /plugin marketplace add anthropics/skills to register the marketplace, then install document-skills or example-skills.
 steps_en:
-- Open github.com/anthropics/skills, read the README and pick skills from the skills/ folder
+- Open the offer link read the README and pick skills from the skills/ folder
 - In Claude Code run /plugin marketplace add anthropics/skills to register the marketplace
 - Then run /plugin install document-skills@anthropic-agent-skills or example-skills@anthropic-agent-skills
 - Or clone the repo and copy a skill folder into ~/.claude/skills/

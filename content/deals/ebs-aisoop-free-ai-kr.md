@@ -26,7 +26,7 @@ start: '2026-11-26'
 end: ''
 conditions: 需韩国手机号做本机实名认证（未满14岁需监护人认证）；每人每天4万token五模型合并计算，用完当天不能再发；图片生成仅Gemini；12/16前完成AI能力诊断并点参加才送GS25 5,000韩元券，且只限小学生高年级、中学生与终身教育讲师三类对象，奖品信息须在公布后10天内填写。
 steps:
-- 打开 ebsai.co.kr，用EBS统一会员注册（未满14岁先用监护人手机完成同意）
+- 打开活动链接，用EBS统一会员注册（未满14岁先用监护人手机完成同意）
 - 首次进AI실습时按提示做手机本机认证，并同意把提问转给模型提供方
 - 在AI실습页顶部「오늘 사용량」查看当天已用比例，切换模型对比同一个问题
 - 符合条件的话在12/16前做完AI역량진단、看结果报告并点参加，中奖后在10天内填收件信息
@@ -42,12 +42,12 @@ highlight_en: 'Korea''s public broadcaster EBS runs a free nationwide AI learnin
 regions_en: '[Korea] Inside Korea, requires a Korean mobile number for verification'
 conditions_en: Requires a Korean mobile number for the in-app identity check (a guardian's verification under 14); the 40,000 daily tokens are shared across the five models and lock for the day once used; image generation is Gemini-only; the GS25 KRW 5,000 voucher needs a completed AI-skills diagnosis before Dec 16 and is limited to upper-elementary, secondary students and lifelong-education instructors, with a 10-day window to enter delivery details.
 risk_en: A Korean mobile number is mandatory, so foreigners, visitors and anyone with only a Chinese number cannot use it; the 40,000 tokens are shared across models and course use, so long documents and video tasks drain them fast; the GS25 voucher is limited to students and instructors; chats disappear from the list after 90 days; the models run inside the EBS platform, not as the vendors' own paid accounts.
-body_en: EBS AI Isop (ebsai.co.kr) is EBS's rewrite of its coding platform into an AI learning platform, opened on Nov 26, 2026 and free for everyone in Korea with government funding. After one mobile-phone identity check (guardian consent under 14) and consent to send prompts to the model providers, you can use OpenAI, Anthropic, Google, LG AI Research and Upstage models at no cost. Each person gets a combined 40,000 tokens a day across the five models and course windows, resetting the next day; image generation only works on Gemini, attachments are capped at three files of 10MB, and chats are kept 90 days.
+body_en: EBS AI Isop  is EBS's rewrite of its coding platform into an AI learning platform, opened on Nov 26, 2026 and free for everyone in Korea with government funding. After one mobile-phone identity check (guardian consent under 14) and consent to send prompts to the model providers, you can use OpenAI, Anthropic, Google, LG AI Research and Upstage models at no cost. Each person gets a combined 40,000 tokens a day across the five models and course windows, resetting the next day; image generation only works on Gemini, attachments are capped at three files of 10MB, and chats are kept 90 days.
 steps_en:
-- 'Open ebsai.co.kr and register with an EBS account (under 14: guardian consent first)'
+- 'Open the offer link and register with an EBS account (under 14: guardian consent first)'
 - On first entering AI practice, complete the mobile-phone identity check and consent to sending prompts to the model providers
 - Watch the today's-usage figure at the top of the practice screen and switch models to compare answers on the same question
 - If eligible, finish the AI competency diagnosis by Dec 16, view the report, tap to enter, and submit delivery details within 10 days
 source_en: 'EBS AI Isop official site (read Nov 28, 2026: the consent screen lists OpenAI, Anthropic, Google, LG AI Research and Upstage as model providers; the FAQ states 40,000 tokens per person per day shared across models and reset daily) plus the official event page (AI competency diagnosis Nov 26 - Dec 16, GS25 KRW 5,000 voucher for all participants, limited to the three designated groups) and a Nov 27, 2026 ROVEORA report'
 ---
-EBS AI이솦（ebsai.co.kr）是EBS把原编程平台「이솦」改造成AI学习平台后的产物，2026-11-26开放，韩国全民免费。一次手机本机认证（未满14岁需监护人认证）并同意把提问转给模型方后，可免费用OpenAI、Anthropic、Google、LG AI연구원与Upstage共5家模型，每人每天合计40,000 token，五模型与课程用量合并计算，用完当天锁输入框、次日重置；图片生成仅Gemini，附件一次3个、单个≤10MB。
+EBS AI이솦是EBS把原编程平台「이솦」改造成AI学习平台后的产物，2026-11-26开放，韩国全民免费。一次手机本机认证（未满14岁需监护人认证）并同意把提问转给模型方后，可免费用OpenAI、Anthropic、Google、LG AI연구원与Upstage共5家模型，每人每天合计40,000 token，五模型与课程用量合并计算，用完当天锁输入框、次日重置；图片生成仅Gemini，附件一次3个、单个≤10MB。

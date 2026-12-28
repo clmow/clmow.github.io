@@ -27,7 +27,7 @@ start: ''
 end: ''
 conditions: '需已有Claude Console账号，通过Google表单提交团队与研究说明；每月第一个周一评审；仅覆盖标准模型，不含非公开模型与微调；不豁免Usage Policy；Claude未开放地区不提供API。'
 steps:
-- 先在 platform.claude.com 建一个Claude Console账号/组织（已有就用现成的）
+- 先在活动页建一个Claude Console账号/组织（已有就用现成的）
 - 打开官方说明页，点其中的申请表单（Google Forms）
 - 填团队与研究课题说明，提交后等每月第一个周一评审
 - 通过后$1,000额度打进Console组织ID；多研究者建议用一个组织统一申请
@@ -45,9 +45,9 @@ regions_en: '[Global] For AI safety and alignment researchers only; no API acces
 conditions_en: 'You need a Claude Console account and must submit a team and research description through the program Google Form; review happens on the first Monday of each month; only standard models are covered, with no non-public models or fine-tuning; the Usage Policy still applies; no API access in countries where Claude is unavailable.'
 risk_en: 'This is limited to AI safety and alignment work that Anthropic considers high priority, so other fields will rarely qualify and ordinary readers should not treat it as a general freebie; applications arrive in the thousands and rejected ones get no reply or explanation; credits apply to the API only, not the Claude web app; no validity period or payout date is published, so do not read the review rhythm as a promise.'
 body_en: |
-  The External Researcher Access Program gives AI safety and alignment researchers free Claude API credits, with the standard award at $1,000 and rare special cases possibly receiving more, and the credits are for API use only, not the Claude web app, and do not cover non-public models or fine-tuning; you first need a Claude Console account, which you can create at platform.claude.com without contacting Anthropic, and applications go through a Google Form linked from the official help article, with review on the first Monday of each month and approved credits applied to a single Claude Console organization ID that a research group can share; the limits are worth reading, since the program does not exempt you from the Usage Policy, provides no API access in countries where Claude is unavailable, and gives no individual reply or explanation to the thousands of unapproved applications, and no validity period is stated.
+  The External Researcher Access Program gives AI safety and alignment researchers free Claude API credits, with the standard award at $1,000 and rare special cases possibly receiving more, and the credits are for API use only, not the Claude web app, and do not cover non-public models or fine-tuning; you first need a Claude Console account, which you can create at the offer page without contacting Anthropic, and applications go through a Google Form linked from the official help article, with review on the first Monday of each month and approved credits applied to a single Claude Console organization ID that a research group can share; the limits are worth reading, since the program does not exempt you from the Usage Policy, provides no API access in countries where Claude is unavailable, and gives no individual reply or explanation to the thousands of unapproved applications, and no validity period is stated.
 steps_en:
-- Create a Claude Console account and organization at platform.claude.com, or reuse an existing one
+- Create a Claude Console account and organization at the offer page, or reuse an existing one
 - Open the official help article and press the application form link (Google Forms)
 - Describe the team and research topic and submit; review runs on the first Monday of each month
 - If approved, $1,000 in API credits is applied to the Console organization ID; groups should apply under one organization
@@ -55,4 +55,4 @@ source_en: 'The Anthropic help center article "What is the External Researcher A
 meta_desc_en: 'AI safety and alignment researchers can get $1,000 in Claude API credits via a Google Form, reviewed on the first Monday monthly, API only, no reply.'
 ---
 
-Anthropic 的外部研究者计划（External Researcher Access Program）给 AI 安全与对齐方向的研究者送 Claude API 额度，标准金额 $1,000，极少数特殊情况会批更多，额度只用于 API、不能用在 Claude 网页版，也不含非公开模型和微调；申请前先有一个 Claude Console 账号，在 platform.claude.com 直接注册即可、不用先联系 Anthropic，申请走官方说明页里的 Google 表单，Anthropic 每月第一个周一集中评审，通过的额度打进一个 Claude Console 组织 ID，一个课题组可以共用；限制要看清楚，这个计划不豁免 Usage Policy，Claude 未开放的地区不提供 API，申请量以千计、未通过的申请不会单独回复也不给理由，官方页面没有写额度有效期。
+Anthropic 的外部研究者计划（External Researcher Access Program）给 AI 安全与对齐方向的研究者送 Claude API 额度，标准金额 $1,000，极少数特殊情况会批更多，额度只用于 API、不能用在 Claude 网页版，也不含非公开模型和微调；申请前先有一个 Claude Console 账号，在活动页直接注册即可、不用先联系 Anthropic，申请走官方说明页里的 Google 表单，Anthropic 每月第一个周一集中评审，通过的额度打进一个 Claude Console 组织 ID，一个课题组可以共用；限制要看清楚，这个计划不豁免 Usage Policy，Claude 未开放的地区不提供 API，申请量以千计、未通过的申请不会单独回复也不给理由，官方页面没有写额度有效期。

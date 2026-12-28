@@ -24,7 +24,7 @@ start: ''
 end: ''
 conditions: '只走自助在线注册：要一个工作邮箱（个人 Gmail 不行，域名也不能已绑个人 Google 账号）；不必先买 Google Workspace，但域名已经在用 Workspace 的组织走不了这个自助页（页面会提示 Sign-up isn''t open for this account yet），得经 Google 销售或合作伙伴买；组织已在用其他 Gemini Enterprise 计划就不能买 Team；注册必须绑信用卡或借记卡，试用期不扣款，开卡可能有临时预授权（取消后 1–14 个工作日释放）；30 天从注册当天算，到期自动转成你选的付费订阅（Team Standard 官方价目页写「starting at」每席每月 $20、按年付；按月付 $25，以结算页为准）；1–5 席，付费后最多 200 席；试用期用不了按量付费；Premium 没有试用。'
 steps:
-- 打开 enterprise.gemini.google.com/signup/gemini_team
+- 打开活动链接
 - 填工作邮箱、确认国家/地区（页面默认 United States），收邮件验证码
 - 设管理员账号，选 Team Standard、1–5 个席位，选月付或年付
 - 填卡完成注册：试用期订单页 Due Today 是 $0，Starting 一行写着开始收费的日期
@@ -44,7 +44,7 @@ conditions_en: 'Self-service sign-up only, with a work email (a personal Gmail a
 risk_en: 'Signing up requires a card, and without cancelling it turns paid at $20 per seat a month and up on annual terms or $25 monthly, per checkout; adding a sixth seat during the trial ends it at once, billing every seat from that day; only work emails are accepted.'
 body_en: 'Google''s Gemini Team Standard plan starts with 30 days at no cost for 1 to 5 seats, counted from the day you sign up, and the order summary shows zero due today. A payment card is required at sign-up but is not charged during the trial, and the paid subscription starts the day after the trial ends, converting automatically to whatever you chose at checkout: $25 a seat a month billed monthly or $20 billed annually, up to 200 seats, as the checkout confirms. Sign-up is self-service and takes a work email that is not already tied to a personal Google Account, needs no Google Workspace subscription beforehand, and closes on a domain that already runs Workspace (that case has to buy through sales or a partner), while organisations already on another Gemini Enterprise plan cannot buy Team; the Premium plan has no trial. Two things end the free month early or keep it from being free: adding more than five users ends the trial immediately and the next charge covers every seat, and pay-as-you-go usage above quota is not available during the trial. To avoid any charge, cancel before the date shown next to Starting in the order summary; cancelling during the trial costs nothing.'
 steps_en:
-- Open enterprise.gemini.google.com/signup/gemini_team
+- Open the offer link
 - Enter a work email, confirm the country or region (the page defaults to the United States) and take the code that arrives by email
 - Create the administrator account, choose Team Standard and 1 to 5 seats, and pick monthly or annual billing
 - 'Add a card to finish: the trial order summary shows $0 due today and the Starting line shows when billing begins'

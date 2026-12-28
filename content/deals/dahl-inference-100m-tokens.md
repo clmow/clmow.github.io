@@ -24,7 +24,7 @@ start: ''
 end: '2026-11-30'
 conditions: 注册后在/account把池里的tokens分配到API key才能调用，新key初始为0；免费tokens连续7天无请求即失效；注册指纹即密码、不可找回；充值只走卡或加密货币预付、无订阅；半价充值截至2026-11-30 21:00 UTC；额度仅用于Dahl推理服务。
 steps:
-- 打开 inference.dahl.global 点 Create account，用户名注册并把指纹抄下来存好
+- 打开活动链接，点 Create account，用户名注册并把指纹抄下来存好
 - 进 /account › API keys，把池里的 tokens 分配到 key 上
 - 设 DAHL_API_KEY 环境变量，用 OpenAI 兼容端点发一次请求验证连通
 - 想充值就在 11/30 21:00 UTC 前充，能拿半价；用卡或加密货币均可
@@ -43,7 +43,7 @@ conditions_en: Move pool credit to an API key under /account, since new keys sta
 risk_en: 'The hundred million tokens are worth only about $2 at list price, so this is a small trial; the free credit is wiped after 7 days without a request; a lost fingerprint means a lost account, as there is no email recovery; the backend runs on independent nodes in a decentralised GPU network.'
 body_en: An OpenAI-compatible inference gateway on independently operated nodes of Gonka's decentralised GPU network, with open-weight models such as GLM-5.3-Flash, DeepSeek V4 Flash and MiniMax M2.7. Signup needs only a username and returns a one-time 32-character fingerprint as the password, plus 100 million tokens in an account pool; new keys start at zero, so move pool credit to the key under /account or calls return 402. Billing is prepaid per use at $0.02 per million tokens normally and $0.01 from 6 November to 21:00 UTC on 30 November 2026, doubling the tokens in each pack ($5 buys 250 million, $10 half a billion and $25 1.25 billion), with purchases started in the window honoured even if payment arrives later. Top-ups take cards from $5 to $50 or crypto from $10 to $100, with no subscriptions or auto-renewal. Free credit burns away after seven days without requests unless the account has topped up, and the fingerprint cannot be recovered by email.
 steps_en:
-- Open inference.dahl.global, create an account and save the fingerprint it shows once
+- Open the offer link, create an account and save the fingerprint it shows once
 - In /account > API keys, allocate pool tokens to the key
 - Export DAHL_API_KEY and make one request against the OpenAI-compatible endpoint to confirm it works
 - Top up before 30 November 21:00 UTC to get the half-price rate, by card or crypto

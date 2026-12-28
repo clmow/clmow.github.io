@@ -24,7 +24,7 @@ start: ''
 end: ''
 conditions: 仅个人组织可用、1名成员；不绑卡只有$1/7天，用完或过期后不能新建资源；每月$5需绑卡，每张卡只能挂一个Free组织；最多3台Machine，不含performance机型；不提供独立IPv4、静态出口IP与Tigris/Upstash等扩展。
 steps:
-- 在 fly.io 注册，账号默认进入 Free 计划（个人组织）
+- 在活动页注册，账号默认进入 Free 计划（个人组织）
 - 绑定信用卡，拿到每月 1 号发放的 $5 用量（不绑卡只有 7 天 $1）
 - 用 flyctl 部署，加 fly deploy --ha=false 让每个应用只开 1 台 Machine
 - 在 Billing 页盯用量，接近 $5 前缩机或停机，避免整月转按量计费
@@ -42,7 +42,7 @@ conditions_en: Personal organization only, 1 member; without a card only $1 for 
 risk_en: Going over $5 in a month moves the organization to Pay As You Go automatically, and the whole month is billed at standard rates from the first cent, not just the overage; the no-card $1 credit expires after 7 days; the pricing page also says all organizations except linked ones need a credit card on file, which conflicts with the no-card Free plan (to be confirmed); Free plan organizations do not get the old under-$5 waiver.
 body_en: 'Fly.io is a PaaS (apps run as images on Fly Machines; it is not a VPS). New accounts start on the Free plan, for the personal organization only and with no expiry: a one-time $1 credit without a card that expires after 7 days, or $5 of usage on the 1st of every month once a card is added, covering Machines, volumes and snapshots, data transfer, Sprites and one $4 Managed Postgres Developer cluster. Limits are 1 member, up to 3 Machines (no performance Machines), volumes up to 5GB each and up to 3 Sprites. The smallest always-on Machine, shared-cpu-1x with 256MB in iad or ewr, costs about $2.19 per 30 days; fly deploy starts 2 Machines per app by default, and --ha=false lets you run 3 apps.'
 steps_en:
-- Sign up at fly.io; the account starts on the Free plan (personal organization)
+- Sign up at the offer page; the account starts on the Free plan (personal organization)
 - Add a credit card to get $5 of usage on the 1st of each month (without a card, only $1 for 7 days)
 - Deploy with flyctl, using fly deploy --ha=false to run 1 Machine per app
 - Watch usage on the Billing page and scale down or stop Machines before $5 to avoid a full month of pay-as-you-go billing

@@ -30,7 +30,7 @@ conditions: '领取时要给 Discord 绑一张支付方式（约 $1 临时预授
 steps:
 - 'Epic 客户端或网页搜「Discord」，先把 Discord 这个 App 加入库（没加过的一定要先加）'
 - '点页面上的 Nitro 促销，再去 Epic 账号邮箱找 Epic 发来的信（最多等 24 小时，翻垃圾箱；退订过 Epic 营销邮件会收不到）'
-- '点邮件里的唯一兑换链接（discord.com/billing/promotions/…），登录你自己的 Discord 账号，核对「You are accepting this gift as …」写的是你'
+- '点邮件里的唯一兑换链接，登录你自己的 Discord 账号，核对「You are accepting this gift as …」写的是你'
 - '账号里没有支付方式时填一张（信用卡或借记卡，预付费卡往往顶不住 $1 预授权），点「Accept Gift」'
 - '到 Discord「用户设置 → 订阅」确认 Nitro 已生效；不续费就在 1 个月到期前来这里取消'
 risk: '只免费 1 个月，到期自动转月付一直扣，要自己去 Discord 设置取消（美国现标 $9.99/月加税）；兑换要做约 $1 临时预授权，预付费卡挡不住；两个官方截止口径不一致，按早的来。'
@@ -48,7 +48,7 @@ conditions_en: 'Discord needs a payment method attached to redeem (an about $1 h
 steps_en:
 - 'Search Discord in the Epic launcher or website and add the Discord app to your library first if you have not already'
 - 'Press the Nitro promotion, then look for the Epic Games Store email in the inbox of your Epic account (allow up to 24 hours and check spam; you will not get it if you unsubscribed from Epic marketing emails)'
-- 'Open the unique redemption link in the email (discord.com/billing/promotions/…), sign in to your own Discord account and check that "You are accepting this gift as …" names you'
+- 'Open the unique redemption link in the email , sign in to your own Discord account and check that "You are accepting this gift as …" names you'
 - 'If your Discord account has no payment method, add a card (prepaid methods often cannot cover the $1 hold) and press Accept Gift'
 - 'Check that Nitro is active under User Settings → Subscriptions, and cancel there before the month ends if you do not want to pay'
 risk_en: 'Free for one month only, then monthly billing keeps charging until you cancel in Discord settings (the US price is $9.99 a month plus tax); redeeming runs an about $1 temporary authorisation that prepaid cards cannot pass; the two official deadlines disagree, so use the earlier one.'

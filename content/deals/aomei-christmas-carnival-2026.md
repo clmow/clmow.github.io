@@ -29,7 +29,7 @@ start: '2026-12-14'
 end: '2027-01-08'
 conditions: '按访客本地时间 2026-12-14 零点开放，未到本地零点只弹倒计时、按钮点不动；码要在 2027-01-08 前激活；不用信用卡，多数不用注册，UltraPic 与 MultCloud 例外。'
 steps:
-- 打开 aomeitech.com/partners/biggest-christmas-carnival-giveaway.html，本地时间已过 12-14 零点才会出现可点的「Get it Now」
+- 打开活动链接，本地时间已过 12-14 零点才会出现可点的「Get it Now」
 - 在「21 Holiday Gifts for You」里挑软件，点「Get it Now」下载对应的 *_26xmas.zip
 - 解压，先读包内的 ReadMe 或 LicenseKey，记下激活码与激活方式
 - 装好 exe，在软件里点 Register 粘贴激活码；UltraPic 与 MultCloud 到各自网站登录后点 License Code 兑换；Ashampoo 两款在激活窗填邮箱
@@ -49,7 +49,7 @@ conditions_en: 'Opens at local midnight on 14 December 2026, so anyone whose loc
 risk_en: 'Not 21 lifetime licences: CyberBackup is 30 days, UltraPic and MultCloud 3 months, and 8 are 1-year codes; the codes ship publicly in the packages, and the vendor permits personal use only, cancelling resold ones.'
 body_en: 'The page groups the 21 gifts in four sections: PC optimization (Wise Care 365, Ashampoo WinOptimizer 28, Glary Utilities Pro), PC utilities (Partition Assistant Pro, AnyViewer Solo, MultCloud, PC Internals, Ashampoo Snap 17, Text Edit Plus, OCR Reader, XenArmor Browser Password Recovery Pro), data security (AOMEI Backupper Home, CyberBackup, FastRecovery Pro, DoYourData Super Eraser, Folder Password Protector) and mobile plus multimedia (FoneTool Manager Pro, FoneTool Unlocker Pro, UltraPic, WinX DVD Copy, Batch Picture Resizer), listed at $1,212.98 in total. Each Get it Now button downloads a zip holding the installer or the redemption steps, with the code in a ReadMe or LicenseKey. Ten are lifetime for that version once activated, eight are 1-year codes (Backupper Home, Partition Assistant Pro, AnyViewer Solo, FastRecovery Pro, both FoneTool apps, Glary Utilities Pro, XenArmor), UltraPic and MultCloud run 3 months and need a web account to redeem, and CyberBackup lasts 30 days. Glary, XenArmor, PC Internals, Batch Picture Resizer and Folder Password Protector trade an email for the code, and both Ashampoo apps ask for an email at activation. A separate share-and-submit draw gives six people $20 to $100 in cash. Products already covered in WinXDVD and WiseCleaner Christmas giveaways are separate campaigns.'
 steps_en:
-- Open aomeitech.com/partners/biggest-christmas-carnival-giveaway.html; the Get it Now buttons unlock once your local date has passed midnight on 14 December
+- Open the offer link the Get it Now buttons unlock once your local date has passed midnight on 14 December
 - Pick the software you want under 21 Holiday Gifts for You and click Get it Now to download its *_26xmas.zip
 - Unzip it and read the included ReadMe or LicenseKey for the activation code and method
 - Install the exe and paste the code at Register; redeem UltraPic and MultCloud at their sites under License Code after signing in, and enter an email in the activation window for both Ashampoo apps

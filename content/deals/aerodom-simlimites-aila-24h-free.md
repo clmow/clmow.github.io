@@ -26,7 +26,7 @@ start: '2026-08-21'
 end: ''
 conditions: 面向抵达 AILA 的国际旅客与旅居海外的多米尼加人；领取需填姓名、邮箱、WhatsApp 号；手机须支持 eSIM 且无运营商锁；只在多米尼加境内可用。
 steps:
-- 抵达 AILA 后扫描现场二维码，或打开 aila.simlimites.com
+- 抵达 AILA 后扫描现场二维码，或打开活动链接
 - 填姓名、邮箱和 WhatsApp 号，点领取 eSIM
 - 一键安装后在多米尼加境内免费上网 24 小时
 - 要继续用就在 SimLimites 平台给同一张 eSIM 充值
@@ -42,12 +42,12 @@ highlight_en: International travellers arriving at Las Américas International A
 regions_en: '[DO] International arrivals at AILA; usable in the Dominican Republic only'
 conditions_en: For international travellers and Dominicans living abroad arriving at AILA; claiming needs a name, email and WhatsApp number; the phone must support eSIM and be carrier-unlocked; usable in the Dominican Republic only.
 risk_en: Only 24 hours, after which you pay to top up; eligibility depends on arriving at AILA and whether arrival is checked is unverified; claiming asks for a WhatsApp number and has a marketing opt-in box; no end date is published.
-body_en: 'Dominican airport operator AERODOM (part of VINCI Airports) has partnered with local eSIM company SimLimites: international travellers arriving at Las Américas International Airport (AILA) scan the on-site QR code or open aila.simlimites.com, enter a name, email and WhatsApp number, and get an eSIM with 24 hours of free data anywhere in the Dominican Republic. The official campaign page says there is no contract or card, and your number and WhatsApp keep working; to stay online longer you top up the same eSIM on the SimLimites platform.'
+body_en: 'Dominican airport operator AERODOM (part of VINCI Airports) has partnered with local eSIM company SimLimites: international travellers arriving at Las Américas International Airport (AILA) scan the on-site QR code or open the offer link, enter a name, email and WhatsApp number, and get an eSIM with 24 hours of free data anywhere in the Dominican Republic. The official campaign page says there is no contract or card, and your number and WhatsApp keep working; to stay online longer you top up the same eSIM on the SimLimites platform.'
 steps_en:
-- After landing at AILA, scan the QR code or open aila.simlimites.com
+- After landing at AILA, scan the QR code or open the offer link
 - Enter your name, email and WhatsApp number and claim the eSIM
 - Install it with one tap for 24 hours of free data in the country
 - Top up the same eSIM on SimLimites to keep using it
 source_en: 'AERODOM official press release, 21 August 2026 (24 hours of free eSIM data for AILA international travellers, QR activation, nationwide, top-ups available) + SimLimites official campaign page aila.simlimites.com (read 6 December 2026: one free day nationwide, no contract, no card, name/email/WhatsApp required, unlocked phone)'
 ---
-多米尼加机场运营商 AERODOM（VINCI Airports 旗下）与当地 eSIM 公司 SimLimites 合作：抵达圣多明各美洲国际机场（AILA）的国际旅客扫描现场二维码或打开 aila.simlimites.com，填姓名、邮箱和 WhatsApp 即可领一张 eSIM，在多米尼加全境免费上网 24 小时。官方活动页写明不需合约、不需银行卡，原号码和 WhatsApp 不受影响；想多用可在 SimLimites 平台给同一张 eSIM 充值。
+多米尼加机场运营商 AERODOM（VINCI Airports 旗下）与当地 eSIM 公司 SimLimites 合作：抵达圣多明各美洲国际机场（AILA）的国际旅客扫描现场二维码或打开活动链接，填姓名、邮箱和 WhatsApp 即可领一张 eSIM，在多米尼加全境免费上网 24 小时。官方活动页写明不需合约、不需银行卡，原号码和 WhatsApp 不受影响；想多用可在 SimLimites 平台给同一张 eSIM 充值。

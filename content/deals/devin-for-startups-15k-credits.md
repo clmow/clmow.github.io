@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 申请表需填公司信息、官网、融资阶段与所在地；官方 FAQ 写资格是「早期 VC 支持的初创，或有显著市场牵引的自举初创」；节日加赠（两个 $1,000 Bot 额度＋个人 Devin Max 1 个月）活动期至 2027-01-03，官方没写已获批团队是否自动获得；额度只能由申请邮箱登录的账号领取，申请邮箱应填负责给团队开通 Devin 的人；滚动审核，结果邮件通知。
 steps:
-- 打开 devin.ai/startups，点 Apply now
+- 打开活动链接，点 Apply now
 - 填写公司、官网、融资阶段等信息，用将来开通 Devin 的人的邮箱申请
 - 等邮件通知审核结果
 - 通过后用申请邮箱登录 Devin，$15,000 额度当天到账
@@ -45,7 +45,7 @@ conditions_en: The form asks for company details, website, funding stage and loc
 risk_en: Application-only, so individuals and projects without a company will likely be turned down; the match only applies to money you pay in first; the holiday extras only say "Through Jan 3", with no year, no timezone and no word on whether that deadline governs applying or claiming, and the page never says whether the free month of Devin Max renews; no review criteria are published.
 body_en: 'Cognition''s AI coding agent Devin has a startup program: approved teams get $15,000 in Devin credits the same day, and the credits never expire. After that, every dollar you buy on the Teams plan (top-up or auto-reload) is matched 1:1, up to $50,000, for a total of up to $65,000. Accepted startups are also invited to founder meetups and office hours; attending office hours in SF or NYC adds $1,000 in DoorDash credit.'
 steps_en:
-- Open devin.ai/startups and tap Apply now
+- Open the offer link and tap Apply now
 - Fill in your company, website and funding stage, using the email of the person who will set up Devin
 - Wait for the review email
 - Once approved, sign in with that email; the $15,000 lands the same day

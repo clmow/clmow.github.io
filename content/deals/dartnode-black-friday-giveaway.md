@@ -18,7 +18,7 @@ start: '2026-11-27'
 end: '2026-11-30'
 conditions: 需有LowEndTalk账号并在官方活动帖点赞＋回帖口令，每账号限1次；实物奖仅寄美国本土（可改选账户余额）；中奖须48小时内认领，逾期重抽；仅18岁以上、遵守AUP。
 steps:
-- 打开dartnode.com/landing/black-friday的Community giveaway区块，点进LowEndTalk活动帖
+- 打开活动链接 giveaway区块，点进LowEndTalk活动帖
 - 给推广帖点赞，按帖内公布的口令回帖（每账号1次）
 - 11/30 23:30 CST 前完成，Cyber Monday直播开奖
 - 留意LowEndTalk私信，中奖后48小时内认领

@@ -18,7 +18,7 @@ start: '2026-11-23'
 end: '2026-11-29'
 conditions: 需智谱或 Z.ai 账号并登录 AutoClaw 客户端；每账号限领一次；额度 2026-11-29 23:59（北京时间）失效；仅限客户端内模型调用，不能导出为 API。
 steps:
-- 打开 autoclaw.z.ai 下载 Mac 或 Windows 客户端
+- 打开活动链接，下载 Mac 或 Windows 客户端
 - 11 月 23–29 日之间用智谱 / Z.ai 账号登录
 - 在客户端内领取本周 1 亿 Tokens
 - 在 11 月 29 日 23:59 前把额度用掉
@@ -36,7 +36,7 @@ conditions_en: A Zhipu or Z.ai account signed in to the AutoClaw client; one cla
 risk_en: The weekly amount and window change with each announcement, so do not treat it as a standing benefit; the credit dies at 23:59 on 29 November, so claiming late wastes it; GLM-5.4 is currently subscription-only, so free credit may not reach it; credit cannot be used as an API; some rounds required real-name verification, which the client shows at claim time.
 body_en: This week (23-29 November) logging in to the AutoClaw client grants 100M tokens, i.e. 10,000 credits, once per account, all expiring at 23:59 on 29 November and never accumulating. The official weekly perk rotates its amount (50M last round, 100M this one) and needs neither a card nor a subscription; the credit only runs AutoClaw's built-in models (GLM-5.3 and GLM-5V families) and cannot be turned into an API key. GLM-5.4 is live in AutoClaw but currently only for GLM Coding Plan subscribers, who get 1.5x quota.
 steps_en:
-- Download the Mac or Windows client from autoclaw.z.ai
+- Download the Mac or Windows client from the offer page
 - Sign in with a Zhipu / Z.ai account between 23 and 29 November
 - Claim this week's 100M tokens inside the client
 - Use the credit before 23:59 on 29 November

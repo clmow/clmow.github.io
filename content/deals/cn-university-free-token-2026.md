@@ -45,7 +45,7 @@ conditions_en: You must be current student or staff at a listed university and s
 risk_en: It is limited to enrolled students and staff, and verified credentials for someone else break the rules; quotas, models and limits differ by school, so follow your own institution's notice; access can be withdrawn after graduation; campus platforms carry no SLA, so keep sensitive data off them.
 body_en: 'Several Chinese universities now hand out tokens as a public resource. USTC launched its TokenWorks plan on 7 May: signing in with the campus account gives each user 100 million tokens a day, input and output combined, reset at midnight, on DeepSeek-V4, GLM5.2, Qwen and others, with OpenAI and Anthropic compatible endpoints that plug into coding tools and agents. Tongji''s platform, live since 26 October, gives each user 1,000 points a week, equal to 100M tokens, plus a personal API key; SUFE offers up to 100M tokens a week since 21 November; PKU''s Qoder coding agent from Alibaba Cloud is free for a year at 3,000 credits a month; BUPT gave about 10,000 new students a preconfigured compute account; Hunan University''s supercomputer centre gives 2 million tokens a day.'
 steps_en:
-- Check whether your school is on the list (USTC at llm.ustc.edu.cn, Tongji at its campus AI platform, and so on)
+- Check whether your school is on the list (USTC at the offer page, Tongji at its campus AI platform, and so on)
 - Sign in with unified authentication, connecting the school VPN or iWAN from off campus
 - Pick a model or create an API key and connect VS Code, Cherry Studio or Codex
 - Use the quota before it resets, then wait for the next cycle

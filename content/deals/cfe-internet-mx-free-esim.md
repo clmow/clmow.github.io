@@ -44,7 +44,7 @@ start: ''
 end: ''
 conditions: 须在获批的低连通性邮区下单；设备须为墨西哥市场版本并支持 Band 28；注册要墨西哥官方证件与住址、CURP；eSIM 需联网激活，付款支持卡与 OXXO 等现金渠道。
 steps:
-- 在 cfeinternet.mx 用邮编查所在邮区是否符合购买资格
+- 在活动页用邮编查所在邮区是否符合购买资格
 - 查 IMEI：拨 *#06# 并到官网「兼容性」页验证 Band 28
 - 选择 eSIM 与预付包（最低 35 比索/30 天）下单付款
 - 注册账号、上传证件与住址资料完成实名
@@ -62,7 +62,7 @@ conditions_en: Order within an approved low-connectivity postal area; the device
 risk_en: Purchases are limited to approved low-connectivity areas, so most city addresses cannot order; only Mexico-market phones are supported; there is no roaming, so the line stops working abroad; social data excludes video and outside links and hotspot is disabled; plan prices can change.
 body_en: 'The eSIM and physical SIM cost nothing and are activated online; you pay only for a prepaid plan. The cheapest, CFE TELECOM 35 AL MES, gives 1GB, 100 minutes, 50 texts and 600MB for social apps (WhatsApp, Telegram, Messenger, Instagram, X; video and outside links use the main data) for 30 days with no hotspot. Day plans: 2GB/7 days MXN 85, 6GB/7 days MXN 105, 10GB/15 days MXN 160. Monthly plans also include 2GB/135, 3GB/155, 4GB/180, 12GB/220, 24GB/275, 35GB/325 and 50GB/510. The network is Altan 4.5G, so check IMEI compatibility with *#06# for Band 28.'
 steps_en:
-- Check on cfeinternet.mx whether your postal code is eligible to buy
+- Check on the offer page whether your postal code is eligible to buy
 - Check your IMEI with *#06# and verify Band 28 on the compatibility page
 - Choose eSIM plus a prepaid plan (from MXN 35 for 30 days) and pay
 - Create an account and upload ID and address documents

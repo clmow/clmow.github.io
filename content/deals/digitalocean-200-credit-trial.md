@@ -27,7 +27,7 @@ start: ''
 end: ''
 conditions: '官方原文「$200, 60-day free trial requires valid credit card」；60 天从开通算；是否限新客、地区范围、活动截止日官方都没写。'
 steps:
-- 打开 try.digitalocean.com/businesscloud 的注册表单
+- 打开活动链接，注册表单
 - 用邮箱注册并绑定信用卡（官方写明必须要卡）
 - 在 60 天内把 $200 用完
 - 不想继续就先销毁资源，避免 60 天后按量扣费
@@ -46,7 +46,7 @@ conditions_en: 'The page says "$200, 60-day free trial requires valid credit car
 risk_en: 'A valid credit card is required; unused credit disappears after 60 days; usage past $200 bills at normal rates, though this page does not spell out the overage rules; new-customer eligibility, region and any deadline are not published, so do not present new-customer-only as official; the root path try.digitalocean.com is a 404 and the real page is /businesscloud/.'
 body_en: 'DigitalOcean advertises USD 200 of credit on a 60-day free trial, and its own wording attaches just one condition: a valid credit card. The card is used for identity and billing checks, and usage past the credit bills at normal rates, so the trial is only free inside the USD 200. Anything unused when the 60 days end is lost rather than converted. The page does not say whether the offer is limited to new customers, which countries it covers or when it ends, so on those points the offer is simply undocumented, and the old root URL now returns a 404 with the live page at the businesscloud path.'
 steps_en:
-- Open the signup form at try.digitalocean.com/businesscloud
+- Open the signup form at the offer page
 - Sign up with your email and add a credit card, which the page requires
 - Spend the $200 within 60 days
 - Destroy resources before day 60 if you do not want to continue and pay

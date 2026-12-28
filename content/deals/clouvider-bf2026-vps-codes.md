@@ -18,7 +18,7 @@ start: '2026-11-24'
 end: '2026-11-30'
 conditions: 码填订单页 promotional code 一栏；VPS50BF26 只作用于年付／两年付首期，VPS10BF26 对所有周期每期生效；英国账单地址另加20% VAT；官网未公布最低档配置价，库存有限、售完即止。
 steps:
-- 打开 clouvider.co.uk/black-friday 看活动条款
+- 打开活动链接，看活动条款
 - 选 VPS 与机房，计费周期设为 annual 或 biennial
 - 订单页填 VPS50BF26（首期半价）或 VPS10BF26（每期9折）
 - 确认折扣与含VAT总价后付款
@@ -36,7 +36,7 @@ conditions_en: Enter the code in the promotional code field of the order form; V
 risk_en: Half price covers only the first cycle, after which the standard price applies; UK addresses add 20% VAT; the £18.48 year plan is a third-party claim not shown on the official page and may be sold out; no China-optimized routing; the codes expire tonight at 23:59 GMT.
 body_en: 'Clouvider''s Black Friday sale (24-30 Nov, 23:59 GMT): VPS50BF26 halves the first cycle of an annual or biennial VPS, with the standard price from the next term; VPS10BF26 takes 10% off every bill on monthly, quarterly or longer cycles and keeps applying on renewal, which wins for long-term use. VPS run on Clouvider''s own AS62240 backbone with a 10Gbps uplink, IPv4 plus a free /48 IPv6 and a 100% SLA across 11 locations. The same page lists 13 Supermicro dedicated servers at fixed prices from $84 a month that stay the same on renewal. A LowEndTalk post cites a 2GB plan at £18.48 a year after the code; the official page does not publish that tier price, so the cart is authoritative.'
 steps_en:
-- Open clouvider.co.uk/black-friday and read the terms
+- Open the offer link and read the terms
 - Pick a VPS and location, set billing to annual or biennial
 - Enter VPS50BF26 for half off the first cycle, or VPS10BF26 for 10% off every bill
 - Confirm the discount and the VAT-inclusive total before paying

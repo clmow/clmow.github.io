@@ -22,7 +22,7 @@ start: '2026-11-03'
 end: '2026-12-10'
 conditions: 必须是新持卡人（有过Apple Card、已有待审或已批申请的都不算）；须在活动期内从专属promo链接点Apply now申请并开卡，其他渠道无双倍；要过信用审核；Apple Card Family的Co-Owner/Participant消费不翻倍；退货冲减已发返现；判定为abuse取消资格。
 steps:
-- 用 iPhone 打开 learn.applecard.apple/double-your-daily-cash-promo，确认页面上显示 2X / 6% 字样
+- 用 iPhone 打开活动链接le/double-your-daily-cash-promo，确认页面上显示 2X / 6% 字样
 - 从该页的 Apply now 进申请（别用 Wallet 里的普通入口，活动要求走专属链接）
 - 通过审核后把卡加到 Apple Pay，并在 Wallet 里设好 Daily Cash 去 Savings 还是 Apple Cash
 - 首年尽量把日常消费都走 Apple Pay，Apple 官方店 / Nike / Walgreens 等指定商户能吃到 6%，盯着 $1,000 额度别超
@@ -38,13 +38,13 @@ highlight_en: 'Open a new Apple Card through the promo link by 12/10 and your fi
 regions_en: '[US] Eligible US applicants only (US credit history plus SSN/ITIN)'
 conditions_en: New cardholders only — a previous Apple Card or a pending or approved application disqualifies you; apply and open the card through the promo link's Apply now during the offer window, as other channels pay no double cash; credit approval required; Co-Owner and Participant spending on Apple Card Family does not earn double; returns reduce cash already paid; abuse forfeits eligibility.
 risk_en: 'This is spend-more-to-earn-more, not free money: the full $1,000 needs over $33,000 of spending, and a normal spender may see only tens or a hundred-odd dollars. Applying is a hard credit pull. Spending extra just to earn the cash back is a net loss. It is effectively unavailable outside the US. Applying outside the promo link earns nothing, and Slickdeals reports several YMMV cases.'
-body_en: 'For 365 days after approval through the promo link (apple.co/cardoffer110326a), eligible purchases earn double: 6% at Apple and select merchants with Apple Pay (from 3%), 4% on other Apple Pay spending (from 2%), and 2% on the titanium card or virtual number (from 1%). The extra is Bonus Daily Cash, capped at $1,000 in total before rates return to 1%/2%/3%. MacRumors reckons maxing it out takes about $33,333 at 6%, $50,000 at 4% or $100,000 at 2%. The card has no annual fee, no foreign transaction fee and no late fee, and Daily Cash can go to interest-bearing Savings or Apple Cash.'
+body_en: 'For 365 days after approval through the promo link , eligible purchases earn double: 6% at Apple and select merchants with Apple Pay (from 3%), 4% on other Apple Pay spending (from 2%), and 2% on the titanium card or virtual number (from 1%). The extra is Bonus Daily Cash, capped at $1,000 in total before rates return to 1%/2%/3%. MacRumors reckons maxing it out takes about $33,333 at 6%, $50,000 at 4% or $100,000 at 2%. The card has no annual fee, no foreign transaction fee and no late fee, and Daily Cash can go to interest-bearing Savings or Apple Cash.'
 steps_en:
-- On your iPhone open learn.applecard.apple/double-your-daily-cash-promo and confirm the page shows the 2X / 6% offer
+- On your iPhone open the offer linkle/double-your-daily-cash-promo and confirm the page shows the 2X / 6% offer
 - Apply from the Apply now button on that page — not the usual Wallet entry point, which does not qualify
 - Once approved, add the card to Apple Pay and choose whether Daily Cash goes to Savings or Apple Cash
 - Put everyday spending on Apple Pay during the first year, use Apple and bonus merchants such as Nike or Walgreens for the 6% tier, and watch the $1,000 cap
 source_en: Apple's official Double Your Daily Cash terms page (11/03–12/10, $1,000 bonus cap) read 2026-11-20 + MacRumors (2026-11-18) + 9to5Mac and Slickdeals discussion (2026-11-19, data points that the double rate requires the promo link)
 brand_en: Apple Card (issued by Goldman Sachs)
 ---
-经专属链接（apple.co/cardoffer110326a）开卡后365天内的合规消费返现翻倍：Apple及指定商户用Apple Pay 6%（原3%）、其他Apple Pay 4%（原2%）、实体钛卡或虚拟卡号2%（原1%），额外部分为Bonus Daily Cash，合计上限$1,000，拿满后恢复1%/2%/3%。按MacRumors折算，要拿满约需6%档刷$33,333、4%档$50,000、2%档$100,000。卡本身无年费、无外币手续费、无滞纳金，Daily Cash可进有息Savings或Apple Cash。
+经专属链接开卡后365天内的合规消费返现翻倍：Apple及指定商户用Apple Pay 6%（原3%）、其他Apple Pay 4%（原2%）、实体钛卡或虚拟卡号2%（原1%），额外部分为Bonus Daily Cash，合计上限$1,000，拿满后恢复1%/2%/3%。按MacRumors折算，要拿满约需6%档刷$33,333、4%档$50,000、2%档$100,000。卡本身无年费、无外币手续费、无滞纳金，Daily Cash可进有息Savings或Apple Cash。

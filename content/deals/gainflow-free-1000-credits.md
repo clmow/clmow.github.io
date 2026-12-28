@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: '官方 FAQ 写免费额度是每个个人账号每月 1,000 积分，自动刷新、不结转，注册不需要绑卡；免费档限 20 请求/分钟、4 并发；免费档展示 Logo CDN 图片必须在公开页面挂「Logos by Gainflow」链接。'
 steps:
-- 在 gainflow.ai 或控制台注册（邮箱验证码、Google 或 GitHub），账号直接带每月 1,000 积分
+- 在活动页或控制台注册（邮箱验证码、Google 或 GitHub），账号直接带每月 1,000 积分
 - 在 API keys 页创建 gf_live_ 开头的 key，只显示一次，存进环境变量，别贴进聊天或前端代码
 - 走 REST（api.gainflow.ai/v1/scrape、/v1/search）或 MCP（mcp.gainflow.ai/mcp）接进 Claude、ChatGPT、Claude Code
 - 每次响应看 meta.credits_used 核对扣分，额度每月自动刷新，用超了买一次性积分包（不过期、可叠加）
@@ -46,7 +46,7 @@ conditions_en: 'The official FAQ says the free allowance is 1,000 credits a mont
 risk_en: 'The free plan has no zero data retention: zdr: true returns 403 on Free, Starter and Growth and only works on Scale at $299 a month or above; results are stored 30 days by default, with pages cached 24 hours, searches 15 minutes and brand profiles 30 days, and max_age_sec: 0 forces a live fetch; the privacy policy says requests and results are not used to train models, but page content passes through OpenRouter, Langfuse and Gemini for extraction and monitor rules; the terms forbid extra free accounts to get around limits; free-plan logo images need the attribution link; and the allowance wording differs, since the FAQ says every personal account while the docs say every account, leaving team accounts unstated.'
 body_en: 'Gainflow is a web data API for agents, reached over REST, SDKs or an MCP connector, and every account starts with 1,000 free credits a month and no card. The pricing is per request rather than per month: a page or PDF costs 1 credit, a heavier page 2, a web search 2 for up to 20 results, and a brand lookup with a KYB check 5, which works out to about 1,000 pages, 500 searches or 200 brand lookups. The free plan runs at 20 requests a minute and 4 at a time, and MCP calls draw on the same credits, so a Claude or ChatGPT connection can use the allowance directly. The catch is retention: zero data retention is a Scale feature, and sending zdr: true on the free plan returns 403, so results sit in the 30-day history and pages come from a 24-hour cache unless a request asks for a live fetch. The privacy policy states that requests and results are not used to train models. Credits refresh each month and do not roll over, and one-time packs never expire.'
 steps_en:
-- Sign up at gainflow.ai or the console with an email code, Google or GitHub, and the account starts with 1,000 credits a month
+- Sign up at the offer page or the console with an email code, Google or GitHub, and the account starts with 1,000 credits a month
 - Create a key on the API keys page, save the gf_live_ value to an environment variable since it is shown once, and keep it out of chat and client code
 - Call REST at api.gainflow.ai/v1/scrape or /v1/search, or connect the MCP server at mcp.gainflow.ai/mcp to Claude, ChatGPT or Claude Code
 - Check meta.credits_used in each response, let the allowance refresh monthly, and buy one-time packs if a month runs hot

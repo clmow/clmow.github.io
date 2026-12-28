@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 需小红书账号扫码或+86手机号登录；每账号自建API Key；免费为预览期政策，恢复收费前会公告；单Key限流较紧，高并发易429。
 steps:
-- 访问 dots.ai/platform，用小红书扫码或手机号登录
+- 打开活动链接，用小红书扫码或手机号登录
 - 左侧「API Keys」新建密钥并立即保存（只完整显示一次）
 - Base URL 填 note3-prev-api.askdiandian.com/v1，模型名 dots3-note-prev
 - '请求头用 api-key: <你的Key>，按OpenAI或Anthropic格式发请求'
@@ -44,7 +44,7 @@ conditions_en: Sign in with a Xiaohongshu account or a +86 phone number; create 
 risk_en: Users report slow responses when traffic is high, so it is unsuited to real-time or production work; the api-key header has to be set manually in many clients; free is only a preview policy and can end at any time; limits are per key and do not add up across keys.
 body_en: 'Xiaohongshu''s Dots Studio gives away calls to its dots-note model on its own platform: sign in, create an API key and call dots3-note-prev in OpenAI or Anthropic format. It has a 512K context and multimodal input, and the documentation prices it at $0.14 per million input and $0.28 per million output while stating that it is free during the preview and that any return to paid use will be announced on the site and API pages. The base URL is https://note3-prev-api.askdiandian.com/v1, the auth header is api-key rather than a bearer token, and the default limit is 60 requests and 1.5 million tokens a minute per key.'
 steps_en:
-- Open dots.ai/platform and sign in with Xiaohongshu or a phone number
+- Open the offer link and sign in with Xiaohongshu or a phone number
 - Create a key under API Keys and save it immediately; it is shown once
 - Set the base URL to note3-prev-api.askdiandian.com/v1 and the model to dots3-note-prev
 - Send the request with an api-key header, in OpenAI or Anthropic format

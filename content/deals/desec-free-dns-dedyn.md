@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 需自有域名并能改 NS、在注册商提交 DS 记录；域名必须启用 DNSSEC 并安全委派，否则会收到删除警告；.dedyn.io 已暂停注册；API 有速率限制。
 steps:
-- 在 desec.io 用邮箱创建账号（选 Managed domain，不要选已置灰的 dynDNS）
+- 在活动页用邮箱创建账号（选 Managed domain，不要选已置灰的 dynDNS）
 - 添加域名，把注册商处的 NS 改成 ns1.desec.io 与 ns2.desec.org
 - 按后台给出的 DS 记录到注册商提交，等委派状态变成 Secure
 - 在网页或 REST API 里加解析记录；要证书就用 certbot 的 deSEC 插件走 DNS-01
@@ -41,9 +41,9 @@ highlight_en: 'Free authoritative DNS from a Berlin non-profit: every zone is si
 regions_en: '[DE] deSEC e.V. in Berlin; own-domain hosting worldwide'
 conditions_en: You need your own domain, access to change its nameservers and the ability to publish DS records at the registrar; the domain must use DNSSEC and be securely delegated or it gets a deletion warning; .dedyn.io signups are suspended; the API is rate limited.
 risk_en: deSEC is the authoritative DNS itself, so it cannot be combined with an external provider such as Cloudflare; domains without DNSSEC are asked to fix it or risk deletion; while .dedyn.io is suspended new users cannot get a free subdomain, so ignore older tutorials; a non-profit has no SLA and support is by email; records are not billed but the API is rate limited.
-body_en: deSEC is a free authoritative DNS service run by deSEC e.V., a Berlin non-profit funded by donations and grants, with no paid plan. Point your domain at ns1.desec.io and ns2.desec.org, publish the DS records at your registrar, and it is hosted; every zone is DNSSEC-signed, answered by a global anycast network, with changes live in seconds. It covers A, AAAA, CNAME, MX, TXT, SRV, TLSA, HTTPS/SVCB, CDS and CDNSKEY, offers a REST API, Terraform and certbot/acme.sh/lego integrations and TOTP two-factor login. A free account can host a limited number of domains, starting at one, and support can raise the cap for a legitimate use; records are not billed per entry. Note the free .dedyn.io subdomain it used to give away is suspended until further notice after a spike of abusive registrations, and support will not make exceptions.
+body_en: deSEC is a free authoritative DNS service run by deSEC e.V., a Berlin non-profit funded by donations and grants, with no paid plan. Point your domain at the offer page and ns2.desec.org, publish the DS records at your registrar, and it is hosted; every zone is DNSSEC-signed, answered by a global anycast network, with changes live in seconds. It covers A, AAAA, CNAME, MX, TXT, SRV, TLSA, HTTPS/SVCB, CDS and CDNSKEY, offers a REST API, Terraform and certbot/acme.sh/lego integrations and TOTP two-factor login. A free account can host a limited number of domains, starting at one, and support can raise the cap for a legitimate use; records are not billed per entry. Note the free .dedyn.io subdomain it used to give away is suspended until further notice after a spike of abusive registrations, and support will not make exceptions.
 steps_en:
-- Create an account at desec.io with your email (choose Managed domain, not the greyed-out dynDNS option)
+- Create an account at the offer page with your email (choose Managed domain, not the greyed-out dynDNS option)
 - Add the domain and change its nameservers at the registrar to ns1.desec.io and ns2.desec.org
 - Publish the DS records deSEC shows at your registrar and wait for the delegation state to read Secure
 - Add records in the web UI or REST API; for certificates use the certbot deSEC plugin with DNS-01

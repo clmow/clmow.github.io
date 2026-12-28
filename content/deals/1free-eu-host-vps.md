@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 需注册账号；免费主机永久免费但资源有限（1GB空间、2个域名、PHP为主）；不能跑自定义常驻程序或需要root的服务，需要root请走付费VPS。
 steps:
-- 在 1free.eu 注册免费账号（免绑卡）
+- 在活动页注册免费账号（免绑卡）
 - 选 Free 主机方案，绑自有域名或用它给的子域
 - 上传站点或装支持的PHP程序，开免费SSL
 - 需要root/VPS时再按付费方案下单
@@ -35,7 +35,7 @@ conditions_en: Register an account; free hosting is permanent but small (1GB, tw
 risk_en: A small Polish provider with less stability and support than the big names; free hosting is small and PHP-oriented; the free policy can tighten, so keep your own backups.
 body_en: '1free.eu offers permanent free web space with 1GB of disk, unlimited traffic, five MySQL databases, ten mailboxes, two domains and PHP 5.6 to 8.4, without ads and with free SSL, and signup needs no card. The 30-day free VPS S trial (1 vCPU, 1GB, 20GB SSD) was no longer on the VPS page when checked on 2026-11-24: VPS is now paid, with VPS S from 20 zloty a year and VPS M at 8.50 zloty a month, and the cheapest plan at 2.50 zloty a month.'
 steps_en:
-- Register a free account at 1free.eu without a card
+- Register a free account at the offer page without a card
 - Take the Free hosting plan and attach your own or the provided subdomain
 - Upload the site or install a supported PHP app and enable free SSL
 - Order a paid VPS plan when you need root

@@ -25,7 +25,7 @@ end: '2026-12-20'
 conditions: 主开户人此前6个月不能是任何Citizens个人支票/储蓄账户持有人；须从官方活动页的Open Account链接进入开户，直接上官网首页开不算；Zelle、Cash App、Venmo、PayPal等P2P转入及非经常性入账不算，工资、退休金等经常性收入才算；余额须大于零并活跃到发放日；每人一次，不与其他Citizens支票活动叠加；奖金按IRS规则报税。
 steps:
 - 确认所在州在活动范围内，并备好美国地址、SSN/ITIN 与身份证件
-- 从活动页 https://www.citizensbank.com/promo/checking/26-q4-bau-gm.aspx 点对应账户的 Open Account
+- 从活动页 点对应账户的 Open Account
 - 在线完成开户并打印/保存条款页作为凭证
 - 60 天内让一笔 $1,000 以上的工资或退休金直存进新账户
 - 在 App 的 Promo Tracker 里看进度，到发放月月底查账户
@@ -44,7 +44,7 @@ risk_en: Only some states can open online, so non-residents can't apply; One Dep
 body_en: 'Open a first Citizens personal checking account online through the offer link between 5 October and 20 December 2026 and receive one direct deposit of $1,000+ within 60 days for a $400 promo bonus. Choose from One Deposit Checking ($9.99 monthly, waived with one deposit per statement), Citizens Quest Checking, Student Checking and others. Bonuses pay by opening month: October openings by 28 February 2027, November by 31 March 2027 and December by 30 April 2027.'
 steps_en:
 - Check your state is covered and have a US address, SSN/ITIN and photo ID ready
-- From https://www.citizensbank.com/promo/checking/26-q4-bau-gm.aspx click Open Account for the account you want
+- From the offer page click Open Account for the account you want
 - Complete the application online and save or print the terms page as proof
 - Get one direct deposit of $1,000 or more (salary or pension) into the new account within 60 days
 - Track progress in the app's Promo Tracker and check the account at the end of the payout month

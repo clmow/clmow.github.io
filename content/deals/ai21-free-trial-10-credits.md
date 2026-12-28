@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 需邮箱注册AI21账号；$10额度7天内有效、过期作废；仅新账号一次；额度用尽后要继续调用需自行绑卡按量付费。
 steps:
-- 打开 ai21.com/pricing 点 Start Now for FREE 注册账号
+- 打开活动链接，点 Start Now for FREE 注册账号
 - 进入Studio创建API Key
 - 用Jamba Mini/Large的API或playground跑测试
 - 7天内用完额度，需要继续再绑卡按量付费
@@ -44,7 +44,7 @@ conditions_en: Email signup for an AI21 account; the $10 credit lasts 7 days and
 risk_en: The 7-day window is short and unused credit expires; Jamba Large costs ten times Mini, so $10 buys only a few calls; credit cannot be transferred or cashed out; continuing means metered billing with a card, so watch for auto-renew settings.
 body_en: 'AI21 Studio gives new accounts $10 of trial credit, valid for 7 days with no credit card: you can call Jamba Mini ($0.2 per million input tokens, $0.4 output) and Jamba Large ($2 / $8) through the API and SDK, and try long context and RAG in the playground. At Mini''s input price, $10 is roughly 50 million tokens, enough to get a prototype working and finish a comparison test. When the credit expires or runs out, usage bills per request; nothing is auto-charged. Seats are unlimited, so a team can each sign up.'
 steps_en:
-- Open ai21.com/pricing and click Start Now for FREE to register
+- Open the offer link and click Start Now for FREE to register
 - Create an API key in Studio
 - Test Jamba Mini or Large through the API or playground
 - Use the credit within 7 days, then add a card for pay-as-you-go

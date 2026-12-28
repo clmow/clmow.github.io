@@ -23,7 +23,7 @@ start: ''
 end: ''
 conditions: 每个新账号一次性发放；额度自发放起一年内有效、用完不续；无需绑卡，只有充值才要付款方式；超出免费额度按用量计费；企业版与自托管不在本活动内。
 steps:
-- 到 app.gladia.io 用邮箱或 Google 注册，填姓名与密码即可，不需要绑卡
+- 到活动页用邮箱或 Google 注册，填姓名与密码即可，不需要绑卡
 - 登录后在 API keys 页复制默认 key，或新建一个专用 key
 - 调 POST /v2/pre-recorded 做异步转写，或用 WebSocket 做实时转写，请求头带 x-gladia-key
 - 在个人资料里关掉「模型训练」（自助版默认开启），再上传敏感录音
@@ -41,7 +41,7 @@ conditions_en: Granted automatically to each new account, one grant per account;
 risk_en: 'The €50 is a one-off credit that expires after a year; the self-serve tier uses your audio for training by default, so switch that off for sensitive recordings; Solaria-3 covers 5 languages only, and more need the pricier Solaria-1; the API pauses without a top-up.'
 body_en: 'Gladia is a European speech-to-text API. Its official docs and pricing page state that new accounts get a one-time €50 credit, valid for one year and not renewed: at €0.16 per hour (Solaria-3 async) that is about 312 hours, at €0.27 (Solaria-1) about 185 hours, and at €0.68 (real-time) about 73 hours. Signup asks for first name, last name, email and password only, with no card; the credit sits in a prepaid wallet and you top up only after it runs out. It supports 100+ languages, speaker diarization, custom vocabulary and timestamps, with 25 concurrent async and 30 real-time requests.'
 steps_en:
-- Sign up at app.gladia.io with email or Google; name, email and password are all it asks, with no card
+- Sign up at the offer page with email or Google; name, email and password are all it asks, with no card
 - Copy the default API key on the API keys page, or create a dedicated key
 - Call POST /v2/pre-recorded for async transcription or open a WebSocket for real-time, sending x-gladia-key
 - Turn off model training in your profile (self-serve has it on by default) before uploading sensitive audio

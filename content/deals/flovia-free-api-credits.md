@@ -22,7 +22,7 @@ start: ''
 end: ''
 conditions: 需注册 Flovia 账号并建 key；免费额度共享计量、按三窗口限流；provider 自身限流仍适用；加购余额暂未开放。
 steps:
-- 在 console.flovia.dev 注册
+- 在活动页注册
 - 在 Console 建 Flovia API key（MiniMax 与 ElevenLabs 必须）
 - 按各 provider 的 API 格式把 base URL / key 换成 Flovia 的
 - 在 Console 看 5 小时/周/月窗口余额，别超限
@@ -40,7 +40,7 @@ conditions_en: Register a Flovia account and create a key; the free allowance is
 risk_en: The free period and allowance amount are unannounced and can end at any time; data is shared with partners under the privacy policy, so keep sensitive content out; some account-level endpoints are not offered; top-ups are closed, so once the allowance is used you wait for the window to reset; provider rate limits can still block requests.
 body_en: 'Flovia group-buys access to premium APIs and is free during its initial period: within the free allowance Flovia pays for your API calls, and the allowance is shared across all metered APIs with a 5-hour, weekly and monthly window like Claude''s limits, plus daily limits on some APIs. Partners include OpenAI, Exa, Firecrawl, context.dev, MiniMax (video and image), Parallel, Venice, ElevenLabs, SerpApi, Nansen, CoinGecko, Quicknode, Zerion and Arkham. MiniMax speech, image, image edit and video and ElevenLabs need a Flovia key created in the Console; adding to the purchased balance is paused, and free use and existing balances are unaffected.'
 steps_en:
-- Register at console.flovia.dev
+- Register at the offer page
 - Create a Flovia API key in the Console (required for MiniMax and ElevenLabs)
 - Point each provider's base URL and key at Flovia in the usual API format
 - Check the 5-hour, weekly and monthly windows in the Console and stay within them

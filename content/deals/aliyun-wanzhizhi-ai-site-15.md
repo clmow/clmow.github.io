@@ -18,7 +18,7 @@ start: ''
 end: '2026-12-31'
 conditions: 15元是新客首月价，需阿里云实名账号与在线支付；.CN域名每单1个、14天内领取、不与其他优惠叠加；退款会连带删除免费域名。
 steps:
-- 打开wanwang.aliyun.com/newactivity/benefits，选「15元建站」
+- 打开活动链接，选「15元建站」
 - 下单万小智AI建站，确认首月价格与标配云资源
 - 进建站控制台领取1个.CN域名（14天内）
 - 用2000灵感值生成站点并发布
@@ -35,7 +35,7 @@ conditions_en: CNY 15 is the new-customer first-month price and needs a real-nam
 risk_en: CNY 15 covers only the first month and renews at CNY 30 a month; the .CN domain must be claimed within 14 days or it lapses; the domain perk ends 31 December; a refund deletes the free domain; the trial edition does not include a domain.
 body_en: 'The Wanwang benefits centre''s newcomer gift: the Wanzhizhi AI site builder costs CNY 15 for the first month (normally CNY 30 a month) and includes standard cloud resources and 2,000 inspiration points, enough to generate and publish a site without writing code. The domain perk runs until 31 December 2026: buy or renew Wanzhizhi (trial edition excluded) or Cloud Enterprise Website and each order gets one .CN domain free for the first year, to be claimed in the site-builder console within 14 calendar days or it lapses. The page counts down to 31 December and also lists CNY 1 domains, half-price transfers and a domain-plus-host bundle at 0.3 of the price.'
 steps_en:
-- Open wanwang.aliyun.com/newactivity/benefits and pick the CNY 15 site builder
+- Open the offer link and pick the CNY 15 site builder
 - Order the Wanzhizhi AI site builder and check the first-month price and cloud resources
 - Claim the .CN domain in the site-builder console within 14 days
 - Generate the site with the 2,000 inspiration points and publish

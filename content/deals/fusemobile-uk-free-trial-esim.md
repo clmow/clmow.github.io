@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 需 eSIM 兼容且已解锁的手机（iPhone XS 及以后、Galaxy S20 及以后、Pixel 3 及以后）；注册时先设付款方式（£0 卡验证，不是扣款）；第 7 天前取消则完全免费，不取消第 8 天转入所选月付套餐（Spark 5GB £5.99、Pulse 10GB、Surge 15GB，含漫游的档位更贵）；仅英国、纯流量；无合同、随时可取消。
 steps:
-- 在 fusemobile.co.uk 选免费试用并注册
+- 在活动页选免费试用并注册
 - 注册流程里填付款方式（£0 卡验证，此时不扣钱）
 - 收邮件里的 QR 码，用手机相机或 eSIM 设置扫码安装
 - 用满 7 天测覆盖；不想续就在第 7 天前在 App 里两步取消
@@ -45,7 +45,7 @@ conditions_en: Needs an unlocked eSIM phone (iPhone XS or newer, Galaxy S20 or n
 risk_en: 'This is a card-on-file trial: the payment method is set up at signup and the first month is charged on day 8 (from £5.99), so cancelling is on you; the trial page itself does not state the data allowance, and the 500MB figure comes from Fuse''s own resource pages, so it could drift after a redesign; data only with no number, so you cannot receive SMS codes.'
 body_en: 'Fuse Mobile is a UK data-only eSIM that keeps all four UK networks (EE, Three, Vodafone and O2) on one profile and switches to whichever signal is strongest. The free trial runs 7 days with 500MB of data: you install by QR code, test it on your own phone, and nothing is charged during the trial. A payment method is collected at signup for a £0 card check, and if you do not cancel before day 7 the trial converts to your chosen plan, from Spark at £5.99 a month for 5GB, with Pulse and Surge adding data and roaming. There is no contract, so cancelling before day 7 leaves you paying nothing.'
 steps_en:
-- Start the free trial at fusemobile.co.uk and sign up
+- Start the free trial at the offer page and sign up
 - Enter a payment method during signup (£0 card check, nothing charged)
 - Scan the QR code from the email in your phone's camera or eSIM settings
 - Use it for the full 7 days to test coverage, and cancel in the app before day 7 if you do not want to continue

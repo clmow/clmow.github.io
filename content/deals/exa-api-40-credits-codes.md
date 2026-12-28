@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 两个码为社区创作/合作方码，不在官方定价页，可能随时失效或达上限；每码每team限兑一次；部分账号须先验证一张非预付卡才能用赠送额度；Free档$10/月不累积到下月；兑换额度保留调整权。
 steps:
-- 在 dashboard.exa.ai 注册账号（不需要卡）
+- 在活动页注册账号（不需要卡）
 - 进入 Billing，先兑换 EXA20FREEBUFF，再兑换 EXA20FIRESHIP
 - 刷新 Billing 确认余额到账，再完成 onboarding 领另外 $10
 - 用 Search / Contents 跑通一次调用，超过免费额度会按量计费
@@ -36,7 +36,7 @@ conditions_en: Both codes come from creators and partners rather than the offici
 risk_en: Both codes are unofficial and can be withdrawn or capped. Some accounts hit a non-prepaid card check that virtual cards fail. The credits are API usage, not cash, and usage beyond the allowance bills at $4 per 1,000 requests.
 body_en: A semantic neural search API for AI with Search, Contents and Answer endpoints, where Lite search costs about $4 per 1,000 calls. The Free (Starter) tier gives each team $10 of credit a month, resetting on the 1st without rollover and needing no payment method, plus a one-time $10 for finishing onboarding, so $20 in month one. Two creator and partner codes circulating in the community, EXA20FREEBUFF and EXA20FIRESHIP, are $20 each and stacked on one account in a 3 November 2026 test, taking the balance from $20 to $60 with no expiry shown; the older EXA50API is dead and EXA50FIRESHIP has hit its limit.
 steps_en:
-- Sign up at dashboard.exa.ai (no card needed)
+- Sign up at the offer page (no card needed)
 - Open Billing, redeem EXA20FREEBUFF, then EXA20FIRESHIP
 - Reload Billing to confirm the balance, then finish onboarding for the extra $10
 - Make one Search or Contents call; usage beyond the credits bills at list rates

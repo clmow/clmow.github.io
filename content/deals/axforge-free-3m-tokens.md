@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: '新账号每 30 天 3,000,000 免费 serverless token，覆盖定价页列出的 10 个开源 chat 模型；必须加卡才解锁，官方写明「Nothing is charged」，但卡信息会留档；免费档同时只能跑 1 个调用（官方表 Calls at once: 1）；免费请求在忙时排在付费请求之后；web search 只在付费档。'
 steps:
-- 在 axforge.ai 注册并创建 API key
+- 在活动页注册并创建 API key
 - 在计费里加卡解锁免费额度（不扣款）
 - 用 OpenAI 兼容端点接 Claude Code、Codex、Cline、OpenCode 等工具
 - 每 30 天额度重置，用完按量付费
@@ -46,7 +46,7 @@ conditions_en: 'Every new account gets 3,000,000 free serverless tokens every 30
 risk_en: 'The free allowance unlocks only with a card on file, which some people will not want; the free plan runs one call at once, so batch work queues; free requests queue behind paid traffic at busy hours; tokens reset every 30 days and do not accumulate; web search needs a paid plan; per-model prices follow the live price sheet.'
 body_en: 'AxForge serves open models from Stockholm and Malaga through an OpenAI-compatible API, and every new account gets 3M free serverless tokens every 30 days. The catch is the card: the allowance only unlocks after a card check, which the pricing page describes as nothing charged, and the card stays on file. The free tokens cover all 10 open chat models listed, among them Qwen3.8 27B, DeepSeek-V4.1-Flash, GLM-5.3-Flash, MiMo-V2.6-Flash, Gemma 4 26B and Nemotron 3.5 Lightning, and they work with Claude Code, Codex, Cline and OpenCode. The free plan also runs a single call at once, the pricing table''s Calls at once column showing 1, so batch work has to queue, and at busy times free calls wait behind paid traffic. Web search for agents comes only with the paid Coder plans, which start at $6.42 a month.'
 steps_en:
-- Sign up at axforge.ai and create an API key
+- Sign up at the offer page and create an API key
 - Add a card in billing to unlock the free allowance, with nothing charged
 - Point an OpenAI-compatible client such as Claude Code, Codex, Cline or OpenCode at the endpoint
 - The allowance resets every 30 days; past it you pay per token

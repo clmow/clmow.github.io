@@ -21,7 +21,7 @@ start: '2026-11-25'
 end: ''
 conditions: 年付预付；官网未公布截止日，按库存售完即止；促销套餐不可升级或互换，配置与机房下单时一次选准；每账号上限存储型3台、SSD 5台；普通国际线路，不是回国优化。
 steps:
-- 打开 hello.cloudcone.com 的黑五存储型／纯SSD／SC2 三个专页，按配置选档
+- 打开活动链接，黑五存储型／纯SSD／SC2 三个专页，按配置选档
 - 进下单页先选机房（SSD线圣路易斯$13.89、洛杉矶$14.89），再选系统
 - 确认应付为年付价并付款，支持卡/PayPal/支付宝
 - 开通后用 SSH 登入、按需装面板；促销套餐日后不能升级，配置要一次选对
@@ -39,7 +39,7 @@ conditions_en: Annual prepayment; CloudCone has not published an end date and se
 risk_en: Very cheap annual VPS are always oversold and neighbours can hurt performance; promotional plans cannot be upgraded or swapped, so a wrong pick means buying again; ordinary international routing is unstable to mainland China at peak times; the storage line is SSD-cached (spinning disks with cache) and unsuited to databases; stock may simply be pulled or repriced when it runs out.
 body_en: All three Black Friday lines say Lifetime Recurring. Storage BF-26-STOR-VPS-1 is $12.24/yr (1 core / 1GB / 50GB SSD-cached / 3TB, Los Angeles DC4), with 2GB at $19.16 and 4GB at $36.88. Pure SSD BF-26-SSD-VPS-1 is $13.89/yr (1 core / 1GB / 20GB / 3TB, St. Louis DC1; Los Angeles DC4 shows $14.89 at checkout), 2 cores / 2GB at $23.98 and 5 cores / 4GB at $43.50. Premium SC2 starts at $29.82/yr (3 cores / 2GB / 60GB) with one-click apps, snapshots, automated backups and a managed firewall. Everything runs on a 1Gbps port with one IPv4, three IPv6 and full KVM root over SSH, paid by card, PayPal or Alipay.
 steps_en:
-- Open the three Black Friday pages on hello.cloudcone.com and pick a plan
+- Open the three Black Friday pages on the offer page and pick a plan
 - 'At checkout choose the location first (SSD line: $13.89 St. Louis, $14.89 Los Angeles), then the OS'
 - Confirm the annual price and pay by card, PayPal or Alipay
 - Log in over SSH and install any panel you need; promotional plans cannot be upgraded later, so choose the spec carefully

@@ -18,7 +18,7 @@ start: '2026-11-01'
 end: '2026-11-30'
 conditions: 兑换码PO11_free；需免费Ashampoo账号并订阅newsletter；Windows 10/11（x64、ARM）；1台PC终身授权；兑换与激活都须在11/30前完成。
 steps:
-- 打开 Ashampoo 官方兑换页（ashampoo.com/en-us/redeem?code=po11_free，码已预填）
+- 打开 Ashampoo 官方兑换页（码已预填）
 - 登录或注册免费 Ashampoo 账号，勾选订阅邮件
 - 提交兑换码，确认拿到完整版授权
 - 从官网下载安装包，安装后用同一账号登录即解锁

@@ -18,7 +18,7 @@ start: '2026-11-19'
 end: '2026-11-20'
 conditions: 【已结束】需注册Envato免费账号并登录；仅活动24小时内有效；不得用脚本/机器人批量生成、不得多人共用账号。
 steps:
-- 提前在 elements.envato.com 注册免费账号并登录
+- 提前在活动页注册免费账号并登录
 - 活动开始（北京时间 11-19 21:00）后打开 Envato AI Video 工具
 - 模型下拉框选 MiniMax H3，写描述、可加参考图，点生成
 - 生成的视频可直接下载，按官方许可可用于个人或商单成品
@@ -36,7 +36,7 @@ conditions_en: 'Ended: a free Envato account; the offer ran only 24 hours; no sc
 risk_en: Only a 24-hour window; 'unlimited' is still subject to fair use, and the page may queue or slow down when everyone arrives at once; mass or scripted generation and account sharing can get you limited or banned.
 body_en: Archived, as the 24-hour window closed at 21:00 Beijing time on 20 November. Envato and MiniMax opened 24 hours from 08:00 Eastern on 19 November 2026 in which subscribers and free accounts alike could generate unlimited MiniMax H3 videos in Envato AI Video, subject to fair use, running 21:00 on 19 November to 21:00 on 20 November Beijing time. Billing has returned to subscription credits (Core 20 a month, Plus 200, Ultimate 500 to 2,000).
 steps_en:
-- Register a free account at elements.envato.com ahead of time and sign in
+- Register a free account at the offer page ahead of time and sign in
 - When the event starts (19 Nov 21:00 Beijing), open the Envato AI Video tool
 - Pick MiniMax H3 in the model dropdown, write a prompt, optionally add a reference image, and generate
 - Download the videos; the official licence covers personal and commercial end products

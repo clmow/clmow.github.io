@@ -24,7 +24,7 @@ start: ''
 end: ''
 conditions: 仅限个人学习与非商业用途，商用违反条款；算力与仓库规格较小、另有公平使用上限；旧Community Edition今年内仍可用，之后迁移；工作区是托管服务，不能SSH、没有独立IP/端口。
 steps:
-- 打开 databricks.com/learn/free-edition 点 Start free
+- 打开活动链接，点 Start free
 - 用邮箱注册并创建工作区，进入后先用 Notebook 跑一段 Python 或 SQL
 - 想试 Agent 就在工作区里建知识库问答或模型部署端点
 - 按需去 Databricks Academy 上免费课程，权限与额度以工作区显示为准
@@ -42,7 +42,7 @@ conditions_en: Personal learning and non-commercial use only, with commercial us
 risk_en: Commercial use is not allowed and can get the account suspended; clusters are small and quota-bound, so large model training queues or gets cut off; the vendor can adjust limits and terms at any time; it is not a general cloud host, so proxies and VPNs are out.
 body_en: 'Databricks'' free data and AI platform, an expansion of Community Edition: one workspace builds Python and SQL notebooks, writes code with the built-in Assistant, assembles LLM agents and knowledge-base Q&A, trains classic ML models and serves them as APIs, runs ETL pipelines with schema-drift and data-quality checks, and uses Genie to question data in plain language and build dashboards. The FAQ says it is free and permanent for all users at the cost of smaller compute and warehouse sizes under fair use, limited to personal learning rather than production or commercial work, with Community Edition continuing this year before migration. Academy courses and training are free too. It is not an SSH-able cloud host and has no dedicated IP or ports.'
 steps_en:
-- Open databricks.com/learn/free-edition and start free
+- Open the offer link and start free
 - Sign up with an email, create a workspace and run a first Python or SQL notebook
 - To try agents, build a knowledge-base Q&A or a model serving endpoint in the workspace
 - Take the free Databricks Academy courses; limits follow what the workspace shows

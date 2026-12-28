@@ -18,7 +18,7 @@ start: '2026-09-16'
 end: ''
 conditions: 多数新客户注册免卡，可能随机要求 $1 预授权验证（3–5 天释放）；只对全新客户，有 AWS 账号历史的进 Paid plan 并要绑卡；新版入口分批推送，部分账号看不到；第二笔$100需在控制台任务页完成试用；Free plan只能访问部分服务；额度6个月不延长，到期90天内不升级就删档；公网IPv4与超额用量从额度扣。EC2用密钥对SSH、安全组自行放行端口（默认22）；Lightsail一键SSH、套餐自带公网IPv4，静态IP挂机免费、闲置超1小时$0.005/小时。
 steps:
-- 打开 aws.amazon.com/start-here，点 Create account，选 Google／GitHub／Apple／Amazon 登录
+- 打开活动链接，点 Create account，选 Google／GitHub／Apple／Amazon 登录
 - 填姓名、地址、电话并验证邮箱，多数情况不用填卡
 - 进控制台看 Free Tier 任务页，按提示跑一遍 EC2、RDS、Lambda、Bedrock、Budgets 拿第二笔 $100
 - 要用编码智能体就把控制台给的 MCP 提示词粘进 Kiro／Claude Code／Cursor
@@ -37,7 +37,7 @@ conditions_en: New customers only, with prior AWS accounts moved to Paid and a c
 risk_en: 'The new sign-up is still rolling out, so the no-card entry is not shown to everyone; when a card is demanded it takes a $1 pre-authorisation; the free plan covers only listed services, with billing normal past the allowance or after upgrading; after six months the account closes.'
 body_en: 'The 2026 Free Tier splits Free and Paid plans: new customers start Free with $100 of credit and earn up to $100 more by trying basics from the console tasks (EC2, Bedrock playground, cost budget, Lambda, RDS), $200 in all within six months or until spent. Free opens a subset of 90+ services (EC2, S3, RDS, Aurora, DynamoDB, Bedrock and more) with 30+ Always Free items at monthly limits, but not every service and no other promotions such as Activate. At expiry or exhaustion the account closes, keeps data 90 days for recovery by upgrading, then deletes it. The console offers an MCP prompt for Kiro, Claude Code or Cursor. Watch public IPv4 at $0.005 an hour since 1 February 2024 (about $3.65 a month each, taken from credit first) and Lightsail''s old three-month trial, now covered by Free Tier credit.'
 steps_en:
-- Open aws.amazon.com/start-here, choose Create account and sign in with Google, GitHub, Apple or Amazon
+- Open the offer link, choose Create account and sign in with Google, GitHub, Apple or Amazon
 - Enter your details and verify the email; most people are not asked for a card
 - Work through the Free Tier task page for the second $100
 - Launch an EC2 instance with a key pair, or a Lightsail instance, and open the ports you need in the security group or Lightsail firewall

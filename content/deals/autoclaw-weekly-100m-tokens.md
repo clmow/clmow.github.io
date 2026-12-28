@@ -18,7 +18,7 @@ start: '2026-11-16'
 end: '2026-11-22'
 conditions: 【已结束】需智谱账号并登录AutoClaw客户端；每账号一次；额度2026-11-22 23:59（北京时间）失效；活动按周轮换，额度与时长以后续公告为准。
 steps:
-- 打开 autoclaw.zhipuai.cn 下载 Mac 或 Windows 客户端
+- 打开活动链接，下载 Mac 或 Windows 客户端
 - 11 月 16–22 日之间用智谱账号登录
 - 在客户端内领取本周 1 亿 Tokens
 - 在 11 月 22 日 23:59 前把额度用掉
@@ -35,7 +35,7 @@ conditions_en: 'Ended: a Zhipu account on the AutoClaw client; once per account;
 risk_en: It expires at 23:59 on 22 November, so claiming late wastes it; the weekly amount differs, so don't treat 100 million as a lasting entitlement; the allowance only covers model calls inside AutoClaw.
 body_en: 'Ended. Zhipu''s AutoClaw weekly login perk rose to 100 million tokens this week: one sign-in to the AutoClaw client between 00:00 Beijing time on Monday 16 November and 23:59 on Sunday 22 November claimed 100M tokens, equal to 10,000 points, once per account with no card or subscription, all expiring at 23:59 on 22 November. The weekly perk rotates, 50M the round before.'
 steps_en:
-- Open autoclaw.zhipuai.cn and download the Mac or Windows client
+- Open the offer link and download the Mac or Windows client
 - Sign in with your Zhipu account between 16 and 22 November
 - Claim this week's 100 million tokens in the client
 - Use the allowance before 23:59 on 22 November

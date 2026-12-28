@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 注册CreateOS账号即得500 credits；免费档同时1台、24小时建10台；沙箱默认出站开放，设白名单后只放行列出的主机。
 steps:
-- 在createos.sh注册账号，创建API Key
+- 在活动页注册账号，创建API Key
 - npm install @nodeops-createos/sandbox（或直接用REST/CLI）
 - createSandbox起一台，如s-4vcpu-4gb配devbox:1镜像
 - 跑完destroy，避免按秒计费继续累计
@@ -35,7 +35,7 @@ conditions_en: Register a CreateOS account for the 500 credits; the Free plan al
 risk_en: CreateOS does not publish how many dollars 500 credits are worth, so check the bill; paused sandboxes still pay for memory and disk; the Free plan is one sandbox at a time and 10 a day; no SLA is published.
 body_en: 'CreateOS Sandbox runs each workload in a Firecracker micro-VM with its own kernel; the official FAQ says new accounts start with 500 free credits. Billing is per second: $0.03616363 per vCPU-hour, $0.01159025 per GiB-hour of memory and $0.0001584 per GB-hour of storage, with no per-GB egress fee (each sandbox gets a 50 GiB outbound budget); a paused sandbox stops vCPU billing while memory and disk keep charging. The Free plan allows one running sandbox and 10 created per rolling 24 hours; CreateOS publishes no credits-to-dollar rate, so how long 500 credits last depends on your bill.'
 steps_en:
-- Register at createos.sh and create an API key
+- Register at the offer page and create an API key
 - Install @nodeops-createos/sandbox, or use the REST API or CLI
 - Create a sandbox such as s-4vcpu-4gb with the devbox:1 image
 - Destroy it when done so per-second billing stops

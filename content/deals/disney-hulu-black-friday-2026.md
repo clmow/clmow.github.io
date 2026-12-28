@@ -11,7 +11,7 @@ cost: 需要充值
 value_tier: mid
 utility: false
 backlogged: false
-highlight: 含广告的Disney+与Hulu合订包黑五价$4.99/月、锁价12个月，原价$12.99/月，一年省$96；无广告Premium档$14.99/月（原$21.99）；11/24开卖、11/30 23:59（美西）截止，只能在disneyplus.com下单
+highlight: 含广告的Disney+与Hulu合订包黑五价$4.99/月、锁价12个月，原价$12.99/月，一年省$96；无广告Premium档$14.99/月（原$21.99）；11/24开卖、11/30 23:59（美西）截止，只能在活动页下单
 regions: '[美区] 美国居民18岁以上；新用户与合格回流用户，现役Disney+、Hulu、ESPN或合订包订阅者不可用'
 kyc_level: none
 funding_requirement: purchase
@@ -21,7 +21,7 @@ start: '2026-11-24'
 end: '2026-11-30'
 conditions: 仅美国居民、18岁以上；新用户与合格回流用户，现役Disney+、Hulu、ESPN或合订包订阅者不能参加；不能与免费试用或其他促销、合订包叠加，不能用礼品卡付款；中途换套餐即失去黑五价；到期按原价自动续费。
 steps:
-- 打开 disneyplus.com 黑五落地页，选「Disney+, Hulu Bundle」含广告档
+- 打开活动链接，黑五落地页，选「Disney+, Hulu Bundle」含广告档
 - 结账页确认月费显示 $4.99 且写明锁 12 个月
 - 用美国支付方式付款（礼品卡不行），开通后在账户页核对续费价
 - 想看无广告就在同一页改选 Premium 档 $14.99
@@ -38,13 +38,13 @@ highlight_en: The ad-supported Disney+ and Hulu bundle is $4.99/month locked for
 regions_en: '[US] US residents 18+, new and eligible returning subscribers; current Disney+, Hulu, ESPN or bundle subscribers are not eligible'
 conditions_en: US residents 18+ only; new and eligible returning subscribers, not current Disney+, Hulu, ESPN or bundle subscribers; cannot be combined with a free trial or any other promo, not payable with gift cards; switching plans forfeits the price; renews at the regular rate after 12 months.
 risk_en: US only, with a US payment method and address, so most non-US cards fail; auto-renews at $12.99/month after a year; switching plans kills the discount immediately; gift card payment is rejected.
-body_en: Disney's 2026 Black Friday prices the ad-supported Disney+ and Hulu bundle at $4.99/month for 12 months against a $12.99 regular price, saving $96. The ad-free Premium tier is $14.99/month for 12 months (from $21.99). It runs from 11/24 through 11/30 at 11:59 PM PST on disneyplus.com only, and then renews at the then-current price. Hulu content shows inside Disney+ on up to 2 devices at once, with some titles still in the Hulu app; Disney+ Perks needs a separate enrolment.
+body_en: Disney's 2026 Black Friday prices the ad-supported Disney+ and Hulu bundle at $4.99/month for 12 months against a $12.99 regular price, saving $96. The ad-free Premium tier is $14.99/month for 12 months (from $21.99). It runs from 11/24 through 11/30 at 11:59 PM PST on the offer page only, and then renews at the then-current price. Hulu content shows inside Disney+ on up to 2 devices at once, with some titles still in the Hulu app; Disney+ Perks needs a separate enrolment.
 steps_en:
-- Open the Black Friday landing page on disneyplus.com and pick the Disney+, Hulu Bundle (With Ads)
+- Open the Black Friday landing page on the offer page and pick the Disney+, Hulu Bundle (With Ads)
 - Check the checkout page shows $4.99/month and states the 12-month price lock
 - Pay with a US payment method (gift cards are refused) and check the renewal price in your account
 - Choose the $14.99 Premium tier on the same page if you want no ads
 - Note the renewal date 12 months out and cancel beforehand if you do not want it
 source_en: Disney+ official landing page read on 25 November 2026 (sale price $4.99/mo for a year, regular $12.99) + the Disney/ABC official release of 24 November 2026 (11/24-11/30, $4.99/month for 12 months, Premium $14.99) + MacRumors, Tom's Guide and 9to5Google checks on 24 November 2026
 ---
-迪士尼2026黑五把Disney+与Hulu合订包（含广告）打到$4.99/月，锁价12个月，原价$12.99/月，一年省$96；无广告Premium档$14.99/月（原$21.99），同样锁12个月。11/24开卖、11/30 23:59（美西）截止，只在disneyplus.com下单，12个月后按当时原价自动续费。合订包在Disney+里可看Hulu内容（最多2台同时播放），部分Hulu内容仍须在Hulu应用看；Disney+ Perks会员权益需另行登记。
+迪士尼2026黑五把Disney+与Hulu合订包（含广告）打到$4.99/月，锁价12个月，原价$12.99/月，一年省$96；无广告Premium档$14.99/月（原$21.99），同样锁12个月。11/24开卖、11/30 23:59（美西）截止，只在活动页下单，12个月后按当时原价自动续费。合订包在Disney+里可看Hulu内容（最多2台同时播放），部分Hulu内容仍须在Hulu应用看；Disney+ Perks会员权益需另行登记。

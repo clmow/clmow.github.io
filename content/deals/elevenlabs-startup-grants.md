@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 需公司邮箱与明确变现方案；员工少于25人的初创/小公司；不接受一次性项目、代理商、咨询公司及面向未成年人的产品；每家公司限一次申请；额度不可转售套现；12个月到期或33M字符用尽即回Free档。
 steps:
-- 打开 elevenlabs.io/startup-grants，点 Apply 填写公司、产品与增长计划
+- 打开活动链接，点 Apply 填写公司、产品与增长计划
 - 用公司邮箱提交，等待约一周的审核结果
 - 通过后额度自动打到申请所用账号的 Grant 套餐
 - 在控制台确认 Scale 套餐与 33M 字符已生效再开始接入 API
@@ -35,7 +35,7 @@ conditions_en: A company email and a clear monetization plan are required; start
 risk_en: This is an application-based grant, not something everyone can claim, and mismatched products or teams are refused; credits cannot be resold, and the account drops back to Free when they run out or the year ends, so plan the renewal before shipping.
 body_en: 'ElevenLabs Grants targets early-stage startups: an approved team gets 12 months of the Scale plan plus 33 million characters (ElevenLabs equates that to over 680 hours of Agents usage, worth more than $5,500), along with founder community events and support. It asks for a clear monetization path and a company email, and does not fund one-off projects, campaigns or products for anyone under 18; companies must have fewer than 25 employees, and agencies, consultancies and SMBs are excluded; one application per company, paying self-serve customers can apply but enterprise customers cannot. Applications roll and usually get an answer within a week; the plan falls back to Free when the characters run out or after 12 months.'
 steps_en:
-- Open elevenlabs.io/startup-grants and click Apply to describe the company, product and growth plan
+- Open the offer link and click Apply to describe the company, product and growth plan
 - Submit with a company email and wait about a week for the review
 - Once approved, the credits are applied to the account you applied with
 - Confirm the Scale plan and 33M characters are active in the dashboard before integrating the API

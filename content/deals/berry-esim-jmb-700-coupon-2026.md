@@ -31,7 +31,7 @@ steps:
 - 从 JAL 官网进入ベリーeSIM 应援活动页
 - 填 JMB 会员号、密码与邮箱完成登记
 - 到邮箱收 a2network 发来的 700 円券码（注意垃圾邮件箱）
-- 在 berry-esim.jp 的 JAL 专属购买页选目的地套餐，结算时填券码确认减 700 円
+- 在活动页的 JAL 专属购买页选目的地套餐，结算时填券码确认减 700 円
 risk: 必须用 JMB 会员号登记，没有 JAL 里程账号的要先免费注册；券只能抵 700 円、不找零、不能叠加其它码；名额先到先得，登记后不一定马上收到券码；eSIM 是纯流量，不含当地号码，落地才激活。
 source_url: https://www.appbank.net/2026/11/24/iphone-news/3175997.php
 source: AppBank 2026-11-24（a2network 官方发布：11/24–12/18、先到 10,000 名、券至 2027-03-31、2025 年用过者除外、JAL 页登记流程）+ ベリーeSIM 官方 JAL 购买页 2026-12-02 复核（入口在架）
@@ -49,7 +49,7 @@ steps_en:
 - Enter the Berry eSIM campaign page from the JAL website
 - Submit your JMB number, password and email
 - Collect the JPY 700 code from a2network by email, checking the spam folder
-- Pick a destination plan on berry-esim.jp's JAL store and apply the code to confirm the JPY 700 discount
+- Pick a destination plan on the offer page's JAL store and apply the code to confirm the JPY 700 discount
 source_en: 'AppBank article dated 24 November 2026 (a2network announcement: 24 November to 18 December, first 10,000, voucher valid to 31 March 2027, 2025 users excluded, JAL registration flow) + Berry eSIM official JAL store rechecked on 2 December 2026'
 brand_en: Berry eSIM
 ---

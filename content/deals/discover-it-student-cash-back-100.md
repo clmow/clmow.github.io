@@ -22,7 +22,7 @@ geo_restriction:
 - US
 conditions: 年满 18 岁、在美国高校或社区大学在读，可能要提供在读证明与收入信息（21 岁以下与 21 岁以上认定不同）；需美国地址与 SSN，Discover 学生指南另写有效 ITIN 也可（出处是学生指南，不是申请页脚注）；48 个月内拿过这款新客奖的不符合；须走活动页里的申请入口。
 steps:
-- 打开 Discover 学生卡活动页 discover.com/credit-cards/student/，进 Discover it Student Cash Back 的申请入口
+- 打开 Discover 学生卡活动页见活动链接，进 Discover it Student Cash Back 的申请入口
 - 确认落在申请页 discover.com/credit-cards/student-credit-card/it-card/ 再填表，别从首页或搜索结果重新进
 - 填 SSN 或 ITIN、美国地址、学校与收入信息，提交申请
 - 开卡后 3 个月内用这张卡刷满 $300，两个账单周期内查 $100 入账
@@ -40,8 +40,8 @@ conditions_en: You must be 18 or older and enrolled at a US college or community
 risk_en: 'The $100 depends on applying from that page, and navigating away or re-entering from the homepage can forfeit it; the $300 must be spent within three months, with returns and fees excluded; the bonus is a statement credit and does not double under the first-year match.'
 body_en: 'Discover it Student Cash Back: apply from the application link on the offer page, spend $300 on the new card within the first 3 months and Discover adds a $100 statement credit within two billing cycles. The official footnote says the bonus is available by applying through this page and may not be available through other channels or if you close the page. The card has no annual fee and no credit score is required to apply (Discover may use scores if available). Activated quarterly categories earn 5% cash back up to the quarterly maximum and everything else earns 1%, and at the end of your first year Discover matches all the cash back you earned, but the $100 statement credit is not part of that match.'
 steps_en:
-- Open the Discover student offer page at discover.com/credit-cards/student/ and take the Discover it Student Cash Back application link
-- Make sure you land on the application page at discover.com/credit-cards/student-credit-card/it-card/ before filling anything in, rather than re-entering from the homepage
+- Open the Discover student offer page at the offer page and take the Discover it Student Cash Back application link
+- Make sure you land on the application page at the offer page before filling anything in, rather than re-entering from the homepage
 - Enter your SSN or ITIN, US address, school and income, then submit
 - Spend $300 on the card within the first 3 months and check for the $100 within two billing cycles
 source_en: >-

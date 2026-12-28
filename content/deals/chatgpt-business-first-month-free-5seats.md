@@ -25,7 +25,7 @@ start: '2026-11-23'
 end: '2026-11-30'
 conditions: 资格按账号灰度，不是人人都有：结账页必须是$0，弹回原价就换号；需目标地区IP与能扣费的卡（虚拟卡多被拒）；必须选5个标准席位+按月计费，Premium 席位不免费；首月结束自动扣$125，开通后立刻关自动续订。
 steps:
-- 用浏览器挂目标地区节点（日区成功率最高），打开 chatgpt.com/?promo_campaign=team-1-month-free#pricing 并登录
+- 用浏览器挂目标地区节点（日区成功率最高），打开活动链接，并登录
 - 选 Business → 右上角切「每月」，确认首月免费、5个标准席位、0个高级席位
 - 进结账页核对今日应付为$0，填卡与当地账单地址后订阅
 - 开通后到 设置 > 订阅 关闭自动续订，并在工作区把席位分给同事或朋友
@@ -43,7 +43,7 @@ conditions_en: 'Eligibility is rolled out per account and is not universal: chec
 risk_en: Eligibility is rolled out and can be tightened at any time; OpenAI communities already report bulk sign-ups, so the offer may close without notice; $0 on the outer page with the original price at checkout is common, and most accounts do not qualify; virtual cards are declined often and retrying many cards can trip fraud checks; auto-renew charges $125 after the first month; team and enterprise accounts follow different rules.
 body_en: OpenAI is giving some ChatGPT accounts a free first month of Business. Open the promo link while signed in, switch the pricing page to Business, choose monthly billing, and keep five Standard seats with zero Premium seats; if checkout shows $0 due today the account qualifies and the $125 monthly price is waived. From month two it renews at $25 per seat per month. Workspaces created between 23 and 30 November also get double the weekly included usage through 31 December, which OpenAI's help centre states officially. In community tests a Japanese IP produced eligibility most often; Google Pay with an Infini card went through while Bybit, Gate and Plasma virtual cards were mostly declined. Ineligible accounts see $0 on the outer page and the original price at checkout.
 steps_en:
-- Connect through a target-market node (Japan has the highest hit rate) and open chatgpt.com/?promo_campaign=team-1-month-free#pricing while signed in
+- Connect through a target-market node (Japan has the highest hit rate) and open the offer link while signed in
 - Choose Business, switch to monthly billing and confirm the free first month with five Standard seats and zero Premium seats
 - At checkout confirm $0 due today, then enter a card and a local billing address to subscribe
 - After it goes through, turn off auto-renew under Settings > Subscription and assign the seats to colleagues or friends

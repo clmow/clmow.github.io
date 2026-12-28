@@ -27,7 +27,7 @@ start: ''
 end: ''
 conditions: '需Google Cloud新客户、18岁以上、持@gmail.com账号；已有Cloud账号或开启Billing即从付费档起步，免费档随即移除；不适用Google Cloud免费试用。'
 steps:
-- 用@gmail.com账号打开 console.cloud.google.com/expressmode，点开通Express模式
+- 用@gmail.com账号打开活动链接，点开通Express模式
 - 在 APIs & Services › Credentials 取API Key（开通时Google已代为启用所需API）
 - 在Studio里试提示词，或用API Key调用8个受支持模型
 - 要更高配额再开Billing转付费档，免费档同时移除
@@ -47,7 +47,7 @@ risk_en: 'Limited to users 18 or older, business use only; you may not process p
 body_en: |
   The Gemini Express mode gives a new Google Cloud customer a 90-day free tier: sign up with a @gmail.com account, provide no billing details, and you can call the Gemini platform APIs within free quotas, with an API key and the Studio prompt editor included; the free tier covers eight models, with gemini-3-pro-image, gemini-3.1-flash-image, gemini-3.1-pro-preview and gemini-3-flash-preview on a dynamic rate limit while gemini-2.5-pro, gemini-2.5-flash, gemini-2.5-flash-lite and gemini-2.5-flash-image each allow 10 requests per minute, and the Gemini Live API is not available in express mode; this is not the Google Cloud free trial, since express mode is separate from the Google Cloud Free Program, existing Cloud customers start in the paid tier and enabling billing removes the 90-day free tier, while the Express Mode terms limit it to business use, bar personal or regulated data, exclude government entities and mark it Pre-GA.
 steps_en:
-- Open console.cloud.google.com/expressmode with a @gmail.com account and sign up for Express mode
+- Open the offer link with a @gmail.com account and sign up for Express mode
 - Copy the API key from APIs & Services › Credentials; Google enables the needed APIs for you
 - Try prompts in the Studio editor or call the eight supported models with the key
 - Enable billing later for higher quotas; the free tier is removed at that point

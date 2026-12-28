@@ -20,7 +20,7 @@ start: ''
 end: ''
 conditions: 需新注册的智谱或Z.ai账号，并在AutoClaw客户端内登录领取；免绑卡、免订阅；额度限客户端内使用，不能导出为API；Coding Plan加成需另订阅。
 steps:
-- 打开 autoclaw.z.ai/cn/ 下载对应系统安装包（Windows／macOS／银河麒麟）
+- 打开活动链接，下载对应系统安装包（Windows／macOS／银河麒麟）
 - 用智谱账号登录，海外用 Z.ai 账号登录国际版
 - 在客户端内点「新用户注册福利」领取 2 亿 Tokens
 - 领取后核对到账额度，GLM-5.4 需 Coding Plan 才有加成
@@ -38,7 +38,7 @@ conditions_en: Requires a newly registered Zhipu or Z.ai account signed in to th
 risk_en: The new-user allowance changes from period to period and no end date is posted; credits stay inside the client and cannot be exported; GLM-5.4 and the 150% bonus are for Coding Plan subscribers, so free credits may not reach them; claiming from many accounts may trip risk checks.
 body_en: 'AutoClaw is Zhipu''s general AI agent client. Its homepage currently advertises 200 million tokens worth 120 yuan for new registered users: download the Windows, macOS or Kylin build, sign in and claim, with no card or subscription required. The same page says GLM-5.4 is live and a Zhipu Coding Plan adds a 150% quota bonus, and personal plans get monthly login credits (Lite 5,000, Pro 10,000, Max 26,000). The allowance only powers models and agent tasks inside the client and cannot be exported as an API key.'
 steps_en:
-- Download the installer at autoclaw.z.ai/cn/
+- Download the installer at the offer page
 - Sign in with a Zhipu account, or a Z.ai account for the international build
 - Click the new-user benefit inside the client to claim 200M tokens
 - Check the balance; GLM-5.4 access with the 150% bonus needs a Coding Plan

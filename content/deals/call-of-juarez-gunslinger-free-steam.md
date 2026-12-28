@@ -27,7 +27,7 @@ end: '2026-12-11'
 conditions: 需要免费 Steam 账号；在商店页点「Add to Account」走 $0 结账即入库，不是免费周末也不是试玩；官方写 12/11 10:00 前领（页面不印时区，按 Steam 惯例是太平洋时间，即北京/新加坡 12-12 02:00）；只送 Windows 版；送完即止，限免领到的游戏不掉 Steam 交易卡。
 steps:
 - 登录或注册 Steam 账号（免费）
-- 打开 store.steampowered.com/app/204450 商店页
+- 打开活动链接，商店页
 - 确认按钮是「Add to Account」而不是价格，点它走 $0 结账
 - 游戏进库后随时下载安装，永久保留在同一个账号里
 risk: '页面只写「Dec 11 @ 10:00am」不印时区，按太平洋时间是北京/新加坡 12-12 02:00；「Some limitations apply」即送完即止。'
@@ -46,7 +46,7 @@ risk_en: 'The page only says Dec 11 at 10:00am with no time zone, which by Pacif
 body_en: 'Steam has cut Call of Juarez: Gunslinger, Techland''s 2013 Western shooter, from $14.99 to $0, and the button reads Add to Account: this is a free-to-keep grant, not a free weekend or a demo, and the game stays in the library once claimed. The page states "Free to keep when you get it before Dec 11 @ 10:00am. Some limitations apply." and prints no timezone; Steam promotions run on Pacific time, which puts the deadline at 02:00 on 12 December in Singapore and Beijing. The limitations note is explained in a tooltip: while supplies last, and games granted in free-to-keep promotions do not drop Steam Trading Cards. At the same moment the store API returns is_free true, a 100% discount from $14.99 to Free, and Windows as the only platform. Claiming takes a free Steam account, the store page and a $0 checkout; the game carries full controller support, and its language list has no Chinese, only English with full audio, German, French, Italian, Spanish, Russian, Japanese, Polish and Portuguese (Brazil).'
 steps_en:
 - Sign in to a Steam account, or create one for free
-- Open the store page at store.steampowered.com/app/204450
+- Open the store page at the offer page
 - Check that the button reads Add to Account rather than a price, and press it to check out at $0
 - The game lands in your library, where it stays for good and can be installed whenever you like
 source_en: 'Steam store page read 10 December 2026 (promo titled Get Call of Juarez: Gunslinger, "Free to keep when you get it before Dec 11 @ 10:00am. Some limitations apply.", tooltip "While supplies last. Games granted during free-to-keep promotions do not drop Steam Trading Cards.", the Add to Account button, $14.99 struck through at -100% to $0.00, language list without Chinese) + the Steam appdetails endpoint read the same day (appid 204450: is_free true, price_overview initial_formatted $14.99, final_formatted Free, discount_percent 100, platforms windows true and mac and linux false, type game, developer Techland, released 22 May 2013, supported_languages listing English with full audio, German, French, Italian, Spanish, Russian, Japanese, Polish and Portuguese (Brazil) and no Chinese) + the same endpoint read for cc=us, hk, jp and de, all returning Free'

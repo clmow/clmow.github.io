@@ -23,7 +23,7 @@ start: '2026-09-14'
 end: '2026-12-11'
 conditions: 英国居民、新客户，从未持有first direct任何产品；2018-01-01起开过HSBC活期账户者不可参加；12/11前开户；开户后45天内完成CASS转户+2个直扣或常设指令+存£1,000+刷5笔+登录网银。
 steps:
-- 在 firstdirect.com 或 App 开 1st Account（12/11 前开户）
+- 在活动页或 App 开 1st Account（12/11 前开户）
 - 开户后在 App 里点「switch to us」，用 CASS 转入旧账户，确认 2 个 Direct Debit/常设指令一起迁移
 - 45 天内存入 £1,000，用借记卡刷满 5 笔，并登录一次数字银行
 - 次月 20 日左右查收 £175；未到账联系 first direct 客服
@@ -40,7 +40,7 @@ conditions_en: UK resident, new to first direct and never holding any of its pro
 risk_en: The £35 top-up ended on 2 December 2026, so only the £175 remains; it is mutually exclusive with the HSBC £500/£220 switching offers (one or the other per person); anyone who has been an HSBC customer since 2018 cannot apply; the £1,000 is your own money — it does not have to stay, but it must arrive within 45 days; the offer can be withdrawn at any time.
 body_en: 'Accounts opened by 11 December 2026 get £175. Within 45 days of opening you must complete a full CASS switch with at least two Direct Debits or standing orders, deposit £1,000+, make five or more debit card purchases (in store, online or via mobile wallet) and log into digital banking; the bonus pays on the 20th of the following month, once per person or joint account. The extra £35 top-up that ran for accounts opened between 14 September and 2 December 2026 has been withdrawn, and the official page no longer mentions it. The account also brings a £250 interest-free overdraft (subject to status) and a 7.00% AER Regular Saver.'
 steps_en:
-- Open a 1st Account at firstdirect.com or in the app (open by 11 December)
+- Open a 1st Account at the offer page or in the app (open by 11 December)
 - After opening, tap "switch to us" in the app, move the old account with CASS and confirm the 2 Direct Debits or standing orders come across
 - Within 45 days deposit £1,000, make 5 debit-card payments and log into digital banking once
 - Look for the £175 around the 20th of the following month; contact first direct if it's missing

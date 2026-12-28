@@ -18,7 +18,7 @@ start: '2026-11-19'
 end: ''
 conditions: 新注册AIComics账号即可，无需绑卡；邀请码奖励已改为充值券，只有购买credit包时才兑现。
 steps:
-- 到 aicomics.art 用邮箱注册一个新账号
+- 到活动页用邮箱注册一个新账号
 - 在账号余额里确认有300credits
 - 新建漫画项目，先做短篇测试消耗，再决定要不要买包
 risk: 官方没有写credits有效期和单次生成消耗，300credits能画多少张未公布；额度已被下调过一次，后续可能再缩；邀请奖励现在要付费买包才能用上；生成失败是否退回额度未知。
@@ -35,7 +35,7 @@ conditions_en: Register a new AIComics account, with no card needed. The invite 
 risk_en: No published expiry or per-generation cost, so how many comics 300 credits covers is unknown; the allowance has already been cut once and may shrink again; the invite reward now needs a purchase; whether failed generations refund credits is unstated.
 body_en: 'In an official forum post on 19 November 2026, AIComics said new accounts now receive 300 free credits at sign-up, down from 500, usable straight away to create and edit comics. The same post changed the invite reward from 250 credits to a 250-credit top-up coupon: you redeem a friend''s code once when buying any credit pack, and the extra 250 credits land after payment, which ties the free part to a purchase. The post gives no expiry for the credits, no cost per comic and no end date for the offer; existing accounts keep the credits they already had.'
 steps_en:
-- Register at aicomics.art with an email
+- Register at the offer page with an email
 - Check the balance shows 300 credits
 - Start a short comic project to see how fast credits go before buying a pack
 source_en: AIComics official forum post of 19 November 2026 (sign-up credit 500 to 300, invite reward becomes a 250-credit top-up coupon) and the sign-up page checked on 24 November 2026

@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 免费档256MB/25% CPU/512MB/1个部署，免信用卡；每4天手动续期，逾期停服；每人只能1台免费服务器；免费面板带广告；支持自定义端口；禁止self-bot等违规用途。
 steps:
-- 打开 bot-hosting.net，注册账号（免费档不需要信用卡）
+- 打开活动链接，注册账号（免费档不需要信用卡）
 - 在面板新建部署，选运行时（Node.js / Python 等），从 GitHub、ZIP 或 CLI 上传代码
 - 设置启动命令与环境变量，确认分配的端口、静态 IP 与免费 HTTPS 子域名
 - 每 4 天回面板点一次续期，避免停服
@@ -35,7 +35,7 @@ conditions_en: Free gives 256MB, 25% CPU, 512MB and one deployment with no card;
 risk_en: Renewal every four days is manual and forgetting it stops the service; only one free server and the free panel carries ads; 256MB runs out on anything heavier and the process is killed; the official docs already cut free capacity for cost, so it can shrink again; abuse or terms violations lead to a ban.
 body_en: 'A web panel host for Discord and Telegram bots and small services whose free tier unusually combines no card, any runtime and no sleeping: 256MB of RAM, 25% CPU, 512MB of storage and one deployment, with resources pooled so one allowance can split across several. Runtimes include Node, Python, Java, PHP, Go, Rust, C++, Lua and Bun, with one-click static or PHP sites, Lavalink and Uptime Kuma, and deploys from GitHub, ZIP uploads or the bh deploy CLI. Each deployment gets a port and static IP, a free HTTPS subdomain, environment variables, logs, a console and crash restarts. Free costs two things: manual renewal in the panel every four days or the server stops, and ads in the free panel. The notes of 17 November 2026 split free and paid capacity in the new panel, limit each user to one free server and retire the old panel.'
 steps_en:
-- Open bot-hosting.net and register, since the free tier needs no credit card
+- Open the offer link and register, since the free tier needs no credit card
 - Create a deployment in the panel, pick a runtime such as Node.js or Python, and upload code from GitHub, a ZIP or the CLI
 - Set the start command and environment variables, and note the assigned port, static IP and free HTTPS subdomain
 - Return to the panel every four days to renew so the service keeps running

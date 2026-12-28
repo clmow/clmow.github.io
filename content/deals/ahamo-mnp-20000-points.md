@@ -64,7 +64,7 @@ body_en: Port in (MNP) to ahamo on a SIM-only or eSIM plan, register on the camp
 steps_en:
 - Enter the campaign with the d account you will use for ahamo and screenshot the confirmation
 - Get an MNP reservation number from your current carrier (one-stop carriers need none)
-- Apply on ahamo.com choosing SIM-only and porting in (MNP) with the same d account
+- Apply on the offer page choosing SIM-only and porting in (MNP) with the same d account
 - Activate by the end of the month after entry
 - From late the second month after activation, check d POINT CLUB for 4,000 points a month
 source_en: ahamo official campaign terms + Naruhayanet (read 17 Nov 2026) + Mynavi SimSim World (14 Nov 2026) + DX Magazine (19 Nov 2026)

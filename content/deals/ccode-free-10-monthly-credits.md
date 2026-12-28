@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: GitHub账号注册并绑定后即激活Free档，无需信用卡；每个GitHub账号只能解锁1个免费账号、绑定后不可更换；Free档仅限7款开源模型。
 steps:
-- 访问 ccode.si 或用 npm i -g @ccode-si/cli 安装CLI
+- 打开活动链接，或用 npm i -g @ccode-si/cli 安装CLI
 - 用GitHub注册/登录并完成绑定，Free档立即激活
 - 在终端运行 ccode 选模型（开源模型均可直接用）
 - 需要Claude/GPT再考虑Starter $1/月起，别用免费档试旗舰
@@ -44,7 +44,7 @@ conditions_en: Sign up with GitHub and link it to activate the free tier; no car
 risk_en: The free tier is open models only and Claude or GPT needs a paid tier; the three-layer caps throttle bulk runs; the GitHub link is permanent per account; the service is new (v1.12) and its stability and long-term policy are unproven.
 body_en: 'CCode is a coding agent that runs in the terminal, and its pricing page is explicit about the free tier: $0 a month, $10 of usage, seven open models and no card, activated once you sign up and link GitHub. The free tier can call DeepSeek V4.1 Flash, GLM-5.3, GLM-5.3-Flash, Kimi K3.1 Pro and Qwen 3.8 Max, metered in three caps so it cannot be spent at once: $2 per five hours, $5 a week and $10 a month, with up to four parallel sessions and prompt caching included. Claude and GPT models are outside the free tier and need Starter ($1 a month plus $5 of usage) or Pro ($10 a month plus $70).'
 steps_en:
-- Open ccode.si or install the CLI with npm i -g @ccode-si/cli
+- Open the offer link or install the CLI with npm i -g @ccode-si/cli
 - Sign in with GitHub and link it; the free tier activates at once
 - Run ccode in the terminal and pick one of the open models
 - Only consider Starter from $1 a month if you need Claude or GPT models

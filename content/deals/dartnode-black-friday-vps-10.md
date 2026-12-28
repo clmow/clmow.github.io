@@ -18,7 +18,7 @@ start: '2026-11-27'
 end: '2026-11-30'
 conditions: 必须走黑五专页下单并年付$10，不是月付；原生IPv6为主，IPv4需另加$2/年；闪购档另有限时与库存限制；抽奖要在LowEndTalk活动帖回复口令，每账号1次。
 steps:
-- 打开dartnode.com/landing/black-friday，注册或登录账号
+- 打开活动链接，注册或登录账号
 - 在Cornerstone deals里选「VPS-1 (1 vCPU / 1GB / 10GB) - $10/year」
 - 结账时决定是否加$2/年的IPv4地址，按年付$10下单
 - 开通后先确认IPv6可用性，需要IPv4再单独补购
@@ -36,7 +36,7 @@ conditions_en: You must order from the Black Friday page and pay $10 for a year,
 risk_en: Only native IPv6 is included, so IPv4-only networks and some applications cannot reach it until you add IPv4 for $2. A $10 yearly box from a small host carries overselling and closure risk, so keep production off it. Each flash drop lasts only 60 minutes, and the site sits behind a bot check you may have to clear by hand.
 body_en: 'DartNode''s Black Friday Invasion page lists VPS-1 as a cornerstone deal: 1 vCPU, 1GB RAM, 10GB SSD, native IPv6 included, 1Gbps on AS399646, $10 prepaid for a full year. The page says it renews at the same price and has no quantity limit; a dedicated IPv4 address costs $2 a year at checkout. The event runs from 00:00 CT on 11/27 to 23:59 CT on 11/30, with a flash drop every three hours (60 minutes or until sold out) and staged unlocks at 100, 300 and 600 orders. The same page runs a no-purchase giveaway of 10 VPS-3 (2C4G/100GB) and 5 RYZEN-5 (4C8G/200GB) boxes free for a year. The page does not state SSH access, open ports or Docker support; check the control panel after activation.'
 steps_en:
-- Open dartnode.com/landing/black-friday and register or sign in
+- Open the offer link and register or sign in
 - Under Cornerstone deals choose "VPS-1 (1 vCPU / 1GB / 10GB) - $10/year"
 - At checkout decide whether to add IPv4 for $2 a year and pay the $10 yearly price
 - After activation check IPv6 reachability, and buy IPv4 separately if you need it

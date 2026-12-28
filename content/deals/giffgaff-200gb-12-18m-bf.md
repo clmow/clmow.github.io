@@ -42,7 +42,7 @@ start: '2026-11-24'
 end: '2026-12-07'
 conditions: 18个月合约期；需英国地址与18岁以上；2026-12-07 23:59前激活；200GB与不限量都是促销额度，合约期满回落；老用户须在App内opt-in。
 steps:
-- 打开giffgaff.com/sim-only-deals，选18个月合约的£12 200GB档
+- 打开活动链接，选18个月合约的£12 200GB档
 - 选eSIM或实体SIM，填英国地址下单
 - 12/7前激活，激活后在App里确认套餐显示200GB
 - 合约期内可每月更换同价位套餐，不影响合约长度
@@ -60,7 +60,7 @@ conditions_en: 18-month contract; UK address and age 18 or over; activate by 23:
 risk_en: The 18-month contract must keep being paid; the 200GB and unlimited allowances are temporary and fall back when it ends; heavy use outside the UK triggers the fair use policy; a UK address is required, so customers in China cannot order directly.
 body_en: 'giffgaff has boosted its 18-month contracts for Black Friday: the GBP 12 plan was 50GB a month and becomes 200GB for the first 18 months (150GB extra), dropping back to 50GB afterwards, while the GBP 15 plan gets unlimited data for the 18 months. Both include up to 5GB of EU roaming across 37 destinations, allow a plan change each month without affecting the contract length, need no credit check, support tethering and run on O2. A UK residential address and age 18 or over are required, activation must happen by 23:59 on 7 December 2026, and existing customers must opt in from the app.'
 steps_en:
-- Open giffgaff.com/sim-only-deals and pick the GBP 12 200GB plan on an 18-month contract
+- Open the offer link and pick the GBP 12 200GB plan on an 18-month contract
 - Choose an eSIM or a physical SIM and enter a UK address
 - Activate by 7 December and confirm the plan shows 200GB in the app
 - Change plans at the same price each month if needed; the contract length is unaffected

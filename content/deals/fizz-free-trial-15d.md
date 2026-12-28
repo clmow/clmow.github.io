@@ -27,7 +27,7 @@ start: ''
 end: ''
 conditions: '只走 eSIM，手机要兼容；15 天或 3GB 用完即止（以先到者为准），试用期内不能买附加包、不能按量续；不用付款方式、不用转号，会给一个临时号码，原号码照常用；仅限从没有过 Fizz 移动套餐、也没参加过试用的人；魁北克不参加，注册地址要在 Fizz 的服务区内。'
 steps:
-- 打开 fizz.ca 的免费试用页，确认所在省份参加（魁北克不参加）
+- 打开活动链接，免费试用页，确认所在省份参加（魁北克不参加）
 - 用邮箱注册，选试用计划，装 eSIM 到兼容手机
 - 激活后开始计时：15 天或 3GB，先到先结束
 - 想继续就转正式套餐，试用没用完的部分不结转
@@ -46,7 +46,7 @@ conditions_en: 'eSIM only, so the phone must support it; 15 days or 3GB, whichev
 risk_en: 'It is 15 days and 3GB and stops the moment either runs out, with no top-ups during the trial; Quebec is excluded; it needs an eSIM-capable phone, so a physical SIM will not work; subscribing afterwards ends the trial immediately, the unused part does not carry over and you get a new eSIM; the trial gives a temporary number, so keeping your own number means a normal transfer.'
 body_en: 'Fizz, Videotron''s flanker brand in Canada, runs a free trial that is unusually clean: fifteen days and 3GB of mobile data, eSIM only, with no payment method and no number transfer. You get a temporary number while your current line keeps working, and the trial ends automatically at fifteen days or when the 3GB is gone, whichever comes first. Nothing can be bought during it, so there is no way to overspend, and there is nothing to cancel. The catches are eligibility and geography: only people who have never had a Fizz plan or joined the trial, the address has to be inside the subscription zone, and Quebec is excluded.'
 steps_en:
-- Open the free-trial page on fizz.ca and check that your province is included (Quebec is not)
+- Open the free-trial page on the offer page and check that your province is included (Quebec is not)
 - Sign up with an email, pick the trial plan and install the eSIM on a compatible phone
 - 'The clock starts at activation: 15 days or 3GB, whichever runs out first'
 - To continue, move to a paid plan; whatever is left of the trial does not carry over

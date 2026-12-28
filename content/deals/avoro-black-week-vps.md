@@ -18,7 +18,7 @@ start: '2026-11-23'
 end: '2026-11-30'
 conditions: 页面价一律不含增值税（excl. VAT），德国地址会再加 19%，其他地区按当地规则，结账价才是实付；€2.24 只在季付时成立，月付更贵；售罄不补；GPU 款价格未公开，要单独问；官方没有写明端口封锁与 SSH 策略，按 KVM 常规理解仍需自行验证。
 steps:
-- 打开 avoro.eu/en/black-friday，选 Nano 或 Allrounder，账期选季度
+- 打开活动链接，选 Nano 或 Allrounder，账期选季度
 - 在结账页看含税总价，确认 €2.24/月 的口径
 - 付款后一分钟内拿到服务器，按邮件里的系统信息登录
 - 开通后自己确认 SSH、端口与流量计费方式
@@ -36,7 +36,7 @@ conditions_en: All prices exclude VAT, so a German address adds 19% and the chec
 risk_en: Listed prices exclude VAT, so German buyers pay about 19% more; the special ends 30 November and regular pricing (from EUR 4.07) applies after; sold-out sizes do not return; a small provider without large-scale reliability data.
 body_en: 'AVORO''s Black Week runs to 30 November 2026, 23:59 Berlin time. Nano: 1 vCPU, 1GB, 15GB NVMe, 1TB monthly traffic, 500Mbit, EUR 2.24 a month on a quarterly term. Allrounder: 4 vCPU, 16GB, 60GB NVMe, 5TB, 1Gbps, EUR 10.92 a month. Storage: 4 vCPU, 16GB, 500GB NVMe, 10TB, EUR 19.75 a month. There is also an RTX PRO 6000 96GB GPU VPS. No minimum contract, prepaid, online within a minute of payment; sold-out specials are not restocked. Regular VPS start at EUR 4.07 a month.'
 steps_en:
-- Open avoro.eu/en/black-friday, pick Nano or Allrounder, choose quarterly billing
+- Open the offer link, pick Nano or Allrounder, choose quarterly billing
 - Check the VAT-inclusive total at checkout
 - Provisioning finishes within a minute of payment; log in with the details emailed to you
 - Confirm SSH, ports and traffic accounting yourself

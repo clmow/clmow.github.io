@@ -25,7 +25,7 @@ end_time: '06:59'
 conditions: '要一个已验证的标准 Free 账号（新注册也行）；在活动页用码 CHRISTMAS2026 兑换，3 个月从兑换当天算；每人一次，前 1 万名；活动到 2027-01-01（CET）'
 steps:
 - 注册 Botkeep 并验证账号
-- 打开 botkeep.cloud/christmas-free
+- 打开活动链接
 - 用码 CHRISTMAS2026 兑换 3 个月免费托管
 - 按页面配置部署 Discord bot、应用或静态站
 risk: '名额只有 1 万、先到先得；活动 2027-01-01（CET）结束；配置是共享 CPU、3 槽、1.5GB RAM、1GB 存储，跑重负载不够；到期不续会停机'
@@ -44,7 +44,7 @@ risk_en: 'Only 10,000 slots and they go in order; the campaign closes on 1 Janua
 body_en: 'Botkeep hosts Discord bots, small apps and static sites. During the Christmas campaign the code CHRISTMAS2026 gets you three months of free hosting starting the day you redeem it, on a spec of 3 service slots, 1.5GB of RAM, 1GB of storage and a shared CPU, which is fine for a bot or a small site and not much more. The campaign caps at 10,000 accounts, one claim each, and closes on 1 January 2027 CET.'
 steps_en:
 - Sign up for Botkeep and verify the account
-- Open botkeep.cloud/christmas-free
+- Open the offer link
 - Redeem the code CHRISTMAS2026 for three months of free hosting
 - Deploy your Discord bot, app or static site
 ---

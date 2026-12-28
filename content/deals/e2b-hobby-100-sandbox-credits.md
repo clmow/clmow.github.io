@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 新注册账号一次性 $100，用完不补、不按天重置；不绑卡也不扣费；单次最长1小时、10个并发、默认CPU/RAM；需要邮箱或GitHub账号；重度使用超出额度需升级Pro。
 steps:
-- 用邮箱或GitHub登录 e2b.dev
+- 用邮箱或GitHub打开活动链接
 - 在定价页开通 Hobby 免费档，确认 $100 额度已到账
 - 按官方SDK或模板起一个沙盒跑Agent代码
 - 在控制台看剩余额度，用完前决定是否升级
@@ -36,7 +36,7 @@ conditions_en: One-time $100 for a new account, not replenished or reset daily; 
 risk_en: The credit is one-time and stops when exhausted; sessions cannot exceed an hour, so it is not a always-on server; 10 concurrent sandboxes is a hard ceiling; per-second billing burns fast on long jobs; limits and prices can change.
 body_en: 'E2B sells cloud sandboxes where AI agents run code. The Hobby tier is free and gives a one-time $100 usage credit without a card: a single sandbox runs for up to one hour, up to 10 run concurrently on default CPU and RAM, and usage is billed per running second out of that credit. When the credit runs out the sandboxes stop rather than billing you. Pro is $150 a month plus usage, with 24-hour sessions and 100 concurrent sandboxes expandable to 1,100. It is a sandbox product rather than a VPS, so it cannot host a always-on service.'
 steps_en:
-- Sign in to e2b.dev with email or GitHub
+- Sign in on the offer page with email or GitHub
 - Open the Hobby free tier and confirm the $100 credit
 - Start a sandbox with the SDK or a template and run agent code
 - Watch the remaining credit and decide whether to upgrade

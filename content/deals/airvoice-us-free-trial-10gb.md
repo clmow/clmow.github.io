@@ -43,7 +43,7 @@ start: ''
 end: ''
 conditions: 从未用过AirVoice或6个月内没参加过试用；手机解锁且支持eSIM（实体卡另付$3.99运费）；需有效银行卡验证；一号一人，同一IMEI只能激活一次；试用30天或10GB用完即止。
 steps:
-- 打开 airvoicewireless.com/trial 注册试用账号
+- 打开活动链接，注册试用账号
 - 填银行卡信息做身份验证（试用期不扣费）
 - 选择 eSIM 并提交手机 IMEI
 - 6 天内在手机上安装并激活 eSIM
@@ -61,7 +61,7 @@ conditions_en: Never used AirVoice, or no trial in the past six months; an unloc
 risk_en: 'It''s a subscription trial: after 30 days it charges $27/mo automatically, so forgetting to cancel means paying; it only has a US network and number, so back home there''s no signal beyond Wi-Fi calling; a card is required for verification, so skip it if that bothers you; the eSIM is tied to the declared IMEI, so a new phone needs a new application.'
 body_en: 'A 30-day free trial eSIM from a US MVNO: 10GB of fast data, unlimited US calls and texts, free international calling to 200+ countries and hotspot sharing at no charge, with billing switching automatically to the $27 a month 10GB plan after 30 days unless cancelled in the app or on the web. Signup needs a bank card for identity verification (not charged during the trial), and the eSIM is tied to the handset IMEI given then, so it must be installed within six days or the trial lapses.'
 steps_en:
-- Open airvoicewireless.com/trial and register for the trial
+- Open the offer link and register for the trial
 - Enter card details for identity verification (not charged during the trial)
 - Choose eSIM and submit the phone's IMEI
 - Install and activate the eSIM within 6 days

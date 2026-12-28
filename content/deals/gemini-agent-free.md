@@ -25,7 +25,7 @@ start: '2026-12-14'
 end: ''
 conditions: 年满 18 岁；登录个人 Google 账号（工作、学校、受监督账号目前不行）；人在美国、加拿大、澳大利亚或韩国；History 打开；tasks in Gemini 打开；通过 Personal Intelligence 连接 Google Workspace（Gmail、日历、Drive）。
 steps:
-- 打开 gemini.google.com 或更新 Gemini app（Android、iOS、Mac、Windows 均可）
+- 打开活动链接，或更新 Gemini app（Android、iOS、Mac、Windows 均可）
 - 从左侧菜单点 Agent 进入（菜单顶部就是 Agent 入口）
 - 按提示打开 tasks in Gemini，并连接 Google Workspace；选「以后再说」时这段对话保持只读
 - 之后每次回到同一个持续对话继续交代，不用重新设置
@@ -72,7 +72,7 @@ body_en: >-
   and background web work runs in isolated virtual machines on Google Cloud's Agent Compute
   Engine.
 steps_en:
-- Open gemini.google.com or update the Gemini app (Android, iOS, Mac and Windows all work)
+- Open the offer link or update the Gemini app (Android, iOS, Mac and Windows all work)
 - Select Agent from the left menu
 - Follow the prompts to turn on tasks in Gemini and connect Google Workspace; choosing "Not now" leaves that conversation read-only
 - Come back to the same ongoing conversation from then on, with no setup to repeat

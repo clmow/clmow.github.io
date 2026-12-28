@@ -26,7 +26,7 @@ start: '2026-12-07'
 end: ''
 conditions: 需要一个 fal 账号（免费档即可，是否免绑卡官方未写，待核实）；2 段免费视频是 480p，只能在 fal Agent 里用；首发周从 12/7 起，官方没写结束日，以页面为准；免费 2 段与付费档的 720p 额度是两件事，不叠加。
 steps:
-- 打开 fal.ai/happy-wan，用邮箱登录或注册免费账号
+- 打开活动链接，用邮箱登录或注册免费账号
 - 进 fal Agent（不是 Playground、也不是 API），选 HappyWan
 - 写提示词生成，首发周内可生成 2 段 480p
 - 要更多就先上付费套餐（12/14 前）：Starter 5 段、Standard 15 段、Pro 100 段、Max 250 段 720p，1/31 前用完
@@ -42,7 +42,7 @@ highlight_en: 'Sign in to a fal account, free tier included, and launch week giv
 regions_en: '[Global] No regional limit stated (unconfirmed)'
 conditions_en: A fal account is needed (the free tier qualifies; whether a card is required is not stated, unconfirmed); the 2 free videos are 480p and work only inside fal Agent; launch week starts 7 December with no end date given, so the page decides; the 2 free videos do not stack with the paid 720p allowance.
 steps_en:
-- Open fal.ai/happy-wan and sign in or create a free account with an email
+- Open the offer link and sign in or create a free account with an email
 - Go to fal Agent (not the Playground or the API) and pick HappyWan
 - Write a prompt and generate; launch week allows 2 videos at 480p
 - 'For more, take a paid fal plan by 14 December: Starter 5, Standard 15, Pro 100 or Max 250 videos at 720p, to use by 31 January'

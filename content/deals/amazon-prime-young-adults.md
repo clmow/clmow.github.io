@@ -18,7 +18,7 @@ start: ''
 end: ''
 conditions: 仅限美国站新会员；18–24岁或两年/四年制高校在读；需通过年龄或学生身份验证；6个月后自动按$7.49/月扣费，不想续费需提前取消。
 steps:
-- 打开 amazon.com/joinstudent（或 amazon.com/youngadult）
+- 打开活动链接见活动链接）
 - 选择 Prime for Young Adults，完成年龄或 .edu 邮箱验证
 - 确认 6 个月 $0 试用并绑定支付方式
 - 不想续费时在到期前取消
@@ -35,7 +35,7 @@ conditions_en: New US-site members only; 18-24 or enrolled at a two- or four-yea
 risk_en: It auto-renews at $7.49/mo after 6 months, so set a reminder to cancel; US site only, needing a US payment method and address; when student status ends it becomes regular Prime.
 body_en: People aged 18-24 or enrolled college students get six months free, then $7.49 a month or $69 a year, about half of regular Prime, with free delivery, Prime Video, Amazon Music Prime, Prime Gaming, unlimited photo storage and 5% back in some categories. Age is verified with a licence, passport or ID and students can use a .edu email; turning 25 or finishing study switches the account to regular Prime.
 steps_en:
-- Open amazon.com/joinstudent (or amazon.com/youngadult)
+- Open the offer link 
 - Choose Prime for Young Adults and complete the age or .edu verification
 - Confirm the 6 months at $0 and add a payment method
 - Cancel before it ends if you don't want to continue

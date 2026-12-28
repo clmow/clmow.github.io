@@ -26,7 +26,7 @@ start: ''
 end: ''
 conditions: 注册后在 API 页建 key 即可，免费、不用绑卡；免费档只覆盖免费模型与每天免费用量，具体额度官方没写；30 RPM、最多 2 个并发；账号可能另有每日请求上限，以 GET /api/v1/limits 为准。
 steps:
-- 在 coarena.ai 注册，进 API 页建 key（免费、免绑卡）
+- 在活动页注册，进 API 页建 key（免费、免绑卡）
 - OpenAI SDK 把 base URL 设成 https://coarena.ai/api/v1，Anthropic SDK 设成 https://coarena.ai/api
 - 模型名填 GET /api/v1/models 里的 id（如 gpt-6-luna、deepseek-v4-1-flash-1017）
 - 用 GET /api/v1/limits 看当天余量，不够按文档申请提到 $5/天
@@ -44,7 +44,7 @@ conditions_en: Create a key on the API page after signing up, free and with no c
 risk_en: Coarena does not publish the size of the daily free allowance, so a heavier session can use it up the same day; the model list changes, with 33 ids in the docs and 24 live and no Claude models; 30 requests a minute and 2 at once rules out batch jobs; it is a young service, so keep production traffic off it.
 body_en: 'One key works with both protocols: OpenAI SDKs point at coarena.ai/api/v1 and Anthropic SDKs at coarena.ai/api. Coarena, a YC company (Coasty Systems), puts models from several labs behind one API, and its banner reads 24 models, one free key, with a live GET /api/v1/models returning the same 24 ids, among them DeepSeek V4.1 Flash 1017, Gemini 4 Argon and Carbon, GPT-6 Astra and Luna, Grok 4.7, Kimi K3, Mistral Large 3 and Nova Pro. The docs say the free key covers the free models every day at Coarena''s expense, that today''s free usage resets at 00:00 UTC, and that the limit is 30 requests a minute with 2 at once; once it is gone the error is insufficient_quota and you can ask for $5 a day through POST /api/v1/limits/requests. The docs list 33 model ids including Claude ones, but the live list has no Claude models, so treat GET /api/v1/models as the truth.'
 steps_en:
-- Sign up at coarena.ai and create a key on the API page, free and no card
+- Sign up at the offer page and create a key on the API page, free and no card
 - Set the OpenAI SDK base URL to https://coarena.ai/api/v1, or the Anthropic SDK base URL to https://coarena.ai/api
 - Use any id from GET /api/v1/models as the model, such as gpt-6-luna or deepseek-v4-1-flash-1017
 - Check the remaining daily allowance with GET /api/v1/limits; if you need more, ask for $5 a day as the docs describe

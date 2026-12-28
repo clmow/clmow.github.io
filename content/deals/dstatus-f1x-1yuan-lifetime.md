@@ -18,7 +18,7 @@ start: '2026-11-21'
 end: ''
 conditions: 需注册dstatus.sh账号；优惠码F1x仅限个人版（10台）、限量200份先到先得；一次付清≠永久包含内置AI额度与托管展示页；自部署需自有机器并会装Docker/命令；同一许可证不要多实例同时激活，否则触发风控。
 steps:
-- 到 dstatus.sh 注册账号，先在「免费许可」里领 5 节点授权试用
+- 到活动页注册账号，先在「免费许可」里领 5 节点授权试用
 - 想扩到 10 台：用户中心 → 购买个人版 → 优惠码填 F1x → 确认价格变成 1 元再付
 - 按官方文档自部署面板，后台粘贴 License Key 激活
 - 顺手去抽奖帖回复，参与 11-25 的 100 节点授权抽奖
@@ -32,11 +32,11 @@ title_en: '[Global] DStatus monitoring panel: a 1 yuan lifetime licence with cod
 value_en: 69 yuan down to 1 yuan (permanent 10-node licence, about 68 yuan or $9.50 saved)
 highlight_en: 'After the panel was cracked the developer put out a celebration code: 1 yuan instead of 69 for a permanent 10-node licence, limited to 200; a free tier with five nodes includes the full probing feature set'
 regions_en: '[Global] Self-hosted monitoring (your own Linux, Synology, OpenWrt, macOS or Windows machine)'
-conditions_en: Register at dstatus.sh; F1x works only on the personal 10-node edition, limited to 200 codes first come; a one-time payment does not include AI usage or hosted pages forever; self-hosting needs your own machine and Docker or command-line skills; do not activate one licence on several instances at once or risk checks will trigger.
+conditions_en: Register at the offer page; F1x works only on the personal 10-node edition, limited to 200 codes first come; a one-time payment does not include AI usage or hosted pages forever; self-hosting needs your own machine and Docker or command-line skills; do not activate one licence on several instances at once or risk checks will trigger.
 risk_en: A one-person or very small project with long-term maintenance resting on one developer; the built-in AI allowance and hosted pages are gifts that may later be charged; the code is limited and may already be gone; the pricing page is dynamic, so confirm the 1 yuan at checkout; the panel agent runs on the monitored machines, so review its permissions.
 body_en: 'The author posted on NodeSeek on 21 November 2026 that after the project was cracked, a celebration code went out: buy the personal edition in the user centre with F1x and the ¥69 price drops to ¥1 for a lifetime 10-node licence, limited to 200 codes. Those unwilling to pay ¥1 can register for a free lifetime five-node licence, and the author says full monitoring, billing, traffic and network quality, built-in AI operations and MCP access for managing panels from Claude or Codex have all reached the free tier, leaving only cloud services and node count behind. A draw offers three lifetime 100-node licences at 09:00 on 25 November 2026. The price page agrees: free licence at signup, personal editions at 10, 20 or 50 nodes paid once, professional annually and lifetime once, and one-time payment covers the software and future updates while built-in AI usage and hosted pages are continuous cloud services currently given free and possibly charged later.'
 steps_en:
-- Register at dstatus.sh and claim the free five-node licence first
+- Register at the offer page and claim the free five-node licence first
 - For 10 nodes, buy the personal edition in the user centre, enter F1x and confirm the price shows 1 yuan before paying
 - Deploy the panel per the official docs and paste the licence key in the admin panel
 - Reply in the giveaway thread for a shot at the 100-node licence on 25 November

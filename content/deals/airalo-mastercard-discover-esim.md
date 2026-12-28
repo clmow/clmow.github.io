@@ -45,7 +45,7 @@ end: '2027-04-30'
 conditions: 需有 Airalo 账号（可用邮箱注册）；卡须为亚太发行、且档位在 World Legend／World Elite／World Select／World（300MB/3 天）或 Platinum／Titanium（200MB/3 天）之内；在 Airalo 官网或 App 的 Saved Cards 加这张卡即自动到账，之前绑过的符合卡要删掉重加才会触发；每个 Airalo 账号只能领 1 次；只在 Airalo 官网与 App 有效；官方保留对滥用、多账号或转售撤销优惠的权利。
 steps:
 - 注册或登录 Airalo 账号（官网或 App）
-- 进 profile 的 Saved Cards（airalo.com/profile/credit-cards）
+- 进 profile 的 Saved Cards
 - 加一张符合档位的亚太发行 Mastercard；已绑过的先删再重加
 - 回到账号看 Discover eSIM 是否自动到账，收到确认邮件即成功
 - 出行前按提示安装，3 天内用完；到期可对同一张卡充值续用
@@ -62,7 +62,7 @@ regions_en: '[Global] Cards issued in Asia Pacific only, across the participatin
 conditions_en: 'An Airalo account, registrable with an email; a card issued in Asia Pacific at World Legend, World Elite, World Select or World level (300 MB for 3 days) or Platinum or Titanium (200 MB for 3 days); adding it under Saved Cards on the website or in the app brings the eSIM automatically, and a card already on file has to be removed and added again to trigger it; one redemption per Airalo account; only the Airalo website and app count; Airalo can revoke the promotion for abuse, multiple accounts or resale.'
 steps_en:
 - Register or sign in to an Airalo account on the website or in the app
-- Open Saved Cards under the profile (airalo.com/profile/credit-cards)
+- Open Saved Cards under the profile 
 - Add an eligible Asia Pacific Mastercard, removing and re-adding it if it was already on file
 - Check that the Discover eSIM appears in the account; a confirmation email means it worked
 - Install it before the trip and use it within three days, topping up the same eSIM afterwards if needed
