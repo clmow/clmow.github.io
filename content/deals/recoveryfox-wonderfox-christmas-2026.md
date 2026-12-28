@@ -1,12 +1,12 @@
 ---
-title: '[全球]RecoveryFox×WonderFox圣诞送5款正版软件：各1年授权，总值超$200（1-4前激活）'
+title: '[全球]RecoveryFox×WonderFox圣诞第二轮3/5款可领：各1年授权，总值超$119（1-4前激活）'
 url: recoveryfox-wonderfox-christmas-2026
 category: software
 link: https://www.wonderfoxrecovery.com/christmas/?bsb2612
 domain: wonderfoxrecovery.com
 brand: RecoveryFox / WonderFox
-value: 5 款软件各 1 年授权（标称总值超 $200）
-value_num: 200
+value: 第二轮 3/5 款软件各 1 年授权（已标价总值 $119.90，Photo Watermark 官方未标 1 年价）
+value_num: 119
 cost: 真正免费
 value_tier: mid
 utility: true
@@ -36,14 +36,14 @@ source: 'RecoveryFox 官方圣诞活动页（2026-12-28 实读）：第二轮已
 last_verified: '2026-12-28'
 verified: true
 draft: false
-meta_desc: 'RecoveryFox × WonderFox 2026 圣诞送 5 款正版软件各 1 年授权（总值超 $200）：填邮箱领激活码，2027 年 1 月 4 日前激活，不用付钱。'
-title_en: 'WonderFox x RecoveryFox: $200+ software'
-value_en: Five one-year licences, over $200 in list price
+meta_desc: 'RecoveryFox × WonderFox 2026 圣诞第二轮 3/5 款可领各 1 年授权（DVD Ripper Pro、Photo Watermark、RecoveryFox AI，已标价总值 $119.90）：填邮箱领激活码，2027 年 1 月 4 日前激活，不用付钱。'
+title_en: 'WonderFox x RecoveryFox round two: 3 of 5 titles live'
+value_en: Three one-year licences, $119.90 in stated list price (Photo Watermark one-year price not stated)
 highlight_en: 'Round two is live: enter an email and claim one-year licences for WonderFox DVD Ripper Pro ($29.95) and Photo Watermark, with RecoveryFox AI ($89.95/yr) available all campaign long; round-one HD Video Converter Factory Pro and Video Watermark Pro have ended; no payment and no card, activate by 4 January 2027'
 regions_en: '[Global] Online claim with a valid email for the activation code; the builds are for Windows'
 conditions_en: 'Two rounds: round one ran 18 to 27 December 2026 and has ended (HD Video Converter Factory Pro and Video Watermark Pro are gone); round two runs 28 December 2026 to 4 January 2027 with WonderFox DVD Ripper Pro and Photo Watermark live now and RecoveryFox AI available all campaign long; each gift asks for an email and mails you a code; every licence must be activated by 4 January 2027; the year includes free updates but no technical support.'
 risk_en: 'The same page also sells lifetime licences with $5, $15 and $75 discounts, so be careful which button you press: the free item is the one-year licence and costs nothing; the year covers updates only, with no technical support (write to support@wonderfoxrecovery.com for that); round-one HD Video Converter Factory Pro and Video Watermark Pro have ended, so do not look for them; activate the codes before 4 January 2027.'
-body_en: 'RecoveryFox and WonderFox are running a Christmas giveaway of five Windows titles, each with a one-year licence, advertised at more than $200 in total list price. Round one, 18 to 27 December 2026, has ended: HD Video Converter Factory Pro and Video Watermark Pro are no longer listed. Round two, 28 December 2026 to 4 January 2027, is live now with WonderFox DVD Ripper Pro at $29.95 and Photo Watermark, and RecoveryFox AI at $89.95 a year (data recovery) remains available for the whole campaign. Claiming is one email per title: press Get License, enter the address and the code arrives by mail, then activate it before 4 January 2027. The licence includes free updates for the year and excludes technical support.'
+body_en: 'RecoveryFox and WonderFox Christmas giveaway round two is live with three Windows titles, each with a one-year licence: WonderFox DVD Ripper Pro ($29.95), Photo Watermark (one-year list price not stated on the official page) and RecoveryFox AI ($89.95 a year, data recovery), so the stated list prices alone total $119.90. Round one, 18 to 27 December 2026, has ended: HD Video Converter Factory Pro and Video Watermark Pro are no longer available. Round two runs 28 December 2026 to 4 January 2027. Claiming is one email per title: press Get License, enter the address and the code arrives by mail, then activate it before 4 January 2027. The licence includes free updates for the year and excludes technical support.'
 steps_en:
 - Open the official giveaway page
 - 'Claim what is live now: WonderFox DVD Ripper Pro, Photo Watermark, RecoveryFox AI'
@@ -51,4 +51,4 @@ steps_en:
 - Activate every code you claimed before 4 January 2027
 source_en: 'The official RecoveryFox Christmas page, read 2026-12-28: round two is live, WonderFox DVD Ripper Pro "Available Now" "1-Year license: $29.95 FREE", Photo Watermark "Available Now" "1-Year license: FREE", RecoveryFox AI available all campaign long "1-Year license: $89.95 FREE"; round-one HD Video Converter Factory Pro and Video Watermark Pro show "Expired"; "Activate your free license by Jan 4, 2027." "Free updates throughout the 1-year license term. No technical support included."'
 ---
-RecoveryFox 和 WonderFox 的圣诞活动一共送 5 款 Windows 软件，每款 1 年授权，官方标称总值超过 $200，分两轮发。第一轮 2026 年 12 月 18 日至 27 日已结束，HD Video Converter Factory Pro、Video Watermark Pro 已下架。第二轮 2026 年 12 月 28 日至 2027 年 1 月 4 日已开领：WonderFox DVD Ripper Pro（$29.95）、Photo Watermark 现在可领，RecoveryFox AI（$89.95/年，数据恢复）全程可领。领取方式都是填邮箱点 Get License，激活码邮件发到，2027 年 1 月 4 日前激活；1 年授权期内含免费更新，不含技术支持。
+RecoveryFox 和 WonderFox 圣诞活动第二轮现在可领 3 款 Windows 软件，每款 1 年授权：WonderFox DVD Ripper Pro（$29.95）、Photo Watermark（官方未标 1 年价）、RecoveryFox AI（$89.95/年，数据恢复），仅已标价两款合计 $119.90。第二轮 2026 年 12 月 28 日至 2027 年 1 月 4 日；第一轮已结束，HD Video Converter Factory Pro、Video Watermark Pro 已下架，不能再领。领取方式都是填邮箱点 Get License，激活码邮件发到，2027 年 1 月 4 日前激活；1 年授权期内含免费更新，不含技术支持。
