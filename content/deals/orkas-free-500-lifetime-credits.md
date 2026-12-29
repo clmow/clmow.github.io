@@ -35,7 +35,7 @@ source: 'Orkas 官方定价页 orkas.ai/pricing（2026-12-29 复核：300 welcom
 last_verified: '2026-12-29'
 verified: true
 draft: false
-title_en: '[Global] Orkas open-source local multi-agent app: 300 free welcome credits (200 for registering + 100 for first desktop sign-in)'
+title_en: '[Global] Orkas 300 free welcome credits: open-source local multi-agent app (200 + 100)'
 value_en: '300 welcome credits (200 for registering + 100 for first desktop sign-in)'
 highlight_en: 'An MIT-licensed, local-first multi-agent desktop app whose free plan grants 300 welcome credits: 200 for registering and another 100 on your first sign-in inside the desktop app, once per account per device; it can drive Claude Opus 5.5, GPT-6.2 Sol and Kimi K3, or your own Claude Code/Codex agents, with data kept on your machine'
 regions_en: '[Global] macOS and Windows desktop; 200 credits for registering and 100 more on first desktop sign-in'

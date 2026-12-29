@@ -33,7 +33,7 @@ source: '2026-12-29核查：每月免费基础包自2026年12月起停止发放�
 last_verified: '2026-12-29'
 verified: true
 draft: false
-title_en: '[China] Intern InkStone Modian plan: 10 free ink drops a month, three in-house models at zero cost plus 5,000 compute points'
+title_en: '[China] Intern InkStone Modian: 10 free ink drops a month, 3 models at zero cost'
 value_en: 'Ended (was a free monthly pack of 10 ink drops)'
 highlight_en: 'Ended: the free monthly basic pack stopped being issued from December 2026 and historical credits will not be restored; it used to give 10 ink drops a month during the test phase for models such as DeepSeek-V4-Flash, GLM-5.3 and Kimi-K2.6, with three in-house models at zero cost'
 regions_en: '[China] Intern InkStone (discovery.intern-ai.org.cn), mainland phone number or WeChat'

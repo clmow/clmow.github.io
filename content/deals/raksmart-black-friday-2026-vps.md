@@ -27,7 +27,7 @@ source: 'RakSmart 官方活动页（2026-12-29 复核：活动已非黑五，现
 last_verified: '2026-12-29'
 verified: true
 draft: false
-title_en: '[Global] RakSmart Double Holiday Sale VPS: monthly flash deals from $3.99/mo, annual from $49.90/yr (to 31 Jan 2027)'
+title_en: '[Global] RakSmart VPS: flash deals from $3.99/mo, annual from $49.90/yr (to 31 Jan 2027)'
 value_en: 'Monthly flash deals from $3.99 a month; annual from $49.90 a year'
 highlight_en: 'This is no longer a Black Friday sale: it is now the Double Holiday Sale, extended to 23:59 PST on 31 January 2027, with monthly flash deals from $3.99 a month (including Hong Kong and Taiwan 2C2G tiers) and annual plans from $49.90 a year; confirm location, spec and renewal price at checkout'
 regions_en: '[Global] San Jose, Los Angeles, Hong Kong and Taiwan datacentres; CN2 and China VIP are optimised back to China'

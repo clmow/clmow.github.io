@@ -1,5 +1,5 @@
 ---
-title: '[法区/荷区]法荷航×Kolet：Flying Blue首次用户免费1GB/2天（Kolet App码FBDEAL）'
+title: '[法区/荷区]法荷航×Kolet免费1GB/2天：Flying Blue首次用户（码FBDEAL）'
 url: airfrance-klm-kolet-free-1gb
 category: esim
 link: https://www.klm.com/information/flying-blue/earn-miles/shopping-partners/kolet-e-sim
@@ -37,7 +37,7 @@ source: '2026-12-29复核：首次用户免费1GB/2天，Kolet App使用码FBDEA
 last_verified: '2026-12-29'
 verified: true
 draft: false
-title_en: '[FR/NL] Air France and KLM x Kolet: first-time users get 1GB free for 2 days (Kolet app code FBDEAL)'
+title_en: '[FR/NL] Air France/KLM x Kolet: 1GB free for 2 days (first Flying Blue users, code FBDEAL)'
 value_en: 'First-time users: 1GB free for 2 days (about USD 5)'
 highlight_en: 'First-time Kolet users can claim 1GB free for 2 days across 190+ countries by completing the details in the Flying Blue Kolet portal; use code FBDEAL in the Kolet app, with 10% off a first plan and 10 Flying Blue Miles per euro'
 regions_en: '[FR/NL] Air France, KLM and Transavia France travellers and Flying Blue members; no flight booking needed to claim'

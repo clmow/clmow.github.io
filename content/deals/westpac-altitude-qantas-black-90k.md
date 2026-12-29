@@ -35,7 +35,7 @@ source: 'Westpac 官方 Altitude Qantas Black 产品页（2026-12-29 复核：�
 last_verified: '2026-12-29'
 verified: true
 draft: false
-title_en: '[Australia] Westpac Altitude Qantas Black: up to 150,000 Qantas points + 50 status credits over two years'
+title_en: '[Australia] Westpac Qantas Black 150,000 points: Altitude card, +50 status credits'
 value_en: 'Up to 150,000 Qantas points plus 50 status credits, split over two years'
 highlight_en: 'New card, split over two years: spend A$9,000 or more within the first 90 days for 90,000 Qantas points and 50 status credits, then spend another A$9,000 or more within 90 days from the second-year anniversary for 60,000 more points, up to 150,000 points and 50 status credits in total; the annual fee is A$295 plus a A$155 Qantas Rewards fee, or A$200 in year one for existing Westpac customers'
 regions_en: '[Australia] Australian or New Zealand citizens, permanent residents or holders of a visa valid for at least a year, with a fixed Australian address and A$75,000+ income'

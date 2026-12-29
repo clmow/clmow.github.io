@@ -1,5 +1,5 @@
 ---
-title: '[全球]Antideploy首个部署免费：再部署须Starter ₹99/月，不索付款信息'
+title: '[全球]Antideploy首个部署免费，再部署₹99/月'
 url: antideploy-free-1vcpu-1gb
 category: cloud
 link: https://antideploy.com/pricing
@@ -28,7 +28,7 @@ source: free8.net 相关帖（2026-11-08）+ Antideploy 官方定价页；2026-1
 last_verified: '2026-12-29'
 verified: true
 draft: false
-title_en: '[Global] Antideploy first deploy free: further deploys need Starter at ₹99/month, no payment information asked'
+title_en: '[Global] Antideploy ₹99/month after first free deploy, no payment info asked'
 value_en: First successful deploy free; Starter ₹99/month
 highlight_en: 'Only the first successful deploy is free, with no payment information asked; further deploys require Starter at ₹99/month (1 server-backed app, 30 deploys a month, 1 Postgres, 1 storage bucket, unlimited static sites, 1 shared vCPU up to 1 GB, and 100 awake hours a month). Without a plan, a server-backed app pauses 3 days after its first deploy (it is not deleted), while static sites stay online.'
 regions_en: '[Global] Apps run on Antideploy''s cloud; sign in with GitHub, Google or email'

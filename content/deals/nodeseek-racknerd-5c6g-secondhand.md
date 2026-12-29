@@ -1,5 +1,5 @@
 ---
-title: '[美区]NodeSeek二手：RackNerd黑五款5核／6GB两年付$89.46（≈$44.73/年），私聊议价'
+title: '[美区]NodeSeek二手RackNerd 5核6GB $89.46/两年（已售）'
 url: nodeseek-racknerd-5c6g-secondhand
 category: cloud
 link: https://www.nodeseek.com/post-1068728-1
