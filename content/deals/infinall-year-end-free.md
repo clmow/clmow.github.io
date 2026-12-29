@@ -1,17 +1,17 @@
 ---
-title: '[全球]Infinall年末活动：Free档0 credits不限量（未标截止）'
+title: '[全球]Infinall年末活动：Free档验证后200 credits/月，促销期模型0 credits但仍受档位上限（未标截止）'
 url: infinall-year-end-free
 category: ai
 link: https://infinall.ai/pricing
 domain: infinall.ai
 brand: Infinall
-value: Free 档 $0（年末活动 0 credits 不限量）
+value: 'Free档 $0（验证后200 credits/月；年末促销期模型0 credits，仍受档位上限）'
 value_num: 0
 cost: 真正免费
 value_tier: low
 utility: false
 backlogged: false
-highlight: 'Infinall 年末活动：Free 档 $0、免绑卡，活动期模型用量 0 credits、不限量；但 Free 只开 GPT Image 2 与 8 个视频模型，官方文档还写视频要 Pro，两页自相矛盾'
+highlight: 'Infinall Free档验证后每月200 credits、每月刷新、未用过期；年末促销期模型按0 credits计，但不是不限量，仍受档位上限（如Bloom 5次/天、Motion 1次/月、AdSpy 50次/月）'
 regions: '[全球] 网页注册（邮箱或 Google 登录即建号）；官方没写地区限制'
 kyc_level: none
 identity_requirement: email
@@ -24,33 +24,33 @@ geo_restriction:
 - GLOBAL
 start: ''
 end: ''
-conditions: 'Free 档一人一工作区、项目只能公开；Lite 模式每个 campaign 最多 3 张图广告 + 1 个 carousel；不能连社媒/广告账号、不能发帖；聊天用 Infinall AI，评审团固定 3 个模型；活动期模型用量按 0 credits 计，导出与下载本来就不计 credits。'
+conditions: 'Free档须完成验证后得200 credits/月，每月刷新，未用完的credits过期；年末促销期模型按0 credits计，但仍受档位上限约束，例如Bloom 5次/天、Motion 1次/月、AdSpy 50次/月等；Free档一人一工作区、项目只能公开；不能连社媒/广告账号、不能发帖。'
 steps:
-- '打开活动链接，点 Start free 到活动页，用邮箱或 Google 注册（免绑卡）'
-- '填入要推广的产品 URL，让生成结果贴合品牌'
-- '在 Image / Video / Audio / Motion 里选模型出图或出片，活动期价格卡显示 0 credits'
-- '到 Library 或 Studio 下载导出，图片与 MP4 下载不再计 credits'
-risk: '官方没写活动截止，随时可结束；Free 不是全模型解锁（图片只有 GPT Image 2、视频定价页写 8 个，官方文档却写 Free 视频锁定、平时每月 1,000 credits，活动后可能回退）；条款页为空、商用授权没写；只能建公开项目，产品 URL 与素材交给印度 OriMind 并跨境处理。'
+- '打开活动链接，点Start free，用邮箱或Google注册并完成验证，确认Free档200 credits/月额度'
+- '填入要推广的产品URL，让生成结果贴合品牌'
+- '在Image / Video / Audio / Motion里选模型出图或出片；促销期模型显示0 credits时仍留意Bloom、Motion、AdSpy等档位上限'
+- '到Library或Studio下载导出；未用完的当月credits会过期，次月刷新'
+risk: '官方没写活动截止，随时可结束；0 credits不等于不限量，仍受档位上限（Bloom 5次/天、Motion 1次/月、AdSpy 50次/月等）；Free档200 credits/月须验证后发放，每月刷新、未用过期；条款页为空、商用授权没写；只能建公开项目，产品URL与素材交给印度OriMind并跨境处理。'
 source_url: https://infinall.ai/pricing
-source: 'CLMOW 49 班扫描 + 本站 2026-12-14 07:10–07:25 SGT 实读 infinall.ai/pricing 原始 HTML（横幅 Year End「Every model. Unlimited. 0 credits.」；Free $0、Credits Unlimited、免绑卡、GPT Image 2、8 个视频模型、Audio/Motion 仅免费模型、1 workspace、1 人、无社媒账号不能发帖；Pro $39/月、年付 $390、21 图像 + 29 视频模型；FAQ 原文「During the Year End offer every model is unlimited and uses 0 credits, on Free and on Pro」）+ /docs/credits/free-vs-pro 与 /docs/video/video-questions（官方标 Last checked against the app on 26 October 2026：Free 每月 1,000 credits、视频 Pro 专用「Free accounts see an upgrade prompt」、Pro $30/月或 $299/年、生成物「The app does not show separate licence terms for finished videos」）+ /docs/getting-started（Sign in with an email code, Google or a password）+ /privacy（2026-09 更新：运营方 OriMind Pvt Ltd，印度海得拉巴）+ /terms（正文只有「The full terms are not yet available on this page.」）+ 第三方 DailyAIPedia（创始人 11-29 邮件称活动到 12-02，之后改叫 Year End 续着，仍无截止日）'
-last_verified: '2026-12-14'
+source: '2026-12-29复核infinall.ai/pricing：Free档验证后200 credits/月、每月刷新、未用过期；年末促销期模型0 credits但非不限量，仍受档位上限（Bloom 5次/天、Motion 1次/月、AdSpy 50次/月等）；官方未标活动截止'
+last_verified: '2026-12-29'
 verified: true
 draft: false
-meta_desc: 'Infinall 年末活动：Free 档 $0、模型用量 0 credits 不限量，能做 AI 广告图与视频；官方未标截止，条款页为空，Free 不是全模型解锁。'
-title_en: 'Infinall Year End: Free 0-credit AI generations'
-value_en: Free plan at $0 (Year End offer, 0 credits and unlimited)
-highlight_en: 'Infinall''s Year End offer makes the Free plan $0 with no card and unlimited model use at 0 credits, but Free only opens GPT Image 2 and eight video models, while Infinall''s own docs still say video is Pro-only'
+meta_desc: 'Infinall年末活动：Free档验证后200 credits/月、每月刷新未用过期，促销期模型0 credits但仍受档位上限；官方未标截止。'
+title_en: 'Infinall Year End: Free plan 200 credits a month after verification, 0-credit models still capped'
+value_en: 'Free plan at $0 (200 credits a month after verification; Year End models at 0 credits, still subject to plan caps)'
+highlight_en: 'Infinall Free gives 200 credits a month after verification, refreshed monthly with unused credits expiring; during the Year End promotion models count as 0 credits but are not unlimited and remain subject to plan caps (for example Bloom 5 a day, Motion 1 a month, AdSpy 50 a month)'
 regions_en: '[Global] Sign up on the web with an email or Google account; no regional limits stated'
-conditions_en: 'Free is one person in one workspace with public projects only; Lite mode allows up to three image ads and one carousel per campaign; no social or ad accounts and no posting; chat runs on Infinall AI with a three-model council; during the offer model use counts as 0 credits, and exporting and downloading never use credits.'
-risk_en: 'No end date is published, so it can stop at any time; Free does not unlock every model (image is GPT Image 2 only and the pricing page lists eight video models, while the docs lock video and give Free 1,000 credits a month, so it may revert); the terms page is empty and no commercial-use licence is published; projects are public only, and the product URL and assets go to OriMind in India and cross borders.'
-body_en: 'Infinall is an AI marketing tool: you give it a product URL and it produces a campaign of ad images, short videos, audio and copy, with an Ad Spy that searches other brands'' ads, a Brand Brain that keeps outputs on brand, and an editor on a project canvas. On the pricing page the Free plan costs $0 with no card, and during the Year End offer every model it opens is unlimited and uses 0 credits, with the same for Pro. Free is still the narrow plan: GPT Image 2 at low and medium quality with upscaling to 2K, eight video models from Kling, MiniMax and LTX with sound and export up to 4K, audio and motion limited to free models, unlimited Ad Spy searches and Brand Brains, one workspace for one person, public projects, Lite campaigns of up to three image ads and one carousel, and no social or ad accounts, so no posting. Pro is $39 a month or $390 a year with two months free, and adds all 21 image and 29 video models, every audio and motion model, five workspaces up to 15 people, one connected social or ad account with unlimited posting and $5 a month per extra account. Two of Infinall''s own pages disagree: the docs, last checked against the app on 26 October 2026, still list Free at 1,000 credits a month and video as Pro-only, with an upgrade prompt on Free, while the pricing page now gives Free eight video models during the offer. The offer carries no end date and no regional limits, and the terms page says the full terms are not yet available, so nothing official covers commercial use of what you generate.'
+conditions_en: 'Free requires verification for 200 credits a month, refreshed monthly, with unused credits expiring; during the Year End promotion models count as 0 credits but plan caps still apply, for example Bloom 5 a day, Motion 1 a month and AdSpy 50 a month; Free is one person in one workspace with public projects only, with no social or ad accounts and no posting.'
+risk_en: 'No end date is published, so the promotion can stop at any time; 0 credits does not mean unlimited use, as plan caps still apply (Bloom 5 a day, Motion 1 a month, AdSpy 50 a month, among others); the Free 200 credits a month require verification, refresh monthly and expire if unused; the terms page is empty and no commercial-use licence is published; projects are public only, and the product URL and assets go to OriMind in India and cross borders.'
+body_en: 'Infinall is an AI marketing tool: you give it a product URL and it produces ad images, short videos, audio and copy. The Free plan costs $0 and, after verification, gives 200 credits a month, refreshed monthly with unused credits expiring. During the Year End promotion, models count as 0 credits, but that is not unlimited use: plan caps still apply, for example Bloom 5 times a day, Motion once a month and AdSpy 50 times a month. Free remains the narrow plan, with one workspace for one person, public projects only, and no social or ad accounts, so no posting. The promotion carries no published end date, and the terms page does not publish commercial-use terms for what you generate.'
 steps_en:
-- Open the offer link, press Start free and sign up at the offer page with an email or Google account, with no card
-- Add the product URL you want to advertise so outputs stay on brand
-- Pick a model under Image, Video, Audio or Motion and generate; during the offer the price card reads 0 credits
-- Download from the Library or the Studio; exporting images and MP4s never uses credits
-source_en: 'Found in CLMOW''s 49th scan and read on 14 December 2026 between 07:10 and 07:25 SGT: infinall.ai/pricing raw HTML (Year End banner "Every model. Unlimited. 0 credits."; Free $0, Unlimited credits, no card, GPT Image 2, eight video models, audio and motion on free models only, one workspace, one person, no social accounts and no posting; Pro $39 a month or $390 a year, 21 image and 29 video models; FAQ "During the Year End offer every model is unlimited and uses 0 credits, on Free and on Pro") plus /docs/credits/free-vs-pro and /docs/video/video-questions (both marked Last checked against the app on 26 October 2026: Free 1,000 credits a month, video Pro-only with an upgrade prompt on Free, Pro $30 a month or $299 a year, and "The app does not show separate licence terms for finished videos") plus /privacy (updated September 2026: operated by OriMind Pvt Ltd, Hyderabad, India) plus /terms (whose only line is "The full terms are not yet available on this page.") plus third-party DailyAIPedia (the founder''s 29 November email put the offer at 2 December; it was then extended as the Year End offer with no new date)'
-meta_desc_en: 'Infinall Year End: Free is $0 with no card and unlimited 0-credit model use for AI ad images and video, with no end date; the terms page is empty.'
+- 'Open the offer link, press Start free, sign up with an email or Google account and complete verification to confirm the Free 200 credits a month'
+- 'Add the product URL you want to advertise so outputs stay on brand'
+- 'Pick a model under Image, Video, Audio or Motion and generate; even when a model shows 0 credits during the promotion, watch the Bloom, Motion, AdSpy and other plan caps'
+- 'Download from the Library or the Studio; unused credits for the month expire and refresh the next month'
+source_en: 'Checked 2026-12-29 at infinall.ai/pricing: Free gives 200 credits a month after verification, refreshed monthly with unused credits expiring; during the Year End promotion models are 0 credits but not unlimited, with plan caps still applying (Bloom 5 a day, Motion 1 a month, AdSpy 50 a month, among others); no promotion end date is published'
+meta_desc_en: 'Infinall Year End: Free gives 200 credits a month after verification, refreshed monthly with unused credits expiring; 0-credit models remain subject to plan caps, with no end date published.'
 brand_en: Infinall
 ---
-Infinall 是给营销用的 AI 工具：给一个产品 URL 就能出一整套 campaign——广告图、短视频、配音与文案。定价页上 Free 档 $0、不用填卡，年末活动期间它开放的模型一律不限量、按 0 credits 计，Pro 同样。但 Free 仍是窄的那档：图片只有 GPT Image 2（低/中质量、上采样 2K），视频标 8 个模型（Kling、MiniMax、LTX，带声音、可导 4K），音频与动效只有免费模型，一人一工作区、项目只能公开，Lite 模式每个 campaign 最多 3 张图广告加 1 个 carousel，不能连社媒或广告账号、不能发帖。Pro $39/月、年付 $390，给全部 21 个图像模型、29 个视频模型、5 个工作区最多 15 人，含 1 个社媒账号，多连一个每月 $5。官方两页自己打架：文档（2026-10-26 对过 app）仍写 Free 每月 1,000 credits、视频是 Pro 专用，定价页现在却说 Free 在活动期能用 8 个视频模型。活动没写截止日与地区限制，条款页只有一句「完整条款尚未提供」，生成物能不能商用官方没写。
+Infinall是给营销用的AI工具：给一个产品URL就能出广告图、短视频、配音与文案。Free档$0，验证后每月200 credits，每月刷新，未用完的过期。年末促销期模型按0 credits计，但这不是不限量，仍受档位上限约束，例如Bloom 5次/天、Motion 1次/月、AdSpy 50次/月等。Free仍是窄的那档：一人一工作区、项目只能公开，不能连社媒或广告账号、不能发帖。活动没写截止日，条款页未公布生成物商用条款。

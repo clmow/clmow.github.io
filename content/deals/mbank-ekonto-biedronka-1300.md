@@ -1,17 +1,17 @@
 ---
-title: '[波区]mBank新户eKonto最高1300zł：1000zł现金＋6张50zł Biedronka券（12/1起）'
+title: '[波区]mBank新户eKonto最高1000zł现金：开户200+活跃3×100+额外最高500'
 url: mbank-ekonto-biedronka-1300
 category: bank
 link: https://www.mbank.pl/lp3/2026/c1/indywidualny/konta/standard/google/1000/
 domain: mbank.pl
 brand: mBank
-value: 最高 1,300 zł（约 $360）：1,000 zł 现金＋300 zł Biedronka 购物券
-value_num: 360
+value: '最高 1,000 zł 现金（约 $277）：开户200 + 活跃3×100 + 额外400/500'
+value_num: 277
 cost: 需要交易量
 value_tier: high
 utility: false
 backlogged: false
-highlight: 12/1 起的新版「Zyskuj z kontem」：开户＋3 个整月每月 2,000 zł 进账与 350 zł 卡消费，现金最多 1,000 zł；另在 Biedronka 页先登记再开户，同一套条件再领 6 张 50 zł 券
+highlight: '「Zyskuj z kontem」新户活动最高 1,000 zł 现金、无 Biedronka 购物券：开户 200 zł + 活跃 3 个月每月 100 zł + 额外 400/500 zł；仅用 selfie、e-dowód 或 mObywatel 开户才达 1,000 zł，其它方式最高 900 zł；参加截止 2027-03-01'
 regions: '[波区] 波兰境内个人新客；线上开户需波兰证件与 PESEL，外国人通常要到网点'
 kyc_level: foreign_only
 kyc_note: 线上开户要波兰证件与 PESEL；外国人一般需到网点，且需波兰税务居民身份
@@ -27,30 +27,30 @@ geo_restriction:
 - PL
 start: '2026-12-01'
 end: '2027-03-01'
-conditions: 18 岁以上波兰税务居民；2023-01-01 起未持有 mBank 个人或储蓄账户；只能开个人账户；领券需登记当天在 mBank 无任何产品，且在 12,000 个名额内；PESEL 不能 zastrzeżony。
+conditions: '仅新客户；18 岁以上波兰税务居民，2023-01-01 起未持有 mBank 个人或储蓄账户，只能开个人账户，PESEL 不能 zastrzeżony；参加截止 2027-03-01、签约最迟 2027-03-05、活动至 2027-08-31；开户 7 天内进账 2,000 zł 并开通 moje cele 得 200 zł，之后 3 个整月每月进账 2,000 zł 且卡消费 350 zł，每月得 100 zł；额外奖励 selfie/e-dowód/mObywatel 开户 500 zł、其它方式 400 zł，故最高分别为 1,000 zł 与 900 zł。'
 steps:
-- 先在 mBank 的 Biedronka 活动页填表登记（想要券就必须在开户前完成）
-- 当天进入 eKonto do usług 申请页，选 Mastercard 借记卡并勾选 moje cele，接受活动条款
-- 用 selfie、e-dowód 或 mObywatel 线上开户，7 天内进账 2,000 zł
-- 之后每月进账 2,000 zł、卡消费 350 zł，直到 3 个整月与 6 个券月跑完
-risk: 现金分四批发到 2027-05-31，期间关户或改成联名账户就拿不到；卡消费不足 350 zł 每月收 9 zł；券要 6 个整月条件、最后一张发到 2027-07-31；线上开户对外国人常要求到网点，PESEL 被 zastrzeżony 会直接拦下；两个活动名额都先到先得。
+- '在 2027-03-01 前参加活动，签约最迟 2027-03-05（仅新客户）'
+- '进入 eKonto do usług 申请页，选 Mastercard 借记卡并勾选 moje cele，接受活动条款'
+- '用 selfie、e-dowód 或 mObywatel 线上开户（这样才达最高 1,000 zł，其它方式最高 900 zł），7 天内进账 2,000 zł'
+- '之后 3 个整月每月进账 2,000 zł、卡消费 350 zł，每月再得 100 zł'
+risk: '活动至 2027-08-31，期间关户或改成联名账户可能拿不到未发奖励；每月进账 2,000 zł 与卡消费 350 zł 缺一不可，卡消费不足 350 zł 每月收 9 zł；不用 selfie/e-dowód/mObywatel 开户最高只有 900 zł；线上开户对外国人常要求到网点，PESEL 被 zastrzeżony 会直接拦下；参加截止 2027-03-01、签约最迟 2027-03-05，别拖到最后。'
 source_url: https://czastopieniadz.pl/mbank-ekonto-do-uslug-bony-biedronka-1300-zl/
-source: mBank 官方 eKonto 活动页 2026-12-02 实读（最高 1,000 zł、0 zł 账户与卡、350 zł/月卡消费免月费）+ Czastopieniadz 2026-12-01 更新（新版条款：200 zł 启动＋3×100 zł＋500 zł、6×50 zł Biedronka 券、登记 12/1–3/1、券至 1/31 或 12,000 名）+ Pepper.pl 2026-12-02（同题在架）
-last_verified: '2026-12-02'
+source: 'mBank 官方 eKonto 活动页（2026-12-29 复核：最高 1,000 zł 现金、无 Biedronka 券，开户200 + 活跃3×100 + 额外400/500，仅 selfie/e-dowód/mObywatel 开户达 1,000 zł、否则最高 900 zł；参加截止 2027-03-01、签约最迟 2027-03-05、活动至 2027-08-31，仅新客户）'
+last_verified: '2026-12-29'
 verified: true
 draft: false
-title_en: '[Poland] mBank: up to PLN 1,300 for a new eKonto (PLN 1,000 cash plus 6 x PLN 50 Biedronka vouchers, from 1 December)'
-value_en: 'Up to PLN 1,300 (about $360): PLN 1,000 cash plus PLN 300 in Biedronka vouchers'
-highlight_en: 'The new Zyskuj z kontem offer from 1 December: open the account and keep PLN 2,000 inflows plus PLN 350 card spend for three full months for up to PLN 1,000 cash; register first on the Biedronka page and the same monthly criteria add 6 x PLN 50 vouchers'
+title_en: '[Poland] mBank: up to PLN 1,000 cash for a new eKonto (PLN 200 opening + 3 x PLN 100 activity + up to PLN 500 extra)'
+value_en: 'Up to PLN 1,000 cash (about $277): PLN 200 opening + 3 x PLN 100 activity + PLN 400/500 extra'
+highlight_en: 'The Zyskuj z kontem new-customer offer pays up to PLN 1,000 in cash with no Biedronka vouchers: PLN 200 for opening, PLN 100 a month for three active months, plus PLN 400 or 500 extra; only opening via selfie, e-dowod or mObywatel reaches PLN 1,000, other routes cap at PLN 900; join by 1 March 2027'
 regions_en: '[Poland] New individual customers in Poland; online opening needs Polish ID and PESEL, so foreigners usually have to visit a branch'
-conditions_en: Polish tax resident aged 18+; no mBank personal or savings account since 1 January 2023; individual account only; the vouchers need no other mBank product on the registration day and one of 12,000 places; PESEL must not be zastrzezony.
-risk_en: Cash is paid in four instalments up to 31 May 2027 and closing or converting the account forfeits it; card spend under PLN 350 costs PLN 9 a month; the vouchers need six full months and the last one pays by 31 July 2027; online opening often requires a branch visit for foreigners, and a zastrzezony PESEL blocks the application; both campaigns are first come, first served.
-body_en: From 1 December mBank replaced its old Cala naprzod offer with Zyskuj z kontem. Within 7 days of opening, bring in PLN 2,000 and open moje cele for PLN 200; then for three full months bring in PLN 2,000 and spend PLN 350 on the card each month for another PLN 100 each, while opening via selfie, e-dowod or mObywatel adds PLN 500 (PLN 400 by other routes), for up to PLN 1,000 cash. Register first on the Biedronka campaign page and the same monthly criteria add six PLN 50 vouchers (PLN 300), so both together reach PLN 1,300. The moje cele opened with the account pays 5.7% for the first 90 days.
+conditions_en: 'New customers only; Polish tax resident aged 18+, no mBank personal or savings account since 1 January 2023, individual account only, PESEL must not be zastrzezony; join by 1 March 2027, sign by 5 March 2027 at the latest, campaign runs to 31 August 2027; bring in PLN 2,000 within 7 days of opening and open moje cele for PLN 200, then for three full months bring in PLN 2,000 and spend PLN 350 on the card each month for PLN 100 each; the extra payment is PLN 500 when opening via selfie, e-dowod or mObywatel and PLN 400 otherwise, capping the total at PLN 1,000 or PLN 900 respectively.'
+risk_en: 'The campaign runs to 31 August 2027 and closing or converting the account may forfeit unpaid rewards; the monthly PLN 2,000 inflow and PLN 350 card spend are both required, and card spend under PLN 350 costs PLN 9 a month; opening by any route other than selfie, e-dowod or mObywatel caps the total at PLN 900; online opening often requires a branch visit for foreigners and a zastrzezony PESEL blocks the application; join by 1 March 2027 and sign by 5 March 2027 at the latest.'
+body_en: 'The Zyskuj z kontem offer pays up to PLN 1,000 in cash, with no Biedronka vouchers. Within 7 days of opening, bring in PLN 2,000 and open moje cele for PLN 200; then for three full months bring in PLN 2,000 and spend PLN 350 on the card each month for another PLN 100 each. An extra payment of PLN 500 applies when opening via selfie, e-dowod or mObywatel, or PLN 400 by other routes, so the maximum is PLN 1,000 or PLN 900 respectively. New customers only: join by 1 March 2027, sign by 5 March 2027 at the latest, and the campaign runs to 31 August 2027.'
 steps_en:
-- Register on mBank's Biedronka campaign page before applying (required for the vouchers)
-- Apply for eKonto do uslug the same day, choose the Mastercard debit card and tick moje cele
-- Open the account online via selfie, e-dowod or mObywatel and bring in PLN 2,000 within 7 days
-- Keep PLN 2,000 inflows and PLN 350 card spend each month until the cash and voucher months are complete
-source_en: 'mBank official eKonto campaign page read on 2 December 2026 (up to PLN 1,000, free account and card, PLN 350 monthly card spend) + Czastopieniadz updated 1 December 2026 (new terms: PLN 200 start, 3 x PLN 100, PLN 500, 6 x PLN 50 vouchers, registration 1 December to 1 March, vouchers to 31 January or 12,000 places) + Pepper.pl listing dated 2 December 2026'
+- 'Join by 1 March 2027 and sign by 5 March 2027 at the latest (new customers only)'
+- 'Apply for eKonto do uslug, choose the Mastercard debit card and tick moje cele, and accept the campaign terms'
+- 'Open online via selfie, e-dowod or mObywatel (required to reach PLN 1,000; other routes cap at PLN 900) and bring in PLN 2,000 within 7 days'
+- 'For the next three full months keep PLN 2,000 inflows and PLN 350 card spend each month for PLN 100 each'
+source_en: 'mBank official eKonto campaign page (rechecked 29 December 2026: up to PLN 1,000 cash, no Biedronka vouchers, PLN 200 opening + 3 x PLN 100 activity + PLN 400/500 extra, PLN 1,000 only via selfie, e-dowod or mObywatel and PLN 900 otherwise; join by 1 March 2027, sign by 5 March 2027, campaign to 31 August 2027, new customers only)'
 ---
-mBank 12/1 起把旧版「Cała naprzód」换成「Zyskuj z kontem」：开户 7 天内进账 2,000 zł 并开通 moje cele 得 200 zł；之后 3 个整月每月进账 2,000 zł、卡消费 350 zł，每月再得 100 zł；用 selfie、e-dowód 或 mObywatel 开户加 500 zł（其它方式 400 zł），现金合计最高 1,000 zł。另从 Biedronka 活动页先登记再开户，同一套月度条件再领 6 张 50 zł 购物券（共 300 zł），两项合计 1,300 zł。随开户的 moje cele 前 90 天 5.7%。
+「Zyskuj z kontem」新户活动最高 1,000 zł 现金，无 Biedronka 购物券：开户 7 天内进账 2,000 zł 并开通 moje cele 得 200 zł；之后 3 个整月每月进账 2,000 zł、卡消费 350 zł，每月再得 100 zł；额外奖励用 selfie、e-dowód 或 mObywatel 开户为 500 zł、其它方式 400 zł，故最高分别为 1,000 zł 与 900 zł。仅新客户，参加截止 2027-03-01、签约最迟 2027-03-05、活动至 2027-08-31。

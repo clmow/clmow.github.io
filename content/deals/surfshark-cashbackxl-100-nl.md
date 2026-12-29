@@ -1,17 +1,17 @@
 ---
-title: '[荷区]Surfshark×CashbackXL：27个月Starter €53.73全返'
+title: '[荷区]Surfshark×CashbackXL：现60%返现（仅新客）'
 url: surfshark-cashbackxl-100-nl
 category: software
 link: https://www.cashbackxl.nl/webshops/surfshark
 domain: cashbackxl.nl
 brand: Surfshark
-value: €53.73全返（≈$58）
-value_num: 58
+value: '60%返现（按不含VAT金额计）'
+value_num: 30
 cost: 需要交易量
 value_tier: mid
 utility: false
 backlogged: false
-highlight: CashbackXL荷兰站对surfshark.com挂「最高100%」返现，按不含VAT订单额全额返；配黑五27个月Starter€53.73（One €61.83）即可整套收回，仅限新客户、续费不返
+highlight: '2026-12-29核查CashbackXL现为60%返现（第三方平台证据）：仅新客、续费不返、按不含VAT金额计、不接受补登claims；此前记录的27个月Starter €53.73平台页无证据，套餐价以Surfshark下单页为准'
 regions: '[荷区] CashbackXL荷兰站＋surfshark.com；仅新客户'
 kyc_level: none
 identity_requirement: email
@@ -21,32 +21,32 @@ geo_restriction:
 vowifi: n/a
 start: '2026-11-27'
 end: ''
-conditions: 仅新客户，续费不返；必须从CashbackXL链接跳转、关闭广告拦截并允许cookie，否则追踪失败；返现按不含VAT的欧元金额算；Surfshark不接受申诉，漏单无法补；到账约需2个月。
+conditions: '仅新客户，续费不返；必须从CashbackXL链接跳转、关闭广告拦截并允许cookie，否则追踪失败；返现按不含VAT金额的60%计；不接受补登claims，漏单无法补；到账约需2个月（此前记录）；套餐价以Surfshark下单页为准。'
 steps:
-- 注册并登录 CashbackXL 荷兰站
-- 在 Surfshark 商户页点「Shop & ontvang cashback」跳转
-- 选27个月Starter或One，按黑五价完成付款（不关广告拦截、不清cookie）
-- 回到CashbackXL核对交易是否登记，留意确认与审核状态
-- 约2个月后返现入账，可提现到银行账户
-risk: Surfshark明确不接受申诉，漏单或被拒无法补救；返现审核最长2个月，期间若被拒等于按原价购买；返现按欧元不含税金额算，汇率与VAT可能让实际到手略低于付款额；必须先付全款，属于先垫付后返还。
+- '注册并登录CashbackXL荷兰站，确认Surfshark商户页当日返现率为60%'
+- '在Surfshark商户页点「Shop & ontvang cashback」跳转（关闭广告拦截、允许cookie）'
+- '在Surfshark下单页核对套餐价后再付款，不要按旧记录的价格下单'
+- '回到CashbackXL核对交易是否登记，留意确认与审核状态；漏登不接受补登claims'
+- '约2个月后返现入账，可提现到银行账户'
+risk: '现为60%返现且按不含VAT金额计，不是把整单退回，实际净成本要自己算；不接受补登claims，漏单或被拒无法补救，等于按原价购买；返现审核约需2个月（此前记录）；必须先付全款，属于先垫付后返还；返现率与套餐价都以下单当日页面为准。'
 source_url: https://nl.pepper.com/aanbiedingen/27-maanden-gratis-surfshark-vpn-via-cashbackxl-laatste-4-dagen-429995
-source: CashbackXL Surfshark商户页2026-11-28实读（Tot 100% cashback、确认2小时、审核2个月、注册率94%、11-27当日€59.06/€46.78全额返现流水、仅新客户、不接受申诉）+ Surfshark荷兰定价页（Starter 27个月€53.73、One €61.83、One+ €107.73）+ nl.pepper 2026-11-27帖（27 maanden gratis、剩4天）
-last_verified: '2026-11-28'
+source: 'CashbackXL Surfshark商户页2026-12-29核查（第三方平台证据：现60%返现、仅新客、续费不返、按不含VAT金额计、不接受补登claims）；套餐价平台页无证据，此前记录的27个月Starter €53.73、One €61.83未经本次核实，以Surfshark下单页为准'
+last_verified: '2026-12-29'
 verified: true
 draft: false
-title_en: '[NL]Surfshark 100% cashback via CashbackXL: 27-month Starter €53.73 fully returned'
-value_en: €53.73 back (≈$58)
-highlight_en: CashbackXL's Dutch site lists up to 100% cashback on the offer page, paid on the order total excluding VAT, so the Black Friday 27-month Starter at €53.73 (One €61.83) comes straight back; new customers only, no cashback on renewals
+title_en: '[NL] Surfshark via CashbackXL: now 60% cashback, new customers only'
+value_en: '60% cashback (on the amount excluding VAT)'
+highlight_en: 'Checked 29 December 2026, CashbackXL now lists 60% cashback (third-party platform evidence): new customers only, no cashback on renewals, calculated on the amount excluding VAT, and no claims accepted for untracked orders; the previously recorded 27-month Starter price of €53.73 has no evidence on the platform page, so plan prices are whatever the Surfshark checkout page shows'
 regions_en: '[NL] CashbackXL Netherlands and surfshark.com; new customers only'
-conditions_en: New customers only, renewals do not qualify; you must click through from CashbackXL with ad blockers off and cookies allowed or tracking fails; cashback is computed on the euro amount excluding VAT; Surfshark accepts no claims, so an untracked order cannot be fixed; payment takes about two months.
-risk_en: Surfshark does not accept claims, so a missed or rejected cashback cannot be corrected and you end up paying full price; approval can take two months; cashback is on the euro amount excluding VAT, so currency and VAT can leave you slightly short; you pay in full first and are refunded later.
-body_en: 'The Dutch cashback site CashbackXL lists "Tot 100% Cashback" for Surfshark: new customers click through from CashbackXL to surfshark.com and the full order amount excluding VAT is returned. Paired with Surfshark''s Black Friday 27-month term (Starter at US$1.99 a month, €53.73 in total; One €61.83; One+ €107.73) the whole subscription comes back, so 27 months cost nothing. The CashbackXL page still showed full-value payouts of €59.06 and €46.78 on 27 November, with a 94% registration rate, confirmation in about two hours and approval within two months. The matching Pepper NL post on 27 November was marked with four days left.'
+conditions_en: 'New customers only; renewals do not qualify. You must click through from CashbackXL with ad blockers off and cookies allowed or tracking fails; cashback is 60% of the amount excluding VAT; no claims are accepted for untracked orders, so a missed order cannot be fixed; payment takes about two months (earlier record); plan prices are as shown on the Surfshark checkout page.'
+risk_en: 'It is now 60% cashback on the amount excluding VAT, not a full refund, so work out the net cost yourself. No claims are accepted, so a missed or rejected cashback cannot be corrected and you end up paying full price. Approval takes about two months (earlier record). You pay in full first and are refunded later. Both the rate and plan prices are as shown on the day you order.'
+body_en: 'Checked on 29 December 2026, the Dutch cashback site CashbackXL now lists 60% cashback for Surfshark (third-party platform evidence): new customers click through from CashbackXL to surfshark.com and get 60% of the order amount excluding VAT back; renewals do not qualify and no claims are accepted for untracked orders, so tracking has to work first time. The previously recorded plan prices (27-month Starter €53.73, One €61.83) have no evidence on the platform page and were not verified in this check, so the price that counts is the one on the Surfshark checkout page when you order.'
 steps_en:
-- Register and sign in at CashbackXL Netherlands
-- Click "Shop & ontvang cashback" on the Surfshark merchant page
-- Buy the 27-month Starter or One plan at the Black Friday price without ad blockers or clearing cookies
-- Check the transaction appears in CashbackXL and watch confirmation and approval
-- Collect the payout in about two months and withdraw it to a bank account
-source_en: 'CashbackXL Surfshark merchant page (read 28 Nov 2026: up to 100% cashback, 2-hour confirmation, 2-month approval, 94% registration, €59.06 and €46.78 full payouts on 27 Nov, new customers only, no claims) + Surfshark Netherlands pricing page (Starter 27 months €53.73, One €61.83, One+ €107.73) + nl.pepper post 27 Nov 2026 (27 months free, four days left)'
+- 'Register and sign in at CashbackXL Netherlands and confirm the Surfshark rate shown that day is 60%'
+- 'Click "Shop & ontvang cashback" on the Surfshark merchant page, with ad blockers off and cookies allowed'
+- 'Check the plan price on the Surfshark checkout page before paying; do not rely on the old recorded prices'
+- 'Check the transaction appears in CashbackXL and watch confirmation and approval; untracked orders cannot be claimed later'
+- 'Collect the payout in about two months and withdraw it to a bank account'
+source_en: 'CashbackXL Surfshark merchant page checked 29 December 2026 (third-party platform evidence: now 60% cashback, new customers only, no renewals, calculated excluding VAT, no claims accepted); plan prices have no evidence on the platform page, and the previously recorded 27-month Starter €53.73 and One €61.83 were not verified in this check, so the Surfshark checkout page prevails'
 ---
-荷兰返现站CashbackXL给Surfshark挂出「Tot 100% Cashback」：新客户从CashbackXL页面点打开活动链接下单，按不含VAT的订单金额全额返现。搭配Surfshark黑五的27个月档（Starter US$1.99/月合计€53.73，One €61.83，One+ €107.73）即把整套订阅全额收回，等于27个月白用。CashbackXL页面2026-11-27仍有€59.06、€46.78等全额返现入账记录，注册成功率94%、确认约2小时、审核最长2个月。Pepper荷兰同题帖11/27标注「剩4天」。
+2026-12-29核查，荷兰返现站CashbackXL给Surfshark的返现现为60%（第三方平台证据）：新客户从CashbackXL页面点开链接下单，按不含VAT的订单金额返60%；续费不返，且不接受补登claims，追踪必须一次成功。此前记录的套餐价（27个月Starter €53.73、One €61.83）平台页无证据、本次未核实，下单时以Surfshark下单页显示的价格为准。
