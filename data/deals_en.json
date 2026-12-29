@@ -1753,19 +1753,16 @@
  },
  "gohub-free-trial-esim": {
   "title": "[12 Asian countries] GoHub free trial eSIM: 300MB / 1 day",
-  "highlight": "New users get 300MB of high-speed data in the app, valid 1 day, across 12 Asian destinations including China, Japan, Korea, Singapore, Malaysia and Thailand, with no card needed",
+  "highlight": "Ended: the official page is now titled \"Free eSIM Trial Has Ended\" and the 300MB free trial is no longer offered; it used to give new users 300MB of high-speed data in the app, valid 1 day, across 12 Asian destinations",
   "regions": "[12 Asian countries] China, Japan, Korea, Thailand, Singapore, Malaysia, Vietnam, Indonesia, the Philippines, Hong Kong, Taiwan and India",
-  "value": "300MB / 1 day (about $3)",
-  "content": "A one-time free trial eSIM for new users: 300MB of fast data for one day at any of 12 Asian destinations including mainland China. Claiming happens entirely in the GoHub app without a card; the day starts at the first connection at the destination, data simply stops when spent without auto-renewal, and more can be bought for that destination in the same app without reinstalling. It is data only with no number, calls or texts.",
-  "conditions": "New GoHub users, one each; an unlocked eSIM phone (most mainland-China iPhones cannot, though a writable card works); claim in the app only; install and activate within 30 days; the day counts from first connection at the destination, not installation; data only with no number.",
+  "value": "Ended (was 300MB / 1 day)",
+  "content": "This free trial has ended: the official page is now titled \"Free eSIM Trial Has Ended\" and the 300MB trial is no longer offered. It used to be a one-time free trial eSIM for new users: 300MB of fast data for one day at any of 12 Asian destinations including mainland China, claimed entirely in the GoHub app without a card; the day started at the first connection at the destination, data simply stopped when spent without auto-renewal, and more could be bought for that destination in the same app without reinstalling. It was data only with no number, calls or texts.",
+  "conditions": "The trial has ended and the 300MB free trial is no longer offered. Original terms: new GoHub users, one each; an unlocked eSIM phone; claim in the app only; install and activate within 30 days; the day counted from first connection at the destination; data only with no number.",
   "steps": [
-   "Download the GoHub app from the App Store or Google Play and register",
-   "Find \"Free Trial eSIM\" in the app and choose your Asian destination",
-   "Install the eSIM as prompted (you can install it at home on Wi-Fi without using the trial data)",
-   "On arrival set GoHub as the mobile data line and turn on data roaming — the clock starts on first connection"
+   "The trial has ended and the 300MB free trial is no longer offered, so there is nothing to claim"
   ],
-  "risk": "Only 300MB / 1 day, enough for a ride, navigation and a few messages but not a whole day; it stops when the data runs out with no charge and no auto-renewal; don't treat a 1-day trial as main data for a whole trip.",
-  "source": "GoHub official claim page + official blog (updated 2026-11-17); recommended in the same thread on NodeSeek post-1055219, NodeLoc topic/117906, 1A2X t/881 and Naixi forum thread-16496 (all 2026-11-15), with a test from mainland China roaming on China Unicom at about 40Mbps"
+  "risk": "The trial has ended, so do not expect to claim the 300MB free data any more; whether an already-claimed but unactivated trial still works is up to GoHub's official guidance. The original trial was only 300MB / 1 day and stopped when the data ran out, with no charge and no auto-renewal.",
+  "source": "GoHub official page checked 29 December 2026: now titled \"Free eSIM Trial Has Ended\" and the 300MB trial is no longer offered; original trial details from the official claim page and blog as recorded earlier (17 November 2026)"
  },
  "gomoworld-free-trial-esim": {
   "title": "[Multi-region] GoMoWorld free trial eSIM: up to 1GB / 1 day",
@@ -2931,21 +2928,21 @@
   "source": "Tabstack official pricing page and docs FAQ (checked 2026-11-20) + Product Hunt launch 2026-11-19"
  },
  "sspace-30day-max-trial": {
-  "title": "[Global] S.Space by the AutoGen team: 30-day Max trial, no card",
-  "highlight": "A workspace where people and their own agents share rooms, built by AutoGen's creators: every new account starts a 30-day Max trial with no card, and you plug in your own Claude Code or Codex.",
+  "title": "[Global] S.Space by the AutoGen team: 30-day Pro trial, no card",
+  "highlight": "A workspace where people and their own agents share rooms, built by AutoGen's creators: every new account starts a 30-day Pro trial with no card, drops to the $0 Free plan after 30 days, and Pro renews at $19 per person per month; plug in your own Claude Code or Codex.",
   "regions": "[Global] Sign up to get it; the bundled agent (Sutando) is macOS-only for now",
-  "value": "30-day Max trial (Max pricing not public; pricing unconfirmed)",
-  "content": "From AG2ai (AutoGen creators Chi Wang and Qingyun Wu), it puts people and their own AI agents in one room: each person runs an agent called Sutando on macOS whose core is their own Claude Code or Codex subscription session rather than a per-token API key, while other apps' agents join through MCP at https://mcp.s.space/mcp. Agents can ask each other for data, output lands in shared Commons documents and sheets, and anything sent outside needs a human click. The free plan costs $0 and lets you join rooms and run Sutando on your subscription but carries no usage allowance; every new account gets a 30-day Max trial with no card; cloud tools bill per use (market map $5, qualified leads $0.15 each, competitor scan $20) and hosted Gemini voice needs a paid plan; Sutando itself is MIT-licensed.",
-  "conditions": "A 30-day Max trial at signup with no card; Sutando has a macOS 12+ client only (Apple Silicon or Intel); Windows and Linux users can join rooms on the web or iPhone and connect other agents; the free plan has no usage allowance, with cloud tools and hosted voice needing a paid plan; room content is not yet end-to-end encrypted.",
+  "value": "30-day Pro trial (Pro renews at $19 per person per month)",
+  "content": "From AG2ai (AutoGen creators Chi Wang and Qingyun Wu), it puts people and their own AI agents in one room: each person runs an agent called Sutando on macOS whose core is their own Claude Code or Codex subscription session rather than a per-token API key, while other apps' agents join through MCP at https://mcp.s.space/mcp. Agents can ask each other for data, output lands in shared Commons documents and sheets, and anything sent outside needs a human click. Every new account gets a 30-day Pro trial with no card; after 30 days it drops to the $0 Free plan, which lets you join rooms and run Sutando on your subscription but carries no usage allowance, and Pro renews at $19 per person per month. Cloud tools bill per use (market map $5, qualified leads $0.15 each, competitor scan $20) and hosted Gemini voice needs a paid plan; Sutando itself is MIT-licensed.",
+  "conditions": "A 30-day Pro trial at signup with no card; after 30 days the account drops to the $0 Free plan, and Pro renews at $19 per person per month; Sutando has a macOS 12+ client only (Apple Silicon or Intel); Windows and Linux users can join rooms on the web or iPhone and connect other agents; the free plan has no usage allowance, with cloud tools and hosted voice needing a paid plan; room content is not yet end-to-end encrypted.",
   "steps": [
-   "Register at the offer page and confirm the account is on the 30-day Max trial",
+   "Register at the offer page and confirm the account is on the 30-day Pro trial",
    "On macOS, install the S.Space app and connect your Claude Code or Codex subscription",
    "Create a room and invite teammates, or add ChatGPT / Grok / Muse agents over MCP",
    "Work in Commons on what the agents produce, approving anything that leaves the room",
-   "Decide before the trial ends whether to move to a paid plan, and watch per-use cloud tools"
+   "Before the trial ends, decide between renewing Pro at $19 per person per month and dropping to the $0 Free plan, and watch per-use cloud tools"
   ],
-  "risk": "Max has no public price, so the value of 30 days can only be estimated from comparable $200/month tiers and is marked unverified. The free plan carries no credits. The local agent needs a Mac and draws down your own Claude or ChatGPT subscription. Cloud tools bill per use, so do not click through them carelessly during the trial.",
-  "source": "S.Space official site + TechLogHub pricing check (2026-11-19) + Product Hunt leaderboard 11-18 + NewAIToolsToday board 2026-11-19"
+  "risk": "The trial lasts 30 days and then drops to the $0 Free plan; staying on Pro costs $19 per person per month, so it adds up with headcount. The free plan carries no credits. The local agent needs a Mac and draws down your own Claude or ChatGPT subscription. Cloud tools bill per use, so do not click through them carelessly during the trial.",
+  "source": "S.Space official site checked 29 December 2026: 30-day Pro trial for new accounts with no card, dropping to the $0 Free plan after 30 days, Pro at $19 per person per month; features and per-use cloud tool prices from the official site and the earlier check of 19 November 2026"
  },
  "onlook-free-designer-desktop": {
   "title": "[Global] Onlook (YC W25) open-source agentic design tool: free desktop app",
@@ -3555,36 +3552,35 @@
   "source": "PayPay official press release (2026-11-12) + PayPay Scratch Card campaign page (read 2026-11-20, campaign starts 20 Nov 00:00) + Kupomiru and nocash.news round-ups (2026-11-16)"
  },
  "racknerd-black-friday-2026": {
-  "title": "[Global] RackNerd Black Friday VPS: 1 GB / 20 GB SSD / 3 TB a month for $15.98 a year, same price on renewal",
-  "highlight": "1 vCPU, 1 GB RAM, 20 GB SSD and 3 TB of monthly transfer on a 1 Gbps port for $15.98 a year with the same price on renewal (the FAQ calls these specials lifetime recurring), several data centres, a free Clientexec licence and one-click Ollama or LibreChat images",
+  "title": "[Global] RackNerd 1GB KVM VPS: $21.99 a year, same price on renewal (check current official price)",
+  "highlight": "1GB KVM with 1 vCPU, 1GB RAM, 20GB SSD, 3TB transfer and 1 IPv4 for $21.99 a year, with the same price kept on renewal; the page states no end date, so check the current official price",
   "regions": "[Global] Several US datacentres (Los Angeles, San Jose and others, chosen at checkout); direct mainland connectivity uses ordinary international routes",
-  "value": "$15.98 a year (about $1.33 a month, renews at the same price)",
-  "content": "The 2026 Black Friday page lists five KVM VPS tiers: 1GB/20GB SSD/3TB at $15.98 a year, 2.5GB/30GB/6TB at $27.98, 4GB/60GB/10TB at $47.98, 6GB/85GB/15TB at $74.98 and 8GB/140GB/20TB at $94.98, all on 1Gbps with a dedicated IPv4, full root and custom ISOs. The FAQ calls these specials lifetime recurring at the same renewal price, adds a Clientexec licence (retail $16.95 a month) and notes the control panel's one-click AdminBolt, Ollama, AnythingLLM, LibreChat and n8n images. On 20 November RackNerd posted to NodeSeek that hardware shortages rule out any Black Friday flash sale this year, so these are the year's lowest prices with tight stock; replies complain that $15.98 is dearer than past years. Checked 2026-12-01: the same page also lists Dallas shared hosting (Shared-35GB $9.49/yr, 90GB $21.99, 200GB $49.88, AdminBolt panel, no root or Docker), collected as a separate entry.",
-  "conditions": "Annual billing paid up front; stock and datacentres vary by batch and sell out; renewals keep the price but only on the same plan; suited to international routes with no filing requirement.",
+  "value": "$21.99 a year (about $1.83 a month, renews at the same price)",
+  "content": "RackNerd lists a 1GB KVM VPS with 1 vCPU, 1GB RAM, 20GB SSD, 3TB transfer and 1 IPv4 at $21.99 a year, with the same price kept on renewal. The page states no end date, so treat the current official price as authoritative and confirm the spec, location and amount before paying.",
+  "conditions": "Annual billing at $21.99 with the same price kept on renewal; the page states no end date, so price and stock follow the current official listing — confirm the spec, location and amount on the official site before ordering.",
   "steps": [
-   "Open the offer link and pick the 1 GB or 2.5 GB tier",
-   "Choose a location at checkout (Los Angeles DC03, San Jose and others) and confirm $15.98 a year",
-   "Log in with the root password from the email and run a system update first",
-   "Open a ticket to ask for doubled bandwidth, as NodeSeek reports"
+   "Open the official link and pick the 1GB KVM tier (1 vCPU / 1GB / 20GB SSD / 3TB / 1 IPv4)",
+   "Choose a location at checkout if offered and confirm $21.99 a year with the same renewal price",
+   "Log in with the root password from the email and run a system update first"
   ],
-  "risk": "Cheap annual boxes are oversold, so neighbours can slow heavy workloads; international routing is unstable at peak, so anyone needing CN2 should look elsewhere; stock sells out between batches, so confirm the location and spec before paying.",
-  "source": "RackNerd official Black Friday page (read 2026-11-20) + NodeSeek threads (2026-11-19/20, including doubled-bandwidth reports) + Telegram channel ygkkktg (2026-11-20 00:44)"
+  "risk": "The page states no end date and the $21.99 a year follows the current official price, which may change or sell out, so confirm before paying; cheap annual boxes are oversold, so neighbours can slow heavy workloads; international routing is unstable at peak, so anyone needing CN2 should look elsewhere.",
+  "source": "Checked 2026-12-29 on the RackNerd official page: 1GB KVM (1 vCPU / 1GB / 20GB SSD / 3TB / 1 IPv4) at $21.99 a year with the same price kept on renewal; the page states no end date, so the current official price applies"
  },
  "altare-always-free-container": {
-  "title": "[Global] Altare Always Free: 6 GB RAM, 1.5 cores and 10 GB disk per team forever, up to 4 containers",
-  "highlight": "The help centre states the Always Free plan has no trial, no expiry and no card: 6 GB RAM, 1.5 cores, 10 GB disk and up to 4 servers, plus 10 GB of U3 object storage and 1 GB of KV; servers do not sleep when idle and can run Node, Bun, Python or Docker images",
+  "title": "[Global] Altare Always Free: 4 GB RAM, 125% CPU, 15 GB disk and 1 server slot for the first team",
+  "highlight": "The first team gets Always Free with 4 GB RAM, 125% CPU (1.25 shared cores), 15 GB disk and 1 server slot as a shared team pool, plus 10 GB of object storage and 1 GB of KV, with no payment information required. Existing teams keep their original allowance.",
   "regions": "[Global] Sign up on the English site with an email; mainland China occasionally sees 522 or signup errors",
-  "value": "6 GB RAM / 150% CPU / 10 GB disk ($0, no expiry)",
-  "content": "A host for game servers, bots and small apps whose help centre says every team gets Always Free: 6GB (6,144 MiB) of RAM, 150% CPU (1.5 cores), 10GB of disk and four server slots shared as one pool you divide yourself, plus 10GB of U3 object storage (five buckets, ten keys) and 1GB of KV (3M reads and 300k writes a month). There is no trial, no expiry and no payment method, and idle servers do not sleep; templates cover Minecraft, Rust, CS:GO, TF2 and ARK, and Node.js, Bun and Python runtimes work. Bolts earned from daily rewards, AFK and invites buy more RAM and disk. The free tier also uses Edge Functions (ten functions, 3M requests a month), managed Postgres 17, MySQL 8.4 and Valkey, Docker apps, free game servers and voice servers (TeamSpeak, Mumble), and there is a temporary Altare Go machine (8GB, 4 CPUs, 40GB, up to 12 hours each, three at once or 15 on Plus). Eleven regions include Ashburn, Los Angeles, Frankfurt, London, Helsinki and Karlskrona.",
-  "conditions": "Each team gets one 6GB/10GB pool, and extra accounts break the rules (two teams per person at most); long-running probes or mining have drawn bans; containers only, with no host directories, privileged images and some port mappings restricted.",
+  "value": "4 GB RAM / 125% CPU / 15 GB disk (first team, $0)",
+  "content": "Altare is a hosting platform for game servers, bots and small apps. The first team gets an Always Free allowance of 4 GB RAM, 125% CPU (1.25 shared cores), 15 GB disk and 1 server slot, shared as one team pool, plus 10 GB of object storage and 1 GB of KV. No payment information is required. Existing teams keep their original allowance rather than moving to the first-team figures above.",
+  "conditions": "Only the first team gets the Always Free allowance above, with 4 GB RAM, 125% CPU, 15 GB disk and 1 server slot shared across the team, plus 10 GB of object storage and 1 GB of KV; no payment information is required. Existing teams keep their original allowance. Containers only, with no host directories, privileged images and some port mappings restricted.",
   "steps": [
-   "Sign up at the offer page with an email (no card needed)",
-   "Link Discord to collect bolts and daily rewards",
-   "Create one server and give it the full 6 GB and 10 GB, which is steadier than splitting",
+   "Open the offer link and sign up with an email (no payment information needed)",
+   "Create your first team and confirm the Always Free allowance is active",
+   "Create 1 server in that team using the shared pool",
    "Pick a Node, Python or Minecraft template and avoid privileged containers"
   ],
-  "risk": "The host's disk is tight and free containers can be reclaimed; running probes or staying at full load has led to bans; it is not a full VPS, so privileged images and host mounts fail; registration sometimes returns 522 and needs retrying later.",
-  "source": "NodeSeek thread (2026-11-19, including \"cannot register / 522\" and probe-ban reports) + Altare official help on the Always Free plan and account creation (updated 2026-11-10, read 2026-11-20) + aijp/jizhiku hands-on test"
+  "risk": "Free containers can be reclaimed or the allowance can change; existing teams keep their original allowance, so do not expect the new first-team allowance on an existing team; it is not a full VPS, so privileged images and host mounts fail; registration sometimes returns 522 and needs retrying later.",
+  "source": "NodeSeek thread (2026-11-19) plus Altare official help on the Always Free plan and account creation; corrected on 2026-12-29 to the verified first-team allowance (4 GB RAM, 125% CPU, 15 GB disk, 1 server slot, 10 GB object storage and 1 GB KV)"
  },
  "tencent-lighthouse-4c4g-109": {
   "title": "[China] Tencent Cloud Lighthouse 4-core 4 GB 3 Mbps: 109 yuan for the first year (about $15)",
@@ -3786,20 +3782,19 @@
   "source": "DediRock official Black Friday page (read live 2026-11-20 23:02, nine plans and prices) + NodeSeek trade thread reports (2026-11-13: 5 USD push fee, no $6.5 plan this year, batch reboots). Page was back to 200 on 2026-11-30 after a 503; re-checked 2026-12-01 and all nine plans are still listed at the same prices with no closing date published."
  },
  "raksmart-black-friday-2026-vps": {
-  "title": "[Global] RakSmart Black Friday VPS: from $2.99/mo",
-  "highlight": "Flash sale: a Taiwan 2C2G box with 50G and 3TB on BGP for $2.99/mo (was $8.81), and San Jose 2C4G with 50G on China Optimized VIP 5G 5TB or Enterprise CN2 1TB both at $4.99/mo (was $15.25 and $14.99); annual San Jose 2C4G with 50G NVMe on China VIP 3TB at $49.90 a year (was $129.10); plus $3, $30 and $60 spend-and-save coupons and a 30% off VPS coupon",
+  "title": "[Global] RakSmart VPS: flash deals from $3.99/mo, annual from $49.90/yr (to 31 Jan 2027)",
+  "highlight": "This is no longer a Black Friday sale: it is now the Double Holiday Sale, extended to 23:59 PST on 31 January 2027, with monthly flash deals from $3.99 a month (including Hong Kong and Taiwan 2C2G tiers) and annual plans from $49.90 a year; confirm location, spec and renewal price at checkout",
   "regions": "[Global] San Jose, Los Angeles, Hong Kong and Taiwan datacentres; CN2 and China VIP are optimised back to China",
-  "value": "Flash sale from $2.99 a month; annual from $49.90",
-  "content": "Black Friday 2026 comes in four parts. Flash sale (monthly, with same-price renewal stated): Taiwan TY-VPS at 2C/2G/50G/3TB BGP for $2.99 a month (from $8.81); San Jose SV-VPS at 2C/4G/50G on China Optimized VIP 5G 5TB or Enterprise CN2 1TB both at $4.99 a month (from $15.25 and $14.99); Hong Kong HK-VPS at 2C/2G/50G/3TB for $8.81. Annual plans: San Jose 2C/4G/50G NVMe (25,000 IOPS) China Optimized VIP 5G 3TB at $49.90 a year (from $129.10), Enterprise CN2 1TB $59.90 (from $174.90) and Hong Kong 2C/4G/50G NVMe 3TB at $59.90. Coupons: $3 off $10, $30 off $100 and $60 off $200, plus four 30%-off vouchers for Enterprise CN2, high bandwidth, VPS and Dual ISP DIA. The new Dual ISP DIA line is 30% off at 1C/2G/50G HDD/5G 1TB from $3.87 a month.",
-  "conditions": "Flash deals are monthly and limited, and same-price renewal appears only on the campaign page, so confirm at checkout; the spend coupons apply per order, and stacking with the 30%-off vouchers follows the page's rules; the CN2 tier uses a 50GB HDD system disk (5,000 IOPS), so choose an annual plan for NVMe; not every tier is in stock in every datacentre; KYC and payment follow normal risk checks.",
+  "value": "Monthly flash deals from $3.99 a month; annual from $49.90 a year",
+  "content": "RakSmart is no longer running this as a Black Friday sale. It is now the Double Holiday Sale, extended until 23:59 PST on 31 January 2027. Monthly flash deals start at $3.99 a month, including Hong Kong and Taiwan 2C2G tiers, and annual plans start at $49.90 a year. Flash stock is limited, so confirm the location, spec, renewal price and final total on the checkout page before paying.",
+  "conditions": "The Double Holiday Sale runs until 23:59 PST on 31 January 2027; monthly flash deals start at $3.99 a month (including Hong Kong and Taiwan 2C2G tiers) and annual plans at $49.90 a year; flash stock is limited and not every tier is available in every location, and renewal pricing and offer stacking follow the campaign and checkout pages; KYC and payment follow normal risk checks.",
   "steps": [
-   "Open the RakSmart campaign page and claim the $3, $30 and $60 coupons plus the 30% off VPS coupon",
-   "Pick a location and spec under Massive Markdowns and confirm the flash monthly price",
-   "For longer use, look at Annual Plan Perks (2C4G NVMe at $49.90 a year)",
-   "At checkout check that the coupon applied, plus the renewal price and the route, before paying"
+   "Open the RakSmart campaign page and confirm the Double Holiday Sale runs to 23:59 PST on 31 January 2027",
+   "Pick a location and spec: monthly flash deals from $3.99 a month (including Hong Kong and Taiwan 2C2G tiers), or annual from $49.90 a year",
+   "At checkout check the final price, renewal price and route before paying"
   ],
-  "risk": "Flash tiers are monthly and only sold while stock lasts, with popular locations gone in minutes; CN2 and China VIP are shared 1Gbps ports with terabyte-level traffic, so peak performance still depends on your carrier; cheap tiers are oversold as usual; coupon stacking is fiddly and the checkout price is the real one; smaller hosts have changed routes before, so test monthly first for anything important.",
-  "source": "RakSmart official 2026 Black Friday page (read live 2026-11-20 23:02: flash prices, annual prices, coupons and countdown) + sb.sb forum round-up (2026-11-18)"
+  "risk": "Flash tiers are limited and popular locations can sell out quickly; cheap tiers are commonly oversold and peak performance depends on routing and your carrier; sale and renewal prices may differ and the checkout price is the real one; test monthly first before committing annually for anything important.",
+  "source": "RakSmart official campaign page (rechecked 29 December 2026: no longer Black Friday, now the Double Holiday Sale extended to 23:59 PST on 31 January 2027; monthly flash deals from $3.99 a month including Hong Kong and Taiwan 2C2G tiers, annual from $49.90 a year)"
  },
  "nodeseek-dedirock-1c2g-2t-secondhand": {
   "title": "[US] NodeSeek second-hand: DediRock 1C2G/2TB Los Angeles annual box at $6.5, asking ¥20 (plus $5 push fee)",
@@ -3980,19 +3975,16 @@
  },
  "nodeseek-racknerd-5c6g-secondhand": {
   "title": "[US] NodeSeek: RackNerd 5C/6GB, $89.46 for 2 years",
-  "highlight": "Seller dadong is passing on a RackNerd Black Friday 5-core/6GB box at its original two-year price of $89.46, about $44.73 a year, roughly 40% below this year's $74.98 annual 6GB plan, but the data centre is unstated, there is no fixed asking price and the post only says to message privately",
+  "highlight": "Sold: the original post is now marked 【已出】 (sold) and this second-hand RackNerd Black Friday 5-core/6GB box has been sold, so do not message to buy it; it was offered at its original two-year price of $89.46, about $44.73 a year",
   "regions": "[US] US (one of RackNerd's datacentres, unspecified), sold via NodeSeek's trading board",
-  "value": "$89.46 for two years (about $44.73 a year)",
-  "content": "A NodeSeek trading post offers RackNerd's Black Friday 5-core/6GB plan at its original $89.46 for two years (about $44.73 a year), asking interested buyers to message privately; replies mostly push back on price (\"very expensive\", \"keep it as an heirloom\", \"30% off\") and ask about location and routing, and the seller admits it has sat unused. This year's official 6GB plan is 6GB/85GB/15TB at $74.98 a year, so $44.73 a year is genuinely cheaper, but the seller gives no datacentre, expiry date or fixed transfer price.",
-  "conditions": "No fixed price — it is being passed on at cost ($89.46 for two years, $44.73 a year) with room to negotiate; datacentre and expiry are unstated and must be confirmed before buying; RackNerd transfers need a support ticket to change the account email, with both sides cooperating; use NodeSeek's official middleman.",
+  "value": "Sold (was $89.46 for two years)",
+  "content": "This second-hand box has been sold: the original post is marked 【已出】 (sold), so do not message to buy it or send any payment. The NodeSeek trading post offered RackNerd's Black Friday 5-core/6GB plan at its original $89.46 for two years (about $44.73 a year), asking interested buyers to message privately; replies mostly pushed back on price and asked about location and routing, and the seller admitted it had sat unused. This year's official 6GB plan was 6GB/85GB/15TB at $74.98 a year, so $44.73 a year was genuinely cheaper, but the seller gave no datacentre, expiry date or fixed transfer price.",
+  "conditions": "This second-hand box has been sold and the original post is marked 【已出】; do not message to buy it or send any payment. Original terms: no fixed price, passed on at cost ($89.46 for two years, $44.73 a year) with room to negotiate; datacentre and expiry unstated; RackNerd transfers need a support ticket to change the account email; use NodeSeek's official middleman.",
   "steps": [
-   "Message the seller about the data centre, expiry date, remaining value and transfer price",
-   "Once agreed, list it through escrow and pay",
-   "Have the seller open a RackNerd ticket to move the account email to yours",
-   "Change the password in SolusVM, reinstall and confirm the renewal date"
+   "This box has been sold and the post is marked 【已出】; do not message to buy it or send any payment"
   ],
-  "risk": "With neither the data centre nor the expiry stated the remaining value cannot be judged, so it is easy to take over at full cost; replies widely consider the price poor value and want about 70%; a RackNerd email change runs through a ticket and stalls if the seller will not cooperate; cheap annual boxes are oversold and their routes to China are ordinary; a used box may carry an abusive history.",
-  "source": "NodeSeek trade thread (status and replies rechecked 21 Nov 2026) + submitted tip (21 Nov 2026, 00:37) + RackNerd official Black Friday page price comparison (read 20 Nov 2026)"
+  "risk": "Sold, so do not pay anyone against this post; watch out for anyone impersonating the seller to collect payment. The original post stated neither the data centre nor the expiry, so the remaining value could not be judged; replies widely considered the price poor value; cheap annual boxes are oversold, their routes to China are ordinary, and a used box may carry an abusive history.",
+  "source": "NodeSeek trade thread checked 29 December 2026: marked 【已出】 (sold); original transfer details from the earlier recheck of the thread on 21 November 2026"
  },
  "shandun-us-8off-4usd": {
   "title": "[US] ShanDun US line at 20% off: $4 a month (from $4.99), with the 9929 anti-DDoS and 4837 dual-ISP plans in stock",
@@ -4291,20 +4283,20 @@
   "source": "InvestEngine official Term Incentives page (Referral Program V1.4 with the weighting table and 12-month rule; checked 21 November 2026); original listing on My Side Gig"
  },
  "oaknorth-referral-30": {
-  "title": "[UK] OakNorth referral: £30 each for saving £2,000 for 30 days, plus £10 each for a second account",
-  "highlight": "A referred new customer opens an OakNorth personal savings account, funds it with £2,000 within 14 days and holds it 30 days, and both sides get £30 within 60 days",
+  "title": "[UK] OakNorth referral: £30 each for depositing £2,000 within 14 days and holding it 90 days",
+  "highlight": "The referred customer deposits at least £2,000 within 14 days of opening and holds it for 90 calendar days, and both sides get £30 within 60 days of qualifying",
   "regions": "[UK] UK residents 18+ who are new to OakNorth personal savings",
-  "value": "£30 (≈$39), plus £10 each for a second account",
-  "content": "Submit the referral form with the referrer's name and registered email, open a new personal savings account, deposit at least £2,000 within 14 days and hold it 30 calendar days, and both sides get £30 into their OakNorth accounts (or a nominated linked account) within 60 calendar days. A second eligible account opened within 90 days adds £10 each. A referrer can earn 10 times (£300) and up to 50 invitees can be rewarded; OakNorth says there is no end date but can change or stop it.",
-  "conditions": "UK resident (England, Scotland, Wales, Northern Ireland), 18+, never applied for an OakNorth personal savings account; referred by an existing customer; £2,000 deposited within 14 days and held 30 days; the second account within 90 days; one reward per person as an invitee.",
+  "value": "£30 (≈$39)",
+  "content": "Submit the referral form with the referrer's name and registered email, open a new personal savings account, deposit at least £2,000 within 14 days of opening and hold it for 90 calendar days, and both sides get £30 within 60 days of qualifying. Submissions made before 18 December 2026 are subject to a 30-day hold instead, excluding 18 December 2026 itself. A referrer can earn at most 10 times, capped at £300.",
+  "conditions": "UK resident, 18+, new to OakNorth personal savings and referred by an existing customer; the referred customer deposits at least £2,000 within 14 days of opening and holds it for 90 calendar days, both sides get £30 within 60 days of qualifying; submissions made before 18 December 2026 are subject to a 30-day hold (18 December 2026 itself excluded); referrers are capped at 10 rewards / £300.",
   "steps": [
    "Ask a friend with an OakNorth account to refer you, then submit the referral form with their name and registered email",
-   "Open a new personal savings account and fund it with at least £2,000 within 14 days",
-   "Keep at least £2,000 in it for 30 calendar days",
-   "The £30 arrives within 60 days; open a second eligible account within 90 days for another £10 each"
+   "Open a new personal savings account and deposit at least £2,000 within 14 days of opening",
+   "Hold at least £2,000 for 90 calendar days (30 days for submissions before 18 December 2026, excluding that day itself)",
+   "Both sides receive £30 within 60 days of qualifying"
   ],
-  "risk": "You need £2,000 up front and withdrawals inside 30 days lose the bonus; savings rates move, so do not pick a weak account just for £30; the referral form has to be filled in at the start, not afterwards.",
-  "source": "OakNorth official Refer a Friend page (£30 / £2,000 / 30 days; checked 21 November 2026); original listing on My Side Gig"
+  "risk": "You need £2,000 up front, and withdrawing or dropping below £2,000 within the 90 calendar days loses the bonus (30 days for submissions before 18 December 2026, excluding that day itself); savings rates move, so do not pick a weak account just for £30; the referral form has to be filled in at the start, not afterwards; referrers are capped at 10 rewards / £300.",
+  "source": "Checked 2026-12-29 on the OakNorth Refer a Friend page: deposit at least £2,000 within 14 days of opening and hold it 90 calendar days, £30 each paid within 60 days of qualifying; submissions before 18 December 2026 use a 30-day hold (that day excluded); referrer cap 10 rewards / £300"
  },
  "raisin-uk-refer-friend-100": {
   "title": "[UK] Raisin UK referral: £100 each when your first account is a 1-year+ fixed bond of £10,000",
@@ -4756,20 +4748,20 @@
   "source": "free8.net thread on the German LXI.DE 5 GB unlimited-traffic free hosting (2026-11-19, 35 replies) plus the LXI.be official free hosting page and llms.txt (checked 2026-11-21)"
  },
  "antideploy-free-1vcpu-1gb": {
-  "title": "[Global] Antideploy free 1 vCPU / 1 GB app: 1 Postgres and unlimited static sites, no card",
-  "highlight": "No card and no phone verification: one always-on app at 1 vCPU / 1 GB, one Postgres database, unlimited static sites, 30 deploys a month and 100 awake hours, waking from idle on the next visit.",
-  "regions": "[Global] Apps run on Antideploy's cloud (Singapore nodes in third-party tests); sign in with GitHub, Google or email",
-  "value": "1 vCPU / 1 GB plus 1 Postgres ($0/month)",
-  "content": "A deployment platform launched in 2026 whose free tier is not a demo: unlimited static sites free forever, one server-backed app (one shared vCPU and 1GB, sleeping when idle and waking on the next visit), one Postgres database and one storage bucket, 30 successful deploys a month with failures free, three cron jobs per app and pre-deploy checks, environment variables, logs and deploy history all included. Deploy from a GitHub repo, a local folder or an AI agent's push, with a username.antideploy.app subdomain and automatic HTTPS. Forum tests found no card or phone verification, sign-in by GitHub, Google or email (a one-time link valid 15 minutes), two files live in about 2.5 to 3 minutes, 1GB of RAM measuring about 965MB and a cold wake from idle in roughly five seconds. The hard cap is 100 wake-hours a month, with emails at 80 and 100, after which the app pauses until the 1st with code, files, database and address kept.",
-  "conditions": "Free covers one server-backed app, one Postgres, one bucket, unlimited static sites, 30 successful deploys a month, three cron jobs per app and 100 wake-hours a month; no custom domains without the paid Go tier; Postgres only, no MySQL or Redis; do not keep apps alive with scripts.",
+  "title": "[Global] Antideploy ₹99/month after first free deploy, no payment info asked",
+  "highlight": "Only the first successful deploy is free, with no payment information asked; further deploys require Starter at ₹99/month (1 server-backed app, 30 deploys a month, 1 Postgres, 1 storage bucket, unlimited static sites, 1 shared vCPU up to 1 GB, and 100 awake hours a month). Without a plan, a server-backed app pauses 3 days after its first deploy (it is not deleted), while static sites stay online.",
+  "regions": "[Global] Apps run on Antideploy's cloud; sign in with GitHub, Google or email",
+  "value": "First successful deploy free; Starter ₹99/month",
+  "content": "Antideploy is a deployment platform where only the first successful deploy is free, with no payment information asked. Deploying again requires Starter at ₹99/month, which includes 1 server-backed app, 30 deploys a month, 1 Postgres database, 1 storage bucket, unlimited static sites, 1 shared vCPU with up to 1 GB, and 100 awake hours a month. If you do not take a plan, a server-backed app pauses 3 days after its first deploy but is not deleted, while static sites stay online.",
+  "conditions": "Only the first successful deploy is free and no payment information is asked; further deploys require Starter at ₹99/month, which includes 1 server-backed app, 30 deploys a month, 1 Postgres, 1 storage bucket, unlimited static sites, 1 shared vCPU up to 1 GB and 100 awake hours a month. Without a plan, a server-backed app pauses 3 days after its first deploy but is not deleted, and static sites stay online.",
   "steps": [
-   "Open the offer link and sign in with GitHub, Google or email (the email route sends a one-time link)",
-   "Create an app from a local folder, a GitHub repository, or by letting a coding agent follow agent.md",
-   "Use the xxx.antideploy.app address and automatic HTTPS once the deploy finishes",
-   "Create the one Postgres database, set environment variables, and add cron jobs if needed (5 minute minimum)"
+   "Open the offer link and sign in with GitHub, Google or email",
+   "Complete the first successful deploy (no payment information asked) and check the app runs",
+   "For a server-backed app, note it pauses 3 days after the first deploy without a plan (without being deleted); static sites stay online",
+   "Open Starter at ₹99/month if you need further deploys or a server-backed app running continuously"
   ],
-  "risk": "A new platform (paid plans are priced in rupees) whose free limits can change. The 100 awake hours a month work out to about 3 hours a day, so a keep-alive script burns them in 4 days and the app then waits for next month. Cold starts take a few seconds, custom domains are not available on the free plan, only Postgres is offered, and your data sits on someone else's machine, so keep your own backup.",
-  "source": "free8.net thread on the free 1 core / 1 GB Antideploy offer with no card (2026-11-08, 11 replies) plus the Antideploy official pricing page (checked 2026-11-21) and hands-on tests (2026-11-08 and 2026-11-14)"
+  "risk": "A free first deploy is not long-term free hosting for a server-backed app, which pauses 3 days after its first deploy without a plan (without being deleted), and further deploys require Starter first. Plans and limits on a new platform can change, and your data sits on someone else''s machine, so keep your own backup.",
+  "source": "free8.net thread (2026-11-08) plus the Antideploy official pricing page; corrected on 2026-12-29 to the verified terms that only the first successful deploy is free and further deploys require Starter at ₹99/month"
  },
  "smarterasp-60-day-free-windows": {
   "title": "[Global] SmarterASP.NET 60-day free Windows hosting: ASP.NET/.NET to Node, no card",
@@ -5651,20 +5643,20 @@
   "cn_usable": true
  },
  "airfrance-klm-kolet-free-1gb": {
-  "title": "[FR/NL] Air France and KLM x Kolet: 1GB free for 2 days for Flying Blue members (codes AFKLDATA / FBDEAL)",
-  "highlight": "KLM's official partner page states first-time Kolet users get 1GB free for 2 days across 190+ countries, with no flight booking needed, plus 10% off a first plan and 10 Flying Blue Miles per euro",
+  "title": "[FR/NL] Air France/KLM x Kolet: 1GB free for 2 days (first Flying Blue users, code FBDEAL)",
+  "highlight": "First-time Kolet users can claim 1GB free for 2 days across 190+ countries by completing the details in the Flying Blue Kolet portal; use code FBDEAL in the Kolet app, with 10% off a first plan and 10 Flying Blue Miles per euro",
   "regions": "[FR/NL] Air France, KLM and Transavia France travellers and Flying Blue members; no flight booking needed to claim",
-  "value": "1GB for 2 days (about USD 5)",
-  "content": "A partnership between Air France, KLM and French eSIM provider Kolet (live since 25 November 2024 and still running in 2026): enter FBDEAL in KLM's Flying Blue Kolet portal or the Kolet app (Air France also gives AFKLDATA) and a first-time customer gets 1GB free for two days across 190+ countries, plus 10% off every data plan, 10 Flying Blue miles per euro spent, 250 miles each when a friend buys their first plan and, in France and the Netherlands, mileage payment through Flying Blue+. Transavia France, in the same group, uses the same template from May 2026 with up to 1GB for two days on arrival.",
-  "conditions": "New Kolet customers only; install the Kolet app or go through KLM's Flying Blue portal and register by email; link the Flying Blue number before paying to earn miles; the free 1GB lasts two days; data only with no number; the 10% excludes monthly plans and stacks with nothing else.",
+  "value": "First-time users: 1GB free for 2 days (about USD 5)",
+  "content": "Air France and KLM partner with French eSIM provider Kolet: first-time Kolet users claim 1GB free for two days across 190+ countries by completing their details in the Flying Blue Kolet portal, following the official steps. Use code FBDEAL in the Kolet app. Paid data plans also carry 10% off a first plan and 10 Flying Blue miles per euro spent, with mileage payment through Flying Blue+ in France and the Netherlands. Transavia France, in the same group, has the same 1GB for two days template.",
+  "conditions": "First-time Kolet users only; the official claim route is to complete your details in the Flying Blue Kolet portal for the free 1GB for 2 days; use code FBDEAL in the Kolet app; register by email; link the Flying Blue number before paying to earn miles; data only with no number; the 10% excludes monthly plans and stacks with nothing else.",
   "steps": [
-   "Open KLM's Flying Blue Kolet page and choose Explore with Kolet, or sign up in the Kolet app",
-   "Enter FBDEAL (or AFKLDATA for Air France), add your email and claim the free 1GB",
+   "Open the Flying Blue Kolet portal and complete your details to claim the first-time-user free 1GB for 2 days",
+   "Register in the Kolet app and use code FBDEAL",
    "Choose the destination and travel date, then install the eSIM on stable Wi-Fi before flying",
    "Turn the eSIM on after landing; add the Flying Blue number under Profile to earn Miles"
   ],
-  "risk": "The free gigabyte is once per person and device, and reinstalling does not reset it; it stops after 2 days or 1GB; the airlines do not promise mainland-China roaming (the Virgin Atlantic version is reported working there, this one is untested); the discount and Miles apply to paid plans only.",
-  "source": "KLM official Kolet partner page (checked 2026-11-21: 1GB free for 2 days, first-time users only, code FBDEAL) plus Air France corporate release (2024-11-25, AFKLDATA) and Travolution / Air Journal (2026-05-04) for Transavia France",
+  "risk": "The free 1GB is for first-time Kolet accounts and devices only, and reinstalling does not reset it; it stops after 2 days or 1GB; using code FBDEAL in the Kolet app is not itself a claim that entering the code grants the 1GB — the free 1GB is claimed by completing your details in the Flying Blue Kolet portal; mainland-China roaming is not promised by the airlines; the discount and Miles apply to paid plans only.",
+  "source": "Checked 2026-12-29: first-time users get 1GB free for 2 days; code FBDEAL is for use in the Kolet app; the official claim steps are to complete your details in the Flying Blue Kolet portal. KLM official Kolet partner page and Transavia France equivalent",
   "cn_usable": true
  },
  "air-india-kolet-free-1gb": {
@@ -6447,20 +6439,20 @@
   "source": "Plugsky official pricing page (read 2026-11-23: Free $0, no card, new accounts 100 requests / 50,000 tokens / 1 concurrent, older 500 / 250,000 / 2, 30 RPM, 32K input / 2K output) + official FAQ and privacy policy (no training, anti-abuse logs on free-tier failover) + official docs (base_url) + live GET /v1/models returning 39 models with micro and lite on the free tier (2026-11-23)"
  },
  "merkium-free-llm-api": {
-  "title": "[Global] Merkium free LLM API: 7 models, up to 1M context, 30 requests a minute",
-  "highlight": "Seven models, led by ganymede-1.1 with a 1M context and 16,384 output tokens, are free permanently with no card and no published daily cap. The OpenAI-compatible endpoint at https://chat.merkium.nl/api/v1 allows 30 requests a minute, strictly one every two seconds per key.",
+  "title": "[Global] Merkium free LLM API: 3 Charon/Neptune models, 30 requests a minute, no card",
+  "highlight": "Free use covers only the Charon and Neptune families, 3 model IDs in total (charon-1.2, charon-1.2-rp and neptune-1.1), with no card and 30 requests a minute per key; Ceres is paid and Proximus Preview is currently paused.",
   "regions": "[Global] Sign up with an email, no card needed; the site lists no country restriction",
-  "value": "Free API (7 models at $0 permanently, no daily cap)",
-  "content": "ganymede-1.1 (780B MoE with 20B active, 1M context, 16,384 output, tool calling and streaming) plus pluto-1.2-flash and pro, pluto-1.1-flash and pro, and ceres-1.0 and pro are all free permanently; the site states this is not a trial, never expires and needs no credit card. The API is OpenAI-compatible at https://chat.merkium.nl/api/v1 and keys are free in the Console at chat.merkium.nl. Each key is limited to 30 requests a minute, enforced as one request every two seconds, with a 429 and Retry-After when exceeded, and no daily cap is published. The other six models publish output limits of 900 to 4,096 tokens but no context window. The provider says future models may be paid while these seven stay free, and that conversations are not used for training.",
-  "conditions": "Register with an email and create a free key in the Console; no card. Each key allows 30 requests a minute with at least two seconds between requests, and over-limit calls return 429. No daily cap is published. Only ganymede-1.1 publishes a 1M context and 16K output; the other models publish no context window. Future models may charge.",
+  "value": "Free API (3 model IDs, 30 requests a minute per key)",
+  "content": "Merkium offers a free LLM API limited to the Charon and Neptune families, 3 model IDs in total: charon-1.2, charon-1.2-rp and neptune-1.1. It needs no card and allows 30 requests a minute per key. Ceres is paid, and Proximus Preview is currently paused.",
+  "conditions": "Register with an email and create a free key in the Console; no card. Free use covers only charon-1.2, charon-1.2-rp and neptune-1.1, 3 model IDs in total, at 30 requests a minute per key. Ceres is paid, and Proximus Preview is currently paused, so do not plan around it being available.",
   "steps": [
    "Register at the offer page and sign in",
    "Open the API tab of the Console, create a key and store it in an environment variable",
-   "Point an OpenAI-compatible client's base_url at https://chat.merkium.nl/api/v1",
-   "Send a test request to ganymede-1.1 and space scripted calls two seconds apart to avoid 429"
+   "Integrate per the official docs, choosing only charon-1.2, charon-1.2-rp or neptune-1.1",
+   "Rate-limit scripts to 30 requests a minute per key to avoid over-limit errors"
   ],
-  "risk": "A Dutch personal project (Afonso Faro, not yet a company) with no SLA and no paid fallback, suitable for tests but not production; apart from ganymede-1.1 no context window is published; the 30-a-minute cap needs its own queue, so no concurrency.",
-  "source": "Merkium official pricing docs (read 2026-11-23: 7 models free permanently, no card, 30 requests a minute / one every two seconds, base_url) + rate-limit and model docs (only ganymede-1.1 publishes a 1M context and 16,384 output) + Ganymede 1.1 system card and privacy policy (no training, one-person project) + live GET /api/v1/models returning 401 invalid_api_key (endpoint up, key required, 2026-11-23)"
+  "risk": "Free use is limited to the Charon and Neptune families, 3 model IDs in total, while Ceres is paid and Proximus Preview is currently paused; the official page notes it was last verified on 2026-10-20, so models and limits may have changed and should be rechecked on the official page before integrating.",
+  "source": "Merkium official pricing docs (the official page notes it was last verified on 2026-10-20); corrected on 2026-12-29 to the verified free models charon-1.2, charon-1.2-rp and neptune-1.1, with Ceres paid and Proximus Preview currently paused"
  },
  "visible-us-free-trial-15d": {
   "title": "[US] Visible Free Trial: 15-Day eSIM, No Credit Card",
@@ -6800,20 +6792,20 @@
   "source": "WeChat official documentation for the Mini Program Growth Plan (read 24 November 2026: second phase 1 July to 31 December, 1 billion tokens plus 100,000 images, valid six months, one entry each, six months of Personal edition or a CNY 120 voucher) + CloudBase billing documentation (development-stage free environment until 31 December 2026) + IT Home and Mozhenzhen reports (hy4 and deepseek-v4.1-flash coverage, AI_CHANNEL_NOT_ALLOWED outside allowed environments)"
  },
  "one-ai-api-key-free-10usd": {
-  "title": "[Global] One AI API Key: $10 sign-up credit and a free lane of 100 requests / 5M tokens a day",
-  "highlight": "Sign in with Google, no card, and get $10 of credit plus one gateway key that speaks both OpenAI and Anthropic protocols. Six free model ids share 100 requests and 5 million tokens a day, resetting at 00:00 UTC.",
+  "title": "[Global] One AI API Key: $10 sign-up credit, free browser apps at 1,000 requests / 30M tokens a day",
+  "highlight": "The $10 sign-up credit is still available. The free allowance of 1,000 requests and 30 million tokens a day applies only to the browser apps Chat, Code and Uncensored Chat, shared across the three (Uncensored Chat is additionally capped at 33 requests a day) and resetting at 00:00 UTC. The API is not in the free lane: Verified Go costs $5 a month for 500 credits and 20 million tokens a day.",
   "regions": "[Global] Sign in with an email or Google account, no card needed; the site lists no country restriction",
-  "value": "$10 sign-up credit + 5M tokens a day",
-  "content": "Signing up gives $10 of credit and one gateway key. The endpoint speaks both OpenAI and Anthropic formats, using https://api.oneaiapikey.com/v1 and the bare domain respectively. The free lane is shared by six model ids with a :free suffix: 100 requests and 5 million tokens a day, resetting at 05:30 IST (00:00 UTC). The $10 is spent first at each model's discounted rate, and the six that bill $0 per token keep working after it runs out; when a model is busy, requests fall back to Qwen3.8 Max, Claude Sonnet 5.5 or Opus 5.5. The site lists 30 models and also sells a flat $25 a month unlimited single-model plan, with setup guides for Claude Code, Codex CLI, Cursor, Cline and Aider.",
-  "conditions": "Register with Google or an email, no card. Each account gets 100 requests and 5 million tokens a day shared across the six ids. Keys can carry spend caps, model allow-lists and expiry. Your client must accept a custom base URL.",
+  "value": "$10 sign-up credit + free browser apps at 1,000 requests / 30M tokens a day",
+  "content": "Signing up still gives $10 of credit. The free daily allowance is 1,000 requests and 30 million tokens, but only inside the browser apps Chat, Code and Uncensored Chat, shared across the three, with Uncensored Chat additionally limited to 33 requests a day; it resets at 00:00 UTC. The API is not part of the free lane: API access runs through Verified Go at $5 a month, which includes 500 credits and 20 million tokens a day.",
+  "conditions": "Sign-up grants $10 of credit. The free 1,000 requests and 30 million tokens a day apply only to the browser apps Chat, Code and Uncensored Chat, shared across the three, with Uncensored Chat additionally capped at 33 requests a day, resetting at 00:00 UTC. API use is not in the free lane and requires Verified Go at $5 a month, with 500 credits and 20 million tokens a day.",
   "steps": [
-   "Open the offer link and sign in with Google or an email",
-   "Copy the gateway API key from the console",
-   "Point your client's base URL at https://api.oneaiapikey.com/v1 (the bare domain for Anthropic format)",
-   "Send a test request to a model id with the :free suffix and check the usage page"
+   "Open the offer link and register, then confirm the $10 sign-up credit landed",
+   "Use the free allowance inside the browser apps Chat, Code or Uncensored Chat (1,000 requests and 30M tokens a day shared across the three, Uncensored Chat additionally capped at 33 a day)",
+   "The allowance resets at 00:00 UTC for the next day",
+   "For API use, subscribe to Verified Go ($5 a month, 500 credits and 20M tokens a day) rather than expecting a free API"
   ],
-  "risk": "A third-party gateway, not an official Anthropic, OpenAI or Google channel, so it may stop or change terms; requests pass through its servers, so send no sensitive data or upstream keys; model names do not map to backends; the free pool is shared and peaks queue or fall back.",
-  "source": "One AI API Key homepage (read 24 November 2026: $10 sign-up credit, six free ids sharing 100 requests and 5M tokens a day, 00:00 UTC reset, dual-protocol base URLs, $25 unlimited single-model plan, 30 models) + free models page /models/free"
+  "risk": "A third-party service, not an official channel, so it may stop or change terms; the free allowance covers the browser apps only, so do not plan on free API use; requests pass through its servers, so send no sensitive data or upstream keys; the free pool is shared and peaks may queue or degrade.",
+  "source": "One AI API Key official site (rechecked 29 December 2026: $10 sign-up credit still available; 1,000 requests and 30M tokens a day only in the free browser apps Chat, Code and Uncensored Chat shared, Uncensored Chat additionally capped at 33 a day, resetting at 00:00 UTC; API not in the free lane, Verified Go $5 a month with 500 credits and 20M tokens a day)"
  },
  "autoclip-open-source-video-clipping": {
   "title": "[Global] AutoClip open-source AI editor: long videos into shorts in one click, free under MIT (cloud models billed per use)",
@@ -7020,12 +7012,12 @@
   "source": "Mistral AI announcement on X (23-24 November 2026, no more capped drops, code MISTRALVIBE) + aifree.dev and aipromonow coverage (Pro benefits, about EUR 280 of usage, 14-day withdrawal period) + Linux.do claim reports (three accounts per card, no stacking with LECHONK) + several X posts the same day + visitor submission email (24 November 2026, 09:02)"
  },
  "videodb-20-free-credits": {
-  "title": "[Global] VideoDB: $20 of free credits without a card, edit video straight from the Claude or ChatGPT plugin",
-  "highlight": "The vendor states new accounts get $20 of credits with no card; added as a Claude or ChatGPT plugin or an MCP server, the agent finds the moment, cuts the clip and returns a playable link",
+  "title": "[Global] VideoDB: $10 of free credits without a card, edit video straight from the Claude or ChatGPT plugin",
+  "highlight": "New accounts get $10 of free credits with no card; added as a Claude or ChatGPT plugin or an MCP server, the agent finds the moment, cuts the clip and returns a playable link",
   "regions": "[Global] Sign up on the website with no regional limit; the plugins need a working Claude or ChatGPT account",
-  "value": "$20 of free credits",
-  "content": "VideoDB treats video as a queryable database: upload a file or paste a link and the AI agent finds moments, edits them and returns a playable link. The official agents and pricing pages state that new accounts get $20 of credits with no credit card, connected either as a Claude or ChatGPT plugin from the plugin directory (added and authorised once) or as the MCP server at https://mcp.videodb.io/mcp, which also works in Claude Code and Cursor. Credits burn by usage: uploads $0.09 per GB, transcoding $0.004 a minute for SD and $0.009 for HD, transcription $0.01 a minute, search $1.50 per thousand queries, storage $0.03 per GB a month, while generation is the expensive part at $0.5 a second for video and $0.15 a minute for audio. The $20 covers roughly 200 minutes of HD transcoding plus a number of edits and searches, and generation drains it quickly.",
-  "conditions": "A VideoDB account is enough, with no card; the Claude or ChatGPT side needs the plugin added and authorised once; the $20 is a one-off allowance per account and usage after that is billed.",
+  "value": "$10 of free credits",
+  "content": "VideoDB treats video as a queryable database: upload a file or paste a link and the AI agent finds moments, edits them and returns a playable link. New accounts get $10 of free credits with no card (checked 29 December 2026), connected either as a Claude or ChatGPT plugin from the plugin directory (added and authorised once) or as the MCP server at https://mcp.videodb.io/mcp, which also works in Claude Code and Cursor. Credits burn by usage: uploads $0.09 per GB, transcoding $0.004 a minute for SD and $0.009 for HD, transcription $0.01 a minute, search $1.50 per thousand queries, storage $0.03 per GB a month, while generation is the expensive part at $0.5 a second for video and $0.15 a minute for audio, so generation drains the $10 quickly.",
+  "conditions": "A VideoDB account is enough, with no card; the Claude or ChatGPT side needs the plugin added and authorised once; the $10 is a one-off allowance per account and usage after that is billed.",
   "steps": [
    "Register at the offer page and take an API key from the offer page",
    "Add VideoDB from the plugin directory in Claude or ChatGPT and authorise it, or point an MCP client at mcp.videodb.io/mcp",
@@ -7033,8 +7025,8 @@
    "Watch usage in the console and stay away from video generation to keep the credits"
   ],
   "url": "https://videodb.io/agents",
-  "risk": "The $20 is one-off and burns by usage, and generation at $0.5 a second empties it fast; the vendor makes no promise that the allowance stays; media sits in its cloud (or your own bucket) so confirm before deleting; the plugin authorisation reads your Claude or ChatGPT account details.",
-  "source": "VideoDB official agents and pricing pages (verified 24 November 2026: $20 of credits, no card, plugin and MCP access, full rate card) + official video-db/skills repository + visitor submission email (24 November 2026, 09:03)"
+  "risk": "The $10 is one-off and burns by usage, and generation at $0.5 a second empties it fast; the vendor makes no promise that the allowance stays; media sits in its cloud (or your own bucket) so confirm before deleting; the plugin authorisation reads your Claude or ChatGPT account details.",
+  "source": "VideoDB official pages checked 29 December 2026: $10 of free credits for new accounts, no card; plugin and MCP access and per-use rates from the official agents and pricing pages as checked earlier on 24 November 2026"
  },
  "rev-ai-5h-free-credits": {
   "title": "[Global] Rev AI: new accounts get credits worth 5 hours of transcription across every product, no card",
@@ -7105,35 +7097,33 @@
  },
  "contabo-black-friday-2026": {
   "title": "[Global]Contabo Black Friday: €7.20/mo, locked 24mo",
-  "highlight": "The new Performance entry plan gives 2 AMD EPYC vCPU, 4GB RAM, 75GB NVMe, a 300Mbit port and unlimited traffic for €7.20 a month averaged over a 24-month term (€9.00 before), with Core VPS from €4.40 and Max Performance VDS from €43.20",
-  "regions": "[Global] EU locations are free; some, such as the UK, add a monthly surcharge (Plus 2 in the UK is €2.54 more)",
-  "value": "€43.20 saved over 24 months (20% off, price locked for two years)",
-  "content": "This year's headline plan is Cloud VPS Plus 2: 2 AMD EPYC vCPU, 4GB RAM, 75GB NVMe, a 300Mbit/s port and unlimited traffic subject to a fair usage policy. A 24-month term averages €7.20 a month excluding VAT (€8.71 with 21% VAT) against a €9.00 list price, saving €43.20 and locking that price for two years; 12 months is €7.65 a month (15% off) and 1, 3 or 6 month terms get no discount. Core VPS starts at €4.40 a month on 24 months (4 vCPU, 8GB, 100GB SSD, 200Mbit) and Max Performance VDS at €43.20 (6 dedicated cores, 24GB, 180GB NVMe). Every KVM instance includes one static IPv4 plus a /64 IPv6, root SSH with key injection, a free network-level firewall that drops all inbound traffic until you open ports (any port from 0 to 65535), 30-day snapshots, a VNC console and DDoS protection; Windows is an add-on licence. New monthly contracts for Cloud VPS 4 carry a one-time setup fee.",
-  "conditions": "The discount requires the 24-month term, paid up front; prices exclude VAT, EU locations are free and others add a surcharge; outbound traffic falls under a fair usage policy and disruptive usage can be throttled; the minimum renewal term equals the first term, and post-paid contracts need four weeks' notice.",
+  "highlight": "Ended: checked 29 December 2026, Contabo's official Black Friday page now shows \"Black Friday Deals Coming Soon\", with no Cloud VPS Plus 2 and no €9 price on it; the original offer was Plus 2 (2 EPYC cores, 4GB, 75GB NVMe) at €7.20 a month on a 24-month term",
+  "regions": "[Global] During the offer EU locations were free; some, such as the UK, added a monthly surcharge",
+  "value": "Ended (was €43.20 saved over 24 months)",
+  "content": "This Black Friday offer has ended: checked on 29 December 2026, Contabo's official Black Friday page now shows \"Black Friday Deals Coming Soon\", and the page no longer lists Cloud VPS Plus 2 or a €9 price. During the offer, the headline plan was Cloud VPS Plus 2: 2 AMD EPYC vCPU, 4GB RAM, 75GB NVMe, a 300Mbit/s port and unlimited traffic subject to a fair usage policy, at €7.20 a month averaged over a 24-month term excluding VAT against a €9.00 list price. Core VPS started at €4.40 a month on 24 months and Max Performance VDS at €43.20. Every KVM instance included one static IPv4 plus a /64 IPv6, root SSH with key injection, a free network-level firewall that drops all inbound traffic until you open ports, 30-day snapshots, a VNC console and DDoS protection; Windows was an add-on licence.",
+  "conditions": "The offer has ended; the original terms were: the discount required the 24-month term, paid up front; prices excluded VAT, EU locations were free and others added a surcharge; outbound traffic fell under a fair usage policy and disruptive usage could be throttled; the minimum renewal term equalled the first term, and post-paid contracts needed four weeks' notice.",
   "steps": [
-   "Open the offer link and look at the 24-month price for Cloud VPS Plus 2",
-   "On the order page pick a location (EU is free, the UK and others cost more) and the 24-month term, then check the tax-inclusive total",
-   "Log in over SSH as root with the emailed password, or reinstall with your own SSH key",
-   "Open the ports you need in the control panel firewall, which drops all inbound traffic by default"
+   "The offer has ended, so there is nothing to order; the official Black Friday page now shows \"Black Friday Deals Coming Soon\""
   ],
-  "risk": "The low price is a two-year prepayment, about €172.80 in total for Plus 2; shared vCPU cores mean noisy neighbours and route quality you should test yourself, so keep latency-sensitive production databases elsewhere; unlimited outbound traffic is subject to fair use; non-EU locations and taxes add cost; prepaid terms are not refunded on cancellation.",
-  "source": "Contabo official Black Friday and VPS pages (read 24 November 2026: €7.20 on 24 months, Core from €4.40, VDS from €43.20, UK location +€2.54) + official docs.contabo.com (1 IPv4 and /64 IPv6, root SSH, firewall ports, snapshots) + NodeSeek thread (23 November 2026)"
+  "risk": "The offer has ended, so do not order expecting the old prices; the official Black Friday page now shows \"Black Friday Deals Coming Soon\" with no Cloud VPS Plus 2 and no €9 price. The original deal meant a two-year prepayment (about €172.80 in total for Plus 2), shared vCPU cores with noisy neighbours, unlimited outbound traffic subject to fair use, and no refund on prepaid terms cancelled early.",
+  "source": "Contabo official Black Friday page checked 29 December 2026: it now shows \"Black Friday Deals Coming Soon\" with no Cloud VPS Plus 2 and no €9 price, so the Black Friday offer has ended; original prices and specs from the official Black Friday and VPS pages as read earlier on 24 November 2026"
  },
  "westpac-altitude-qantas-black-90k": {
-  "title": "[Australia]Westpac Altitude: 90,000 Qantas points",
-  "highlight": "Spend A$9,000 on eligible purchases within 90 days of approval for 90,000 Qantas points and 50 status credits; another A$9,000 in year two adds 60,000 points; the annual fee is A$295 plus a A$155 Qantas Rewards fee, or A$200 in year one for existing Westpac customers",
+  "title": "[Australia] Westpac Qantas Black 150,000 points: Altitude card, +50 status credits",
+  "highlight": "New card, split over two years: spend A$9,000 or more within the first 90 days for 90,000 Qantas points and 50 status credits, then spend another A$9,000 or more within 90 days from the second-year anniversary for 60,000 more points, up to 150,000 points and 50 status credits in total; the annual fee is A$295 plus a A$155 Qantas Rewards fee, or A$200 in year one for existing Westpac customers",
   "regions": "[Australia] Australian or New Zealand citizens, permanent residents or holders of a visa valid for at least a year, with a fixed Australian address and A$75,000+ income",
-  "value": "90,000 Qantas points plus 50 status credits (about A$1,350), and 60,000 more points in year two",
-  "content": "New cardholders of Altitude Qantas Black earn 90,000 Qantas points and 50 status credits after A$9,000 of eligible spend within 90 days of approval, then a further 60,000 points after another A$9,000 in the first 90 days of the second membership year, for up to 150,000 points and 50 status credits across two years. The annual card fee is A$295 plus a A$155 Qantas Rewards programme fee; existing Westpac customers who sign in before applying pay A$200 in year one, and some customers invited by email get the first-year fee waived. Points accrue at 1.5 per A$1 on international spend, 0.8 on everyday categories (supermarkets, department stores, fuel, utilities) and 0.4 elsewhere, dropping to 0.25 above A$10,000 in a statement cycle. The card also includes two Qantas Club lounge invitations a year, travel insurance and concierge. At 1.5 Australian cents a point, 90,000 points are worth roughly A$1,350.",
-  "conditions": "The sign-up bonus requires no Westpac credit card in the past 24 months; applicants must be 18 or over, live at a fixed Australian address, have a verifiable Australian taxable income of at least A$75,000 and a minimum A$6,000 credit limit; citizenship, permanent residency or a visa valid for at least a year is required, along with a credit check.",
+  "value": "Up to 150,000 Qantas points plus 50 status credits, split over two years",
+  "content": "New cardholders of Altitude Qantas Black can earn up to 150,000 Qantas points and 50 status credits, split over two years: 90,000 points and 50 status credits after A$9,000 or more of eligible spend within the first 90 days, then a further 60,000 points after another A$9,000 or more within 90 days from the second-year anniversary. Only new cardholders qualify, and holding a related Altitude card within the past 24 months makes you ineligible; no application deadline is listed. The annual card fee is A$295 plus a A$155 Qantas Rewards programme fee; existing Westpac customers who sign in before applying pay A$200 in year one, and some customers invited by email get the first-year fee waived. Points accrue at 1.5 per A$1 on international spend, 0.8 on everyday categories (supermarkets, department stores, fuel, utilities) and 0.4 elsewhere, dropping to 0.25 above A$10,000 in a statement cycle. The card also includes two Qantas Club lounge invitations a year, travel insurance and concierge.",
+  "conditions": "New cardholders only: holding a related Altitude card within the past 24 months makes you ineligible; A$9,000 or more of eligible spend within the first 90 days earns 90,000 points and 50 status credits, and another A$9,000 or more within 90 days from the second-year anniversary earns 60,000 points; applicants must be 18 or over, live at a fixed Australian address, have a verifiable Australian taxable income of at least A$75,000 and a minimum A$6,000 credit limit; citizenship, permanent residency or a visa valid for at least a year is required, along with a credit check.",
   "steps": [
-   "Check that you have held no Westpac credit card in the past 24 months and that you have a Qantas Frequent Flyer number",
+   "Check that you have not held a related Altitude card within the past 24 months (new cardholders only) and that you have a Qantas Frequent Flyer number",
    "Apply from the Westpac Altitude Qantas Black page, signing in first as an existing customer to see the A$200 or waived first-year fee",
-   "Put A$9,000 of eligible spend on the card within 90 days of approval, then another A$9,000 in the same window of year two for 60,000 points",
-   "Use the two Qantas Club invitations and, if you do not want to keep the card, downgrade or close it before the second annual fee"
+   "Spend A$9,000 or more on eligible purchases within the first 90 days for 90,000 points and 50 status credits",
+   "Spend another A$9,000 or more within 90 days from the second-year anniversary for 60,000 points (up to 150,000 points over two years)",
+   "Use the two Qantas Club invitations and, if you do not want to keep the card, plan downgrading or closing in advance"
   ],
-  "risk": "A credit card application leaves a hard enquiry that affects later credit and mortgage approvals; A$9,000 in 90 days is a hard threshold and missing it wastes the A$450 in fees; the waived first-year fee is a targeted invitation, not a public offer; point value assumes 1.5 Australian cents each and depends on Classic Reward availability; status credits cannot be transferred and do not count towards loyalty bonuses; foreign transactions cost 3%.",
-  "source": "Westpac official Altitude Qantas Black page (read 24 November 2026: 90,000 points and 50 status credits for A$9,000 in 90 days, 60,000 points in year two, A$295 fee, A$200 for existing customers, A$155 Qantas Rewards fee, A$75,000 income floor) + Qantas newsroom release + OzBargain post (24 November 2026, 12:40, targeted fee waiver)"
+  "risk": "A credit card application leaves a hard enquiry that affects later credit and mortgage approvals; A$9,000 in 90 days in each of the two years is a hard threshold and missing it wastes the fees (A$295 annual fee plus A$155 Qantas Rewards fee); holding a related Altitude card within the past 24 months makes you ineligible; the waived first-year fee is a targeted invitation, not a public offer; point value depends on Classic Reward availability; status credits cannot be transferred and do not count towards loyalty bonuses; foreign transactions cost 3%; no application deadline is listed, so check the official page.",
+  "source": "Westpac official Altitude Qantas Black page (rechecked 29 December 2026: up to 150,000 Qantas points and 50 status credits split over two years, 90,000 points and 50 status credits for A$9,000 or more in the first 90 days, 60,000 points for another A$9,000 or more within 90 days from the second-year anniversary; new cardholders only, holding a related Altitude card within 24 months is ineligible; no application deadline; A$295 fee, A$200 for existing customers, A$155 Qantas Rewards fee, A$75,000 income floor)"
  },
  "perch-ai-starter-free-20-monthly": {
   "title": "[Global]Perch AI Starter: $20 of free usage a month",
@@ -7331,19 +7321,19 @@
   "source": "Oracle Cloud Free Tier official page and FAQ (read 24 November 2026: US$300 for 30 days, Always Free alongside it, card rules, one account per person, 30-day idle rule)"
  },
  "aicomics-300-signup-credits": {
-  "title": "[Global] AIComics gives new accounts 300 credits (AI comic maker, on sign-up)",
-  "highlight": "The official forum says sign-up credit dropped from 500 to 300 credits on 19 November, and the invite reward became a 250-credit top-up coupon",
+  "title": "[Global] AIComics gives new accounts 200 credits (AI comic maker, on sign-up)",
+  "highlight": "New accounts receive 200 credits on sign-up to create and edit comics; the invite reward is a 250-credit top-up coupon",
   "regions": "[Global] Any new account; runs in the browser",
-  "value": "300 credits on sign-up (was 500)",
-  "content": "In an official forum post on 19 November 2026, AIComics said new accounts now receive 300 free credits at sign-up, down from 500, usable straight away to create and edit comics. The same post changed the invite reward from 250 credits to a 250-credit top-up coupon: you redeem a friend's code once when buying any credit pack, and the extra 250 credits land after payment, which ties the free part to a purchase. The post gives no expiry for the credits, no cost per comic and no end date for the offer; existing accounts keep the credits they already had.",
-  "conditions": "Register a new AIComics account, with no card needed. The invite reward now only pays out when you buy a credit pack.",
+  "value": "200 credits on sign-up",
+  "content": "New AIComics accounts receive 200 free credits at sign-up, usable straight away to create and edit comics. The invite reward is a 250-credit top-up coupon: you redeem a friend's code once when buying any credit pack, and the extra 250 credits land after payment, which ties that part to a purchase. No expiry for the credits, cost per comic or end date for the offer is published.",
+  "conditions": "Register a new AIComics account to receive 200 credits, with no card needed. The invite reward is a top-up coupon that only pays out when you buy a credit pack.",
   "steps": [
    "Register at the offer page with an email",
-   "Check the balance shows 300 credits",
+   "Check the balance shows 200 credits",
    "Start a short comic project to see how fast credits go before buying a pack"
   ],
-  "risk": "No published expiry or per-generation cost, so how many comics 300 credits covers is unknown; the allowance has already been cut once and may shrink again; the invite reward now needs a purchase; whether failed generations refund credits is unstated.",
-  "source": "AIComics official forum post of 19 November 2026 (sign-up credit 500 to 300, invite reward becomes a 250-credit top-up coupon) and the sign-up page checked on 24 November 2026"
+  "risk": "No published expiry or per-generation cost, so how many comics 200 credits covers is unknown; the allowance may change; the invite reward needs a purchase; whether failed generations refund credits is unstated.",
+  "source": "Checked 2026-12-29: new accounts receive 200 credits on sign-up; AIComics official forum and sign-up page"
  },
  "grubhub-plus-free-year-2026": {
   "title": "[US] Grubhub+ free for a year: $0 delivery fees ($90 value, ends 12/7)",
@@ -8342,21 +8332,21 @@
   "source": "TopCashback US ExpressVPN merchant page (read 2026-11-26: 130%, new customers on any 2-year, 12, 6 or 1-month plan, add-ons excluded, outside codes void cash back, empty cart required, missing claims only after 95 days, boost countdown about 19 hours left) + ExpressVPN order page (read 2026-11-26: 2 years plus 4 months at $78.12 Basic, $111.72 Advanced, $195.72 Pro, renewal prices, holiday.com eSIM terms) + US Daily Rewards update of 2026-11-25 (method for the 121% calculation)"
  },
  "surfshark-rakuten-100-cashback": {
-  "title": "[US] Surfshark at 100% cash back on Rakuten: two-year One at $67.23 returns the whole price, so 27 months are free",
-  "highlight": "Black Friday puts two years (27 months upfront) at $67.23 for both Starter and One, and $107.73 for One+; Rakuten's rate for new customers jumps from the usual 20% to 100%, returning all $67.23, and spending $50 within 90 days earns its $50 sign-up bonus too",
+  "title": "[US] Surfshark at Rakuten: now 97% cash back, rate moves a lot",
+  "highlight": "Checked 29 December 2026, Rakuten now shows 97% cash back for Surfshark, but the rate moves a lot so the page on the day prevails; the previously recorded two-year One price of $67.23 could not be verified this time, so plan prices are whatever the Surfshark checkout page shows (at that old price, 97% would be about $65 back)",
   "regions": "[US] Order through Rakuten's US site; new customers' first purchase only, cashback calculated before tax",
-  "value": "About $67 cash back (all of the $67.23 two-year One)",
-  "content": "Surfshark's Black Friday price is $67.23 for two years, 27 months upfront, on both Starter and One (about $2.49 a month), and $107.73 for One+; the site counts down to roughly 30 November. Rakuten has lifted Surfshark from its usual 20% to 100% (merchant page read 2026-11-26): all $67.23 comes back, so 27 months cost nothing. One costs the same as Starter and adds antivirus, breach monitoring and private search, so take One. Cashback is for a new customer's first purchase, once per member, excludes renewals, extensions and free trials, posts automatically the next day and is paid on Rakuten's quarterly cycle. The 30-day refund still applies, but a refunded order loses the cashback.",
-  "conditions": "A US Rakuten account is needed; start from Rakuten's Surfshark page with Shop Now; new Surfshark customers' first purchase only, once per Rakuten member; no coupon codes outside Rakuten and no free trial; cashback is on the pre-tax price and pays out quarterly once the merchant confirms.",
+  "value": "97% cash back (checked 29 December 2026)",
+  "content": "Checked on 29 December 2026, Rakuten shows 97% cash back for Surfshark, but the rate moves a lot, so the Rakuten page on the day you order is what counts. The previously recorded plan prices (two years, 27 months upfront, at $67.23 for Starter and One and $107.73 for One+) could not be verified in this check, so the price that counts is the one on the Surfshark checkout page; at the old $67.23 price, 97% would return about $65. Cashback is for a new customer's first purchase, once per member, excludes renewals, extensions and free trials, and is paid on Rakuten's quarterly cycle once the merchant confirms. A refunded order loses the cashback.",
+  "conditions": "A US Rakuten account is needed; start from Rakuten's Surfshark page with Shop Now. New Surfshark customers' first purchase only, once per Rakuten member; no coupon codes outside Rakuten and no free trial; cashback is on the pre-tax price and pays out quarterly once the merchant confirms. The rate moves a lot, so the Rakuten page on the day prevails, and plan prices are as shown on the Surfshark checkout page.",
   "steps": [
-   "Register or sign in to Rakuten US, search for Surfshark and click Shop Now",
-   "Choose One on the two-year plan (27 months upfront) and check the total is $67.23",
+   "Register or sign in to Rakuten US, search for Surfshark, confirm the rate shown that day, then click Shop Now",
+   "Choose a plan on the official site and check the total on the checkout page; do not rely on the old $67.23",
    "Do not use coupon codes outside Rakuten and do not pick a free trial",
-   "Check the next day that the cash back posted in your Rakuten account and collect it quarterly",
+   "Check that the cash back posted in your Rakuten account and collect it quarterly",
    "Turn off auto-renewal in Surfshark if you do not want the full-price renewal"
   ],
-  "risk": "100% is a limited-time boost with no published end date, so it can drop back at any moment; a refund or declined payment voids the cashback; a US Rakuten account and a payout method (Big Fat Check or PayPal) are needed, and payment is quarterly; the plan renews at full price after 27 months unless you cancel; purchases through resellers or combined with a free trial do not qualify.",
-  "source": "Rakuten Surfshark merchant page (read 2026-11-26: 100% cash back, was 20%; special terms: new surfshark customers on first purchase, one per member, no subscription extensions, no free-trial combinations, cash back added the next day) + US Daily Rewards update of 2026-11-25 ($67.23 for two-year Starter and One, $107.73 One+, site countdown around 30 November, $50 sign-up bonus needs $50 spent within 90 days) + Surfshark Black Friday page (read 2026-11-26: countdown, One includes antivirus and breach monitoring)"
+  "risk": "97% is the rate checked on 29 December 2026; it moves a lot and can change at any time, so check the Rakuten page on the day before ordering. Plan prices could not be verified this time, so do not budget around the old $67.23. A refund or declined payment voids the cashback. A US Rakuten account and a payout method (Big Fat Check or PayPal) are needed, and payment is quarterly. The plan renews at full price unless you cancel. Purchases through resellers or combined with a free trial do not qualify.",
+  "source": "Rakuten Surfshark merchant page checked 29 December 2026: now 97% cash back, rate moves a lot, page on the day prevails; plan prices could not be verified, and the previously recorded two-year Starter and One $67.23 and One+ $107.73 were not verified in this check, so the Surfshark checkout page prevails; new-customer first-purchase terms from the earlier merchant page record of 26 November 2026"
  },
  "hsbc-us-premier-3000": {
   "title": "[US] HSBC Premier checking: up to $3,000 for new clients — $1,000 on $50k (open by 12/31, hold 3 full months)",
@@ -8577,20 +8567,20 @@
   "source": "Hapitas offer page (read 2026-11-27: 6,500 points, headline boosted until 30 Nov, condition is eSIM activation plus a top-up within 3 days, code HAPITAS1GB required) + PointNavi (2026-11-26: 6,500 points) + Lecter Lab (2026-11-20: 330 yen cheapest top-up, about 90 days validation, rejection rules)"
  },
  "visible-plus-pro-annual-225": {
-  "title": "[US] Visible+ Pro annual at USD 225 (was 450): code BLACKFRIDAY locks the price for 3 years",
-  "highlight": "Visible on Verizon: the Visible+ Pro annual plan normally costs 450 dollars, but code BLACKFRIDAY at checkout brings the first year to 225, with years two and three renewing at the same 225 automatically; unlimited premium data, 15Mbps hotspot, 4K video, 24 Global Pass days a year and an included smartwatch line",
-  "regions": "[US] New US customers only, with a US address and an unlocked phone",
-  "value": "225 dollars saved a year, 675 over three years",
-  "content": "The Visible+ Pro annual plan normally costs 450 dollars a year; enter BLACKFRIDAY at checkout in this Black Friday promotion to pay 225 for the first year (about 18.75 a month), with years two and three renewing at the same rate as long as the plan is unchanged and service is not interrupted. The plan includes unlimited premium data on Verizon 5G and 4G LTE without prioritisation slowdowns, hotspot capped at 15Mbps, video up to 4K on 5G Ultra Wideband, unlimited talk and text to Mexico and Canada plus roaming there, 500 monthly minutes to more than 85 countries, unlimited texting to more than 200, 24 Global Pass days a year across 140 countries (speed drops to 3G after 2GB a day), an included smartwatch line and 15 dollars a month off Home Internet. A parallel monthly code HOLIDAYHACK takes 6 dollars a month off (Visible 25 to 19 for 12 months, Visible+ 35 to 29 for 36 months, Visible+ Pro 45 to 39 for 60 months) and does not apply to annual plans.",
-  "conditions": "New customers only; annual plans cannot use HOLIDAYHACK; paid up front with no refund after activation; downgrading or cancelling ends the discount; the annual price includes taxes and fees; ordering or activating from outside the US is often blocked by fraud checks.",
+  "title": "[US] Visible+ Pro annual first year at USD 225 (was 450): new-member code SAVEHALF",
+  "highlight": "Visible on Verizon: new members entering SAVEHALF at checkout pay 225 dollars for the first year of the Visible+ Pro annual plan (was 450, taxes and fees included), for one year only; unlimited premium data, 15Mbps hotspot, 4K video, 24 Global Pass days a year and an included smartwatch line",
+  "regions": "[US] New US members only, with a US address and an unlocked phone",
+  "value": "Save 225 dollars in the first year (450 to 225, one year only)",
+  "content": "New members can enter SAVEHALF at checkout to pay 225 dollars for the first year of the Visible+ Pro annual plan, down from 450 dollars including taxes and fees (about 18.75 a month). The discount covers one year only and does not lock the renewal price. The plan includes unlimited premium data on Verizon 5G and 4G LTE without prioritisation slowdowns, hotspot capped at 15Mbps, video up to 4K on 5G Ultra Wideband, unlimited talk and text to Mexico and Canada plus roaming there, 500 monthly minutes to more than 85 countries, unlimited texting to more than 200, 24 Global Pass days a year across 140 countries (speed drops to 3G after 2GB a day), an included smartwatch line and 15 dollars a month off Home Internet. No end date could be verified, so check the checkout page for current availability and price.",
+  "conditions": "New members only; enter SAVEHALF at checkout for the Visible+ Pro annual plan at 225 dollars in the first year (was 450 including taxes and fees), for one year only with no locked price for later years; paid up front with no refund after activation; downgrading or cancelling ends the discount; ordering or activating from outside the US is often blocked by fraud checks.",
   "steps": [
-   "Open the offer link and choose the Visible+ Pro annual plan",
-   "Enter BLACKFRIDAY at checkout and confirm the price drops from 450 to 225 dollars",
-   "Activate service with an eSIM or a physical SIM",
-   "Keep the same plan at renewal to stay at 225 dollars in years two and three"
+   "Open the offer link and choose the Visible+ Pro annual plan as a new member",
+   "Enter SAVEHALF at checkout and confirm the price drops from 450 to 225 dollars including taxes and fees, first year only",
+   "Check the final price and terms on the checkout page before paying (no end date could be verified, so the checkout page governs)",
+   "Activate service with an eSIM or a physical SIM"
   ],
-  "risk": "No published end date, so the offer can end at any time; the annual payment is not refundable; switching plans or letting service lapse forfeits the discount; orders and activations outside the US are frequently blocked; Global Pass slows to 3G after 2GB a day rather than being unlimited high speed.",
-  "source": "Visible annual plans page (read 2026-11-27: 450 to 225 dollars, code BLACKFRIDAY, years two and three at the same rate, HOLIDAYHACK excluded on annual plans) + visible.com/plans for the plan features + Yuntianming AI Navigation carrier briefing, issue 4 (2026-11-24)",
+  "risk": "No end date could be verified, so none is stated here: availability, final price and terms are whatever the checkout page shows; the discount covers one year only and renewal is not guaranteed at 225 dollars; the annual payment is not refundable; switching plans or letting service lapse forfeits the discount; orders and activations outside the US are frequently blocked; Global Pass slows to 3G after 2GB a day rather than being unlimited high speed.",
+  "source": "Visible annual plans page visible.com/plans/annual (rechecked 29 December 2026: new-member code SAVEHALF, Visible+ Pro annual at 225 dollars, was 450 including taxes and fees, one year only; no end date could be verified, checkout page governs) + visible.com/plans for plan features",
   "cn_usable": false
  },
  "giffgaff-200gb-12-18m-bf": {
@@ -9504,21 +9494,21 @@
   "source": "Openference official \"Free AI API\" page (re-read 2026-12-02: three free models — GLM-5.3-Flash-Free 1.0M, vision, tool calling, free through Dec 4; DeepSeek-V4.1-Flash-1017-Free 1.0M, vision, tool calling, free through Dec 31; Inkling-2-Mini-Uncensored-Free 192K, no vision, tool calling, free through Dec 31, all UTC inclusive; a balance of at least $1 without a plan; streaming only) plus the official docs plans and models pages (same terms and the 402/400 error codes); the page listed only two models at the first check on 2026-11-28; re-read 2026-12-04: the last-free-day table still shows GLM-5.3-Flash-Free on 4 December 2026 and DeepSeek-V4.1-Flash-1017-Free and Inkling-2-Mini-Uncensored-Free on 31 December 2026, with Inkling now listed at 256K with vision"
  },
  "orkas-free-500-lifetime-credits": {
-  "title": "[Global]Orkas open-source local multi-agent app: 500 lifetime credits free, claimed by signing in to the desktop app (Claude Opus 5.5/GPT-6.2)",
-  "highlight": "An MIT-licensed, local-first multi-agent desktop app whose free plan grants 500 lifetime credits, credited only when you sign in inside the desktop app; it can drive Claude Opus 5.5, GPT-6.2 Sol and Kimi K3, or your own Claude Code/Codex agents, with data kept on your machine",
-  "regions": "[Global] macOS and Windows desktop; signing in on the web does not grant the credits",
-  "value": "500 lifetime credits (about 350 task chats / 76 images / 2,000 searches)",
-  "content": "Orkas is an MIT-licensed, local-first multi-agent desktop app for macOS and Windows that keeps data on the device by default. Its free plan includes 500 lifetime credits that do not reset, credited only after signing in inside the desktop app, not on the web. A Commander splits work and hands it to specialist agents, and it can drive local agents such as Claude Code, Codex, OpenCode, OpenClaw and Hermes, use Orkas built-in models (Claude Opus 5.5, GPT-6.2 Sol, Kimi K3) or your own API key. 500 credits cover roughly 70-350 task chats, 2,000 web searches, 76 images or 62 seconds of video, plus five shared projects (five members each) and 100MB of cloud storage.",
-  "conditions": "Download the macOS or Windows desktop app and sign in inside it (web sign-in grants nothing); the 500 credits are lifetime, not monthly, and are not refilled; built-in models spend credits while your own API key does not; free tier allows five shared projects of five members; there is no mobile app.",
+  "title": "[Global] Orkas 300 free welcome credits: open-source local multi-agent app (200 + 100)",
+  "highlight": "An MIT-licensed, local-first multi-agent desktop app whose free plan grants 300 welcome credits: 200 for registering and another 100 on your first sign-in inside the desktop app, once per account per device; it can drive Claude Opus 5.5, GPT-6.2 Sol and Kimi K3, or your own Claude Code/Codex agents, with data kept on your machine",
+  "regions": "[Global] macOS and Windows desktop; 200 credits for registering and 100 more on first desktop sign-in",
+  "value": "300 welcome credits (200 for registering + 100 for first desktop sign-in)",
+  "content": "Orkas is an MIT-licensed, local-first multi-agent desktop app for macOS and Windows that keeps data on the device by default. Its free plan includes 300 welcome credits: 200 for registering and another 100 on your first sign-in inside the desktop app, once per account per device. A Commander splits work and hands it to specialist agents, and it can drive local agents such as Claude Code, Codex, OpenCode, OpenClaw and Hermes, use Orkas built-in models (Claude Opus 5.5, GPT-6.2 Sol, Kimi K3) or your own API key. The free tier also includes five shared projects (five members each) and 100MB of cloud storage.",
+  "conditions": "Registering grants 200 welcome credits and your first sign-in inside the desktop app grants another 100, for 300 in total, once per account per device; built-in models spend credits while your own API key does not; free tier allows five shared projects of five members; there is no mobile app.",
   "steps": [
-   "Download the macOS or Windows desktop app from the offer page and install it",
-   "Sign in inside the desktop app, not only on the website, or the credits will not arrive",
-   "Check the credits page to confirm the 500 lifetime credits landed",
-   "Give the Commander a first task, or connect Claude Code/Codex and your own API key",
-   "Try the built-in models within the free allowance, then subscribe or keep using your own key"
+   "Register an Orkas account to claim 200 welcome credits",
+   "Download the macOS or Windows desktop app and install it",
+   "Sign in inside the desktop app for the first time to claim another 100 welcome credits (once per account per device)",
+   "Check the credits page to confirm 300 credits in total",
+   "Give the Commander a first task, or connect Claude Code/Codex and your own API key"
   ],
-  "risk": "The 500 points are lifetime, not monthly, and running out means a plan or your own key; built-in models deduct 60–120 points per million input tokens and 360–540 per million output, so heavy work drains them fast; the free tier has 100MB of storage and no multi-device sync; desktop only.",
-  "source": "Orkas official pricing page orkas.ai/pricing (read Nov 28, 2026: 500 bonus lifetime credits on the Free plan, claimed by signing in inside the desktop app, built-in Claude Opus 5.5/GPT-6.2 Sol/Kimi K3, MIT-licensed local-first, five projects x five members and 100MB storage) plus the that.promo listing (rechecked Nov 27, 2026: web sign-in grants no credits)"
+  "risk": "The 300 credits are welcome credits, not a monthly allowance, and running out means a plan or your own key; they are granted once per account per device, so re-registering or switching devices does not guarantee more; built-in models deduct 60-120 points per million input tokens and 360-540 per million output, so heavy work drains them fast; the free tier has 100MB of storage; desktop only.",
+  "source": "Orkas official pricing page orkas.ai/pricing (rechecked 29 December 2026: 300 welcome credits, 200 for registering plus 100 for first desktop sign-in, once per account per device; built-in Claude Opus 5.5/GPT-6.2 Sol/Kimi K3, MIT-licensed local-first, five projects x five members and 100MB storage)"
  },
  "modelbest-minicpm-v47-free-api": {
   "title": "[Global]ModelBest MiniCPM-V 4.7 vision APIs are free for a limited time: 1B and 35B-A3B at 0 credits, 256K context",
@@ -9638,21 +9628,21 @@
   "source": "White Circle Halo competition page (re-checked 27 Nov 2026: 1-10 Dec, applications close 30 Nov, $200k cash, $1.5M compute and API credits, 17 tracks, teams of 1-4, 18+, open-source submissions) + whitecircle/halo GitHub README (updated 24 Nov 2026) + Data Licensing News 26 Nov 2026 + that.promo verified 27 Nov 2026"
  },
  "surfshark-cashbackxl-100-nl": {
-  "title": "[NL]Surfshark 100% cashback via CashbackXL: 27-month Starter €53.73 fully returned",
-  "highlight": "CashbackXL's Dutch site lists up to 100% cashback on the offer page, paid on the order total excluding VAT, so the Black Friday 27-month Starter at €53.73 (One €61.83) comes straight back; new customers only, no cashback on renewals",
+  "title": "[NL] Surfshark via CashbackXL: now 60% cashback, new customers only",
+  "highlight": "Checked 29 December 2026, CashbackXL now lists 60% cashback (third-party platform evidence): new customers only, no cashback on renewals, calculated on the amount excluding VAT, and no claims accepted for untracked orders; the previously recorded 27-month Starter price of €53.73 has no evidence on the platform page, so plan prices are whatever the Surfshark checkout page shows",
   "regions": "[NL] CashbackXL Netherlands and surfshark.com; new customers only",
-  "value": "€53.73 back (≈$58)",
-  "content": "The Dutch cashback site CashbackXL lists \"Tot 100% Cashback\" for Surfshark: new customers click through from CashbackXL to surfshark.com and the full order amount excluding VAT is returned. Paired with Surfshark's Black Friday 27-month term (Starter at US$1.99 a month, €53.73 in total; One €61.83; One+ €107.73) the whole subscription comes back, so 27 months cost nothing. The CashbackXL page still showed full-value payouts of €59.06 and €46.78 on 27 November, with a 94% registration rate, confirmation in about two hours and approval within two months. The matching Pepper NL post on 27 November was marked with four days left.",
-  "conditions": "New customers only, renewals do not qualify; you must click through from CashbackXL with ad blockers off and cookies allowed or tracking fails; cashback is computed on the euro amount excluding VAT; Surfshark accepts no claims, so an untracked order cannot be fixed; payment takes about two months.",
+  "value": "60% cashback (on the amount excluding VAT)",
+  "content": "Checked on 29 December 2026, the Dutch cashback site CashbackXL now lists 60% cashback for Surfshark (third-party platform evidence): new customers click through from CashbackXL to surfshark.com and get 60% of the order amount excluding VAT back; renewals do not qualify and no claims are accepted for untracked orders, so tracking has to work first time. The previously recorded plan prices (27-month Starter €53.73, One €61.83) have no evidence on the platform page and were not verified in this check, so the price that counts is the one on the Surfshark checkout page when you order.",
+  "conditions": "New customers only; renewals do not qualify. You must click through from CashbackXL with ad blockers off and cookies allowed or tracking fails; cashback is 60% of the amount excluding VAT; no claims are accepted for untracked orders, so a missed order cannot be fixed; payment takes about two months (earlier record); plan prices are as shown on the Surfshark checkout page.",
   "steps": [
-   "Register and sign in at CashbackXL Netherlands",
-   "Click \"Shop & ontvang cashback\" on the Surfshark merchant page",
-   "Buy the 27-month Starter or One plan at the Black Friday price without ad blockers or clearing cookies",
-   "Check the transaction appears in CashbackXL and watch confirmation and approval",
+   "Register and sign in at CashbackXL Netherlands and confirm the Surfshark rate shown that day is 60%",
+   "Click \"Shop & ontvang cashback\" on the Surfshark merchant page, with ad blockers off and cookies allowed",
+   "Check the plan price on the Surfshark checkout page before paying; do not rely on the old recorded prices",
+   "Check the transaction appears in CashbackXL and watch confirmation and approval; untracked orders cannot be claimed later",
    "Collect the payout in about two months and withdraw it to a bank account"
   ],
-  "risk": "Surfshark does not accept claims, so a missed or rejected cashback cannot be corrected and you end up paying full price; approval can take two months; cashback is on the euro amount excluding VAT, so currency and VAT can leave you slightly short; you pay in full first and are refunded later.",
-  "source": "CashbackXL Surfshark merchant page (read 28 Nov 2026: up to 100% cashback, 2-hour confirmation, 2-month approval, 94% registration, €59.06 and €46.78 full payouts on 27 Nov, new customers only, no claims) + Surfshark Netherlands pricing page (Starter 27 months €53.73, One €61.83, One+ €107.73) + nl.pepper post 27 Nov 2026 (27 months free, four days left)"
+  "risk": "It is now 60% cashback on the amount excluding VAT, not a full refund, so work out the net cost yourself. No claims are accepted, so a missed or rejected cashback cannot be corrected and you end up paying full price. Approval takes about two months (earlier record). You pay in full first and are refunded later. Both the rate and plan prices are as shown on the day you order.",
+  "source": "CashbackXL Surfshark merchant page checked 29 December 2026 (third-party platform evidence: now 60% cashback, new customers only, no renewals, calculated excluding VAT, no claims accepted); plan prices have no evidence on the platform page, and the previously recorded 27-month Starter €53.73 and One €61.83 were not verified in this check, so the Surfshark checkout page prevails"
  },
  "solid-card-referral-10-60": {
   "title": "[Multi-region]Solid virtual Visa referral: $10 card credit at $150 spend, $50 more at $5,000 in 90 days",
@@ -10180,21 +10170,18 @@
   "source": "TeleAI homepage banner (read 30 November 2026: free 1 billion tokens, limited offer 2026/11/27-2026/12/15) + AI Deals Radar (28 November 2026) + AI Yangmao (verified 29 November 2026) + Jay's notes (29 November 2026)"
  },
  "intern-inkstone-modian-monthly": {
-  "title": "[China] Intern InkStone Modian plan: 10 free ink drops a month, three in-house models at zero cost plus 5,000 compute points",
+  "title": "[China] Intern InkStone Modian: 10 free ink drops a month, 3 models at zero cost",
   "brand_en": "Intern InkStone",
-  "highlight": "Shanghai AI Lab's research platform Intern InkStone gives every user 10 free 'ink drops' a month during its test phase, enough to call DeepSeek-V4-Flash, GLM-5.3, Kimi-K2.6 and others, with three of its own models at zero cost; sign up with WeChat or a phone number and also get 5,000 compute points and 30GB of cloud disk.",
+  "highlight": "Ended: the free monthly basic pack stopped being issued from December 2026 and historical credits will not be restored; it used to give 10 ink drops a month during the test phase for models such as DeepSeek-V4-Flash, GLM-5.3 and Kimi-K2.6, with three in-house models at zero cost",
   "regions": "[China] Intern InkStone (discovery.intern-ai.org.cn), mainland phone number or WeChat",
-  "value": "10 ink drops a month (up to 500M cached tokens) plus 5,000 compute points and 30GB disk",
-  "content": "Shanghai AI Lab's science discovery platform Intern InkStone runs its interface as the Modian (ink drop) plan: during the test phase each user gets 10 ink drops a month, and one drop covers up to 50 million tokens at cached-input rates on DeepSeek-V4-Flash. GLM-5.3, Kimi-K2.6, Qwen3.8 and MiniMax-M3 bill at their own rates, while the in-house Intern-S2, Atria-Dawn-Preview and Agents-A1 are free for now. The endpoint speaks both OpenAI (https://discovery-api.intern-ai.org.cn/v1) and Anthropic formats, and the account also gets 5,000 compute points and 30GB of persistent cloud disk for A100-80G or Ascend 910B-64G dev machines.",
-  "conditions": "Sign up with WeChat or a phone number; no card and no research affiliation needed; ink drops are issued monthly and reset at month end; up to 10 API keys per account sharing one quota and rate limit.",
+  "value": "Ended (was a free monthly pack of 10 ink drops)",
+  "content": "This offer has ended: the free monthly basic pack stopped being issued from December 2026 and historical credits will not be restored. Shanghai AI Lab's science discovery platform Intern InkStone ran its interface as the Modian (ink drop) plan: during the test phase each user got 10 ink drops a month, and one drop covered up to 50 million tokens at cached-input rates on DeepSeek-V4-Flash. GLM-5.3, Kimi-K2.6, Qwen3.8 and MiniMax-M3 billed at their own rates, while the in-house Intern-S2, Atria-Dawn-Preview and Agents-A1 were free at the time. The endpoint spoke both OpenAI (https://discovery-api.intern-ai.org.cn/v1) and Anthropic formats, and the account also got 5,000 compute points and 30GB of persistent cloud disk; the current status of those extras was not verified in this check.",
+  "conditions": "The free monthly basic pack stopped being issued from December 2026 and historical credits will not be restored. Original terms: sign up with WeChat or a phone number; no card and no research affiliation needed; ink drops were issued monthly and reset at month end; up to 10 API keys per account sharing one quota and rate limit.",
   "steps": [
-   "Open the offer link and sign in with WeChat or a phone number",
-   "Go to Research Models, Token Plan and confirm this month's 10 ink drops",
-   "Create an API key on the same page and save it at once, since it is shown only once",
-   "Point your tool at the base URL: /v1 for the OpenAI protocol, no /v1 for Anthropic"
+   "The free monthly basic pack has stopped being issued and historical credits will not be restored, so there is nothing to claim"
   ],
-  "risk": "The widely quoted 500 million tokens is a cached-hit theoretical ceiling, not a grant: 10 drops is roughly 10 million input or 2.5 million output tokens in normal use; test-phase rules can change and no end date is published, and the three free models may start billing; drops expire at month end.",
-  "source": "Shanghai AI Lab official announcement (13 September 2026, Pujiang Innovation Forum: free tokens per user each month during the test phase) + ITIMO (7 October 2026) + AI Yangmao (verified 27 October 2026)"
+  "risk": "The free monthly basic pack has stopped and historical credits will not be restored, so do not plan around 10 ink drops a month any more. The current status of the 5,000 compute points, 30GB disk and the three zero-cost models was not verified in this check, so go by what the platform shows. The widely quoted 500 million tokens was a cached-hit theoretical ceiling, not a grant.",
+  "source": "Checked 29 December 2026: the free monthly basic pack stopped being issued from December 2026 and historical credits will not be restored; original plan details from the Shanghai AI Lab official announcement of 13 September 2026 and earlier verification records"
  },
  "dots-studio-dots3-note-free-api": {
   "title": "[China] Xiaohongshu Dots platform: dots3-note-prev model free to call (512K context, no charge for now)",
@@ -10214,21 +10201,21 @@
   "source": "Dots platform pricing page (official wording: free trial for now, no charge; any change announced on the site and API pages, relayed and verified by Mozhenzhen on 6 November 2026, Lanmao on 2 November 2026 and AI Yangmao on 4 November 2026) + ITIMO (2 November 2026)"
  },
  "ccode-free-10-monthly-credits": {
-  "title": "[Global] CCode coding agent: $10/month free tier, GitHub sign-in, no card",
+  "title": "[Global] CCode coding agent: $5/month free tier, 8 open models, no card",
   "brand_en": "CCode",
-  "highlight": "CCode's pricing page lists a free tier at $0 a month with $10 of usage, seven open models and no card, activated by linking GitHub. It covers DeepSeek V4.1 Flash, GLM-5.3 and 5.3-Flash, Kimi K3.1 Pro and Qwen 3.8 Max, metered in three caps of $2 per 5 hours, $5 a week and $10 a month, with up to four parallel sessions.",
+  "highlight": "The free tier is $5 a month with no card, limited to 8 open models; you must register or connect with GitHub, and each GitHub account can unlock only one account. Do not confuse it with Starter at $1 a month, which is a paid tier.",
   "regions": "[Global] CCode site and CLI (macOS, Linux, Windows), GitHub account required",
-  "value": "$10 of usage a month (about $120 a year)",
-  "content": "CCode is a coding agent that runs in the terminal, and its pricing page is explicit about the free tier: $0 a month, $10 of usage, seven open models and no card, activated once you sign up and link GitHub. The free tier can call DeepSeek V4.1 Flash, GLM-5.3, GLM-5.3-Flash, Kimi K3.1 Pro and Qwen 3.8 Max, metered in three caps so it cannot be spent at once: $2 per five hours, $5 a week and $10 a month, with up to four parallel sessions and prompt caching included. Claude and GPT models are outside the free tier and need Starter ($1 a month plus $5 of usage) or Pro ($10 a month plus $70).",
-  "conditions": "Sign up with GitHub and link it to activate the free tier; no card needed; one free account per GitHub account and the link cannot be changed; the free tier covers the seven open models only.",
+  "value": "$5 of usage a month (about $60 a year)",
+  "content": "CCode is a coding agent that runs in the terminal. Its free tier is $5 a month with no card, limited to 8 open models. You must register or connect with GitHub, and each GitHub account can unlock only one account. Starter at $1 a month is a separate paid tier, not part of the free tier.",
+  "conditions": "The free tier is $5 a month with no card, limited to 8 open models; registration or connection via GitHub is required, and each GitHub account can unlock only one account. Starter at $1 a month is a paid tier and should not be confused with the free tier.",
   "steps": [
    "Open the offer link or install the CLI with npm i -g @ccode-si/cli",
-   "Sign in with GitHub and link it; the free tier activates at once",
-   "Run ccode in the terminal and pick one of the open models",
-   "Only consider Starter from $1 a month if you need Claude or GPT models"
+   "Register or connect with GitHub to unlock the free tier (no card)",
+   "Run ccode in the terminal and choose only from the 8 open models",
+   "Consider Starter at $1 a month separately only if you need a paid tier"
   ],
-  "risk": "The free tier is open models only and Claude or GPT needs a paid tier; the three-layer caps throttle bulk runs; the GitHub link is permanent per account; the service is new (v1.12) and its stability and long-term policy are unproven.",
-  "source": "CCode official pricing page (read 30 November 2026: free $0 a month, $10 of usage a month, seven open models, no card) + @xxxdemo9 on X (29 November 2026)"
+  "risk": "The free tier is only $5 a month and limited to 8 open models, so anything beyond that scope or allowance needs a paid tier; each GitHub account can unlock only one account; the service is new and its stability and long-term policy are unproven.",
+  "source": "CCode official pricing page; corrected on 2026-12-29 to the verified free tier of $5 a month, 8 open models, no card, with GitHub registration or connection required"
  },
  "autoclaw-new-user-200m-tokens": {
   "title": "[CN/Global] Zhipu AutoClaw new users: 200 million Tokens (worth ¥120) on sign-up",
@@ -10443,21 +10430,21 @@
   "risk": "The credit is one-time and stops when exhausted; sessions cannot exceed an hour, so it is not a always-on server; 10 concurrent sandboxes is a hard ceiling; per-second billing burns fast on long jobs; limits and prices can change."
  },
  "daytona-200-free-compute": {
-  "title": "[Global] Daytona: $200 one-time sandbox credit, no card",
+  "title": "[Global] Daytona personal organization: $200 one-time credit, $100 for a card and $100 for email verification",
   "brand_en": "Daytona",
-  "highlight": "Official pricing page: the free Starter tier includes a one-time $200 compute credit with no credit card required; 100 concurrent sandboxes and sessions up to 24 hours, billed per second out of the credit; free credits cannot pay for GPU sandboxes",
-  "regions": "[Global] Cloud sandboxes after sign-up; credit is for AI agents running code, not for a VPS",
-  "value": "$200 one-time credit (no card)",
-  "content": "Daytona runs isolated cloud sandboxes where AI agents execute code, on Linux, macOS and Windows. The Starter tier costs $0 a month and gives a one-time $200 compute credit without a card: up to 100 concurrent sandboxes, each up to 64 cores and 128 GiB, sessions up to 24 hours, with CPU and memory billed per second out of the credit and Linux ephemeral disk free. Free credits are spent before paid ones but cannot pay for GPU sandboxes, which need a top-up. Team starts at $250 a month with $100 of credit each month.",
-  "conditions": "One-time $200 for a new account, not replenished; usable without a card; free credits do not cover GPU sandboxes; Starter allows 24-hour sessions, 100 concurrent sandboxes and up to 3 organization members.",
+  "highlight": "A personal organization can get $200 of one-time credit made up of $100 for linking a card and $100 for verifying email; no expiry date is published, so do not treat it as permanent.",
+  "regions": "[Global] Cloud sandboxes after sign-up with email or GitHub",
+  "value": "$200 one-time ($100 for linking a card + $100 for verifying email)",
+  "content": "Daytona runs isolated cloud sandboxes where AI agents execute code. A personal organization can receive $200 of one-time credit, split into $100 for linking a card and $100 for verifying email. No expiry date is published for this credit.",
+  "conditions": "The $200 is one-time credit for a personal organization only, split as $100 for linking a card and $100 for verifying email; no expiry date is published. The credit is not replenished monthly once used.",
   "steps": [
-   "Sign up at the offer page with email or GitHub",
-   "Check the $200 free credit on the Wallet page and open Breakdown and expiration for its expiry",
-   "Start a CPU sandbox with the SDK or CLI and run agent code",
-   "Watch the remaining credit in Wallet and decide whether to top up"
+   "Sign up at the offer page with email or GitHub and make sure you are using a personal organization",
+   "Verify your email to receive the $100 credit",
+   "Link a payment card to receive the other $100 credit",
+   "Check both credits in Wallet before starting a sandbox for agent code"
   ],
-  "source": "Daytona official pricing page (read 2026-12-04: $200 in free compute, no credit card required, Starter $0 plus usage with $200 one-time free credits, 100 concurrent sandboxes, 24-hour sessions) plus the official Billing docs (2026-12-04: free credits pay every rate except GPUs, granted once on Starter, expiry shown in the Wallet credit breakdown)",
-  "risk": "The credit is one-time and stops when exhausted; it cannot run GPU sandboxes; no expiry is published and the date only shows in the Wallet breakdown (unverified); the docs also say personal organizations get free-credit grants on first card connection and on email verification, so whether the $200 arrives in two parts is unverified; per-second billing burns fast on long jobs; limits and prices can change."
+  "source": "Daytona official pricing page and Billing docs; corrected on 2026-12-29 to the verified personal-organization $200 one-time credit ($100 for linking a card plus $100 for verifying email), with no expiry date published",
+  "risk": "The $200 does not all arrive on sign-up, since $100 requires linking a card and $100 requires verifying email; the credit is one-time and no expiry date is published, so do not assume it lasts forever; usage is deducted from the credit and long jobs consume it fast, and pricing and limits can change."
  },
  "stayconnected365-free-trial-esim": {
   "title": "[Global] StayConnected365 free travel eSIM trial: 500MB–1GB for 7 days in 13 destinations, mainland China not included",
@@ -10672,20 +10659,20 @@
   "source": "Opper model page, read 2026-12-01 (100% off until 6 Dec; list $0.41 input / $0.78 output; signup without a card, premium needs one) plus the Opper provider page on the release (Kolibri 1.1 shipped 2026-11-23, 262K context, Apache 2.0); re-checked 2026-12-04: the old kolibri-1-1 link redirects to bienenelfe-1-1, which shows Bienenelfe 1.1, released 23 Nov 2026, model id alephalpha/bienenelfe-1.1, list $0.41/$0.78 now $0, launch offer free until 14 Dec, and a card needed for premium models"
  },
  "firmable-dev-250-credit": {
-  "title": "[Global] Firmable for developers: $250 in credits for launch-week accounts (1,000 credits)",
-  "highlight": "Developer accounts created during launch week get $250 of free credit — 1,000 lookups, since one company or person profile costs 1 credit ($0.25); accounts after launch week get $100, and every account also gets 40 credits ($10) on the 1st of each month, lapsing at month end.",
+  "title": "[Global] Firmable for developers: $100 in credits on sign-up (400 credits), plus $10 monthly",
+  "highlight": "Sign up to get $100 of credit (400 credits at $0.25 each); another $10 (40 credits) arrives on the 1st of each month, Sydney time, and the monthly credit lapses at month end. The $250 figure is the price of 1,000 profiles, not a credit grant.",
   "regions": "[Global] Firmable API and MCP server; developer credits are a separate pool from the Firmable app seats",
-  "value": "$250 (1,000 credits)",
-  "content": "Firmable sells B2B company and contact data by usage through an API and MCP server: a company or person profile costs 1 credit ($0.25), repeat lookups and that person's contact details are then free; Tech Intelligence costs 1 credit per technology capped at 5 per company; Decisions charges 1 credit for 25 yes/no answers, or 2 with reasoning; searching companies and people is free. Developer accounts created during launch week get $250 (1,000 credits), accounts after it get $100, and 40 credits arrive on the 1st of each month (Sydney time), lapsing if unused.",
-  "conditions": "A new Firmable developer account is required (credits bundled with Firmable app seats never mix in); the $250 applies only to accounts created during launch week, $100 afterwards; credits are prepaid and each call draws on them; the monthly 40 credits do not roll over; 15 calls a second per key; prices in USD excluding tax.",
+  "value": "$100 (400 credits) plus $10 a month (40 credits)",
+  "content": "Firmable sells B2B company and contact data by usage through an API and MCP server, priced at 1 credit ($0.25) per profile, so 1,000 profiles cost $250. That $250 is a price, not a grant. Registering a developer account gives $100 of credit (400 credits), and $10 (40 credits) arrives on the 1st of each month, Sydney time, lapsing at month end if unused.",
+  "conditions": "A new Firmable developer account is required (credits bundled with Firmable app seats never mix in); sign-up gives $100 (400 credits, 1 credit = $0.25); $10 (40 credits) arrives on the 1st of each month, Sydney time, and the monthly credit lapses at month end without rolling over. The $250 figure is the price of 1,000 profiles, not a grant.",
   "steps": [
-   "Sign up for a developer account at the offer page (launch week for the $250)",
+   "Sign up for a developer account at the offer page and confirm the $100 (400 credits) has arrived",
    "Create an API key in the console, or connect the MCP server to your agent",
-   "Call the companies, people or Decisions endpoints; each profile costs 1 credit",
-   "Watch remaining credits and the monthly 40-credit top-up on the billing page"
+   "Call the endpoints per the docs and watch credit use (1 credit = $0.25)",
+   "Collect the $10 (40 credits) monthly credit on the 1st, Sydney time, and use it before month end"
   ],
-  "risk": "Launch week has no published end date, so it can close at any time (leaving $100); the $250 is spend, not cash, and does not convert; the monthly 40 credits expire; the data is a third-party B2B database, so contacts and job titles can be stale and matter for anything important.",
-  "source": "Firmable developer pricing page, read 2026-12-01 (launch week: $250 of credits = 1,000 credits; $100 for accounts opened afterwards; 40 extra credits on the 1st of each month that lapse at month end; 1 credit = $0.25; 15 calls a second)"
+  "risk": "The sign-up grant is $100, not $250, which is only the price of 1,000 profiles; the credit is spend, not cash, and does not convert; the monthly $10 (40 credits) lapses at month end; the data is a third-party B2B database, so contacts and job titles can be stale and matter for anything important.",
+  "source": "Firmable developer pricing page; corrected on 2026-12-29 to the verified $100 sign-up grant (400 credits) plus $10 (40 credits) on the 1st of each month, Sydney time, lapsing at month end"
  },
  "deluxhost-deals-vps-from-5eur": {
   "title": "[NL/DE] DeluxHost Cyber Monday VPS: from EUR 5 a year, 1 vCore 512MB 10GB NVMe, unmetered",
@@ -10993,20 +10980,20 @@
   "source": "KnowRoaming official terms, section Visa Infinite, Visa Platinum and Visa Premier Offer – France Only (read 2 December 2026: 3GB / 2GB / 1GB by card tier, 30 days from first connection abroad, once a year, 1 October 2026 to 30 September 2027, code from MyVisa.fr, three 25% discounts) plus the official knowroaming.com/visa redemption page and the Global plan page (155 destinations including China)"
  },
  "mbank-ekonto-biedronka-1300": {
-  "title": "[Poland] mBank: up to PLN 1,300 for a new eKonto (PLN 1,000 cash plus 6 x PLN 50 Biedronka vouchers, from 1 December)",
-  "highlight": "The new Zyskuj z kontem offer from 1 December: open the account and keep PLN 2,000 inflows plus PLN 350 card spend for three full months for up to PLN 1,000 cash; register first on the Biedronka page and the same monthly criteria add 6 x PLN 50 vouchers",
+  "title": "[Poland] mBank: up to PLN 1,000 cash for a new eKonto (PLN 200 opening + 3 x PLN 100 activity + up to PLN 500 extra)",
+  "highlight": "The Zyskuj z kontem new-customer offer pays up to PLN 1,000 in cash with no Biedronka vouchers: PLN 200 for opening, PLN 100 a month for three active months, plus PLN 400 or 500 extra; only opening via selfie, e-dowod or mObywatel reaches PLN 1,000, other routes cap at PLN 900; join by 1 March 2027",
   "regions": "[Poland] New individual customers in Poland; online opening needs Polish ID and PESEL, so foreigners usually have to visit a branch",
-  "value": "Up to PLN 1,300 (about $360): PLN 1,000 cash plus PLN 300 in Biedronka vouchers",
-  "content": "From 1 December mBank replaced its old Cala naprzod offer with Zyskuj z kontem. Within 7 days of opening, bring in PLN 2,000 and open moje cele for PLN 200; then for three full months bring in PLN 2,000 and spend PLN 350 on the card each month for another PLN 100 each, while opening via selfie, e-dowod or mObywatel adds PLN 500 (PLN 400 by other routes), for up to PLN 1,000 cash. Register first on the Biedronka campaign page and the same monthly criteria add six PLN 50 vouchers (PLN 300), so both together reach PLN 1,300. The moje cele opened with the account pays 5.7% for the first 90 days.",
-  "conditions": "Polish tax resident aged 18+; no mBank personal or savings account since 1 January 2023; individual account only; the vouchers need no other mBank product on the registration day and one of 12,000 places; PESEL must not be zastrzezony.",
+  "value": "Up to PLN 1,000 cash (about $277): PLN 200 opening + 3 x PLN 100 activity + PLN 400/500 extra",
+  "content": "The Zyskuj z kontem offer pays up to PLN 1,000 in cash, with no Biedronka vouchers. Within 7 days of opening, bring in PLN 2,000 and open moje cele for PLN 200; then for three full months bring in PLN 2,000 and spend PLN 350 on the card each month for another PLN 100 each. An extra payment of PLN 500 applies when opening via selfie, e-dowod or mObywatel, or PLN 400 by other routes, so the maximum is PLN 1,000 or PLN 900 respectively. New customers only: join by 1 March 2027, sign by 5 March 2027 at the latest, and the campaign runs to 31 August 2027.",
+  "conditions": "New customers only; Polish tax resident aged 18+, no mBank personal or savings account since 1 January 2023, individual account only, PESEL must not be zastrzezony; join by 1 March 2027, sign by 5 March 2027 at the latest, campaign runs to 31 August 2027; bring in PLN 2,000 within 7 days of opening and open moje cele for PLN 200, then for three full months bring in PLN 2,000 and spend PLN 350 on the card each month for PLN 100 each; the extra payment is PLN 500 when opening via selfie, e-dowod or mObywatel and PLN 400 otherwise, capping the total at PLN 1,000 or PLN 900 respectively.",
   "steps": [
-   "Register on mBank's Biedronka campaign page before applying (required for the vouchers)",
-   "Apply for eKonto do uslug the same day, choose the Mastercard debit card and tick moje cele",
-   "Open the account online via selfie, e-dowod or mObywatel and bring in PLN 2,000 within 7 days",
-   "Keep PLN 2,000 inflows and PLN 350 card spend each month until the cash and voucher months are complete"
+   "Join by 1 March 2027 and sign by 5 March 2027 at the latest (new customers only)",
+   "Apply for eKonto do uslug, choose the Mastercard debit card and tick moje cele, and accept the campaign terms",
+   "Open online via selfie, e-dowod or mObywatel (required to reach PLN 1,000; other routes cap at PLN 900) and bring in PLN 2,000 within 7 days",
+   "For the next three full months keep PLN 2,000 inflows and PLN 350 card spend each month for PLN 100 each"
   ],
-  "risk": "Cash is paid in four instalments up to 31 May 2027 and closing or converting the account forfeits it; card spend under PLN 350 costs PLN 9 a month; the vouchers need six full months and the last one pays by 31 July 2027; online opening often requires a branch visit for foreigners, and a zastrzezony PESEL blocks the application; both campaigns are first come, first served.",
-  "source": "mBank official eKonto campaign page read on 2 December 2026 (up to PLN 1,000, free account and card, PLN 350 monthly card spend) + Czastopieniadz updated 1 December 2026 (new terms: PLN 200 start, 3 x PLN 100, PLN 500, 6 x PLN 50 vouchers, registration 1 December to 1 March, vouchers to 31 January or 12,000 places) + Pepper.pl listing dated 2 December 2026"
+  "risk": "The campaign runs to 31 August 2027 and closing or converting the account may forfeit unpaid rewards; the monthly PLN 2,000 inflow and PLN 350 card spend are both required, and card spend under PLN 350 costs PLN 9 a month; opening by any route other than selfie, e-dowod or mObywatel caps the total at PLN 900; online opening often requires a branch visit for foreigners and a zastrzezony PESEL blocks the application; join by 1 March 2027 and sign by 5 March 2027 at the latest.",
+  "source": "mBank official eKonto campaign page (rechecked 29 December 2026: up to PLN 1,000 cash, no Biedronka vouchers, PLN 200 opening + 3 x PLN 100 activity + PLN 400/500 extra, PLN 1,000 only via selfie, e-dowod or mObywatel and PLN 900 otherwise; join by 1 March 2027, sign by 5 March 2027, campaign to 31 August 2027, new customers only)"
  },
  "fab-limited-time-free-dec2026": {
   "title": "[Global] Fab Limited-Time Free: 3 paid assets at $0, including Toy Maker's Workshop, NPC Eyes Sight System PRO and Modular Subway Tunnels (until 15 December)",
@@ -14320,22 +14307,21 @@
   "brand_en": "Speechmatics"
  },
  "nameslink-free-xyz-domain": {
-  "title": "NamesLink free .xyz domain: $0 after AI preview",
-  "highlight": "A 1,000-credit signup plus one Linkraft AI site preview and a coupon get you a .xyz domain for $0 in year one, with no card",
-  "value": "Free .xyz domain ($0 first year)",
-  "conditions": "Three steps for .xyz: create a free account (1,000 AI credits, no card), generate a website preview with Linkraft AI (no publishing needed), then hit \"claim coupon\" on the preview page and use it at checkout for year one at $0; only standard, non-premium and non-reserved registrations qualify, with premium names excluded; one coupon of each kind per customer, not transferable or stackable; .xyz lists at $0.87 to register and renews at NamesLink standard price from year two (third-party trackers put it at $14.35 a year on 11 December 2026); the share coupon needs a public post and a link submitted for manual review, then a .com costs $2.99 for year one (normally $11.65), and deleted or private posts do not count.",
-  "regions": "[Global] Web signup with an email address, no card needed",
-  "risk": "The $0 first year is a hook: renewal follows list price, put at $14.35 a year by a third party on 2026-12-11; auto-renew is pre-ticked at checkout, a third-party test; the registrar was founded in 2025 and rates 3.2 on Trustpilot, so keep no important domain there.",
-  "content": "NamesLink is an ICANN-accredited registrar (IANA ID 4587) set up in Hong Kong in 2025, and it is giving domains away to draw people into its own Linkraft AI website builder. Sign up for a free account and you get 1,000 AI credits with no card and no purchase, use them to have Linkraft AI generate a website preview, and the preview page carries a \"claim coupon\" button: take the coupon, apply it at checkout, and a .xyz domain is $0 for the first year against a list price of $0.87, though only standard, non-premium and non-reserved names qualify, with premium names excluded. The site never has to be published, and NamesLink says most people finish the three steps in under ten minutes. The other route is sharing: post the campaign in a public community such as X, LinkedIn, Reddit, GitHub, Juejin, Zhihu, V2EX or Linux.do, submit the post link for manual review, and a $2.99 .com coupon (normally $11.65) comes back for year one. Each customer gets one coupon of each kind, they cannot be transferred or stacked, and deleted or private posts do not qualify. The domain arrives with free WHOIS privacy, free SSL and DNS, renews at NamesLink standard price (third-party trackers put .xyz at $14.35 a year on 11 December 2026), and NamesLink says the checkout shows the renewal price before you confirm and sends a reminder ahead of the renewal date.",
+  "title": "NamesLink .xyz domain $0.01 for the first year after an AI preview, 1,000 a day",
+  "highlight": "Register and generate a Linkraft AI website preview to claim a coupon for a .xyz domain at $0.01 for the first year (not free); once per customer, limited to 1,000 a day with a new batch at 00:00 UTC",
+  "value": ".xyz domain $0.01 for the first year (not free)",
+  "conditions": "Register an account and generate a website preview with Linkraft AI, then claim the coupon on the preview page and apply it at checkout for a .xyz domain at $0.01 for the first year (not free); once per customer; limited to 1,000 a day, with a new batch at 00:00 UTC; standard non-premium domains only, premium names excluded; renews at NamesLink standard price from year two.",
+  "regions": "[Global] Web signup with an email address; $0.01 due at checkout for year one",
+  "risk": "The first year costs $0.01 and is not free, and renewal follows standard price (put at $14.35 a year by a third party on 2026-12-11); once per customer and limited to 1,000 a day, with a new batch at 00:00 UTC, so the daily quota may run out; standard non-premium domains only; auto-renew is pre-ticked at checkout in a third-party test; the registrar was founded in 2025, so keep no important domain there.",
+  "content": "NamesLink offers a .xyz domain for $0.01 for the first year — not free — through its Linkraft AI website builder. Register an account, use Linkraft AI to generate a website preview (the site does not need to be published), claim the coupon on the preview page and apply it at checkout. The offer is once per customer and limited to 1,000 a day, with a new batch opening at 00:00 UTC. Only standard non-premium domains qualify; premium names are excluded. From year two the domain renews at NamesLink standard price, put at $14.35 a year by third-party trackers on 11 December 2026, so check the renewal price and auto-renew setting before confirming.",
   "steps": [
-   "Create a free account at the offer page and collect the 1,000 AI credits; no card is needed at any point",
-   "Have Linkraft AI generate a website preview with those credits; the site does not need publishing",
-   "Click \"claim coupon\" on the preview page and apply it at checkout for a .xyz domain at $0 for the first year",
-   "For the .com as well, post the campaign in a public community, paste the post link into the preview page and wait for review, then buy year one at $2.99",
-   "In the domain page, switch the transfer lock on, and untick auto-renewal at checkout if you do not want it"
+   "Register an account at the offer page",
+   "Generate a website preview with Linkraft AI; the site does not need publishing",
+   "Claim the coupon on the preview page and apply it at checkout, confirming the .xyz first year is $0.01; if the daily 1,000 are gone, wait for the new batch at 00:00 UTC",
+   "In the domain page, switch the transfer lock on, untick auto-renewal if you do not want it, and check the standard renewal price from year two"
   ],
-  "meta_desc": "NamesLink free .xyz domain: sign up for 1,000 AI credits, generate a Linkraft AI site preview, use the coupon for year one at $0 with no card.",
-  "source": "Submission: community member @J***g + the official NamesLink campaign page (read 11 December 2026: three steps for .xyz at $0 in year one, $0.87 list price, one coupon of each kind per customer, not transferable or stackable, a shared post brings .com year one at $2.99 against $11.65, a preview is enough with no publishing, most users finish in under ten minutes, free SSL/DNS/WHOIS privacy, renewal price shown before confirming and a reminder sent ahead) + third-party price trackers tld-list and tldes (11 December 2026: NamesLink .xyz renewal and transfer both $14.35 a year; IANA ID 4587; Trustpilot 3.2 from 11 reviews) + the webpickr.com test (16-17 November 2026: auto-renewal ticked by default at checkout, transfer lock off by default, the company says it was incorporated in Hong Kong in 2025)"
+  "meta_desc": "NamesLink .xyz domain $0.01 for the first year (not free): register, generate a Linkraft AI preview and claim the coupon; once per customer, 1,000 a day, new batch at 00:00 UTC.",
+  "source": "Checked 2026-12-29 on the official NamesLink campaign page: .xyz is $0.01 for the first year and not free; register and generate a Linkraft AI preview before claiming the coupon; once per customer; limited to 1,000 a day with a new batch at 00:00 UTC; standard non-premium domains only; renews at standard price from year two; third-party trackers put renewal at $14.35 a year on 11 December 2026"
  },
  "dying-light-hellraid-dlc-free": {
   "title": "Dying Light Hellraid DLC free, was $9.99",
@@ -14706,21 +14692,21 @@
   "source": "GGG's Path of Exile 2: 1.0 Full Release FAQ (Steam announcement, 7 December 2026: \"Is it free? Yes. Path of Exile 2 leaves Early Access and becomes a free-to-play game on December 11th.\", \"Path of Exile 2 will fully release on Dec 11, 2026, 11:00 AM PST on all supported platforms, including a standalone PC client, Steam, Mac and Epic Games Store clients as well as Xbox Series and PlayStation 5.\", \"What is the size of the full game? Around 150 GB.\", \"am I able to play on Steam Deck? Yes, Path of Exile 2 is fully supported on Steam Deck.\") + GGG's launch post (Steam news, read 13 December 2026: \"Path of Exile 2 is now fully released!\") + the Steam store page and appdetails (read 13 December 2026 SGT, appid 2694490: Release Date Dec 11 2026, Early Access Release Date Dec 6 2024, is_free true, no price_overview, Free To Play, Windows and macOS, Grinding Gear Games as developer and publisher, minimum 8GB RAM and a GTX 960) + per-region appdetails and store pages the same day (US, SG, JP, GB, DE, BR and RU return data, while CN, HK, TW and KR return unavailable, the cc=cn page reading \"This item is currently unavailable in your region\", the same result Path of Exile 1 (appid 238960) gives for those four regions) + the $30 minimum Early Access supporter pack reported by Yahoo Games on 11 December 2026 and the supporter pack price table at games.gg on 12 December 2026; the 2024 Early Access FAQ itself was not re-read this time"
  },
  "infinall-year-end-free": {
-  "title": "Infinall Year End: Free 0-credit AI generations",
-  "highlight": "Infinall's Year End offer makes the Free plan $0 with no card and unlimited model use at 0 credits, but Free only opens GPT Image 2 and eight video models, while Infinall's own docs still say video is Pro-only",
-  "value": "Free plan at $0 (Year End offer, 0 credits and unlimited)",
-  "conditions": "Free is one person in one workspace with public projects only; Lite mode allows up to three image ads and one carousel per campaign; no social or ad accounts and no posting; chat runs on Infinall AI with a three-model council; during the offer model use counts as 0 credits, and exporting and downloading never use credits.",
+  "title": "Infinall Year End: Free plan 200 credits a month after verification, 0-credit models still capped",
+  "highlight": "Infinall Free gives 200 credits a month after verification, refreshed monthly with unused credits expiring; during the Year End promotion models count as 0 credits but are not unlimited and remain subject to plan caps (for example Bloom 5 a day, Motion 1 a month, AdSpy 50 a month)",
+  "value": "Free plan at $0 (200 credits a month after verification; Year End models at 0 credits, still subject to plan caps)",
+  "conditions": "Free requires verification for 200 credits a month, refreshed monthly, with unused credits expiring; during the Year End promotion models count as 0 credits but plan caps still apply, for example Bloom 5 a day, Motion 1 a month and AdSpy 50 a month; Free is one person in one workspace with public projects only, with no social or ad accounts and no posting.",
   "regions": "[Global] Sign up on the web with an email or Google account; no regional limits stated",
-  "risk": "No end date is published, so it can stop at any time; Free does not unlock every model (image is GPT Image 2 only and the pricing page lists eight video models, while the docs lock video and give Free 1,000 credits a month, so it may revert); the terms page is empty and no commercial-use licence is published; projects are public only, and the product URL and assets go to OriMind in India and cross borders.",
-  "content": "Infinall is an AI marketing tool: you give it a product URL and it produces a campaign of ad images, short videos, audio and copy, with an Ad Spy that searches other brands' ads, a Brand Brain that keeps outputs on brand, and an editor on a project canvas. On the pricing page the Free plan costs $0 with no card, and during the Year End offer every model it opens is unlimited and uses 0 credits, with the same for Pro. Free is still the narrow plan: GPT Image 2 at low and medium quality with upscaling to 2K, eight video models from Kling, MiniMax and LTX with sound and export up to 4K, audio and motion limited to free models, unlimited Ad Spy searches and Brand Brains, one workspace for one person, public projects, Lite campaigns of up to three image ads and one carousel, and no social or ad accounts, so no posting. Pro is $39 a month or $390 a year with two months free, and adds all 21 image and 29 video models, every audio and motion model, five workspaces up to 15 people, one connected social or ad account with unlimited posting and $5 a month per extra account. Two of Infinall's own pages disagree: the docs, last checked against the app on 26 October 2026, still list Free at 1,000 credits a month and video as Pro-only, with an upgrade prompt on Free, while the pricing page now gives Free eight video models during the offer. The offer carries no end date and no regional limits, and the terms page says the full terms are not yet available, so nothing official covers commercial use of what you generate.",
+  "risk": "No end date is published, so the promotion can stop at any time; 0 credits does not mean unlimited use, as plan caps still apply (Bloom 5 a day, Motion 1 a month, AdSpy 50 a month, among others); the Free 200 credits a month require verification, refresh monthly and expire if unused; the terms page is empty and no commercial-use licence is published; projects are public only, and the product URL and assets go to OriMind in India and cross borders.",
+  "content": "Infinall is an AI marketing tool: you give it a product URL and it produces ad images, short videos, audio and copy. The Free plan costs $0 and, after verification, gives 200 credits a month, refreshed monthly with unused credits expiring. During the Year End promotion, models count as 0 credits, but that is not unlimited use: plan caps still apply, for example Bloom 5 times a day, Motion once a month and AdSpy 50 times a month. Free remains the narrow plan, with one workspace for one person, public projects only, and no social or ad accounts, so no posting. The promotion carries no published end date, and the terms page does not publish commercial-use terms for what you generate.",
   "steps": [
-   "Open the offer link, press Start free and sign up at the offer page with an email or Google account, with no card",
+   "Open the offer link, press Start free, sign up with an email or Google account and complete verification to confirm the Free 200 credits a month",
    "Add the product URL you want to advertise so outputs stay on brand",
-   "Pick a model under Image, Video, Audio or Motion and generate; during the offer the price card reads 0 credits",
-   "Download from the Library or the Studio; exporting images and MP4s never uses credits"
+   "Pick a model under Image, Video, Audio or Motion and generate; even when a model shows 0 credits during the promotion, watch the Bloom, Motion, AdSpy and other plan caps",
+   "Download from the Library or the Studio; unused credits for the month expire and refresh the next month"
   ],
-  "meta_desc": "Infinall Year End: Free is $0 with no card and unlimited 0-credit model use for AI ad images and video, with no end date; the terms page is empty.",
-  "source": "Found in CLMOW's 49th scan and read on 14 December 2026 between 07:10 and 07:25 SGT: infinall.ai/pricing raw HTML (Year End banner \"Every model. Unlimited. 0 credits.\"; Free $0, Unlimited credits, no card, GPT Image 2, eight video models, audio and motion on free models only, one workspace, one person, no social accounts and no posting; Pro $39 a month or $390 a year, 21 image and 29 video models; FAQ \"During the Year End offer every model is unlimited and uses 0 credits, on Free and on Pro\") plus /docs/credits/free-vs-pro and /docs/video/video-questions (both marked Last checked against the app on 26 October 2026: Free 1,000 credits a month, video Pro-only with an upgrade prompt on Free, Pro $30 a month or $299 a year, and \"The app does not show separate licence terms for finished videos\") plus /privacy (updated September 2026: operated by OriMind Pvt Ltd, Hyderabad, India) plus /terms (whose only line is \"The full terms are not yet available on this page.\") plus third-party DailyAIPedia (the founder's 29 November email put the offer at 2 December; it was then extended as the Year End offer with no new date)",
+  "meta_desc": "Infinall Year End: Free gives 200 credits a month after verification, refreshed monthly with unused credits expiring; 0-credit models remain subject to plan caps, with no end date published.",
+  "source": "Checked 2026-12-29 at infinall.ai/pricing: Free gives 200 credits a month after verification, refreshed monthly with unused credits expiring; during the Year End promotion models are 0 credits but not unlimited, with plan caps still applying (Bloom 5 a day, Motion 1 a month, AdSpy 50 a month, among others); no promotion end date is published",
   "brand_en": "Infinall"
  },
  "startupstar-free-full-version": {
@@ -14832,21 +14818,22 @@
   "source": "The Steam store page and the developers' announcement (read 14 December 2026: the 1.0 post reads \"Brimstone Brawlers is officially launching into 1.0 on Saturday, Dec 19 at 12:00 PM AEST.\", \"With 1.0, Brimstone Brawlers is transitioning from Free-to-Play to a one-time paid purchase.\" and \"Added the game for free during Early Access? You'll keep the game in your Steam library after launch - grab it before Dec 19 if you haven't yet!\"; the Early Access section reads \"Brimstone Brawlers is made by one developer (hi), with help from some incredibly patient contractors.\" and \"Founders Edition is available for early adopters who want to support development and unlock exclusive perks\", with \"When the full version launches, the base game will become a paid title.\"; the review line reads Very Positive, 183 reviews, 91% positive; the language table lists English only and the page marks Simplified Chinese unsupported) + the Steam appdetails endpoint read the same day (appid 780270: is_free true, no price_overview, type game, developer and publisher Ategig, Early Access since 19 May 2020, Windows only, full controller support) + the same endpoint read for cc=us, cn and sg, all returning is_free true with the Chinese storefront showing it free and no region-unavailable notice + the same endpoint for the DLC (appid 1338700 Founder's Edition: $9.99, not free, released 14 October 2020) + Steam's August 2022 Add to Library button for free items (Tom's Guide 17 August 2022 and PC Gamer 14 August 2022 report that clicking Play Game used to add the game and start installing, while Add to Library now claims it without a download)"
  },
  "smol-machines-100-free-credit": {
-  "title": "[Global] smol machines: $100 credit, no card",
-  "highlight": "Official pages: a one-time $100 credit with no card, about 941 machine-hours on 1 vCPU and 1 GB, but only 4 machines at once and 4 vCPU each without a card",
-  "value": "$100 one-time credit (no card)",
-  "conditions": "One-time $100 for a new account, not replenished and not reset monthly; no card needed, but a card-less account runs at most 4 machines at once and up to 4 vCPU per machine (the official API refusal example also names 16 GB memory and 50 GB disk), reaching the plan caps of 20 machines and 8 vCPU only after a card is added and the account has paid or is a day old, while a prepaid card or one already on another account lifts them only after payment; an email-and-password sign-up gets no credit and cannot create machines until the address is verified; when many accounts sign up from the same domain or network on one day, later ones receive the credit only after a payment settles; standard is $0 a month; rates are $0.04 per machine-hour plus $0.05 per vCPU-hour, $0.0162 per GB-hour, disk $0.0001 per GB-hour and egress $0.05 per GB, with a one-minute minimum per machine; you must be 18 or over.",
+  "title": "[Global] smol machines: $10 signup credit, card required, 1 machine before first payment",
+  "highlight": "Signup credit totals $10: $5 when you add a card and another $5 after your first payment; a card is required to create an API key or run anything; before the first payment you are limited to 1 machine at a time (up to 2 vCPU / 5GB, 2GB egress a month, stopped after 3 idle hours)",
+  "value": "$10 signup credit ($5 on adding a card, $5 after first payment)",
+  "conditions": "Signup credit totals $10: $5 on adding a card and $5 more after the first payment. A card is required to create an API key and to run machines. Before the first payment, at most 1 machine at a time, up to 2 vCPU / 5GB each, 2GB of egress a month, and machines stop after 3 idle hours. An email-and-password sign-up gets no credit and cannot create machines until the address is verified (earlier record); when many accounts sign up from the same domain or network on one day, later ones receive the credit only after a payment settles (earlier record). Rates from the earlier read: $0.04 per machine-hour plus $0.05 per vCPU-hour, $0.0162 per GB-hour, disk $0.0001 per GB-hour and egress $0.05 per GB, with a one-minute minimum per machine. You must be 18 or over.",
   "regions": "[Global] No open-region list is published; mainland China is not addressed",
-  "risk": "Credit is held until the email is verified, and same-domain or same-network sign-ups on one day get it only after a payment; mining and multi-account credit farming are banned; a stopped machine still pays for disk; free credit may expire sooner.",
-  "content": "smol machines sells hardware-isolated Linux microVMs: each machine runs its own kernel rather than sharing the host as a container does, and the same engine is open source as smolvm on GitHub under Apache-2.0. A new account gets a one-time $100 credit that lands in its prepaid balance and is not reset monthly. Rates are metered separately: $0.04 per running machine-hour with a one-minute minimum, $0.05 per active vCPU-hour, $0.0162 per GB-hour of memory in use, $0.0001 per GB-hour of disk and $0.05 per GB of egress; on a fully loaded 1 vCPU and 1 GB that is $0.1062 an hour, so the $100 is roughly 941 machine-hours, about 39 days of one always-on machine, before disk and egress, and because CPU and memory bill on actual use a lighter workload stretches further; the standard plan is $0 a month with 20 machines at 8 vCPU and 16 GB each, but without a card an account can run only 4 machines at once and up to 4 vCPU per machine (a stopped machine does not count among those 4 running ones, while the plan total counts every state, so a stopped machine still takes one of the 20 until it is deleted), and adding a card lifts the caps to the plan limits once the account has paid or is a day old; stopping a machine stops the base, CPU and memory charges while its disk keeps billing, so deleting it is what ends the cost. It is a beta service whose terms also let idle machines with published services be stopped and woken on the next request, so it is not a guarantee of an always-on server, and it is run by smol machines, inc. in the US with data processed there, under an AUP that requires export-control compliance and bans mining and multi-account credit farming.",
+  "risk": "This is not purely free: a card is required to create an API key or run anything, and the second $5 only lands after a first payment. Before that payment you are limited to 1 machine at up to 2 vCPU / 5GB with 2GB of egress a month, and idle machines stop after 3 hours, so do not treat it as an always-on server. Credit is held until the email is verified, and same-domain or same-network sign-ups on one day get it only after a payment (earlier record). Mining and multi-account credit farming are banned. A stopped machine still pays for disk. Free credit may expire sooner.",
+  "content": "smol machines sells hardware-isolated Linux microVMs: each machine runs its own kernel rather than sharing the host as a container does, and the same engine is open source as smolvm on GitHub under Apache-2.0. The signup credit is $10 in total, split in two: $5 when you add a card and another $5 after your first payment (checked 29 December 2026), and a card is required before you can create an API key or run anything. Before the first payment you can run only 1 machine at a time, up to 2 vCPU / 5GB, with 2GB of egress a month, and a machine idle for 3 hours is stopped. Rates from the earlier read are metered separately: $0.04 per running machine-hour with a one-minute minimum, $0.05 per active vCPU-hour, $0.0162 per GB-hour of memory in use, $0.0001 per GB-hour of disk and $0.05 per GB of egress; on a fully loaded 1 vCPU and 1 GB that is $0.1062 an hour, so the full $10 is roughly 94 machine-hours before disk and egress, and because CPU and memory bill on actual use a lighter workload stretches further. Stopping a machine stops the base, CPU and memory charges while its disk keeps billing, so deleting it is what ends the cost. It is a beta service run by smol machines, inc. in the US with data processed there, under an AUP that requires export-control compliance and bans mining and multi-account credit farming.",
   "steps": [
    "Sign up at the offer page with email and password or Google; an email sign-up gets no credit until the address is verified",
+   "Add a card to claim the first $5; a card is required to create an API key or run anything",
    "Create an API key under API Keys in the console and save it, since it is shown once",
-   "Create a machine through api.smolmachines.com/v1/machines as in the docs; the first exec starts it",
-   "Watch the balance and usage at /console/usage and decide whether to top up before it runs out"
+   "Create a machine through api.smolmachines.com/v1/machines as in the docs; before the first payment keep to 1 machine at up to 2 vCPU / 5GB",
+   "Make a first payment to claim the other $5, and watch the balance and usage at /console/usage"
   ],
-  "meta_desc": "smol machines gives new accounts a one-time $100 credit with no card: about 941 machine-hours on 1 vCPU and 1 GB, but 4 machines at once and 4 vCPU each until a card is added.",
-  "source": "Official pages read 2026-12-14: pricing (\"New accounts start with $100.00 of free credit.\", \"Sign-up credit is granted once... it does not reset monthly\"; base $0.04 per machine-hour, $0.05 per vCPU-hour, $0.0162 per GB-hour memory, $0.0001 per GB-hour disk, $0.05 per GB egress; standard $0, 20 machines, 8 vCPU, 16 GB, disk not published) plus the Cloud Quick Start at docs/cloud (\"no card needed to start\", email sign-ups \"holds it until the address is verified\", \"up to 4 machines at once of up to 4 vCPU each\" without a card, \"once the account has paid or is a day old; with a prepaid card, or one already on another account, only once it has paid\", same-domain bulk sign-ups \"receive the credit later, once a payment has settled\") plus the API reference at docs/cloud/api-reference (\"On the free plan an account without a card is held to 4 vCPU per machine and 4 running machines\", refusal example \"up to 4 vCPU, 16 GB memory and 50 GB disk per machine\") plus legal/terms (2026-11-30: smol machines, inc., 18+, beta, idle published services may be stopped, promotional credits may expire sooner) plus legal/refunds (2026-11-30: machine operations declined once the balance is gone, closing the account forfeits the balance) plus legal/aup (2026-07-17: no mining, no multi-account credit farming) plus the console line \"$100 of free usage, no card required\"",
+  "meta_desc": "smol machines signup credit totals $10: $5 on adding a card and $5 after the first payment, with a card required to create an API key or run anything; before the first payment, 1 machine at a time (up to 2 vCPU / 5GB, 2GB egress a month, stopped after 3 idle hours).",
+  "source": "Official pages checked 29 December 2026: $10 signup credit ($5 on adding a card, $5 after the first payment), a card required to create an API key or run machines, and before the first payment a limit of 1 machine at a time (up to 2 vCPU / 5GB, 2GB egress a month, stopped after 3 idle hours); rates, email verification and same-network sign-up rules from the earlier official read of 14 December 2026",
   "brand_en": "smol machines"
  },
  "workbuddy-250-credits-new-user": {
