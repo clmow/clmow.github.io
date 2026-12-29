@@ -2,96 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://clmow.github.io/d/motion-prompt-library/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/motion-prompt-library/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/motion-prompt-library/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/motion-prompt-library/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/motion-prompt-library/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/motion-prompt-library/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/motion-prompt-library/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/motion-prompt-library/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/d/newsnow-realtime-news-aggregator/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/newsnow-realtime-news-aggregator/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/newsnow-realtime-news-aggregator/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/newsnow-realtime-news-aggregator/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/newsnow-realtime-news-aggregator/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/newsnow-realtime-news-aggregator/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/newsnow-realtime-news-aggregator/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/newsnow-realtime-news-aggregator/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/d/airnova-checkin-esim-balance/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/airnova-checkin-esim-balance/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/airnova-checkin-esim-balance/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/airnova-checkin-esim-balance/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/airnova-checkin-esim-balance/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/airnova-checkin-esim-balance/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/airnova-checkin-esim-balance/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/airnova-checkin-esim-balance/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/d/instinct-free-ai-agent/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/instinct-free-ai-agent/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/instinct-free-ai-agent/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/instinct-free-ai-agent/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/instinct-free-ai-agent/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/instinct-free-ai-agent/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/instinct-free-ai-agent/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/instinct-free-ai-agent/"/>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/d/nodaroo-free-container-host/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/nodaroo-free-container-host/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/nodaroo-free-container-host/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/nodaroo-free-container-host/"/>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/nodaroo-free-container-host/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/nodaroo-free-container-host/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/nodaroo-free-container-host/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/nodaroo-free-container-host/"/>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://clmow.github.io/d/vercel-ai-gateway-free-audio-flint/</loc>
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/vercel-ai-gateway-free-audio-flint/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/vercel-ai-gateway-free-audio-flint/"/>
@@ -974,6 +884,24 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://clmow.github.io/d/onepay-50-signup-bonus/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/onepay-50-signup-bonus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/onepay-50-signup-bonus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/onepay-50-signup-bonus/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/onepay-50-signup-bonus/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/onepay-50-signup-bonus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/onepay-50-signup-bonus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/onepay-50-signup-bonus/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://clmow.github.io/d/webull-sg-singsaver-260/</loc>
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/webull-sg-singsaver-260/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/webull-sg-singsaver-260/"/>
@@ -1078,6 +1006,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/chong-hing-rao-500-hk2026/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/chong-hing-rao-500-hk2026/"/>
     <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/d/edf-energy-75-switch/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/edf-energy-75-switch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/edf-energy-75-switch/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/edf-energy-75-switch/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/edf-energy-75-switch/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/edf-energy-75-switch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/edf-energy-75-switch/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/edf-energy-75-switch/"/>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1240,42 +1186,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/paypal-uk-25-invite/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/paypal-uk-25-invite/"/>
     <lastmod>2026-11-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/d/popvpn-free6m-180days-premium/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/popvpn-free6m-180days-premium/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/popvpn-free6m-180days-premium/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/popvpn-free6m-180days-premium/"/>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/popvpn-free6m-180days-premium/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/popvpn-free6m-180days-premium/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/popvpn-free6m-180days-premium/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/popvpn-free6m-180days-premium/"/>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/d/inception-mercury-100m-free-tokens/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/inception-mercury-100m-free-tokens/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/inception-mercury-100m-free-tokens/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/inception-mercury-100m-free-tokens/"/>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/inception-mercury-100m-free-tokens/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/inception-mercury-100m-free-tokens/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/inception-mercury-100m-free-tokens/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/inception-mercury-100m-free-tokens/"/>
-    <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1676,24 +1586,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://clmow.github.io/d/chip-advent-calendar-2026/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/chip-advent-calendar-2026/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/chip-advent-calendar-2026/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/chip-advent-calendar-2026/"/>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/chip-advent-calendar-2026/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/chip-advent-calendar-2026/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/chip-advent-calendar-2026/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/chip-advent-calendar-2026/"/>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://clmow.github.io/d/aliyun-wanzhizhi-ai-site-15/</loc>
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/aliyun-wanzhizhi-ai-site-15/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/aliyun-wanzhizhi-ai-site-15/"/>
@@ -1712,6 +1604,24 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://clmow.github.io/d/steam-holiday-express-free/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/steam-holiday-express-free/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/steam-holiday-express-free/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/steam-holiday-express-free/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/steam-holiday-express-free/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/steam-holiday-express-free/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/steam-holiday-express-free/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/steam-holiday-express-free/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://clmow.github.io/d/singlife-nomad-free-1gb-esim/</loc>
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/singlife-nomad-free-1gb-esim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/singlife-nomad-free-1gb-esim/"/>
@@ -1726,6 +1636,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/singlife-nomad-free-1gb-esim/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/singlife-nomad-free-1gb-esim/"/>
     <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/d/steam-tsw7-metrolink-holiday-pack-free/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/steam-tsw7-metrolink-holiday-pack-free/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/steam-tsw7-metrolink-holiday-pack-free/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/steam-tsw7-metrolink-holiday-pack-free/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/steam-tsw7-metrolink-holiday-pack-free/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/steam-tsw7-metrolink-holiday-pack-free/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/steam-tsw7-metrolink-holiday-pack-free/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/steam-tsw7-metrolink-holiday-pack-free/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2104,6 +2032,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/sybil-free-inference-until-2027/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/sybil-free-inference-until-2027/"/>
     <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/d/zapier-mcp-free-tool-calls-2027/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/zapier-mcp-free-tool-calls-2027/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/zapier-mcp-free-tool-calls-2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/zapier-mcp-free-tool-calls-2027/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/zapier-mcp-free-tool-calls-2027/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/zapier-mcp-free-tool-calls-2027/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/zapier-mcp-free-tool-calls-2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/zapier-mcp-free-tool-calls-2027/"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4048,6 +3994,60 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/suno-black-friday-2026/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/suno-black-friday-2026/"/>
     <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/d/raycast-black-friday-bfpro-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/raycast-black-friday-bfpro-2026/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/raycast-black-friday-bfpro-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/raycast-black-friday-bfpro-2026/"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/raycast-black-friday-bfpro-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/raycast-black-friday-bfpro-2026/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/raycast-black-friday-bfpro-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/raycast-black-friday-bfpro-2026/"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/d/starz-black-friday-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/starz-black-friday-2026/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/starz-black-friday-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/starz-black-friday-2026/"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/starz-black-friday-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/starz-black-friday-2026/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/starz-black-friday-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/starz-black-friday-2026/"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/d/dynadot-black-friday-domains-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/dynadot-black-friday-domains-2026/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/dynadot-black-friday-domains-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/dynadot-black-friday-domains-2026/"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/dynadot-black-friday-domains-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/dynadot-black-friday-domains-2026/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/dynadot-black-friday-domains-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/dynadot-black-friday-domains-2026/"/>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
