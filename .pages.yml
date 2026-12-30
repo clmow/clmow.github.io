@@ -168,11 +168,10 @@ content:
             - { value: "path-of-exile-2-free", label: "[全球]Path of Exile 2 永久免费：1.0 正式版 12-11 上线，此前抢先体… · path-of-exile-2-free" }
             - { value: "slice-mobile-7day-free-trial-uk", label: "[英区]Slice Mobile 7天免费eSIM试用：1GB，仅限英国居民·需绑卡 · slice-mobile-7day-free-trial-uk" }
             - { value: "weeny-cloud-free-vps", label: "[全球]免费VPS永久$0：weeny.cloud 1核1GB/10GiB，免绑卡、闲置30分… · weeny-cloud-free-vps" }
-            - { value: "discord-nitro-epic-free-month", label: "[全球]Epic 免费送 1 个月 Discord Nitro（2027-01-07 前） · discord-nitro-epic-free-month" }
             - { value: "horn-android-free", label: "[全球]Epic 手机店免费领 Horn：触屏动作冒险（含简中） · horn-android-free" }
+            - { value: "discord-nitro-epic-free-month", label: "[全球]Epic 免费送 1 个月 Discord Nitro（2027-01-07 前） · discord-nitro-epic-free-month" }
             - { value: "nero-ai-video-upscaler-1year-free", label: "[全球]Nero AI Video Upscaler Pro免费1年（COMPUTER BIL… · nero-ai-video-upscaler-1year-free" }
             - { value: "google-maps-demo-key", label: "[全球]Google Maps Demo Key免绑卡：每个支持的API每天100次免费调用 · google-maps-demo-key" }
-            - { value: "tianyi-cloud-pc-free-month", label: "[中国区]天翼AI云电脑免费1个月：4核8G/120G/50M+2500万Tokens · tianyi-cloud-pc-free-month" }
             - { value: "discover-it-student-cash-back-100", label: "[美区]留美学生Discover学生卡：3个月刷$300送$100 · discover-it-student-cash-back-100" }
             - { value: "together-ai-startup-accelerator-50k", label: "[全球]Together AI创业加速器最高$50K额度：按融资额三档，评审制 · together-ai-startup-accelerator-50k" }
             - { value: "novita-ai-for-startups-10k-credits", label: "[全球]Novita初创计划最高$10,000：评审制分段配比，要VC已投+Series B及… · novita-ai-for-startups-10k-credits" }
@@ -287,7 +286,6 @@ content:
             - { value: "openrouter-flint-v1-1-free", label: "[全球]OpenRouter免费Flint 1.1：262K上下文，输入输出$0 · openrouter-flint-v1-1-free" }
             - { value: "flovia-free-api-credits", label: "[全球]Flovia团购API免费额度：MiniMax图像/视频、ElevenLabs、Exa… · flovia-free-api-credits" }
             - { value: "pingvitals-free-macos", label: "[全球]PingVitals限时免费：Mac网络延迟/丢包7×24监控（macOS 15+M1） · pingvitals-free-macos" }
-            - { value: "usbank-smartly-checking-450", label: "[美区]U.S. Bank Smartly开户最高$450：90天2笔直存$8,000 · usbank-smartly-checking-450" }
             - { value: "pawnhoster-free-30-days-hosting", label: "[全球]PawnHoster德国虚拟主机首30天$0：1站/10GB NVMe/cPanel（… · pawnhoster-free-30-days-hosting" }
             - { value: "supershot-pro-lifetime-free", label: "[全球]SuperShot长截图App：Pro终身内购限时$0（年订$9.99） · supershot-pro-lifetime-free" }
             - { value: "vercel-ai-gateway-free-audio-flint", label: "[全球]Vercel AI Gateway限免：Fish Audio S3 Pro/Trans… · vercel-ai-gateway-free-audio-flint" }
@@ -608,7 +606,6 @@ content:
             - { value: "onepay-50-signup-bonus", label: "[美区]OnePay开户$50+邀友$200（45天月存$500，2027-01-05 前） · onepay-50-signup-bonus" }
             - { value: "capital-one-360-checking-400", label: "[美区]Capital One 360 Checking开户$400：75天内两笔$500直存… · capital-one-360-checking-400" }
             - { value: "uupay-new-user-1usdt-card", label: "[全球]UUPAY：新用户1USDT开虚拟卡再返1USDT，充值0手续费 · uupay-new-user-1usdt-card" }
-            - { value: "tencent-lighthouse-4c4g-109", label: "[中国区]腾讯云轻量4核4G3M新用户首年109元/年（≈$15） · tencent-lighthouse-4c4g-109" }
             - { value: "altare-always-free-container", label: "[全球]Altare Always Free：首个团队4GB内存/125% CPU/15GB磁… · altare-always-free-container" }
             - { value: "racknerd-black-friday-2026", label: "[全球]RackNerd 1GB KVM VPS：$21.99/年，续费同价（以官网现价为准） · racknerd-black-friday-2026" }
             - { value: "hellomobile-foreigner-180k-naverpay", label: "[韩区]你好移动（헬로모바일）外国人专享：6个月共18万韩元Naver Pay+每月多15GB · hellomobile-foreigner-180k-naverpay" }
@@ -831,6 +828,7 @@ content:
             - { value: "epic-demonic-mahjong-free", label: "[已归档] [全球]Epic免费领Demonic Mahjong，原价$16.99→$0 · epic-demonic-mahjong-free" }
             - { value: "epic-dungeon-clawler-free", label: "[已归档] [全球]Epic免费领Dungeon Clawler：抓娃娃机肉鸽（12-24 00:00 前） · epic-dungeon-clawler-free" }
             - { value: "epic-fortune-seller-free", label: "[已归档] [全球]Epic免费领Fortune Seller，12-25 止，古董店肉鸽 · epic-fortune-seller-free" }
+            - { value: "usbank-smartly-checking-450", label: "[已归档] [美区]U.S. Bank Smartly开户最高$450：90天2笔直存$8,000 · usbank-smartly-checking-450" }
       # <<< deal-options
       - name: deals
         label: 更多关联条目（可选，多选；出现在文末「站内相关」，这些条目的详情页也会链回本文）
