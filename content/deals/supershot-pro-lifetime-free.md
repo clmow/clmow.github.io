@@ -1,5 +1,5 @@
 ---
-title: '[全球]SuperShot长截图App：Pro终身内购限时$0（年订$9.99）'
+title: '[多区]SuperShot长截图：Pro终身内购$0（限时）'
 url: supershot-pro-lifetime-free
 category: software
 link: https://apps.apple.com/us/app/supershot-long-screenshot/id6776941156

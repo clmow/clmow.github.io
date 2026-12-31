@@ -1,5 +1,5 @@
 ---
-title: '[全球]natvps网一码CM30：NAT LXC VPS首期7折，最低$5.25/首年'
+title: '[全球]natvps码CM30：最低$5.25/首年（NAT LXC 首期7折）'
 url: natvps-cybermonday-cm30
 category: cloud
 link: https://natvps.cc/

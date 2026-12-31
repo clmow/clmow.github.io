@@ -1,5 +1,5 @@
 ---
-title: '[全球]CloudCone黑五VPS：存储型年付$12.24、纯SSD$13.89，终身续费同价'
+title: '[美区]CloudCone黑五：$12.24/年、$13.89起'
 url: cloudcone-black-friday-2026
 category: cloud
 link: https://hello.cloudcone.com/bf-2026-storage-vps-sale/
