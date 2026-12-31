@@ -23,15 +23,15 @@ platform_requirement:
 geo_restriction:
 - GLOBAL
 start: ''
-end: '2026-12-02'
+end: '2026-12-31'
 conditions: 仅限收到邀请链接的人；无公开注册、无价格与额度说明；无法自助申请，邀请码极难获取。
 steps:
 - 打开活动链接，确认是否已开放公开注册
 - 若收到邀请链接，点开按提示加入
 - 加入后自行核对可用地区、价格与数据处理条款
-risk: 【已过期归档】官网仍是 invite only，没有公开入口与条款，普通用户基本用不上；产品实际能力、收费与隐私政策均无法核实；即便拿到邀请，也要自己确认数据权限与自动下单的边界。
+risk: '【已归档】2026-12-31 复核：官网现只售 $25/月 付费版，邀请制免费助手已下架；【已过期归档】官网仍是 invite only，没有公开入口与条款，普通用户基本用不上；产品实际能力、收费与隐私政策均无法核实；即便拿到邀请，也要自己确认数据权限与自动下单的边界。'
 source: Airtap 官方网站
-last_verified: '2026-12-03'
+last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: '[Global] Airtap personal AI assistant (ended): text it a task and it acts, but invites are almost impossible to get'
@@ -39,7 +39,7 @@ value_en: Invite only
 highlight_en: Text it like a friend and it searches, books, writes and follows up, then reports back. But the site says invite only, with no public signup, pricing or free tier, and invites are extremely hard to obtain.
 regions_en: '[Global] Invite only; no public signup'
 conditions_en: Only people with an invite link; no public signup, pricing or quota information; you cannot apply yourself and invites are almost impossible to get.
-risk_en: '[Archived as ended] The site is still invite only with no public entry or terms, so ordinary users cannot use it. Its real capabilities, pricing and privacy policy cannot be verified. Even with an invite, check data permissions and what the agent may order or book on its own.'
+risk_en: '[Archived] Rechecked 2026-12-31: Airtap site now shows a paid product ($25/month); the invite-only free assistant is gone; [Archived as ended] The site is still invite only with no public entry or terms, so ordinary users cannot use it. Its real capabilities, pricing and privacy policy cannot be verified. Even with an invite, check data permissions and what the agent may order or book on its own.'
 body_en: 'Airtap positions itself as a personal AI that gets things done: you text it a task, it searches, books, writes and follows up, then tells you when it is done. Reading the site on 3 Dec 2026, the page only says "Airtap is invite only", with no public signup, pricing page, free tier or waitlist entry, and no statement of supported countries or languages. Because no invite could be obtained to verify its real capabilities and terms, we archive it as not yet accessible to ordinary users and will re-check when it opens signup.'
 steps_en:
 - Open the offer link to check whether public signup has opened

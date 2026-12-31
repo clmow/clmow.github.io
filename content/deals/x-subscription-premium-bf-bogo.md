@@ -21,17 +21,17 @@ platform_requirement:
 geo_restriction:
 - GLOBAL
 start: ''
-end: '2026-12-02'
+end: '2026-12-31'
 conditions: 仅 Premium 月付的新订阅；Plus、Super、Ultra 与所有年付方案不参加；须绑卡支付，优惠期结束后按原价自动续订，不想续要在续订前 24 小时取消；价格按账号所在地区与币种显示，不含税。
 steps:
 - 打开活动链接，把计费周期切到「月额／Monthly」
 - 在 Premium 卡片点「领取优惠（オファーを受け取る／Claim offer）」并完成付款
 - 安装或切换 Grok、Cursor、X 端使用，用量在同一个共享池里扣
 - 只要这 2 个月，就在续订日前 24 小时到订阅管理里取消
-risk: 只是第 1 个月免费，等于首 2 个月半价，第 3 个月起按原价自动续订；第三方站点称仅限新订阅用户，官方页未逐条写明资格；各区价格与币种不同，别把美区 $30 与日本 ¥5,280 混算；Cursor 里的第三方模型另计费。
+risk: '【已归档】2026-12-31 复核：官方计划页只剩档位，无买一送一；只是第 1 个月免费，等于首 2 个月半价，第 3 个月起按原价自动续订；第三方站点称仅限新订阅用户，官方页未逐条写明资格；各区价格与币种不同，别把美区 $30 与日本 ¥5,280 混算；Cursor 里的第三方模型另计费。'
 source_url: https://www.nodeseek.com/post-1080423-1
 source: grok.com/plans 2026-12-01 实读（黑五「买 1 个月送 1 个月」，Premium ₩45,000/2 个月后恢复 ₩45,000/月，倒计时显示 2026-12-02 17:00 结束）｜2026-12-02 08:16 复核：grok.com/plans 黑五弹窗仍在（「1개월 결제 시 1개월 무료」），韩站 Premium 显示 ₩45,000／2 个月、之后每月 ₩45,000，倒计时写「2026.12.2 17:00 오퍼 종료」（当地 UTC+9，即北京 16:00）
-last_verified: '2026-12-02'
+last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: '[Multi-region] X Premium: 2 months for one, US$30'
@@ -39,7 +39,7 @@ value_en: $30 (one month's fee saved)
 highlight_en: 'grok.com/plans is marked pay for one month, get one free: Premium billed monthly costs one month''s price for the first two months and includes Grok Bot, the latest Grok models and X Premium perks; Premium monthly only'
 regions_en: '[US/JP/HK and more] Priced by account region: US$30, JPY 5,280 and HK$240 each cover two months; new subscriptions only'
 conditions_en: New Premium monthly subscriptions only; Plus, Super, Ultra and all annual plans are excluded; a card is required and the plan auto-renews at list price after the offer period, so cancel at least 24 hours before renewal; prices follow your account's region and currency and exclude tax.
-risk_en: Only the first month is free, so it works out to half price for two months, and the third month renews at list price; third-party sites say new subscribers only although the official page does not spell out the eligibility; prices differ by region, so do not mix the US $30 with the JPY 5,280 figure; third-party models inside Cursor are billed separately.
+risk_en: '[Archived] Rechecked 2026-12-31: grok.com/plans lists plan tiers only; no buy-1-get-1 or 2-months-same-price offer; Only the first month is free, so it works out to half price for two months, and the third month renews at list price; third-party sites say new subscribers only although the official page does not spell out the eligibility; prices differ by region, so do not mix the US $30 with the JPY 5,280 figure; third-party models inside Cursor are billed separately.'
 body_en: 'The X Subscription''s Black Friday deal: on the offer page after switching billing to monthly, the Premium card is marked with the Black Friday price and the dialog reads pay for one month, get one month free. The Japanese site shows JPY 5,280 for two months, then JPY 5,280 a month on auto-renewal; the US site shows $30 for two months, Hong Kong HK$240 for two months and the Korean site KRW 45,000 for two months, then KRW 45,000 a month. Premium includes Grok Bot, the latest Grok models, four times the usage pool of Plus, plus Cursor and X Premium benefits such as ad-free scrolling on most surfaces and a priority handle. The countdown on the page runs to 2026-12-02 17:00 Japan time, 16:00 in Beijing; Plus, Super, Ultra and every annual plan stay at list price.'
 steps_en:
 - Open the offer link and switch the billing period to monthly
