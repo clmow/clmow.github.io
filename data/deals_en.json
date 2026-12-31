@@ -16238,5 +16238,21 @@
    "每月刷新，不结转"
   ],
   "source": "https://oriane.xyz/pricing"
+ },
+ "google-cloud-tts-free-monthly": {
+  "title": "Google Cloud Text-to-Speech free monthly tier: 4M WaveNet, 4M Standard characters (card required)",
+  "highlight": "Google Cloud TTS gives 0-4 million characters a month free for WaveNet and Standard voices, and 0-1 million for Chirp 3: HD and Neural2. A billing account with a card is required and overage is billed automatically.",
+  "value": "每月 400 万字符（WaveNet）",
+  "conditions": "必须有结算账户（信用卡）；免费额度按月，不累积；免费额度按语音类型分别计算",
+  "regions": "Google Cloud 可用地区",
+  "risk": "超额自动扣费，没有硬性上限；免费额度是每账号每月的，不按项目叠加（以官方计费口径为准）；Chirp 3: HD 只有 100 万字符/月，比 WaveNet 少；条款随时可能调整，发布前再核一次",
+  "content": "Google Cloud TTS gives 0-4 million characters a month free for WaveNet and Standard voices, and 0-1 million for Chirp 3: HD and Neural2. A billing account with a card is required and overage is billed automatically.",
+  "steps": [
+   "开通 Google Cloud 项目并绑定结算账户",
+   "启用 Text-to-Speech API",
+   "用 API key 或服务账号调用",
+   "在结算报表里盯字符用量"
+  ],
+  "source": "https://cloud.google.com/text-to-speech/pricing; https://cloud.google.com/free/docs/free-cloud-features"
  }
 }
