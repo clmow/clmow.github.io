@@ -1,5 +1,5 @@
 ---
-title: '[全球]PingVitals：Mac网络延迟/丢包7×24监控（macOS 15+M1，现价¥8）'
+title: '[全球]PingVitals现价¥8：Mac网络延迟/丢包7×24监控（macOS 15+M1）'
 url: pingvitals-free-macos
 category: software
 link: https://apps.apple.com/cn/app/id6828100131
@@ -32,7 +32,7 @@ source: App Store 中国区商品页（2026-12-03 实读：仅 Mac、macOS 15.0+
 last_verified: '2026-12-31'
 verified: true
 draft: false
-title_en: '[Global] PingVitals: 24/7 latency and packet-loss monitoring on Mac (macOS 15, M1; now CNY 8)'
+title_en: '[Global] PingVitals now CNY 8: Mac 24/7 latency and packet-loss monitoring'
 value_en: 'CNY 8; the free period has ended'
 highlight_en: 'Native Mac network monitor: 24/7 RTT, jitter and packet loss for multiple targets, 24-hour heat strips and trend charts, and the last 200 probe records; fully local with no root and no data collection. The free period has ended and the App Store now lists it at CNY 8.'
 regions_en: '[Global] Mac App Store (available in China); requires macOS 15.0 or later and an M1 or newer chip'

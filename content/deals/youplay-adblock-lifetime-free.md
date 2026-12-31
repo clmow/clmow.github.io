@@ -36,7 +36,7 @@ source: Slickdeals首页帖 2026-11-27（Lifetime Premium $6.99→免费领取�
 last_verified: '2026-12-31'
 verified: true
 draft: false
-title_en: '[Multi-region] YouPlay browser: iOS lifetime Premium in-app purchase $5.99'
+title_en: '[Multi-region] YouPlay: iOS lifetime Premium $5.99'
 value_en: '$5.99 for the lifetime tier; the Black Friday $0.00 has ended'
 highlight_en: 'The YouPlay Premium Lifetime in-app purchase was $0.00 instead of $6.99 over Black Friday; that has ended and the tier now costs $5.99, unlocking ad blocking, background play and picture-in-picture.'
 regions_en: '[Multi-region] App Store worldwide (claimed in US/GB/AU/KR/NL/PL stores), iPhone and iPad only'
