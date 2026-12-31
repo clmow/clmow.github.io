@@ -1,5 +1,5 @@
 ---
-title: '[非大陆]InfiSnap长截图：¥22终身Pro限量码免费换'
+title: 'InfiSnap长截图¥22终身Pro限量码免费换（大陆除外）'
 url: infisnap-pro-lifetime-free
 category: software
 link: https://apps.apple.com/us/app/infisnap/id6827345439
@@ -14,7 +14,7 @@ utility: false
 backlogged: false
 highlight: 开发团队限量码 INFISNAPPRO7Q4K9M2X 免费换终身 Pro（中国区标价 ¥22、美国区 $2.99）：去导出标志、导出 PNG 和 PDF；中国大陆和欧盟除外，2027-01-07 16:00 北京时间截止或兑完即止
 meta_desc: 'InfiSnap 终身 Pro 原价 ¥22，限量码 INFISNAPPRO7Q4K9M2X 免费换，2027-01-07 16:00 北京时间截止；中国大陆和欧盟除外。'
-regions: '[非大陆] 符合地区的 App Store 账号（开发方举例美国、印度、日本）；中国大陆和欧盟除外，香港/台湾可否兑换未证实'
+regions: '符合地区的 App Store 账号（开发方举例美国、印度、日本）；中国大陆和欧盟除外，香港/台湾可否兑换未证实'
 cn_usable: 'no'
 kyc_level: none
 identity_requirement: none
@@ -37,11 +37,11 @@ source: 开发团队推广文案（码 INFISNAPPRO7Q4K9M2X、2027-01-07 08:00 UT
 last_verified: '2026-12-31'
 verified: true
 draft: false
-title_en: '[Excl. mainland China] InfiSnap: ¥22 lifetime Pro free with limited code'
+title_en: 'InfiSnap: ¥22 lifetime Pro free with limited code (mainland China excluded)'
 value_en: Lifetime Pro ¥22 / $2.99 to $0 with a limited code
 highlight_en: 'The developer code INFISNAPPRO7Q4K9M2X gives lifetime Pro for free (¥22 on the China storefront, $2.99 in the US): watermark-free export plus PNG and PDF; mainland China and the EU are excluded, ending 7 January 2027 at 08:00 UTC or when claimed out'
 meta_desc_en: 'InfiSnap lifetime Pro, normally ¥22, is free with code INFISNAPPRO7Q4K9M2X until 7 January 2027 08:00 UTC; mainland China and the EU are excluded.'
-regions_en: '[Excl. mainland China] Eligible App Store accounts (the developer names the US, India and Japan); mainland China and the EU excluded, Hong Kong and Taiwan eligibility unconfirmed'
+regions_en: 'Eligible App Store accounts (the developer names the US, India and Japan); mainland China and the EU excluded, Hong Kong and Taiwan eligibility unconfirmed'
 conditions_en: 'iPhone or iPad on iOS/iPadOS 18 or later; with an eligible-region App Store account, open Settings, then InfiSnap Pro, then Redeem offer code and enter INFISNAPPRO7Q4K9M2X; confirm only if Apple shows it free and stop if a price appears; ends 7 January 2027 at 08:00 UTC or earlier once the allocation is claimed. Mainland China and the EU are outside the offer, and Hong Kong or Taiwan eligibility has not been confirmed.'
 risk_en: 'Mainland China and the EU are explicitly excluded, so a China-storefront account should not rely on the original submission title; Hong Kong and Taiwan eligibility is not stated by the developer and cannot be guaranteed; the limited code may run out before the deadline and Apple''s redeem screen is the final word; the app is free but lifetime Pro normally costs ¥22 in China and $2.99 in the US, so check the amount before confirming; the China listing says the developer may collect contact information and user content linked to identity, so read the privacy notes before handling sensitive screenshots; rated 16+.'
 body_en: 'InfiSnap stitches overlapping screenshots, scroll recordings or saved web pages into one long image on iPhone and iPad, recognises the text on device for keyword search, organises captures by topic, and can cover names, avatars or numbers on a redacted copy while leaving the original unchanged. The free version exports JPEG with an InfiSnap mark; lifetime Pro removes the mark and adds PNG export, adjustable JPEG quality and PDF export, priced at ¥22 on the China storefront and $2.99 in the US when checked on 31 December 2026. The developer team is offering that lifetime unlock free with the limited code INFISNAPPRO7Q4K9M2X until 7 January 2027 at 08:00 UTC or until the allocation is claimed, but its own listing excludes mainland China and the EU, which contradicts a submission claiming mainland China, Hong Kong and Taiwan; Hong Kong and Taiwan eligibility remains unconfirmed, so only redeem with an eligible-region account and only confirm if Apple shows the offer as free.'
