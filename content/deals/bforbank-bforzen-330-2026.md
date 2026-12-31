@@ -35,7 +35,7 @@ steps:
 - 约2个月内查收€80入账与ISIFID邮件发来的€200电子礼卡
 risk: '€200 是电子礼卡不是现金：6 个月内用完、每商家限 1 张、不可退换；卡首月免费后 €5/月（一年 €55），只为 €80 开户不划算；90 天内刷不满 15 笔则该档作废；空户转户不算。'
 source_url: https://www.bforbank.com/compte-bancaire/carte-bancaire-bforzen
-last_verified: '2026-12-12'
+last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: '[FR] BforBank BforZEN new customers up to €280: €80 for 15 card payments + €200 e-gift card for switching (Dec 10 – Jan 4)'

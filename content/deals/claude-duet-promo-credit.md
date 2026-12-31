@@ -1,5 +1,5 @@
 ---
-title: '[美区]Claude Duet推广额度：每周$500、累计上限$3,000（11/23–12/31，名单已锁定）'
+title: '[美区]Claude Duet推广额度：每周$500、累计上限$3,000（11/23–1/8，名单已锁定）'
 url: claude-duet-promo-credit
 category: ai
 link: https://support.claude.com/en/articles/18518702-claude-duet-promotional-credit
@@ -22,7 +22,7 @@ platform_requirement:
 geo_restriction:
 - US
 start: '2026-11-23'
-end: '2026-12-31'
+end: '2027-01-08'
 conditions: 资格名单已于 2026-11-23 00:00 PT 锁定：须此前已同时拥有 Claude Duet 与美区付费计划（个人 Pro/Max/Ultra 账单国家为美国或美国领地、名下无其他地区计费计划；Team 看存档账单国家）且实际使用过；临时开通订阅、新加 Team 席位、新开 Duet 都不再纳入；每人一份，同时符合个人与 Team 的优先发到个人计划。
 steps:
 - 打开 Claude 网页端 Settings > Usage，确认是否出现 Claude Duet credit
@@ -31,11 +31,11 @@ steps:
 - 每周重置前尽量用完当周 $500，否则清零
 risk: 名单已锁，新用户与后开 Duet 的账号无法参与；不覆盖 Cowork、Duet 启动的 Claude Code 会话、fast mode、Fable 与长上下文；每周未用完清零；取消订阅、欠费、暂停或降回免费版会中断，Team 转席位带不走额度。
 source_url: https://www.dealnews.com/Anthropic-Claude-Duet-Promotional-Credit-Up-to-3-000-in-credit-for-qualifying-users/22434198.html
-source: Claude 官方帮助中心 Claude Duet promotional credit（2026-11-23 更新，活动期 11/23–12/31 23:59 PT、每周 $500、上限 $3,000、名单锁定规则）+ DealNews（2026-11-26）+ resetnow / MindPattern（2026-11-23/25）+ Linux.do 与 r/claudecode 用户到账实测（部分账号网页端已显示额度，App 端需更新后才显示）
-last_verified: '2026-11-27'
+source: Claude 官方帮助中心 Claude Duet promotional credit（2026-11-23 更新，活动期 11/23–1/8 23:59 PT、每周 $500、上限 $3,000、名单锁定规则）+ DealNews（2026-11-26）+ resetnow / MindPattern（2026-11-23/25）+ Linux.do 与 r/claudecode 用户到账实测（部分账号网页端已显示额度，App 端需更新后才显示）
+last_verified: '2026-12-31'
 verified: true
 draft: false
-title_en: '[US] Claude Duet promotional credit: $500 a week up to $3,000 (Nov 23 – Dec 31, eligibility list already closed)'
+title_en: '[US] Claude Duet promotional credit: $500 a week up to $3,000 (Nov 23 – Jan 8, eligibility list already closed)'
 value_en: $3,000
 highlight_en: 'Accounts that already had both Claude Duet and a paid US plan before Nov 23 get the credit added in stages: $500 a week, up to $3,000 in total, with nothing to claim and unused weekly credit reset to zero'
 regions_en: '[US] Personal Pro, Max and Ultra plans billed in the US or a US territory plus Team; Enterprise and government or public-sector Team excluded'
@@ -47,6 +47,6 @@ steps_en:
 - Use Claude Duet normally; the credit is deducted first automatically
 - Check each account or Team seat you have, one at a time
 - Spend the week's $500 before the reset, since unused credit expires
-source_en: Claude Help Center article on the Claude Duet promotional credit updated Nov 23, 2026 (Nov 23 – Dec 31 23:59 PT, $500 a week, $3,000 cap, list locked) plus DealNews (Nov 26) and user screenshots of the credit from Linux.do and r/claudecode
+source_en: Claude Help Center article on the Claude Duet promotional credit updated Nov 23, 2026 (Nov 23 – Jan 8 23:59 PT, $500 a week, $3,000 cap, list locked) plus DealNews (Nov 26) and user screenshots of the credit from Linux.do and r/claudecode
 ---
 2026-11-23 至 12-31 23:59 PT，Anthropic 向部分 Claude Duet 用户分批发放推广额度：每周 $500、累计上限 $3,000，按账号的每周重置周期到账，网页端 Settings > Usage 出现「Claude Duet credit」即为已到账，无需申请或购买。额度在 Duet 内按标准 API 费率优先于套餐限额扣除，但不重置套餐限额，也不覆盖 Cowork 会话、Duet 启动的 Claude Code 会话、fast mode、Claude Fable 与需要用量额度的长上下文。当周未用完清零不滚存，最后一周可用到 12-31。
