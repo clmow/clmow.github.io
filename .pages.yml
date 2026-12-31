@@ -132,7 +132,7 @@ content:
             - { value: "yugabyte-aeon-serverless-postgres-free", label: "[全球]YugabyteDB Aeon免费Postgres：1集群1 vCPU/8 GiB · yugabyte-aeon-serverless-postgres-free" }
             - { value: "usmobile-free-trial-30d", label: "[美区]US Mobile免费试用30天：30GB+无限通话 · usmobile-free-trial-30d" }
             - { value: "mint-mobile-free-trial-7d", label: "[美区]Mint免费试用7天：250MB/250分钟/250条短信 · mint-mobile-free-trial-7d" }
-            - { value: "snapdeploy-free-tier", label: "[全球]SnapDeploy免费档：4个容器，每月100容器小时 · snapdeploy-free-tier" }
+            - { value: "snapdeploy-free-tier", label: "[全球]SnapDeploy 30天免费试用：免绑卡，需连30天以上GitHub账号 · snapdeploy-free-tier" }
             - { value: "orkestr-starter-free", label: "[全球]orkestr免费档：€0，1个项目+300构建分钟 · orkestr-starter-free" }
             - { value: "fizz-free-trial-15d", label: "[加区]Fizz免费试用：15天3GB eSIM，免绑卡 · fizz-free-trial-15d" }
             - { value: "devin-free-with-chatgpt-2026", label: "[全球]Devin $0领$200额度，要连ChatGPT与GitHub · devin-free-with-chatgpt-2026" }
@@ -374,7 +374,7 @@ content:
             - { value: "bait-mx-qr-free-esim-2gb", label: "[墨区]Bait门店扫QR免费eSIM：2GB/7天＋社媒流量与本地分钟（至2026-12-3… · bait-mx-qr-free-esim-2gb" }
             - { value: "solid-card-referral-10-60", label: "[多区]Solid虚拟Visa卡推荐礼：消费$150送$10卡额，90天刷$5,000再送$50 · solid-card-referral-10-60" }
             - { value: "surfshark-cashbackxl-100-nl", label: "[荷区]Surfshark×CashbackXL：现60%返现（仅新客） · surfshark-cashbackxl-100-nl" }
-            - { value: "tencent-cloudbase-miniprogram-ai-pack", label: "[中国区]腾讯云开发送10亿Token+10万张生图（12-31 前） · tencent-cloudbase-miniprogram-ai-pack" }
+            - { value: "tencent-cloudbase-miniprogram-ai-pack", label: "[中国区]腾讯云开发送10亿Token+10万张生图（二期12-31截止，三期2027-01-… · tencent-cloudbase-miniprogram-ai-pack" }
             - { value: "ebs-aisoop-free-ai-kr", label: "[韩区]EBS AI이솦免费AI练习：ChatGPT/Gemini/Claude等5款模型、每… · ebs-aisoop-free-ai-kr" }
             - { value: "modelbest-minicpm-v47-free-api", label: "[全球]面壁MiniCPM-V 4.7视觉模型API限时免费：1B与35B-A3B输入输出0积… · modelbest-minicpm-v47-free-api" }
             - { value: "orkas-free-500-lifetime-credits", label: "[全球]Orkas开源本地多智能体App：免费300 welcome积分（注册200+首次桌面… · orkas-free-500-lifetime-credits" }
@@ -508,7 +508,7 @@ content:
             - { value: "vodafone-samoa-ding-tuesday-data", label: "[萨摩亚]Vodafone Samoa×Ding：每周二充值$10+送5–25GB流量（11/… · vodafone-samoa-ding-tuesday-data" }
             - { value: "omio-kolet-free-1gb", label: "[全球]Omio×Kolet：每笔交通订单免费1GB全球eSIM · omio-kolet-free-1gb" }
             - { value: "agoda-vip-diamond-free-esim", label: "[全球]Agoda VIP Diamond会员：免费1GB/7天全球eSIM · agoda-vip-diamond-free-esim" }
-            - { value: "trip-com-member-free-esim", label: "[全球]Trip.com白金及以上会员：免费全球eSIM（1GB/3天起，最高8×3GB） · trip-com-member-free-esim" }
+            - { value: "trip-com-member-free-esim", label: "[全球]Trip.com会员免费eSIM：白金1GB/3天、钻石2×3GB/5天 · trip-com-member-free-esim" }
             - { value: "sun-phuquoc-free-esim-5gb", label: "[越南]太阳富国航空：国际旅客免费5GB eSIM（24小时） · sun-phuquoc-free-esim-5gb" }
             - { value: "tarom-ubigi-free-1gb", label: "[罗区]免费1GB World eSIM：TAROM×Ubigi+首单7折 · tarom-ubigi-free-1gb" }
             - { value: "sas-travel-esim-hubby", label: "[北欧]SAS北欧航空×Hubby：随票送2天免费eSIM（190+国，EuroBonus） · sas-travel-esim-hubby" }
@@ -801,7 +801,7 @@ content:
             - { value: "lightning-ai-free-gpu-hours", label: "[全球]Lightning AI：前10GB存储免费，1个免费CPU Studio · lightning-ai-free-gpu-hours" }
             - { value: "serv00-free-hosting", label: "[全球]Serv00免费主机：3GB SSD＋512MB内存、100个网站、16个数据库，免广… · serv00-free-hosting" }
             - { value: "cloudflare-workers-free", label: "[全球]Cloudflare Workers免费层 · cloudflare-workers-free" }
-            - { value: "netlify-server-free-early-access", label: "[全球]Netlify Server Early Access期间免费：常驻Node服务、We… · netlify-server-free-early-access" }
+            - { value: "netlify-server-free-early-access", label: "[全球]Netlify Server：2026-12-16 前创建的账号仍免费 · netlify-server-free-early-access" }
             - { value: "aws-amplify-basic-free", label: "[全球]AWS Amplify Basic永久免费档：25个应用＋2个后端，用满暂停不扣费 · aws-amplify-basic-free" }
             - { value: "airnova-checkin-esim-balance", label: "[全球]Airnova旅行eSIM：App签到攒余额抵套餐，87目的地含中国内地（$4.50起） · airnova-checkin-esim-balance" }
             - { value: "instinct-free-ai-agent", label: "[全球]Instinct免费AI助理：内测期0月费，自带云电脑与电话线 · instinct-free-ai-agent" }

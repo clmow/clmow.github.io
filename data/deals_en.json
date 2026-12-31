@@ -3699,20 +3699,21 @@
   "start": "2026-12-01"
  },
  "netlify-server-free-early-access": {
-  "title": "[Global] Netlify Server is free during Early Access: long-lived Node servers, WebSockets, in-memory state and long-running AI agents",
-  "highlight": "Free during Early Access: long-lived Node servers with WebSockets, in-memory state and long-running agent loops; one instance on the free plan",
+  "title": "Netlify Server: free for accounts created before 16 December 2026",
+  "highlight": "Netlify announced Netlify Server pricing on 8 December 2026: accounts created on or after 16 December 2026 are billed on reserved memory GB-hours plus active CPU, while accounts created earlier stay free during early access.",
   "regions": "[Global] Netlify's credit-based Free, Personal and Pro plans plus credit-enabled Enterprise; Netlify CLI 27.17.0+ locally, no card",
-  "value": "Free (Early Access)",
-  "content": "Netlify launched Netlify Server in early access on 10 November 2026, running a backend as a long-lived Node.js process with native WebSockets and Server-Sent Events, in-memory pools and caches and one instance serving many requests concurrently, scaling to zero five minutes after going idle and waking on the next request. Netlify says it is free during early access: the credit-based Free and Personal plans get one instance and paid plans and credit-enabled Enterprise up to three. Existing Express, Hono, Fastify and Koa apps deploy unchanged, and an agent loop can run long in one process, keep state in memory and push progress to a page over WebSockets.",
-  "conditions": "Free only during early access, with general availability billing reserved memory GB-hours plus active CPU vCPU-hours; Free and Personal get one instance, others three; idle scaling needs a cold start; bandwidth, function calls and requests still bill to the same project; APIs and behaviour may change; Netlify CLI 27.17.0+ or netlify init is needed.",
+  "value": "Free only for accounts created before 16 December 2026",
+  "content": "Netlify launched Netlify Server in early access on 10 November 2026, running a backend as a long-lived Node.js process with native WebSockets and Server-Sent Events, in-memory pools and caches, one instance serving many requests concurrently, scaling to zero five minutes after going idle and waking on the next request. It was free during early access. Rechecked 31 December 2026: Netlify announced pricing on 8 December 2026, and accounts created on or after 16 December 2026 are billed on reserved memory and active CPU.",
+  "conditions": "Free only for accounts created before 16 December 2026; accounts created after that bill reserved memory GB-hours plus active CPU vCPU-hours; Free and Personal get one instance, others three; idle scaling needs a cold start; bandwidth, function calls and requests still bill; APIs and behaviour may change; Netlify CLI 27.17.0+ or netlify init is needed.",
   "steps": [
    "Create or open a project on Netlify and confirm it is on a credit-based plan",
    "Upgrade to Netlify CLI 27.17.0 or later and run netlify init in the project to pull the latest agent skills",
    "Write the server entry as a long-lived Node process (an existing Express, Hono, Fastify or Koa app works as-is) and deploy it with the project",
    "Verify long connections and idle scale-down over WebSocket or SSE, and watch instance, memory and CPU usage on the project's Server page"
   ],
-  "risk": "Free has a hard end: after GA you pay for resident memory and CPU, and an always-on backend can generate a bill quickly; the free plan has one instance and scales to zero after five idle minutes, so first requests wait on a cold start; state must live in Netlify Database or Blobs or it is lost when an instance is replaced; APIs and limits can change during Early Access.",
-  "source": "Netlify's official Introducing Netlify Server post, the 2026-11-10 Early Access changelog and the docs.netlify.com/build/server pricing and limits sections (read 2026-11-20; all state it is free during Early Access)"
+  "risk": "[Rechecked] 2026-12-31: the official page terms changed and this page now follows them; Free has a hard end: after GA you pay for resident memory and CPU, and an always-on backend can generate a bill quickly; the free plan has one instance and scales to zero after five idle minutes, so first requests wait on a cold start; state must live in Netlify Database or Blobs or it is lost when an instance is replaced; APIs and limits can change during Early Access.",
+  "source": "Netlify's official Introducing Netlify Server post, the 2026-11-10 Early Access changelog and the docs.netlify.com/build/server pricing and limits sections (read 2026-11-20; all state it is free during Early Access)",
+  "meta_desc": "Netlify Server pricing landed: accounts created on or after 16 December 2026 pay reserved memory plus active CPU, earlier accounts stay free in early access."
  },
  "upsolve-free-1000-credits": {
   "title": "[Global] Upsolve free plan: 1,000 one-time credits (about 500 analytics questions, ≈$100), no card, with MCP and CLI",
@@ -5731,11 +5732,11 @@
   "cn_usable": false
  },
  "trip-com-member-free-esim": {
-  "title": "[Global] Trip.com Platinum and above: free global eSIM from 1GB/3 days up to 8x3GB",
-  "highlight": "The rewards page lists a free eSIM at every high tier: Platinum gets 1GB for 3 days, Diamond 3GB for 5 days, Diamond+ two of them and Black Diamond eight; book a member-labelled eSIM in the app and pay nothing",
+  "title": "Trip.com free eSIM: Platinum 1GB/3 days, Diamond 2x3GB/5 days",
+  "highlight": "The rewards page now lists one 1GB/3-day pack for Platinum and two 3GB/5-day packs for Diamond; the earlier Diamond+ and Black Diamond eight-pack tiers are no longer shown.",
   "regions": "[Global] Trip.com Platinum, Diamond, Diamond+ and Black Diamond members; packs cover 70+ countries",
-  "value": "1GB to 24GB of free eSIM data by tier",
-  "content": "The member benefits page lists Platinum at one 1GB/3-day pack, Diamond at one 3GB/5-day, Diamond+ at two and Black Diamond at eight. In the Trip.com app, pick an eSIM product tagged Platinum Member or Diamond Member, apply the benefit at checkout for $0 and receive an activation email with a QR code; only in-app orders qualify. Platinum needs eight qualifying orders and US$1,000, Diamond US$10,000 in total, Diamond+ is invite-only and Black Diamond follows the official rules.",
+  "value": "Platinum one 1GB/3-day pack; Diamond two 3GB/5-day packs",
+  "content": "The member benefits page now lists Platinum at one 1GB/3-day pack and Diamond at two 3GB/5-day packs. In the Trip.com app, pick an eSIM product tagged Platinum Member or Diamond Member, apply the benefit at checkout for $0 and receive an activation email with a QR code; only in-app orders qualify. Platinum needs eight qualifying orders and US$1,000. Rechecked 31 December 2026: the page no longer shows the Diamond+ two-pack or the Black Diamond eight-pack tiers.",
   "conditions": "Reach the right tier first; order in the app and apply the benefit; only tagged eSIM products count, with size and destination per the product page; a freely cancellable order returns the allowance, otherwise it is lost; data cards carry no number.",
   "steps": [
    "Sign in to the Trip.com app and open Member Rewards for the Free Global eSIM Data Package",
@@ -5743,7 +5744,7 @@
    "Apply the reward at checkout and confirm the total is zero",
    "Install the eSIM from the emailed QR code and enable roaming on arrival"
   ],
-  "risk": "The thresholds are high, so this is a frequent-traveller perk and not worth booking extra trips for; only 70+ countries are covered and obscure destinations may be missing; the website cannot claim it; cancelling a non-refundable eSIM burns the quota.",
+  "risk": "[Rechecked] 2026-12-31: the official page terms changed and this page now follows them; The thresholds are high, so this is a frequent-traveller perk and not worth booking extra trips for; only 70+ countries are covered and obscure destinations may be missing; the website cannot claim it; cancelling a non-refundable eSIM burns the quota.",
   "source": "Trip.com official loyalty page (checked 2026-11-21 for each tier's allowance and threshold) plus the published terms for the Free Global eSIM Data Package",
   "cn_usable": false
  },
@@ -9560,19 +9561,19 @@
   "cn_usable": false
  },
  "tencent-cloudbase-miniprogram-ai-pack": {
-  "title": "[China]Tencent CloudBase mini-program growth plan (phase 2): 1B tokens and 100,000 images free, plus a 6-month environment (apply by Dec 31)",
+  "title": "Tencent CloudBase: 1B tokens and 100,000 images (phase 2 ends 31 Dec, phase 3 from 1 Jan 2027)",
   "highlight": "Sign up through the WeChat Mini Program admin console and get a Hunyuan token and image-generation pack valid six months from approval; text credit covers hy4, hy4-flash, hy3 and deepseek-v4.1-flash, but only inside mini-program and cloud-function/cloud-run calls",
   "regions": "[China] Mainland China WeChat ecosystem, requires a WeChat Mini Program account (individuals can register one)",
   "value": "1B tokens + 100,000 images of credit, plus a 6-month personal cloud environment (or a CNY 120 voucher)",
   "content": "Tencent CloudBase and the WeChat Mini Program console run a growth plan whose phase 2 (sign up July 1 to Dec 31, 2026) grants an AI resource pack: 1 billion text tokens and 100,000 image generations, valid six months from approval. Accounts without a cloud environment also get a six-month personal environment; accounts that already have one get a CNY 120 CloudBase voucher instead. Credit covers hy4, hy4-flash, hy3, deepseek-v4.1-flash and Hunyuan image models, and can only be spent from the mini-program client or cloud functions/cloud run.",
-  "conditions": "You need a WeChat Mini Program account (individuals can register one) and must apply under Industry Capabilities -> Mini Program Growth Plan in the WeChat admin console; one application per mini program, and the bound Tencent Cloud account or environment cannot be changed afterwards; credit only works in the mini-program client, cloud functions/cloud run and the CloudBase console, and the old image model shuts down on Dec 1, so calls need manual migration.",
+  "conditions": "You need a WeChat Mini Program account (individuals can register one) and must apply under Industry Capabilities -> Mini Program Growth Plan in the WeChat admin console; one application per mini program, and the bound Tencent Cloud account or environment cannot be changed afterwards; credit only works in the mini-program client, cloud functions/cloud run and the CloudBase console; the docs state phase 2 runs to 31 December 2026 and phase 3 starts on 1 January 2027, with the exact allowance per the docs then.",
   "steps": [
    "Register a WeChat Mini Program account on the WeChat public platform (free, individuals accepted)",
    "Sign in on the offer page as the mini program admin and apply under Industry Capabilities -> Mini Program Growth Plan, choosing the WeChat cloud environment to bind",
    "Confirm; the AI resource pack lands in that environment automatically (convert a Tencent Cloud environment to a WeChat cloud environment first if needed)",
    "Call the models from the mini-program client or cloud functions, and watch usage under AI model usage in the CloudBase console"
   ],
-  "risk": "The credit is not a general LLM API: using AI tools, the web SDK, third-party APIs or direct HTTP calls switches to plan billing and may suspend the resource pack; running out of text credit is not billed separately but drawn from the plan; mainland WeChat ecosystem only.",
+  "risk": "[Rechecked] 2026-12-31: the official page terms changed and this page now follows them; The credit is not a general LLM API: using AI tools, the web SDK, third-party APIs or direct HTTP calls switches to plan billing and may suspend the resource pack; running out of text credit is not billed separately but drawn from the plan; mainland WeChat ecosystem only.",
   "source": "Tencent CloudBase official docs 'Mini Program Growth Plan' (read Nov 28, 2026: phase 2 runs Jul 1-Dec 31, 1B tokens and 100,000 images, six months from approval, application path and limits, phase-1 users get 900M tokens and 90,000 images auto-topped up) plus the official enforcement notice (from Nov 24 only the mini-program base library, cloud functions/cloud run and the CloudBase console may consume the pack) and the official introduction page",
   "brand_en": "Tencent CloudBase"
  },
@@ -15468,13 +15469,13 @@
   "source": "Added by the site editor, 2026-12-24"
  },
  "snapdeploy-free-tier": {
-  "title": "SnapDeploy: 4 containers, 100 container-hours a month",
-  "highlight": "The official free-tier page states up to 4 containers per account, 100 container-hours a month, no credit card and no trial clock; the catch is a container sleeps after about 15 minutes without traffic and takes 60-90 seconds to wake",
-  "value": "Free tier: 4 containers and 100 container-hours a month",
-  "conditions": "No card and no trial clock; up to 4 containers per account, and only the Small size (512MB RAM, 0.25 vCPU) is free while Medium (2GB) and Large (4GB) need Always-On; 100 container-hours a month, shared across containers, refreshed monthly, sleeping time not counted; 5 deploys in any 12 hours (up to 10 a day, failures included); a container sleeps after about 15 minutes without traffic and takes 60-90 seconds to wake; sample apps are stopped an hour after deploy.",
+  "title": "SnapDeploy: 30-day free trial, no card (GitHub account 30+ days old)",
+  "highlight": "The free-tier page now states a 30-day free trial for every new account with no credit card, and you have 7 days to connect a GitHub account at least 30 days old; the earlier permanent four-container, 100-container-hour tier is no longer listed.",
+  "value": "30 days free, no card needed",
+  "conditions": "A 30-day trial with no card; connect a GitHub account at least 30 days old within 7 days; size and deploy caps follow the docs (Small at 512MB and 0.25 vCPU, five deploys per 12 hours); a container sleeps after about 15 minutes without traffic and takes 60-90 seconds to wake; sample apps stop an hour after deploy.",
   "regions": "[Global] Sign up and go, with no card and no trial period; containers are AWS Fargate tasks, so which regions you can use follows the platform page",
-  "risk": "Free containers sleep after about 15 minutes without traffic and scripts, cron jobs or CI runners cannot wake them, only a browser visit does; deploys are capped at 5 per 12 hours and failures count; sample apps stop after an hour; Medium and Large sizes need paid Always-On, so the free tier is Small only; the 100 container-hours are shared per account, so several containers split them.",
-  "content": "SnapDeploy runs containers as AWS Fargate tasks, and its documentation states the free tier plainly: every account gets it, with no credit card and no trial clock. What you get is up to four containers, each with its own HTTPS address, running 100 container-hours a month in total, on the Small size of 512MB RAM and 0.25 vCPU. Deploys are capped at five in any 12 hours and ten a day, failures included. The trade is availability: a container sleeps after about fifteen minutes without traffic and answers with a 503 until a browser visit wakes it in 60 to 90 seconds, so scripts, cron jobs and CI runners cannot keep it up, and sample apps are stopped an hour after deploy.",
+  "risk": "[Rechecked] 2026-12-31: the official page terms changed and this page now follows them; Free containers sleep after about 15 minutes without traffic and scripts, cron jobs or CI runners cannot wake them, only a browser visit does; deploys are capped at 5 per 12 hours and failures count; sample apps stop after an hour; Medium and Large sizes need paid Always-On, so the free tier is Small only; the 100 container-hours are shared per account, so several containers split them.",
+  "content": "SnapDeploy runs containers as AWS Fargate tasks. Its free-tier page now describes a 30-day free trial for every new account with no credit card, and requires a GitHub account at least 30 days old to be connected within 7 days. The containers still sleep after about fifteen minutes without traffic and answer with a 503 until a browser visit wakes them in 60 to 90 seconds. Rechecked 31 December 2026: the permanent four-container, 100-container-hour free tier is no longer described on the page.",
   "steps": [
    "Sign up to SnapDeploy with a GitHub account (the docs say no card is needed)",
    "Connect a repository and deploy on the Small size",
