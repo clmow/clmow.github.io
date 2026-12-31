@@ -4093,7 +4093,8 @@
   "added": "2026-12-31",
   "status": "active",
   "added_at": "2026-12-31T23:38:57+08:00",
-  "dedup_key": "heybob|ai|multi|100-work-credit-14days"
+  "dedup_key": "heybob|ai|multi|100-work-credit-14days",
+  "value_tier": "mid"
  },
  {
   "id": "firmable-dev-250-credit",
@@ -6221,7 +6222,8 @@
   "added": "2026-12-31",
   "status": "active",
   "added_at": "2026-12-31T23:38:57+08:00",
-  "dedup_key": "coderabbit|ai|multi|individual-free-credits"
+  "dedup_key": "coderabbit|ai|multi|individual-free-credits",
+  "value_tier": "mid"
  },
  {
   "id": "nanonets-50-free-credits",
