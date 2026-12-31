@@ -16091,5 +16091,23 @@
    "Check balance and burn rate with GET /account/billing; free credit resets each month while purchased credit carries over"
   ],
   "source": "The Vibe Hosting official pricing page (updated 2026-10-16, checked 2026-12-26) plus the official terms (updated 2026-12-10, checked the same day) and the official homepage and FAQ (checked 2026-12-26)"
+ },
+ "infisnap-pro-lifetime-free": {
+  "title": "InfiSnap: ¥22 lifetime Pro free with limited code (mainland China excluded)",
+  "highlight": "The developer code INFISNAPPRO7Q4K9M2X gives lifetime Pro for free (¥22 on the China storefront, $2.99 in the US): watermark-free export plus PNG and PDF; mainland China and the EU are excluded, ending 7 January 2027 at 08:00 UTC or when claimed out",
+  "value": "Lifetime Pro ¥22 / $2.99 to $0 with a limited code",
+  "conditions": "iPhone or iPad on iOS/iPadOS 18 or later; with an eligible-region App Store account, open Settings, then InfiSnap Pro, then Redeem offer code and enter INFISNAPPRO7Q4K9M2X; confirm only if Apple shows it free and stop if a price appears; ends 7 January 2027 at 08:00 UTC or earlier once the allocation is claimed. Mainland China and the EU are outside the offer, and Hong Kong or Taiwan eligibility has not been confirmed.",
+  "regions": "Eligible App Store accounts (the developer names the US, India and Japan); mainland China and the EU excluded, Hong Kong and Taiwan eligibility unconfirmed",
+  "risk": "Mainland China and the EU are explicitly excluded, so a China-storefront account should not rely on the original submission title; Hong Kong and Taiwan eligibility is not stated by the developer and cannot be guaranteed; the limited code may run out before the deadline and Apple's redeem screen is the final word; the app is free but lifetime Pro normally costs ¥22 in China and $2.99 in the US, so check the amount before confirming; the China listing says the developer may collect contact information and user content linked to identity, so read the privacy notes before handling sensitive screenshots; rated 16+.",
+  "content": "InfiSnap stitches overlapping screenshots, scroll recordings or saved web pages into one long image on iPhone and iPad, recognises the text on device for keyword search, organises captures by topic, and can cover names, avatars or numbers on a redacted copy while leaving the original unchanged. The free version exports JPEG with an InfiSnap mark; lifetime Pro removes the mark and adds PNG export, adjustable JPEG quality and PDF export, priced at ¥22 on the China storefront and $2.99 in the US when checked on 31 December 2026. The developer team is offering that lifetime unlock free with the limited code INFISNAPPRO7Q4K9M2X until 7 January 2027 at 08:00 UTC or until the allocation is claimed, but its own listing excludes mainland China and the EU, which contradicts a submission claiming mainland China, Hong Kong and Taiwan; Hong Kong and Taiwan eligibility remains unconfirmed, so only redeem with an eligible-region account and only confirm if Apple shows the offer as free.",
+  "steps": [
+   "With an eligible-region App Store account, open InfiSnap (id6827345439) and install it; iOS/iPadOS 18 or later required",
+   "Open Settings, then InfiSnap Pro, then Redeem offer code",
+   "Enter INFISNAPPRO7Q4K9M2X",
+   "Confirm only if Apple shows it free; do not confirm if ¥22, $2.99 or another price appears"
+  ],
+  "meta_desc": "InfiSnap lifetime Pro, normally ¥22, is free with code INFISNAPPRO7Q4K9M2X until 7 January 2027 08:00 UTC; mainland China and the EU are excluded.",
+  "source": "Developer listing (code INFISNAPPRO7Q4K9M2X, before 7 January 2027 08:00 UTC, while supplies last, mainland China and the EU excluded, confirm only if Apple shows a free offer) + China App Store listing id6827345439 read on 31 December 2026 (free app, lifetime Pro ¥22, iOS/iPadOS 18+, Pro removes the mark and exports PNG/PDF) + US listing (lifetime Pro $2.99)",
+  "brand_en": "InfiSnap"
  }
 }
