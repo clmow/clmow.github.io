@@ -16110,5 +16110,133 @@
   "meta_desc": "InfiSnap lifetime Pro, normally ¥22, is free with code INFISNAPPRO7Q4K9M2X until 7 January 2027 08:00 UTC; mainland China and the EU are excluded.",
   "source": "Developer listing (code INFISNAPPRO7Q4K9M2X, before 7 January 2027 08:00 UTC, while supplies last, mainland China and the EU excluded, confirm only if Apple shows a free offer) + China App Store listing id6827345439 read on 31 December 2026 (free app, lifetime Pro ¥22, iOS/iPadOS 18+, Pro removes the mark and exports PNG/PDF) + US listing (lifetime Pro $2.99)",
   "brand_en": "InfiSnap"
+ },
+ "coderabbit-individual-free-credits": {
+  "title": "CodeRabbit Individual Developer: 50 Carrot credits ($50) free every month",
+  "highlight": "CodeRabbit's Individual Developer plan gives one developer on a personal GitHub account 50 Carrot credits ($50) each month; 1 Carrot = $1 and unused credit expires at renewal.",
+  "value": "每月 $50 评审额度（50 Carrot）",
+  "conditions": "个人 GitHub 账号（团队/组织账号不在这个额度内）；至少连接一个仓库；未用额度不结转",
+  "regions": "全球",
+  "risk": "续期清零，攒不下来；超额度要手动开付费按量，否则当月没评审；官方页未写明是否免绑卡；公共仓库与私有仓库的限流规则不同",
+  "content": "CodeRabbit's Individual Developer plan gives one developer on a personal GitHub account 50 Carrot credits ($50) each month; 1 Carrot = $1 and unused credit expires at renewal.",
+  "steps": [
+   "用个人 GitHub 账号在 coderabbit.ai 登录并安装 App",
+   "选至少一个仓库开启评审",
+   "发 PR，机器人按 Carrots 扣额度",
+   "额度用完当月停，续期后重新给 50 Carrots"
+  ],
+  "source": "https://www.coderabbit.ai/pricing"
+ },
+ "databricks-trial-400": {
+  "title": "Databricks trial: up to $400 credits for four weeks, no card to start",
+  "highlight": "Databricks' trial gives up to $400 in free usage over four weeks with no credit card to start. Using your own AWS/Azure/GCP account incurs separate cloud charges; personal-email signups land in the separate forever-free Free Edition.",
+  "value": "最高 $400 额度（4 周）",
+  "conditions": "试用期 4 周；起步不需要卡，但试用结束后要绑卡/接 Marketplace 才能继续；个人邮箱会进 Free Edition，不是试用",
+  "regions": "Databricks 支持的云与地区",
+  "risk": "用自己 AWS/Azure/GCP 会另产生云账单；试用结束不绑卡就停；Marketplace 里的第三方资源可能单独收费；\"个人邮箱额度减少\"这个说法官方页没有，别写",
+  "content": "Databricks' trial gives up to $400 in free usage over four weeks with no credit card to start. Using your own AWS/Azure/GCP account incurs separate cloud charges; personal-email signups land in the separate forever-free Free Edition.",
+  "steps": [
+   "在 databricks.com 点 Try Databricks，注册试用",
+   "选云与区域（用 Databricks 托管还是自己的云）",
+   "建 workspace，跑 notebook / SQL",
+   "4 周内用完 $400 额度"
+  ],
+  "source": "https://www.databricks.com/try-databricks; https://www.databricks.com/product/pricing"
+ },
+ "deepl-api-developer-1m-chars": {
+  "title": "DeepL API Developer: 1,000,000 characters free, one-time, no reset",
+  "highlight": "DeepL's API Developer plan allows free API translation up to a total of 1,000,000 characters. The limit does not reset; you upgrade to API Growth to continue. Speech-to-text is not included.",
+  "value": "100 万字符（一次性）",
+  "conditions": "额度是一次性的，不是每月重置；不含语音转写；API 账号与网页版订阅分开",
+  "regions": "全球（DeepL 支持的语言对）",
+  "risk": "用尽不重置，测试脚本要算字符数；官方页未写是否免绑卡，别替它保证；只覆盖翻译 API，不覆盖 DeepL Write / 语音；多人共用同一 key 会一起吃掉这 100 万字符",
+  "content": "DeepL's API Developer plan allows free API translation up to a total of 1,000,000 characters. The limit does not reset; you upgrade to API Growth to continue. Speech-to-text is not included.",
+  "steps": [
+   "在 DeepL 官网进 API 专区，注册 API 账号",
+   "在账号里拿 API key",
+   "按文档调用 REST API",
+   "100 万字符用完后升级 Growth 才能继续"
+  ],
+  "source": "https://support.deepl.com/hc/en-us/articles/360021200939-DeepL-API-plans; https://www.deepl.com/en/pro-api"
+ },
+ "freecode-free-coding-agent": {
+  "title": "freecode: free AI coding agent, no API key or card (sessions may be licensed, opt-out available)",
+  "highlight": "freecode is a free AI coding agent with no API key, subscription or credit card. A personal daily allowance resets 24 hours after your first request; the terms let it license eligible coding sessions to approved partners for AI training, with an opt-out.",
+  "value": "每日免费额度（额度未公布）",
+  "conditions": "年满 18 岁（条款要求，且需满足所在地更高年龄门槛）；账号为个人使用，每日额度按账号算",
+  "regions": "全球（运营方 Freecode Inc）",
+  "risk": "条款允许把 eligible coding sessions/项目基线/改动/使用数据授权给合作方做 AI 训练；条款写明在需要单独同意的场景下贡献默认关闭，且可随时 opt out；额度大小不公布，重度使用会不够；界面里有赞助卡片（这是它免费的原因）；不要把公司代码或客户数据放进去",
+  "content": "freecode is a free AI coding agent with no API key, subscription or credit card. A personal daily allowance resets 24 hours after your first request; the terms let it license eligible coding sessions to approved partners for AI training, with an opt-out.",
+  "steps": [
+   "打开 freecode.sh，注册并登录（不需要 API key）",
+   "描述你要做的东西，在 Preview 里试跑",
+   "额度到顶会停，等 24 小时后自动重置",
+   "介意数据授权的话，先在设置里关掉贡献开关"
+  ],
+  "source": "https://freecode.sh/; https://freecode.sh/terms; https://freecode.sh/docs/usage-limits"
+ },
+ "heybob-100-work-credit-14days": {
+  "title": "HeyBob: $100 of work free for 14 days in a new workspace",
+  "highlight": "A new HeyBob workspace gets $100 of work credit to spend in 14 days. Add Bob to Slack or use the desktop app; per-person hard spending caps and a free redo when a job goes wrong.",
+  "value": "$100 用量（14 天）",
+  "conditions": "新工作区（老工作区没有这笔额度）；需要 Slack 工作区权限或桌面客户端；额度 14 天有效",
+  "regions": "官方页未限定地区",
+  "risk": "14 天到期额度作废，不会攒着；官方页未说明是否要绑卡/预授权，别替它保证；定价页有\"所有套餐半价至 2026-12-31\"的活动，和试用额度是两件事，别混写；团队人数与额度上限要自己设，否则容易超",
+  "content": "A new HeyBob workspace gets $100 of work credit to spend in 14 days. Add Bob to Slack or use the desktop app; per-person hard spending caps and a free redo when a job goes wrong.",
+  "steps": [
+   "在 heybob.ai 新建工作区",
+   "把 Bob 加进 Slack，或装桌面客户端",
+   "设好每个人的月度上限和可用模型",
+   "14 天内把 $100 额度用掉"
+  ],
+  "source": "https://heybob.ai/; https://heybob.ai/pricing"
+ },
+ "netlify-free-300-credits": {
+  "title": "Netlify Free: 300 monthly credits, AI Gateway and Agent Runners included, paused at the limit",
+  "highlight": "Netlify's Free plan is $0 forever with 300 usage credits a month covering deploys, compute, forms, bandwidth and requests. AI Gateway and Agent Runners are included on every plan; hitting the limit pauses projects until the next cycle.",
+  "value": "每月 300 credits",
+  "conditions": "免费档按月给 300 credits；没有超额计费，到顶就暂停；AI Gateway/Agent Runners 免费用但要吃 credits",
+  "regions": "全球",
+  "risk": "一个项目超限会连累账号下所有项目暂停；暂停不是停机，但要等下个周期或升级才恢复；部署预览、带宽、函数计算都吃同一份 credits；官方页未写免绑卡",
+  "content": "Netlify's Free plan is $0 forever with 300 usage credits a month covering deploys, compute, forms, bandwidth and requests. AI Gateway and Agent Runners are included on every plan; hitting the limit pauses projects until the next cycle.",
+  "steps": [
+   "注册 Netlify，选 Free 档",
+   "把站点或函数部署上去",
+   "在 dashboard 看 credits 消耗",
+   "接近上限会收到 50%/75%/100% 的邮件与应用内提醒"
+  ],
+  "source": "https://www.netlify.com/pricing/"
+ },
+ "openrouter-inworld-realtime-free": {
+  "title": "OpenRouter Inworld realtime free endpoints: STT-1.5, TTS-2, TTS-2 Flash at $0, 50 requests/day",
+  "highlight": "Inworld's realtime speech models on OpenRouter have free variants priced at $0: Realtime STT-1.5, TTS-2 and TTS-2 Flash. Accounts without purchased credits are limited to 50 free-model requests per day.",
+  "value": "$0 端点，每天 50 次",
+  "conditions": "用 free 变体（模型名带 (free)）；账号没买过额度时每天 50 次；买满 10 credits 变 1,000 次/天；属于公开 alpha",
+  "regions": "全球（OpenRouter 账号）",
+  "risk": "alpha 阶段，模型或接口可能随时调整；每天 50 次是账号级限额，不是每模型 50 次；免费变体限流严，实时语音要留重试；别在条目里写\"免费到 2026-12-31\"，官方页没有这个日期",
+  "content": "Inworld's realtime speech models on OpenRouter have free variants priced at $0: Realtime STT-1.5, TTS-2 and TTS-2 Flash. Accounts without purchased credits are limited to 50 free-model requests per day.",
+  "steps": [
+   "注册 OpenRouter，拿 API key",
+   "在模型列表里选带 (free) 后缀的 Inworld 实时语音模型",
+   "按 OpenAI 兼容格式调用",
+   "注意每天 50 次的免费模型限额"
+  ],
+  "source": "https://openrouter.ai/inworld; https://openrouter.ai/docs/faq"
+ },
+ "oriane-free-10000-credits": {
+  "title": "Oriane Free: 10,000 monthly credits, no card, API and MCP included",
+  "highlight": "Oriane's Free plan is $0 forever with 10,000 monthly credits and no card required, covering social video and profile search through the API and MCP. Unused credits do not roll over.",
+  "value": "每月 1 万 credits",
+  "conditions": "免费档最多 50 人；每月 10,000 credits，不结转；检索类用量，不含生成式模型",
+  "regions": "全球（Oriane Inc，官方页脚地址在旧金山）",
+  "risk": "credits 不结转，用不完就浪费；检索的是社交视频与档案，不是通用 LLM；超出要买 Plus/Pro（按卡或 Apple Pay）；官方没写数据保留政策，敏感查询自己掂量",
+  "content": "Oriane's Free plan is $0 forever with 10,000 monthly credits and no card required, covering social video and profile search through the API and MCP. Unused credits do not roll over.",
+  "steps": [
+   "在 oriane.xyz 注册，选 Free",
+   "在 dashboard 拿 API key 或接 MCP",
+   "按 credits 消耗做检索",
+   "每月刷新，不结转"
+  ],
+  "source": "https://oriane.xyz/pricing"
  }
 }
