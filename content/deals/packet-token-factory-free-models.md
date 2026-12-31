@@ -31,10 +31,10 @@ steps:
 - 把OpenAI SDK的base_url改成https://api.packet.ai/v1并填入Key
 - 用/chat/completions发一条测试请求，确认返回usage后正常使用
 - 12-16前留意转计费，不想付费就删Key
-risk: 免费期一过自动按量计费，费用从账户钱包扣；官方未公布速率上限，高峰期可能限流；DeepSeek用的是NVIDIA 4bit构建（NVFP4），与官方版数值可能不完全一致；平台处于上线初期，模型名单随时调整（Kimi K3仅为预告）。
+risk: '【已归档】2026-12-31 复核：官方页只剩按量计费；免费期一过自动按量计费，费用从账户钱包扣；官方未公布速率上限，高峰期可能限流；DeepSeek用的是NVIDIA 4bit构建（NVFP4），与官方版数值可能不完全一致；平台处于上线初期，模型名单随时调整（Kimi K3仅为预告）。'
 source_url: https://packet.ai/blog/openai-compatible-api-quickstart-token-factory
 source: Packet.ai官方Token Factory页（2026-11-26实读：三款模型DeepSeek V4.1 Flash NVFP4/MiniMax M3.1 Flash/Qwen2.5 1.5B Instruct、页内标注「Free at launch (one month)」）+ 官方博客2026-11-24《OpenAI-compatible API quickstart》（写明输入输出token免费至2026-12-16、$0计费、免绑卡仅需短信验证、之后各档价格）
-last_verified: '2026-11-26'
+last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: '[Global] Packet.ai Token Factory: open-weight model API free until Dec 16 (DeepSeek V4.1 Flash and 2 more, no card)'
@@ -42,7 +42,7 @@ value_en: Free tokens
 highlight_en: 'OpenAI-compatible endpoint, so you only change base_url in your existing code: input and output tokens cost $0 during the free window, with just an email or Google account plus one SMS check and no card.'
 regions_en: '[Global] Sign up with an email or Google account; one SMS verification from a phone number, no card'
 conditions_en: Register at the offer page with an email address or Google account and complete one SMS phone verification, because unverified accounts cannot send requests. The free window ends on 16 December 2026 and billing starts automatically after that. No public rate limit has been published for the free tier, and the model list and model IDs follow the Serverless page in the console.
-risk_en: Billing starts automatically when the free window ends and is charged to the account wallet. No rate limit is published, so requests can be throttled at peak times. DeepSeek runs as NVIDIA's 4-bit NVFP4 build, so results may differ slightly from the official release. The platform is newly launched and the model list can change; Kimi K3 is only announced.
+risk_en: '[Archived] Rechecked 2026-12-31: Token Factory page now shows paid per-token pricing only; no free API offer; Billing starts automatically when the free window ends and is charged to the account wallet. No rate limit is published, so requests can be throttled at peak times. DeepSeek runs as NVIDIA''s 4-bit NVFP4 build, so results may differ slightly from the official release. The platform is newly launched and the model list can change; Kimi K3 is only announced.'
 body_en: 'Packet.ai''s managed inference service, Token Factory, serves open-weight models behind one OpenAI-compatible endpoint: point base_url at api.packet.ai/v1, use your own key and your existing OpenAI SDK keeps working, with the same parameters for streaming, JSON mode and tool calling. Three models are live: DeepSeek V4.1 Flash (1M context, image input), MiniMax M3.1 Flash (1M context, image and video input) and Qwen2.5 1.5B Instruct (32K). Input and output tokens are billed at $0 until 16 December 2026; after that each model is metered separately, DeepSeek V4.1 Flash at $0.23 in and $0.85 out per million tokens, MiniMax M3.1 Flash at $0.15 and $0.60, and Qwen2.5 1.5B at $0.10 each.'
 steps_en:
 - Register at the offer page with an email address or Google account and verify your phone

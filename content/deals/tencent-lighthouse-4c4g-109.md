@@ -22,10 +22,10 @@ steps:
 - 打开活动链接，抢 4 核 4G 3M 档位
 - 选地域（北京/上海/广州）与系统镜像，确认 109 元/年再付款
 - 开通后在控制台配好防火墙与快照，到期前想好是否按刊例价续费
-risk: 「首单」判定极严，买过任何一次轻量（含退款）就失去资格；秒杀库存有限、抢完即止；次年按刊例价续费，长期成本要自己算；3M 是峰值带宽，忙时会被限速。
+risk: '【已归档】2026-12-31 复核：官方活动页写明优惠仅至 2026-12-30；「首单」判定极严，买过任何一次轻量（含退款）就失去资格；秒杀库存有限、抢完即止；次年按刊例价续费，长期成本要自己算；3M 是峰值带宽，忙时会被限速。'
 source_url: https://www.nodeseek.com/post-1066676-1
 source: 腾讯云官方轻量专场活动页与价格总览（2026-11-20 实读）+ NodeSeek 周四社群秒杀情报帖（2026-11-19/20）+ TG vpsuu 频道（2026-11-19 18:00 场）
-last_verified: '2026-11-20'
+last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: '[China] Tencent Cloud Lighthouse 4-core 4 GB 3 Mbps: 109 yuan for the first year (about $15)'
@@ -33,7 +33,7 @@ value_en: 109 yuan for the first year (about $15); the same tier runs about 660 
 highlight_en: The Lighthouse sale page puts a 4-core 4 GB 3 Mbps instance with 300 GB of monthly traffic at 109 yuan for a new customer's first year; 2-core 2 GB 3 Mbps is 68 yuan a year, 2-core 4 GB 6 Mbps is 199 yuan with the same price on renewal, and 2-core 2 GB 4 Mbps is 99 yuan for 15 months, all until 30 December 2026
 regions_en: '[CN] Tencent Cloud China site with personal or business verification; some tiers limited to Beijing, Shanghai or Guangzhou'
 conditions_en: First-order new customers only (the account has never bought a Lighthouse server, including refunded or released ones), once per verified identity; no coupons or vouchers; pay within 60 minutes; renewal is not at the same price, so year two bills at list; the offer runs to 30 December 2026.
-risk_en: The "first order" rule is strict, so any past Lighthouse purchase (even refunded) disqualifies the account; flash-sale stock is limited and sells out; renewals revert to list price, so weigh the long-term cost; 3 Mbps is a peak bandwidth that is throttled at busy times.
+risk_en: '[Archived] Rechecked 2026-12-31: Tencent Lighthouse sale page states promotion runs only until 2026-12-30 (now past); The "first order" rule is strict, so any past Lighthouse purchase (even refunded) disqualifies the account; flash-sale stock is limited and sells out; renewals revert to list price, so weigh the long-term cost; 3 Mbps is a peak bandwidth that is throttled at busy times.'
 body_en: A Lighthouse server with 4 cores, 4GB and 3Mbps for 300GB of monthly traffic costs ¥109 for the first year as a new customer's first order (one unit); other tiers are 2 cores/2GB/3Mbps at ¥68 a year, 2 cores/4GB/6Mbps at ¥199 a year with the same price on renewal (once), and 2 cores/2GB/4Mbps at ¥99 a year with three months free. The official price list puts entry 2-core/4GB/5Mbps at ¥65 a month (about ¥663 a year), so ¥109 for a year of 4 cores and 4GB saves roughly ¥550 in year one. A separate Thursday community flash sale offers 2 cores/2GB/5Mbps at ¥129 a year (list ¥660, open to existing customers too) every Thursday at 18:00.
 steps_en:
 - Confirm the account passed real-name verification and has never bought Lighthouse

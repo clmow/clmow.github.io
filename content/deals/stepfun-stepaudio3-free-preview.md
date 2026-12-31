@@ -21,10 +21,10 @@ steps:
 - 到活动页注册并完成实名认证，创建 API Key
 - 按文档调用语音模型；限免期内以控制台列出的 stepaudio-3-* 模型名为准（定价页已改用不带 -preview 的正式名），语音体验中心可先试听
 - 11-23 12:00 前把临时脚本与后台调用停掉，避免按新价扣费
-risk: 11-23 中午 12:00 起自动按新价计费，忘了停调用就会真扣钱；限免覆盖的模型范围以控制台为准；实名信息受平台条款约束。
+risk: '【已归档】2026-12-31 复核：官方文档写明限时免费 2026-11-23 12:00 结束；11-23 中午 12:00 起自动按新价计费，忘了停调用就会真扣钱；限免覆盖的模型范围以控制台为准；实名信息受平台条款约束。'
 source_url: https://saibodan.com/deals/stepfun-free-models
 source: 阶跃星辰开放平台 API 定价页（2026-11-20 抓取，写明 StepAudio 3 限免至 11-23 11:59:59）+ 限免延期报道（赛博鸡蛋 2026-11-17、AI 优惠雷达）+ X 日报（2026-11-19）；2026-11-22 复核定价页（限免截止时间未变，模型 ID 改为正式名）
-last_verified: '2026-11-23'
+last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: '[CN/Global] StepFun StepAudio 3 voice models are free until Nov 23, 11:59 (no card)'
@@ -32,7 +32,7 @@ value_en: Six voice APIs at 0 (list price from ¥0.65 per session minute)
 highlight_en: Realtime duplex voice, TTS with instant voice cloning, sound-effect generation, AI music and ASR all at zero cost until noon on Nov 23; no card and no prepayment.
 regions_en: '[CN/Global] Register on StepFun''s platform with no card or prepayment'
 conditions_en: Register and create an API key, with real-name verification usually needed for voice on personal accounts; no card or prepayment; billing resumes after 11:59:59 on 23 November; whether TTS and standalone ASR are also free is reported differently, so follow the console quote (unverified).
-risk_en: New prices apply automatically from noon on Nov 23, so a call left running will be charged. The exact set of free models should be confirmed in the console. Verification data falls under the platform's terms.
+risk_en: '[Archived] Rechecked 2026-12-31: StepFun pricing doc states StepAudio 3 limited-time free policy ended 2026-11-23 12:00 Beijing time; New prices apply automatically from noon on Nov 23, so a call left running will be charged. The exact set of free models should be confirmed in the console. Verification data falls under the platform''s terms.'
 body_en: 'StepFun extended the free period for its StepAudio 3 voice family to 11:59:59 Beijing time on 23 November 2026, after which the new prices apply and the preview versions give way to paid releases. The free models are stepaudio-3-realtime-preview for end-to-end realtime duplex speech with interruption, -chat-preview for voice understanding in Chat Completions, -gen-preview for sound effects and ambience from text and -music-preview for songs and instrumentals, with stepaudio-3-tts (emotive speech, second-level voice cloning, text-described voices) and stepaudio-3-asr-max (long-form transcription with timestamps) also in scope. List prices: realtime speech ¥0.65 a session minute (¥39 an hour), TTS and audio generation ¥95 per million billed characters, a voice clone or design ¥10, music ¥16 per output hour without audio input or ¥32 with, and ASR ¥7.5 an audio hour. The pricing page checked on 22 November 2026 now names the models without the -preview suffix, so follow the console.'
 steps_en:
 - Sign up on the offer page, complete real-name verification and create an API key

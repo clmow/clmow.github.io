@@ -44,17 +44,17 @@ comm_note_en: German postpaid line on the Vodafone network; Wi-Fi Calling is not
 comm_source: klarmobil.de 档位页（2026-11-30）+ DealDoktor 黑五文（2026-11-29）
 comm_verified: '2026-11-30'
 start: ''
-end: ''
+end: '2026-12-31'
 conditions: 德国合约卡：需德国收货／账单地址与身份核验（德国通行 PostIdent 或 Video-Ident，护照是否受理以核验商为准）；付款需德国 SEPA 或信用卡（以下单页为准）；流量上限100Mbit/s、超量64kbit/s；同网 klarmobil 内不能携号。
 steps:
 - '打开 klarmobil 首页点「71% sparen: 100 GB Allnet Flat」'
 - 选 eSIM 或实体 Triple-SIM，契约类型选月可解约
 - 契约起始日可设到12/31前，填德国地址与付款方式
 - 按邮件提示完成身份核验并激活eSIM
-risk: 德国合约卡要过身份核验，护照类型没有公开白名单；没有德国地址与IBAN／卡基本开不了；100Mbit/s是上限，人多时段跑不满；官网未写活动截止日，黑五价随时收回；同网不能携号。
+risk: '【已归档】2026-12-31 复核：官方首页已无该套餐；德国合约卡要过身份核验，护照类型没有公开白名单；没有德国地址与IBAN／卡基本开不了；100Mbit/s是上限，人多时段跑不满；官网未写活动截止日，黑五价随时收回；同网不能携号。'
 source_url: https://www.dealdoktor.de/klarmobil-black-friday-knaller/
 source: klarmobil 官网首页档位实读（2026-11-30：100GB Allnet Flat 月9.99€、最高100Mbit/s、5G D网、第25个月起仍9.99€、0€开通费）+ DealDoktor 黑五文（2026-11-29：月可解约、eSIM可选、契约起始可设至2026-12-31、同网不可携号、0€开通费）；2026-12-01 复核：klarmobil 漫游只覆盖 EU，不标 cn_usable
-last_verified: '2026-12-01'
+last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: '[DE] klarmobil Black Friday 100GB 5G: EUR 9.99 a month for life, monthly cancellable, eSIM available (Vodafone network)'
@@ -62,7 +62,7 @@ value_en: 100GB for EUR 9.99
 highlight_en: 'Official homepage: the 100GB all-net flat costs EUR 9.99 a month (71% off) on the Vodafone 5G network at up to 100Mbit/s, with all-net calls and texts in Germany and EU roaming, and stays EUR 9.99 from the 25th month; no connection fee, eSIM available, monthly cancellable (a 24-month version is listed too)'
 regions_en: '[DE] +49 German number on the Vodafone network; EU roaming included'
 conditions_en: 'German contract plan: a German delivery or billing address and an identity check are required (PostIdent or Video-Ident is standard in Germany and the checker decides whether a passport is accepted); payment needs German SEPA or a card, confirmed at checkout; data is capped at 100Mbit/s and throttled to 64kbit/s after 100GB; no porting within klarmobil on the same network.'
-risk_en: A German contract needs an identity check and the passport rules are not published; without a German address and IBAN or card it is effectively unavailable; 100Mbit/s is a ceiling and speeds vary; the official page gives no end date, so the price can be withdrawn at any time; no porting within the same network.
+risk_en: '[Archived] Rechecked 2026-12-31: klarmobil 首页无 100GB/€9.99 黑五套餐; A German contract needs an identity check and the passport rules are not published; without a German address and IBAN or card it is effectively unavailable; 100Mbit/s is a ceiling and speeds vary; the official page gives no end date, so the price can be withdrawn at any time; no porting within the same network.'
 body_en: klarmobil's Black Friday plan gives 100GB at up to 100Mbit/s (throttled to 64kbit/s after that, with no data auto-booking), on the Vodafone 5G network, with all-net calls and texts in Germany and EU roaming. The monthly fee is EUR 9.99 and the official page states it stays EUR 9.99 from the 25th month, so there is no two-year jump; the connection fee is EUR 0, you can pick eSIM or a triple SIM, and the plan is cancellable monthly (the site also lists an otherwise identical 24-month version). You can set the start date up to 31 December 2026, porting in from another network is free, and moving within klarmobil on the same network is not possible.
 steps_en:
 - Open the klarmobil homepage and select the 100GB Allnet Flat

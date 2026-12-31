@@ -46,9 +46,9 @@ steps:
 - 选号，扫描黎巴嫩护照并完成人脸识别、电子签约
 - 选择 eSIM 并在线支付 $7 卡费
 - 激活后每月自动到账 3GB，共 3 个月
-risk: 要先花 $7 买卡，线上开户又限黎巴嫩护照，非黎巴嫩用户基本无缘；赠送流量仅本地使用、按月发放、过期不补；活动 12 月 14 日截止。
+risk: '【已归档】2026-12-31 复核：官方写明活动至 2026-12-14；要先花 $7 买卡，线上开户又限黎巴嫩护照，非黎巴嫩用户基本无缘；赠送流量仅本地使用、按月发放、过期不补；活动 12 月 14 日截止。'
 source: touch 官方活动页（Offer valid until December 14th 2026）+ touch 数字开户发布会（2026-10-23）与 LeBusiness 报道；2026-12-01 复核：touch 仅黎巴嫩本地使用，不标 cn_usable
-last_verified: '2026-12-01'
+last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: '[LB] touch new-card welcome: 3GB a month × 3 months (buy a $7 Magic prepaid card)'
@@ -56,7 +56,7 @@ value_en: 9GB / 3 months ($7 card)
 highlight_en: Pay $7 for a new Magic prepaid card and get 3GB a month for three months; the offer runs to 12/14
 regions_en: '[LB] Lebanese use only; online eSIM signup currently needs a Lebanese passport'
 conditions_en: A new Magic prepaid card ($7 before tax); the free data arrives monthly and the card must be bought during the campaign; online eSIM onboarding is limited to Lebanese passport holders (national IDs to follow); documents for in-store signup follow store rules (unverified).
-risk_en: You pay $7 up front for the card and the online signup needs a Lebanese passport, so non-Lebanese users are effectively shut out; the free data is local only, issued monthly and not replaced if it expires; the offer ends 14 December.
+risk_en: '[Archived] Rechecked 2026-12-31: official page states offer valid until December 14th 2026; You pay $7 up front for the card and the online signup needs a Lebanese passport, so non-Lebanese users are effectively shut out; the free data is local only, issued monthly and not replaced if it expires; the offer ends 14 December.'
 body_en: 'Buy a new Magic prepaid card for $7 before tax and get 3GB free each month for three months, 9GB in all, with the offer running to 14 December 2026. It pairs with touch''s fully digital eSIM onboarding from 23 October 2026: pick a number in the app, scan a Lebanese passport, pass a face check, sign electronically and activate the prepaid eSIM in minutes without visiting a store.'
 steps_en:
 - Update the touch app and open Digital Onboarding

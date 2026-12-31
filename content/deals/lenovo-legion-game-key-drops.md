@@ -28,9 +28,10 @@ steps:
 - 在Gleam完成Twitch关注确认，再授权关联Legion账号（会开新标签页，需允许Cookie）
 - 拿到Key Voucher后去Gamesplanet，用Lenovo ID登录，把兑换券按$0结算
 - 在Steam客户端「添加游戏 > 在Steam上激活产品」粘key入库
-risk: '限量抢完即止：12/2 那场当天就 all keys claimed，官方不公布每场数量；开抢 12pm ET（北京/新加坡次日 01:00），到点要刷新才出领取组件。'
+risk: '【已归档】2026-12-31 复核：官方页已标注 Evoland 2 与 Prey 两场领取结束；限量抢完即止：12/2 那场当天就 all keys claimed，官方不公布每场数量；开抢 12pm ET（北京/新加坡次日 01:00），到点要刷新才出领取组件。'
 source: 'Lenovo Legion Game Key Drops 总入口 2026-12-09 实读（标语「Grab Exclusive Game Keys Before They''re Gone」、12/23 神秘游戏与 12/30 Evoland 2 两张卡、Eligible countries: Global）+ 四场单页同日实读（Start date 12/16、12/21、12/23、12/30 均为 5:00 PM，Status: Coming Soon，Eligible countries: Global，Redemption Instructions 原文；Ducks 页注明由 Intel 赞助）+ Fallout: New Vegas 单页（Status: Expired，页面挂 UPDATE - all keys claimed）+ Steam 商店价格接口 2026-12-09（美区：Evoland 原价 $9.99、Evoland 2 $19.99、Slowly Sliding Ducks $1.99）'
-last_verified: '2026-12-25'
+end: '2026-12-31'
+last_verified: '2026-12-31'
 verified: true
 draft: false
 meta_desc: 联想Legion社区每月免费发几场Steam key，官方标Global；12月还有12/16、12/21、12/23、12/30四场。
@@ -39,7 +40,7 @@ value_en: Three known December games, about $32 at Steam list price
 highlight_en: Legion drops several free Steam keys a month; the 23 December Prey drop is finished, Evoland 2 is next on 30 December (about 1:00am Beijing on 31 December), with a 1 January drop and an unannounced Mystery Key Drop to follow
 regions_en: '[Global] Claim online; follow a Twitch channel as Gleam asks'
 conditions_en: A Legion Gaming Community account (Lenovo ID) and an email-verified Twitch account; cookies on and blockers off; refresh at start time for the Gleam widget; the voucher is redeemed at Gamesplanet with your Lenovo ID at $0 to get the Steam key.
-risk_en: 'Stock is limited: the 12/2 Fallout: New Vegas drop showed all keys claimed the same day and no per-drop quantity is published; keys open at 12pm ET, 01:00 the next day in Beijing and Singapore, and the claim widget only appears after a refresh; the Gleam flow requires following a Twitch channel.'
+risk_en: '[Archived] Rechecked 2026-12-31: Lenovo key-drop page marks Evoland 2 and Prey drops as (Ended); Stock is limited: the 12/2 Fallout: New Vegas drop showed all keys claimed the same day and no per-drop quantity is published; keys open at 12pm ET, 01:00 the next day in Beijing and Singapore, and the claim widget only appears after a refresh; the Gleam flow requires following a Twitch channel.'
 body_en: 'Lenovo''s Legion Gaming Community runs Game Key Drops all year: several drops a month, each giving one game''s Steam key away free, with the official page marking Eligible countries: Global and a $0 cost throughout. December 2026 runs to 30 December: Slowly Sliding Ducks on 16 December, Evoland on 21 December, a mystery game on 23 December and Evoland 2 on 30 December; the 2 December Fallout: New Vegas drop ran dry the same day and the page now reads all keys claimed. Each drop starts at 12pm ET (17:00 UTC) and the Gleam widget only loads after a refresh. What you get is a Gamesplanet voucher, and you need to sign in to Gamesplanet with your Lenovo ID to turn it into a Steam key. The calendar and the step-by-step are in our guide on this site.'
 steps_en:
 - Have a Legion Gaming Community account (Lenovo ID) and an email-verified Twitch account ready before the drop

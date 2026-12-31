@@ -22,10 +22,10 @@ steps:
 - 在活动页点免费领取，选上海/广州/北京，开通AI型套餐（2核4G3M）
 - 按页面四步把QClaw数据迁移到新服务器
 - 迁移成功后在页面点「领取奖励」续费3个月
-risk: '每日只有 100 个名额，热门时段会领完；30 天内没完成迁移就拿不到续期，最多只值 1 个月；领取或使用后不支持撤销、转让或重领；到期按刊例价 90 元/月续费；30 天不能用于备案。'
+risk: '【已归档】2026-12-31 复核：官方活动页已 404；每日只有 100 个名额，热门时段会领完；30 天内没完成迁移就拿不到续期，最多只值 1 个月；领取或使用后不支持撤销、转让或重领；到期按刊例价 90 元/月续费；30 天不能用于备案。'
 source_url: https://cloud.tencent.com/act/pro/datamigration
 source: 腾讯云活动页 cloud.tencent.com/act/pro/datamigration（2026-12-09实读：免费领取1个月、迁移成功后再免费续3个月；购买卡『AI型套餐 2核4G3M带宽1000AI积分』、地域上海/广州/北京、时长1月、活动价0元、日常价90元；每日限量先到先得）+ 同页「活动规则」（同日逐条读：活动时间即日起至2026年12月24日；国内站已注册且完成企业或个人实名认证用户均可参与，协作者与子用户账号除外；每日限量100个免费体验名额、先到先得领完即止；须经本活动页面领取；每人限1次；30天自实例开通成功起算；迁移成功后按规则领3个月免费续费；一经领取或使用不支持撤销、转让或重新领取，释放实例不恢复资格；恶意抢刷/长期闲置/违法违规有权收回；需实名认证邮箱手机号身份证；轻量服务器不支持调整配置、到期参照官网刊例价格续费、每台最多1个普通公网IP不支持EIP、仅时长≥3个月的大陆地域云服务器可备案）
-last_verified: '2026-12-09'
+last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: '[CN] Tencent Cloud OpenClaw server: 30 days free (2 vCPU/4GB, 1,000 AI credits, normally CNY 90/mo)'
@@ -33,7 +33,7 @@ value_en: 30 days free (normally CNY 90 a month), plus 3 more months after a suc
 highlight_en: 'One claim per person for real-name users on the China site, new or existing: one month of the AI-type plan with 2 vCPU, 4 GB RAM, 3 Mbps and 1,000 AI credits a month, normally CNY 90, then 3 more months after moving QClaw data and clicking Claim reward yourself, up to 4 months in total; 100 units a day, first come first served, in Shanghai, Guangzhou or Beijing only.'
 regions_en: '[CN] Tencent Cloud China site with real-name verification; Shanghai, Guangzhou or Beijing regions only'
 conditions_en: Registered users of the Tencent Cloud China site with personal or company real-name verification, new or existing, excluding collaborators and sub-accounts; one claim per person with 100 units a day until they run out; the 30 days start when the instance is created; the extra three months must be claimed on the page after a successful migration and are not added automatically; Shanghai, Guangzhou or Beijing only; the activity runs until 24 December 2026.
-risk_en: 'Only 100 places a day, which run out at busy times; without migration within 30 days the extension never appears, so it is worth one month; once claimed or used it cannot be revoked or transferred; renewal follows the 90 yuan a month list price; 30 days is too short for ICP filing.'
+risk_en: '[Archived] Rechecked 2026-12-31: official Tencent activity page no longer resolves (CRAWL_NOT_FOUND); listing already marked ended; Only 100 places a day, which run out at busy times; without migration within 30 days the extension never appears, so it is worth one month; once claimed or used it cannot be revoked or transferred; renewal follows the 90 yuan a month list price; 30 days is too short for ICP filing.'
 body_en: 'Tencent Cloud is subsidising a move for QClaw and OpenClaw users: a China-site account with personal or company real-name verification, new or existing, can claim one free lightweight cloud server on the AI-type plan with 2 vCPU, 4 GB RAM, 3 Mbps and 1,000 AI credits a month, for 30 days from when the instance is created. After the page four steps move the local agent data to the new machine, a Claim reward button appears for a further 3 months, up to 4 months in total. There are 100 units a day, first come first served, one claim per person, until 24 December 2026, and only in Shanghai, Guangzhou or Beijing. The disk and traffic sizes are not published; the purchase card shows CNY 90 a month as the regular price and 0 as the offer price, and renewal is at the official list price. A claimed or used item cannot be cancelled, transferred or claimed again and releasing the instance does not restore eligibility; Tencent Cloud may reclaim resources for hoarding, long idling or abuse; the plan cannot be resized, each server takes one ordinary public IP, and 30 days is below the three months needed for an ICP filing.'
 steps_en:
 - Open the offer link and sign in with a real-name Tencent Cloud account

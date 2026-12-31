@@ -22,10 +22,10 @@ steps:
 - 谈价（帖内写明可谈）并约定走中介
 - 拿到邮箱后立即改邮箱密码、改面板密码
 - 装好系统后测 9929 / 10099 回程，决定 12-25 是否续 ¥30
-risk: 剩余期只有约一个月，¥120 溢价明显，跟帖已有人吐槽；原邮交付后要尽快改密码，否则卖家仍可找回；德国 9929 回国延迟不算低，别按美国 CN2 的期待买；ReCloud 是小商家，长期运营风险自担；4TB 是双向计费。
+risk: '【已归档】2026-12-31 复核：机器到期日 2026-12-25 已过；剩余期只有约一个月，¥120 溢价明显，跟帖已有人吐槽；原邮交付后要尽快改密码，否则卖家仍可找回；德国 9929 回国延迟不算低，别按美国 CN2 的期待买；ReCloud 是小商家，长期运营风险自担；4TB 是双向计费。'
 source_url: https://www.nodeseek.com/post-1068311-1
 source: NodeSeek 交易版原帖（2026-11-20 发布，2026-11-21 01:50 复核状态、配置表与跟帖）+ 投稿邮件（2026-11-21 00:36）；2026-11-30 复查原帖返回 404（已删帖/已售），按失效归档
-last_verified: '2026-11-30'
+last_verified: '2026-12-31'
 verified: false
 draft: false
 title_en: '[Germany] NodeSeek second-hand: ReCloud ¥120, Germany 9929, 2C2G/4TB, renews ¥30/mo, expires 25 Dec'
@@ -33,7 +33,7 @@ value_en: ¥120 with the original email (renews at ¥30 a month)
 highlight_en: A ReCloud German box with 2 cores, 2GB, 10GB and 300Mbps on 4TB bidirectional, returning via Unicom AS9929 and AS10099 over a 91Telecom upstream, renewing at ¥30 a month, expiring on 25 December 2026 and sold by nhnhnh000 with the original email, price negotiable
 regions_en: '[DE] Germany (ReCloud, upstream 91Telecom AS197213); sold on NodeSeek''s trading board'
 conditions_en: Original email handover (the registered mailbox comes too), cleaner than an email change but confirm it can be moved; the term runs only to 25 December 2026 with ¥30 a month renewals; ¥120 is a premium and negotiable; the return path is German 9929 and AS10099, not US CN2; use NodeSeek's official middleman.
-risk_en: Only about a month of term is left, so ¥120 is a clear premium that replies already criticise; with the original mailbox you must change passwords quickly or the seller can take it back; German 9929 latency to China is not low, so do not buy expecting US CN2; ReCloud is a small provider with its own continuity risk; the 4TB is bidirectional.
+risk_en: '[Archived] Rechecked 2026-12-31: NodeSeek listing''s VPS expiry was 2026-12-25, now past; listing itself marked ended; Only about a month of term is left, so ¥120 is a clear premium that replies already criticise; with the original mailbox you must change passwords quickly or the seller can take it back; German 9929 latency to China is not low, so do not buy expecting US CN2; ReCloud is a small provider with its own continuity risk; the 4TB is bidirectional.'
 body_en: 'A NodeSeek post offers ReCloud''s German 9929 box: 2 cores, 2GB, 10GB disk, 300Mbps, 4TB bidirectional, renewing at ¥30 a month, expiring 25 December 2026, asking ¥120 with the original email and negotiable. Routing does not use a Chinese upstream but AS197213 (91Telecom) back to China over Unicom AS9929 and AS10099, with test IP 82.139.204.4. Replies compare it with DeluxHost at €1 a year and call the premium off-putting. About a month remains, so ¥120 buys roughly that month plus the original email.'
 steps_en:
 - Reply in the thread or message the seller to confirm the remaining days and whether you renew after 25 December

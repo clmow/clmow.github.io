@@ -52,9 +52,9 @@ steps:
 - 到邮箱收 KnowRoaming 的 6 位验证码，填回去完成确认
 - 登录账号在「我的 eSIM」核对 2GB / 5 天套餐，并在 Wi-Fi 下装好 eSIM
 - 落地后把数据线切到这张 eSIM、开数据漫游，首次联网起算 5 天
-risk: 【已归档】2026-12-16 实测官网 traveloffer 领页 404、免费横幅已撤，活动已失效；5天/免绑卡来自社区实测，注册易风控，大陆有反馈无信号，国行 iPhone 不能装 eSIM。
+risk: '【已归档】2026-12-31 复核：官方领取页已 404；【已归档】2026-12-16 实测官网 traveloffer 领页 404、免费横幅已撤，活动已失效；5天/免绑卡来自社区实测，注册易风控，大陆有反馈无信号，国行 iPhone 不能装 eSIM。'
 source: 官方 traveloffer 活动页（2026-12-14 实读：Claim your free 2 GB global plan、Add your details and confirm your email. Your plan arrives instantly）+ 官方通用条款（2026-12-14 实读：套餐须在购买后 90 天内激活、设备须无锁且支持 eSIM）+ 官方 Coverage in China 支持页（Global 套餐含中国、须先设 kroly APN）+ 社区实测（nodeseek post-1127156、linux.do 3358410、奶昔论坛 thread-16973，2026-12-13–14：2GB、激活起 5 天、不绑卡、出口新加坡）；2026-12-16 实测：https://www.knowroaming.com/traveloffer 返回 404，官网首页免费横幅已撤（活动已结束，end 记为 2026-12-15）
-last_verified: '2026-12-16'
+last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: '[Global] KnowRoaming free 2GB travel eSIM: name and email'
@@ -62,7 +62,7 @@ value_en: 2GB / 5 days (about $10)
 highlight_en: 'Name, email and a quick confirmation bring a free 2GB global eSIM: 5 days from activation, no card, activate within 90 days'
 regions_en: '[Global] KnowRoaming''s Global plan covers about 155 countries; the app lists the free pack''s countries'
 conditions_en: An eSIM-capable, carrier-unlocked phone and a working email; risk checks can block registration, so retry on another network or browser if it says the request cannot be completed; the pack must be activated within 90 days of purchase, then runs 5 continuous days or until 2GB is used.
-risk_en: '[Archived] On 2026-12-16 the official traveloffer page returned 404 and the free banner was gone, so the offer is dead; the 5 days and no-card terms were community reports; registration was often risk-blocked; some reported no signal in mainland China; mainland iPhones cannot install eSIM.'
+risk_en: '[Archived] Rechecked 2026-12-31: official traveloffer page no longer resolves (CRAWL_NOT_FOUND); listing already marked ended; [Archived] On 2026-12-16 the official traveloffer page returned 404 and the free banner was gone, so the offer is dead; the 5 days and no-card terms were community reports; registration was often risk-blocked; some reported no signal in mainland China; mainland iPhones cannot install eSIM.'
 body_en: 'KnowRoaming runs a travel signup offer: enter a first name, last name and email on its traveloffer page, confirm the email and the pack arrives straight away - 2GB of global data that community tests say lasts 5 days from activation and stops when the data runs out, with no card and no payment details. The official page only promises a free 2GB global plan. The 5-day window and the Singapore exit IP come from community reports. The terms require activation within 90 days of purchase, so a pack claimed now can wait for the trip. It is data only with no number, so the home SIM keeps taking calls and texts, and 2GB covers maps, ride-hailing and messages on arrival. The Visa France offer on this site is a separate campaign.'
 steps_en:
 - Open the offer link and fill in first name, last name and email

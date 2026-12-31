@@ -30,10 +30,10 @@ steps:
 - 在兑换/优惠码入口输入 DCH7JOY，再叠 7 天
 - 12-26 前完成兑换，否则码失效
 - 到期前到账户页确认是否需要手动取消
-risk: '只对新账号有效，老账号加不了；码 12-26 截止；官方页没写是否自动续费与如何取消，兑换后自己到账户页看一眼；14 天是两段各 7 天叠加，不是一次 14 天。'
+risk: '【已归档】2026-12-31 复核：兑换码有效期至 2026-12-26；只对新账号有效，老账号加不了；码 12-26 截止；官方页没写是否自动续费与如何取消，兑换后自己到账户页看一眼；14 天是两段各 7 天叠加，不是一次 14 天。'
 source_url: https://www.berliner-philharmoniker.de/en/stories/adagio-for-advent/
 source: '柏林爱乐官方「Adagio for Advent」页（2026-12-23 实读，原文「we''re offering a free seven-day trial with the code DCH7JOY, redeemable until 26 December 2026」）+ 数字音乐厅注册页（同日实读，页面文案「7 days access free of charge and without obligation」）'
-last_verified: '2026-12-23'
+last_verified: '2026-12-31'
 verified: true
 draft: false
 meta_desc: '柏林爱乐数字音乐厅：新用户注册 7 天免费，圣诞码 DCH7JOY 再叠 7 天共 14 天，码须在 2026 年 12 月 26 日前兑换。'
@@ -42,7 +42,7 @@ value_en: 14 days (7 at signup plus 7 with the code)
 highlight_en: 'A new account gets seven days free, and the Advent code DCH7JOY adds seven more for 14 days in total: around 50 live concerts a year, 900+ concert recordings, and the New Year''s Eve concert on 31 December falls inside the window'
 regions_en: '[Global] Online service, sign-up is enough; the registration page does not mention a card'
 conditions_en: 'New users only; the code DCH7JOY must be redeemed by 26 December 2026; the regular price is €16.90 a month, so check the account page after redeeming because the official pages do not spell out auto-renewal.'
-risk_en: 'New accounts only, an existing one cannot add it; the code expires on 26 December; the official pages say nothing about auto-renewal or cancellation, so check the account page after redeeming; the 14 days are two seven-day blocks, not one 14-day pass.'
+risk_en: '[Archived] Rechecked 2026-12-31: "a free seven-day trial with the code DCH7JOY, redeemable until 26 December 2026"; New accounts only, an existing one cannot add it; the code expires on 26 December; the official pages say nothing about auto-renewal or cancellation, so check the account page after redeeming; the 14 days are two seven-day blocks, not one 14-day pass.'
 body_en: 'The Berliner Philharmoniker''s Digital Concert Hall gives a new account seven days free of charge and without obligation, and its Advent story page adds a second week with the code DCH7JOY, redeemable until 26 December 2026, so a new user can watch for 14 days in total. The library covers roughly 50 live concerts a year, more than 900 concert recordings, interviews and documentaries, and the New Year''s Eve concert on 31 December 2026 falls inside the window. The regular subscription is €16.90 a month.'
 steps_en:
 - Open the Digital Concert Hall registration page and sign up with an email for the seven free days

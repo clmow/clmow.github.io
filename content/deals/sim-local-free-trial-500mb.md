@@ -52,9 +52,9 @@ steps:
 - 要买 Sim Local 的付费 eSIM，就在官网或 App 选目的地与套餐下单，邮箱会收到安装说明
 - 建议起飞前或落地后再装 eSIM；套餐在首次连上目的地网络时开始计时，60 天没连网会自动激活
 - 看到「还能领 Sim Local 免费试用」的帖子或区域码（如 EXPERTASIA）先别信，2026-12-03 结账实测已失效
-risk: '免费试用 2026-05-06 起官网就没入口，网上「还能领」的教程和区域码都别信；现售套餐不便宜（亚洲 1GB 3 天 US$4.50 起）；纯数据无号码，通话只能走 VoIP。'
+risk: '【已归档】2026-12-31 复核：官方已无免费试用入口；免费试用 2026-05-06 起官网就没入口，网上「还能领」的教程和区域码都别信；现售套餐不便宜（亚洲 1GB 3 天 US$4.50 起）；纯数据无号码，通话只能走 VoIP。'
 source: Sim Local 官方帮助中心 /hc/en-gb/articles/35898189004061-Do-you-still-offer-a-free-trial（2026-05-06 19:00 公告：免费试用活动已结束、官网不再提供）；官网 simlocal.com 与亚洲包页 /esim/sim-local/asia-1-gb-for-3-days/（2026-12-03 实读：亚洲 15 国、网络含 China Unicom 与 China Telecom、可开热点、纯数据、US$4.50 起、买后可择时装、首次连网才计时、60 天未连网自动激活）；「原试用 500MB／1 天、免绑卡、可热点」取自下线前的试用页描述与官方公告的对应关系；EXPERTASIA 等区域码 2026-12-03 结账实测无效。
-last_verified: '2026-12-03'
+last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: '[Global] Sim Local free trial eSIM (ended): 500MB for 1 day with no card, shut down by the official notice of 2026-05-06'
@@ -62,7 +62,7 @@ value_en: 500MB for 1 day (discontinued)
 highlight_en: Sim Local used to give new users a 500MB one-day trial eSIM with no card required and hotspot allowed; its help center announced on 6 May 2026 that the free trial had ended and is no longer available on the website, leaving only paid plans; the Asia plan still covers mainland China on China Unicom and China Telecom and can be bought first and installed later, with the clock starting at the first connection.
 regions_en: '[Global] The old trial was described as covering 99+ countries and regions; the current Asia plan covers 15 countries including mainland China on China Unicom and China Telecom'
 conditions_en: 'The free trial ended on 6 May 2026 and this entry has no way to claim anything; it is kept for reference only. Buying a paid Sim Local plan follows the normal route: order on the website or in the app, receive the installation details by email, and use an eSIM-capable, carrier-unlocked phone.'
-risk_en: 'The free trial left the site on 2026-05-06, so ignore tutorials and region codes claiming otherwise; paid plans are not cheap (Asia 1GB for 3 days from US$4.50); data only, with calls needing VoIP.'
+risk_en: '[Archived] Rechecked 2026-12-31: simlocal.com shows paid plans only ("1GB From US$4.00"); listing already marks 已结束; The free trial left the site on 2026-05-06, so ignore tutorials and region codes claiming otherwise; paid plans are not cheap (Asia 1GB for 3 days from US$4.50); data only, with calls needing VoIP.'
 body_en: 'Sim Local is a UK travel eSIM platform at the offer page that resells local carriers (its site claims 150+ countries, 200+ destinations and 4 million customers), with one-click installation in its app and calls and texts on some popular destinations. The free part is gone: it used to give every new sign-up a 500MB one-day trial eSIM with no card and hotspot allowed, handy for the first minutes after landing, but the official help center posted on 6 May 2026 that our free trial promotion has now ended and is no longer available on the Sim Local website, so only paid plans remain. The Asia plans it still sells start at US$4.50 for 1GB over 3 days and go up through 3GB for 7 days and 5, 10 or 20GB over 30 days across 15 countries, and the network list explicitly includes China Unicom and China Telecom in mainland China, with hotspot allowed and data only, no number; you buy first and install before or after landing, and the plan only starts at the first connection to a local network, activating automatically 60 days after purchase if never connected. Regional discount codes circulating online, such as EXPERTASIA for the 1GB three-day Asia plan, failed at checkout in a test on 3 December 2026.'
 steps_en:
 - 'This entry is archival only: the free trial was withdrawn on 6 May 2026 and neither the website nor the app has a claim entry any more'

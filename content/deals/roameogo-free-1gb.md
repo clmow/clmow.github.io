@@ -33,10 +33,10 @@ steps:
 - 输入邮件里的六位验证码提交申请
 - 等 12–24 小时审核，通过后收 eSIM 安装信息
 - 出发前装好，流量到 1GB 即停，可自愿加购
-risk: 要等人工审核，临时申请容易赶不上航班；页面写明「以审核通过为准」，不代表提交就给；只覆盖部分目的地，出发前先确认所选国家在列表内。
+risk: '【已归档】2026-12-31 复核：官方写明免费试用已关闭；要等人工审核，临时申请容易赶不上航班；页面写明「以审核通过为准」，不代表提交就给；只覆盖部分目的地，出发前先确认所选国家在列表内。'
 source_url: https://roameogo.com/free-esim/
 source: RoameoGo 官方免费 eSIM 页与 FAQ（2026-11-27 实读：1GB/7 天、£0、不收卡、邮箱六位码、12–24 小时审核、一客一次、不自动扣费）；2026-12-01 复核：RoameoGo 免费 1GB 页未列中国大陆（站内中国套餐是另买的 50GB 付费档），不标 cn_usable
-last_verified: '2026-12-22'
+last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: '[GLOBAL] RoameoGo free 1GB/7-day eSIM: no card, sent after review (archived)'
@@ -44,7 +44,7 @@ value_en: 1GB for 7 days (about $5)
 highlight_en: Apply with an email and a six-digit code only, no card or PayPal; the eSIM details arrive after a 12–24 hour review
 regions_en: '[GLOBAL] Selected destinations, one free starter per customer'
 conditions_en: New customers only, one starter each; an email code and an eSIM-capable phone; a 12 to 24 hour review before the eSIM is issued.
-risk_en: The manual review can miss a flight booked at short notice; the page says approval decides, so submitting is not a guarantee; coverage is limited to selected destinations, so check the list first.
+risk_en: '[Archived] Rechecked 2026-12-31: "The free starter trial has closed."; The manual review can miss a flight booked at short notice; the page says approval decides, so submitting is not a guarantee; coverage is limited to selected destinations, so check the list first.'
 body_en: RoameoGo gives new customers a free 1GB/7-day eSIM without asking for a card or PayPal, only an email address and a six-digit code. Pick a destination, apply, and a manual review takes 12 to 24 hours before the setup details arrive. One free starter per customer, and applying again with another email is not allowed. Data stops at 1GB, and an optional top-up on the same eSIM costs extra with no automatic charge. It is worth applying before the trip, since the review needs time.
 steps_en:
 - Open the offer link enter an email and choose a destination

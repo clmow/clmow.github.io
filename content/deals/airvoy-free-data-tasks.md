@@ -33,10 +33,10 @@ steps:
 - 选目的地，做几道图片/视频/语音对比任务换首个数据块
 - 在 App 内一键安装 eSIM（只发一次，别删除）
 - 落地开启数据漫游即用；余额不够继续做任务
-risk: 官方已于 2026-11-27 停止服务，App 与任务换流量均不可再用；此条仅作归档。
+risk: '【已归档】2026-12-31 复核：官方 2026-11-27 起停止服务；官方已于 2026-11-27 停止服务，App 与任务换流量均不可再用；此条仅作归档。'
 source_url: https://www.airvoy.app/from-ads-to-tasks
 source: Airvoy 官方首页与 FAQ（2026-11-27 实读：任务换流量、512kbps、余额不过期、无每日上限、WhatsApp/短信号码注册、不绑卡、190+ 国、部分高价国家不开免费档）+ 官方公告 From ads to tasks（2026-08-13，停掉广告模式改做数据标注任务）+ Google Play 说明；2026-12-01 复核：airvoy.app 首页公告 2026-11-27 停止服务
-last_verified: '2026-12-01'
+last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: '[GLOBAL] Airvoy free eSIM data: earn it by judging AI outputs, 512kbps and no expiry'
@@ -44,7 +44,7 @@ value_en: Task-earned data
 highlight_en: Register with a WhatsApp or SMS number and no card, then earn data blocks by comparing AI images, clips or voice lines; the balance never expires
 regions_en: '[GLOBAL] 190+ countries; a few very high-cost countries have no free tier'
 conditions_en: A WhatsApp or SMS-capable number to register; one eSIM covers every supported country and can only be issued once; free data is capped at 512kbps and the task count varies by destination.
-risk_en: The service shut down on 27 November 2026; the app and the task-for-data offers no longer work. Kept for the archive.
+risk_en: '[Archived] Rechecked 2026-12-31: "Airvoy shut down on November 27, 2026."; The service shut down on 27 November 2026; the app and the task-for-data offers no longer work. Kept for the archive.'
 body_en: 'Airvoy trades tasks for data: register with a WhatsApp or SMS number and no card, pick a destination, then complete short in-app tasks, comparing two AI-generated images, two short clips or two voice readings and choosing the one that better matches the prompt, to unlock a data block. The free tier is capped at 512kbps, enough for maps, messaging, email, music and browsing but not HD video. The balance never expires, more tasks can be done at any time with no daily cap, and 190+ countries are covered apart from a few where wholesale data is too expensive to give away. Rechecked 1 December 2026: the official homepage announces that Airvoy shut down on 27 November 2026, so the task-for-data free tier is over.'
 steps_en:
 - Install the Airvoy app (iOS / Android) and register with a WhatsApp or SMS number
