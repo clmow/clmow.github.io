@@ -159,7 +159,7 @@ content:
             - { value: "epic-bunnyhop-free", label: "[全球]Epic免费领Bunnyhop：原价$4.99的治愈系横版冒险（2027-01-01 … · epic-bunnyhop-free" }
             - { value: "115-life-18th-free-storage", label: "[中国区]115生活18周年免费领空间：最高205TB、长期有效 · 115-life-18th-free-storage" }
             - { value: "gemini-agent-free", label: "Gemini Agent 免费吗？哪国能用、大陆能用吗 · gemini-agent-free" }
-            - { value: "workbuddy-250-credits-new-user", label: "[全球]腾讯WorkBuddy国际版新用户送250积分：首次登录到账、14天有效 · workbuddy-250-credits-new-user" }
+            - { value: "workbuddy-250-credits-new-user", label: "[全球]腾讯WorkBuddy国际版Free档：每月100积分，签到最多再+975 · workbuddy-250-credits-new-user" }
             - { value: "smol-machines-100-free-credit", label: "[全球]smol machines新号送$10额度：须绑卡，首付前限1台 · smol-machines-100-free-credit" }
             - { value: "world-esim-free-1gb-japan", label: "[日区]World eSIM免费1GB日本eSIM：走活动链接注册即送，1天从激活起算 · world-esim-free-1gb-japan" }
             - { value: "aomei-christmas-carnival-2026", label: "[全球]AOMEI圣诞嘉年华2026：21款付费软件免费领（列价$1,212.98，至2027… · aomei-christmas-carnival-2026" }
@@ -291,7 +291,7 @@ content:
             - { value: "lynxoffice-free-office-suite", label: "[全球]LynxOffice免费办公套件：原生编辑Word/Excel/PPT/PDF＋22个… · lynxoffice-free-office-suite" }
             - { value: "supershot-pro-lifetime-free", label: "[全球]SuperShot长截图App：Pro终身内购限时$0（年订$9.99） · supershot-pro-lifetime-free" }
             - { value: "youtrip-my-beta-3pct-cashback", label: "[马区]YouTrip马来西亚公测早鸟：KYC后6个月海外线下3%返现（月上限RM25，最高R… · youtrip-my-beta-3pct-cashback" }
-            - { value: "bait-mx-esim-portabilidad-9gb", label: "[墨区]Bait携号转网套餐：$100 MXN用30天9GB＋7款社媒无限（需墨西哥号码转入，… · bait-mx-esim-portabilidad-9gb" }
+            - { value: "bait-mx-esim-portabilidad-9gb", label: "[墨区]Bait携号转网$200 MXN：30天36GB＋7款社媒无限 · bait-mx-esim-portabilidad-9gb" }
             - { value: "newsnow-realtime-news-aggregator", label: "[全球]NewsNow：22.6K Star实时热点聚合，免费开源可零成本自部署（MIT） · newsnow-realtime-news-aggregator" }
             - { value: "motion-prompt-library", label: "[全球]Motion Prompt：264个AI动效/运镜/UI术语库，带动态示例、可复制可装… · motion-prompt-library" }
             - { value: "sansa-temple-3d", label: "[全球]Sansa Temple：免费3D韩国山寺，进庙漫步、敲木鱼、跟着诵经（免注册） · sansa-temple-3d" }
@@ -641,7 +641,7 @@ content:
             - { value: "keenable-100k-search-free", label: "[全球]Keenable搜索API：每月10万次免费、免绑卡（超量$4/千次） · keenable-100k-search-free" }
             - { value: "lindy-50-free-credits", label: "[全球]Lindy：注册送$50credits（7天内有效） · lindy-50-free-credits" }
             - { value: "reducto-150-free-usage", label: "[全球]Reducto：文档解析API新账号送$150免费额度 · reducto-150-free-usage" }
-            - { value: "chatgpt-business-plugin-credits", label: "[多区]ChatGPT Business：PayPal/Oracle/Notion各$50 · chatgpt-business-plugin-credits" }
+            - { value: "chatgpt-business-plugin-credits", label: "[多区]ChatGPT Business插件额度：PayPal $50 仍在，6 家已结束 · chatgpt-business-plugin-credits" }
             - { value: "vercel-parallel-search-free", label: "[全球]Vercel AI Gateway×Parallel联网搜索：fast模式免费用到20… · vercel-parallel-search-free" }
             - { value: "sspace-30day-max-trial", label: "[全球]S.Space（AutoGen团队）：新账号30天Pro试用、免绑卡 · sspace-30day-max-trial" }
             - { value: "agnes-ai-flash-free-api", label: "[全球/中国区]Agnes AI Flash全系$0：文本+图片+视频免费API（OpenAI… · agnes-ai-flash-free-api" }
