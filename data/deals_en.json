@@ -7883,20 +7883,20 @@
   "source": "Official grok.com/plans page (read 2026-11-26: Black Friday dialog offering one month free with one paid, Premium at JPY 5,280 for two months, countdown to 17:00 JST on 2026-12-02, no such offer on Plus, Super or Ultra) + NodeSeek post of 2026-11-25 + AI Promo Now on 2026-11-25 (US$30 for two months, Premium monthly only) + NewMobileLife Hong Kong on 2026-11-25 (HK$240 for two months) Re-checked 2026-12-02 08:16: the Black Friday dialog is still on grok.com/plans (one month free with one paid), the Korean site shows KRW 45,000 for two months then KRW 45,000 a month, and its countdown ends at 17:00 on 2 December 2026 local time (16:00 Beijing)"
  },
  "shopback-30-signup-bonus-bf": {
-  "title": "[Multi-region] ShopBack Black Friday: new users get a $30 signup bonus after $10 spend and $10 cashback, ends Nov 30",
+  "title": "[Multi-region] ShopBack: $15 new-user signup bonus after $10 spend and $10 cashback",
   "brand_en": "ShopBack",
-  "highlight": "Black Friday doubles the referral bonus from $15 to $30: a new user who signs up through an invite link or code, spends $10 and earns $10 in confirmed cashback within 180 days and links PayPal gets $30, and the referrer gets $30 too with no cap",
-  "regions": "[US/AU/DE/HK/SG/MY/TH/TW/KR and 13 countries] Priced in each site's currency, $30 in the US; new users on that local site only",
-  "value": "$30 cashback (usually $15)",
-  "content": "ShopBack is a cashback platform, and for Black Friday it doubled the whole referral programme: a new user who signs up through someone's invite link or code before 2026-11-30 sees $30 attached to the account, up from the usual $15. Turning that into withdrawable money takes three steps within 180 days: spend at least $10 through ShopBack links, reach $10 in confirmed cashback, and link a PayPal withdrawal method. The referrer also earns $30 with no limit on referrals, and a Refer 3 Friends quest running 11/24 to 11/30 pays an extra $15 once three friends qualify. Black Friday boosts such as up to 20% at Walmart, 12% at Sam's Club and 11% at Best Buy can clear the $10 in a single order; orders at Amazon, Udemy, HelloFresh, NordVPN and Kinguin do not count.",
-  "conditions": "New users only, signing up through an invite link or code; spend at least $10 and reach $10 in confirmed cashback within 180 days, with PayPal linked; no multiple accounts on one device and the first order cannot stack other new-customer offers; listed merchants such as Amazon and cancelled or refunded orders do not count; the referral rate applies to signups before 11/30.",
+  "highlight": "A new user who signs up through an invite link or code, spends $10 and earns $10 in confirmed cashback within 180 days and links PayPal gets $15; the referrer gets the same, with no cap on referrals. The bonus was doubled to $30 over Black Friday and went back to $15 after 30 November 2026.",
+  "regions": "[US/AU/DE/HK/SG/MY/TH/TW/KR and 13 countries] Priced in each site's currency, $15 in the US now; new users on that local site only",
+  "value": "$15 cashback (the $30 Black Friday boost has ended)",
+  "content": "ShopBack is a cashback platform. Its referral bonus was doubled over Black Friday: a new user who signed up through an invite link or code before 30 November 2026 had $30 credited instead of the usual $15. To turn it into withdrawable money, spend $10 through ShopBack, reach $10 in confirmed cashback and link a PayPal payout method within 180 days; the referrer earned the same. Rechecked 31 December 2026: the boost has ended and the standard $15 bonus is what applies now.",
+  "conditions": "New users only, signing up through an invite link or code; spend at least $10 and reach $10 in confirmed cashback within 180 days, with PayPal linked; no multiple accounts on one device and the first order cannot stack other new-customer offers; Amazon and other excluded merchants plus cancelled or returned orders do not count.",
   "steps": [
    "Open a ShopBack account through an invite link or by entering an invite code, and verify the phone number",
    "Install the browser extension or app and shop at qualifying merchants through ShopBack until you pass $10 in spend",
    "Wait for that cashback to turn Confirmed and reach $10 in total",
-   "Link PayPal under Withdraw Money; the $30 signup bonus can be withdrawn once confirmed"
+   "Link PayPal under Withdraw Money; the $15 signup bonus can be withdrawn once confirmed"
   ],
-  "risk": "It is not cash on signup: cashback waits for merchant confirmation, about 75 days at Walmart, and the $30 only unlocks once $10 of confirmed cashback is reached; multiple accounts on one device or posting your invite link on merchant pages voids every bonus; amounts differ by country and sit well below $30 in places such as Singapore; after the promotion the rate drops back to $15.",
+  "risk": "[Rechecked] 2026-12-31: It is not cash on signup: cashback waits for merchant confirmation, about 75 days at Walmart, and the $15 only unlocks once $10 of confirmed cashback is reached; multiple accounts on one device or posting your invite link on merchant pages voids every bonus; amounts differ by country and sit well below $30 in places such as Singapore; the $30 Black Friday boost ended on 30 November 2026 and $15 applies now.",
   "source": "Referral World News (2026-11-24: $30 signup and $30 referral, 13 countries, ends 11/30, $10 spend and $10 confirmed cashback within 180 days plus PayPal, extra $15 Refer 3 Friends quest) + ShopBack help-centre Refer a friend and raf-content-system terms (unique device, excluded merchants, 180-day window, withdrawal details required) + US Daily Rewards update of 2026-11-25 (deadline 11:59pm Pacific on 11/30)"
  },
  "simba-16-recharge-roamfree-500": {
@@ -8227,22 +8227,22 @@
   "source": "Dynadot official Black Friday/Cyber Monday page (read 2026-11-26: sale starts 11/23 00:00 UTC, .com transfer $10.49 with BFCOM26, .net $7.49, .io $21.40, bundle $19.99); Rangka price check 2026-11-25 (.com registration $8.99 with 899COM, both codes end 12/1 00:00 UTC)"
  },
  "fifth-third-momentum-checking-450": {
-  "title": "[US] Fifth Third Bank $450 Checking Bonus ($300+$150, by Mar 31)",
+  "title": "[US] Fifth Third $300 checking bonus after $500 in direct deposits",
   "brand_en": "Fifth Third Bank",
-  "highlight": "Open Momentum or Preferred Checking with the offer code and get $300 after $500 in qualifying payroll direct deposits within 90 days; move in $5,000 of new money within 45 days and hold it for 90 days for another $150",
+  "highlight": "Open Momentum or Preferred Checking with the offer code and get $300 after $500 in qualifying payroll direct deposits within 90 days; the extra $150 for holding $5,000 is no longer shown on the official page.",
   "regions": "[US] Florida, Georgia, Illinois, Indiana, Kentucky, Michigan, North Carolina, Ohio, Tennessee, West Virginia and South Carolina only (some CA/TX/AZ branches may open); most applicants need a branch within 50 miles or a phone application",
-  "value": "$450 ($300 direct-deposit bonus + $150 balance bonus)",
-  "content": "Fifth Third raised its new-customer checking bonus to $300 plus $150 on November 24, 2026, with accounts openable through March 31, 2027. Open Momentum or Preferred Checking online or in a branch with the offer code, then receive $500 or more in qualifying payroll or government direct deposits within 90 days (split across payments is fine) for $300. Bring $5,000 or more of new money from outside the bank within 45 days and keep it there for 90 days for another $150. It is a soft credit pull with no early-closure penalty, and the bonus posts within 10 business days of qualifying.",
+  "value": "$300 direct-deposit bonus (the $150 balance tier is no longer on the official page)",
+  "content": "Fifth Third has offered a new-customer checking bonus on Momentum and Preferred Checking, with accounts openable through 31 March 2027. Open the account online or in a branch with the offer code and complete $500 or more in qualifying payroll or government direct deposits within 90 days to get $300. Rechecked 31 December 2026: the official page now shows the $300 tier only, so the $150 for holding $5,000 is no longer part of the offer.",
   "conditions": "Needs a US tax ID (SSN or ITIN) and a physical address in a participating state; the offer code must be provided at opening; transfers from your own account elsewhere, Zelle, mobile check deposit and ATM deposits do not count as direct deposits; existing customers and anyone who closed an account in the last 13 months are excluded; the bonus is reported as interest.",
   "steps": [
    "Open Momentum or Preferred Checking from the Fifth Third offer page or an in-state branch and enter the offer code",
    "Receive $500 or more in payroll or government ACH direct deposits within 90 days",
-   "For the extra $150, move at least $5,000 of new money in within 45 days and hold that balance for 90 days",
+   "The official page now shows the $300 tier only; the $5,000 balance tier is gone",
    "Watch for the bonus within 10 business days of qualifying and keep the account in good standing"
   ],
-  "risk": "The official link returns 404 from outside the US, so confirm terms on the in-state application page; the $150 tier ties up $5,000 for 90 days, so take only the $300 if that money is needed elsewhere; the bank limits one account bonus per customer per year; missing the 90-day window forfeits the bonus; the bonus is taxable on Form 1099-INT.",
+  "risk": "[Rechecked] 2026-12-31: The official link returns 404 from outside the US, so confirm terms on the in-state application page; the $150 tier is gone from the official page, so do not park $5,000 for it; the bank limits one account bonus per customer per year; missing the 90-day window forfeits the bonus; the bonus is taxable on Form 1099-INT.",
   "source": "Doctor of Credit update of 2026-11-24 ($300 + $150, open through 2027-03-31, state list, 4,094-comment DP thread) plus Fifth Third's official checking-offer page (returns 404 to non-US IPs on 2026-11-26; open from an in-state network)",
-  "meta_desc": "US residents (SSN or ITIN): $300 after $500 in payroll direct deposits within 90 days, plus $150 for keeping $5,000 for 90 days. Ends Mar 31, 2027."
+  "meta_desc": "US residents (SSN or ITIN): $300 after $500 in payroll direct deposits within 90 days. Ends Mar 31, 2027."
  },
  "povo-fukusen-new-line-data-bonus": {
   "title": "[Japan] povo2.0 second-line sign-up: code AUKAITEKI gives 0.1GB plus 10 unlimited 24-hour passes (¥0 monthly)",
@@ -9679,19 +9679,19 @@
   "cn_usable": false
  },
  "youplay-adblock-lifetime-free": {
-  "title": "[Multi-region]YouPlay browser: iOS lifetime Premium $0 (was $6.99), ad-block video, iOS 18+",
-  "highlight": "The YouPlay Premium Lifetime in-app purchase in the App Store is temporarily $0.00 instead of $6.99 for Black Friday: install the app, tap the crown icon, pick the lifetime tier and confirm the Apple sheet shows 0.00 to keep ad blocking, background playback and picture-in-picture for good",
+  "title": "[Multi-region] YouPlay: iOS lifetime Premium $5.99",
+  "highlight": "The YouPlay Premium Lifetime in-app purchase was $0.00 instead of $6.99 over Black Friday; that has ended and the tier now costs $5.99, unlocking ad blocking, background play and picture-in-picture.",
   "regions": "[Multi-region] App Store worldwide (claimed in US/GB/AU/KR/NL/PL stores), iPhone and iPad only",
-  "value": "About $6.99 (the lifetime Premium in-app purchase drops to $0.00)",
-  "content": "YouPlay is an iOS/iPadOS video browser that combines ad blocking, background playback and picture-in-picture. During Black Friday its 'YouPlay Premium Lifetime' in-app purchase shows $0.00 instead of $6.99: install the app, tap the crown in the top-left corner, choose the lifetime tier and confirm the Apple sheet reads 0.00 before approving, and the premium unlock lands on your Apple ID so it survives a reinstall. The developer only marks it as limited-time while it lasts and gives no end date, so it can revert without notice; users in the Korean and Dutch communities claimed it on Nov 26-27, and older iPads need iPadOS 18 or later.",
-  "conditions": "Requires iOS or iPadOS 18.0 or later. You must take the lifetime tier from the in-app crown screen and the Apple confirmation sheet must show 0.00; picking a monthly ($0.99-$1.99) or yearly ($5.99-$9.99) tier charges you as usual. Limited-time promotion with no published end date.",
+  "value": "$5.99 for the lifetime tier; the Black Friday $0.00 has ended",
+  "content": "YouPlay is a video browser for iOS and iPadOS that bundles ad blocking, background playback and picture-in-picture. Over Black Friday the YouPlay Premium Lifetime in-app purchase dropped from $6.99 to $0.00. Rechecked 31 December 2026: the promotion has ended and the tier now costs $5.99.",
+  "conditions": "Requires iOS or iPadOS 18.0 or later; the lifetime tier sits behind the in-app crown icon and now costs $5.99; the monthly ($0.99-$1.99) and yearly ($5.99-$9.99) tiers are separate, so pick carefully.",
   "steps": [
    "Install YouPlay: AdBlock Video Browser (id6751497996) from the App Store",
    "Open the app and tap the crown icon in the top-left corner",
-   "Pick the Lifetime tier and check that the Apple purchase sheet shows 0.00 before confirming",
+   "Pick the Lifetime tier; it now costs $5.99",
    "Keep using the app as normal; the premium unlock stays tied to your Apple ID and survives reinstalls"
   ],
-  "risk": "Limited-time promotion with no stated end date, so the price can return to $6.99 at any moment. Check that the Apple sheet shows 0.00 before approving, since choosing another tier bills you at the subscription price. The app is a video web browser with ad blocking, not a YouTube Premium substitute. Storefront prices differ by region, so trust the App Store checkout. It is a one-person app, so long-term maintenance is not guaranteed.",
+  "risk": "[Rechecked] 2026-12-31: The Black Friday $0.00 has ended and the lifetime tier now costs $5.99; the monthly and yearly tiers are separate subscriptions. The app is a video web browser with ad blocking, not a YouTube Premium substitute. Storefront prices differ by region, so trust the App Store checkout. It is a one-person app, so long-term maintenance is not guaranteed.",
   "source": "Slickdeals frontpage post on Nov 27, 2026 (Lifetime Premium from $6.99 to free, must claim via the crown inside the app, commenters confirmed the 0.00 charge) plus the US App Store listing read Nov 28, 2026 (in-app purchases list 'YouPlay Premium Lifetime $0.00' alongside monthly $1.99/$0.99 and yearly $5.99/$9.99) and posts on Dutch Pepper (Nov 26), Polish kupse (Nov 27) and Korean Clien (Nov 27) describing the same steps and premium surviving a reinstall"
  },
  "uob-evol-singsaver-400-sg": {
@@ -12139,19 +12139,19 @@
   "source": "LowEndTalk official provider thread (read 3 December 2026, posted 2 December 2026: one website, 10 GB NVMe, cPanel, LiteSpeed, CloudLinux, free SSL, monthly backups, Imunify360 and Softaculous in Germany; monthly cycle with code 30 DAYS FREE for a $0 first month; invoice number posted for manual activation; December 2026 only, one per customer, first billing cycle only; list price on renewal, 80% off on 3-year terms at about $1.99 a month) + a taofai lead on 3 December 2026"
  },
  "pingvitals-free-macos": {
-  "title": "[Global] PingVitals free for a limited time: 24/7 latency and packet-loss monitoring on Mac (macOS 15, M1)",
-  "highlight": "Native Mac network monitor: 24/7 RTT, jitter and packet loss for multiple targets, 24-hour heat strips and trend charts, and the last 200 probe records; fully local with no root and no data collection, free right now for a few days per the developer",
+  "title": "[Global] PingVitals now CNY 8: Mac 24/7 latency and packet-loss monitoring",
+  "highlight": "Native Mac network monitor: 24/7 RTT, jitter and packet loss for multiple targets, 24-hour heat strips and trend charts, and the last 200 probe records; fully local with no root and no data collection. The free period has ended and the App Store now lists it at CNY 8.",
   "regions": "[Global] Mac App Store (available in China); requires macOS 15.0 or later and an M1 or newer chip",
-  "value": "Free for now (price unstated)",
-  "content": "PingVitals is a native macOS network stability monitor: it runs in the background 24/7, tracking round-trip latency, jitter and packet loss for multiple domains and IPv4/IPv6 addresses, keeps 24 hours of history with 15-minute, 1-hour, 6-hour and 24-hour windows, and shows heat strips, latency charts and the last 200 probe records. It uses native Swift and unprivileged ICMP/ICMPv6, needs no root, stores everything locally and the developer declares no data collection. The App Store currently lists it as free; the developer says the free period lasts a few days and it may become paid, with no end date announced.",
-  "conditions": "Mac only, with macOS 15.0 or later and an Apple M1 or newer chip; download from the Mac App Store (available in China); the free period has no stated end date.",
+  "value": "CNY 8; the free period has ended",
+  "content": "PingVitals is a native macOS network monitor: it tracks round-trip latency, jitter and packet loss to several hosts around the clock, keeps 24 hours of history with 15-minute, 1-hour, 6-hour and 24-hour windows, and shows heat strips, latency curves and the last 200 probes. It runs on native Swift with unprivileged ICMP and ICMPv6, needs no root and keeps data on the machine. Rechecked 31 December 2026: the free period is over and the App Store lists it at CNY 8.",
+  "conditions": "Mac only, with macOS 15.0 or later and an Apple M1 or newer chip; download from the Mac App Store (available in China) at CNY 8.",
   "steps": [
    "Install PingVitals from the Mac App Store or open id6828100131",
    "Add the domains or IPs to monitor, in bulk and with per-target intervals",
    "Leave it running in the background and review the 24-hour heat strips and charts",
-   "Install it while it is free; a later price does not affect the installed copy"
+   "It now costs CNY 8; the installed copy keeps working"
   ],
-  "risk": "The free period can end at any time with no stated date; Apple-silicon Macs on macOS 15+ only; it only monitors and does not fix anything; an individual developer makes long-term updates uncertain.",
+  "risk": "[Rechecked] 2026-12-31: The free period has ended and the App Store now lists CNY 8; Apple-silicon Macs on macOS 15+ only; it only monitors and does not fix anything; an individual developer makes long-term updates uncertain.",
   "source": "China App Store product page (read 3 December 2026: Mac only, macOS 15.0+ and M1+, 469.8 KB, free, developer declares no data collection, 24/7 RTT/jitter/loss monitoring with 24-hour history and the last 200 records) + the developer's V2EX post (free for a few days, may become paid)"
  },
  "eyes-mobile-l-special-7gb-zero-7m": {

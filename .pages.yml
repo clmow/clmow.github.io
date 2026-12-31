@@ -285,7 +285,7 @@ content:
             - { value: "krafton-raon-mini-free-api", label: "[全球]KRAFTON Raon-1 mini限时免费API：30B-A4B、262K上下文，… · krafton-raon-mini-free-api" }
             - { value: "openrouter-flint-v1-1-free", label: "[全球]OpenRouter免费Flint 1.1：262K上下文，输入输出$0 · openrouter-flint-v1-1-free" }
             - { value: "flovia-free-api-credits", label: "[全球]Flovia团购API免费额度：MiniMax图像/视频、ElevenLabs、Exa… · flovia-free-api-credits" }
-            - { value: "pingvitals-free-macos", label: "[全球]PingVitals限时免费：Mac网络延迟/丢包7×24监控（macOS 15+M1） · pingvitals-free-macos" }
+            - { value: "pingvitals-free-macos", label: "[全球]PingVitals现价¥8：Mac网络延迟/丢包7×24监控（macOS 15+M1） · pingvitals-free-macos" }
             - { value: "pawnhoster-free-30-days-hosting", label: "[全球]PawnHoster德国虚拟主机首30天$0：1站/10GB NVMe/cPanel（… · pawnhoster-free-30-days-hosting" }
             - { value: "vercel-ai-gateway-free-audio-flint", label: "[全球]Vercel AI Gateway限免：Fish Audio S3 Pro/Trans… · vercel-ai-gateway-free-audio-flint" }
             - { value: "lynxoffice-free-office-suite", label: "[全球]LynxOffice免费办公套件：原生编辑Word/Excel/PPT/PDF＋22个… · lynxoffice-free-office-suite" }
@@ -370,7 +370,7 @@ content:
             - { value: "povo-sukatto-park-esim-ticket", label: "[日区]povo会场：到场免费领eSIM票10次24小时不限量 · povo-sukatto-park-esim-ticket" }
             - { value: "etihad-abu-dhabi-pass-free-sim", label: "[阿联酋]Etihad阿布扎比通行证：乘客免费领10GB旅游SIM+观光巴士与景点折扣 · etihad-abu-dhabi-pass-free-sim" }
             - { value: "instabridge-free-esim-us", label: "[美区]Instabridge免费eSIM：看广告换流量，分到美国号或每月5GB · instabridge-free-esim-us" }
-            - { value: "youplay-adblock-lifetime-free", label: "[多区]YouPlay浏览器：iOS终身Premium内购$0，免费领 · youplay-adblock-lifetime-free" }
+            - { value: "youplay-adblock-lifetime-free", label: "[多区]YouPlay浏览器：iOS终身Premium内购$5.99 · youplay-adblock-lifetime-free" }
             - { value: "bait-mx-qr-free-esim-2gb", label: "[墨区]Bait门店扫QR免费eSIM：2GB/7天＋社媒流量与本地分钟（至2026-12-3… · bait-mx-qr-free-esim-2gb" }
             - { value: "solid-card-referral-10-60", label: "[多区]Solid虚拟Visa卡推荐礼：消费$150送$10卡额，90天刷$5,000再送$50 · solid-card-referral-10-60" }
             - { value: "surfshark-cashbackxl-100-nl", label: "[荷区]Surfshark×CashbackXL：现60%返现（仅新客） · surfshark-cashbackxl-100-nl" }
@@ -419,7 +419,7 @@ content:
             - { value: "surfshark-rakuten-100-cashback", label: "[美区]Surfshark在Rakuten现97% Cash Back（费率浮动大） · surfshark-rakuten-100-cashback" }
             - { value: "purevpn-130-cashback-topcashback-au", label: "[澳区]PureVPN×TopCashback AU返50%：$95.85返以页面为准 · purevpn-130-cashback-topcashback-au" }
             - { value: "povo-fukusen-new-line-data-bonus", label: "[日区]povo2.0副回线新规注册：码AUKAITEKI送0.1GB+10次24小时不限量（… · povo-fukusen-new-line-data-bonus" }
-            - { value: "fifth-third-momentum-checking-450", label: "[美区]Fifth Third开户$450：$500直存得$300，再存$5,000加$150 · fifth-third-momentum-checking-450" }
+            - { value: "fifth-third-momentum-checking-450", label: "[美区]Fifth Third开户$300：$500直存90天内到账 · fifth-third-momentum-checking-450" }
             - { value: "truist-one-checking-500", label: "[美区]Truist One/Marquee支票$500：120天内两笔$2,000直存+20… · truist-one-checking-500" }
             - { value: "povo2-povo-ai-chatgpt55-free", label: "[日区]povo2.0用户免费用ChatGPT 5.5/5.5 Pro/5.5 Thinkin… · povo2-povo-ai-chatgpt55-free" }
             - { value: "factory-droid-free-plan", label: "[全球]Factory Droid免费版$0：自带模型（ChatGPT/Copilot/Ope… · factory-droid-free-plan" }
@@ -431,6 +431,7 @@ content:
             - { value: "regolo-free-30-day-1m-tokens", label: "[全球]Regolo 30天免费：每天100万token全核心模型，免绑卡（欧盟机房/零留存） · regolo-free-30-day-1m-tokens" }
             - { value: "tokenrouter-free-model-route", label: "[全球]TokenRouter：DeepSeek V4.1 Flash输入输出$0免费 · tokenrouter-free-model-route" }
             - { value: "simba-16-recharge-roamfree-500", label: "[新加坡]SIMBA充$16送500GB中日韩漫游（360天）再返$16 · simba-16-recharge-roamfree-500" }
+            - { value: "shopback-30-signup-bonus-bf", label: "[多区]ShopBack新用户$15注册奖励：消费$10并攒$10返现 · shopback-30-signup-bonus-bf" }
             - { value: "x-subscription-premium-bf-bogo", label: "[多区]X订阅Premium黑五买1送1：月付首2个月同价（美区$30，至2026-12-02） · x-subscription-premium-bf-bogo" }
             - { value: "arena-ai-50-starter-credits", label: "[全球]Arena AI新注册送$50额度：Claude 5.5、GPT-6按官方价直连，免绑卡 · arena-ai-50-starter-credits" }
             - { value: "kiro-paid-subscribers-10k-credits-dec2026", label: "[全球]Kiro（AWS）个人付费订户12/2自动加送1万Credits：任意模型可用，值约$… · kiro-paid-subscribers-10k-credits-dec2026" }
