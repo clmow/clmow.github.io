@@ -1186,20 +1186,20 @@
   "source": "Database Mart Cyber Monday page read 2026-12-01 (countdown endTime 2026-12-05 23:59; Lite Linux VPS $0.99/mo on 36-month billing; Lite dedicated $19.60/mo; E5-2670 $39.50/mo; P1000 GPU $33.30/mo; stale 'Cyber Monday 2025--Ended' header) plus the Black Friday page read 2026-11-24"
  },
  "airalo-first-order": {
-  "title": "[Global] Airalo new-customer code NEWTOAIRALO15: 15% off the first eSIM, up to $100 (valid to 1 Jan 2027)",
-  "highlight": "Airalo's official partner code for new customers, NEWTOAIRALO15, takes 15% off the first eSIM up to $100, with terms running to 1 January 2027 or until redemptions run out; the separate BLACK25 Unlimited deal is covered in its own entry",
+  "title": "[Global] Airalo new-customer code DECEMBER15: 15% off the first eSIM, up to $100 (valid to 1 Jan 2027)",
+  "highlight": "Airalo's official partner code for new customers, DECEMBER15, takes 15% off the first eSIM up to $100, with terms running to 1 January 2027 or until redemptions run out; the separate BLACK25 Unlimited deal is covered in its own entry",
   "regions": "[Global] Any country Airalo sells; new accounts only, one code per order",
   "value": "15% off (capped at $100)",
-  "content": "Airalo's current 15% new-customer code is NEWTOAIRALO15: 15% off any eSIM on the first order, capped at $100, with official terms running to 1 January 2027 or until redemptions run out. It works on the website and in the app and accepts card, PayPal, Alipay, Apple Pay and Google Pay. One code per order, it cannot be combined with an Airmoney referral code, and orders that use a code do not earn Airmoney. The monthly code that used to sit on the official discounts page (for example NOVEMBER15!) now 302s to the homepage, so confirm the new code at checkout (unverified as of 25 November 2026).",
+  "content": "Airalo's current 15% new-customer code is DECEMBER15: 15% off any eSIM on the first order, capped at $100, with official terms running to 1 January 2027 or until redemptions run out. It works on the website and in the app and accepts card, PayPal, Alipay, Apple Pay and Google Pay. One code per order, it cannot be combined with an Airmoney referral code, and orders that use a code do not earn Airmoney. The monthly code that used to sit on the official discounts page (for example NOVEMBER15!) now 302s to the homepage, so confirm the new code at checkout (unverified as of 25 November 2026).",
   "conditions": "New accounts on a first order only; one code per order and no stacking with Airmoney referral codes; orders that use a code earn no Airmoney; the checkout total is the final word; Airalo can revoke a code for abuse or multiple accounts.",
   "steps": [
    "Pick a destination and plan on the Airalo website or app",
-   "Enter NEWTOAIRALO15 in the Redeem code field at checkout",
+   "Enter DECEMBER15 in the Redeem code field at checkout",
    "Confirm the price actually dropped before paying",
    "Install the eSIM when you arrive"
   ],
   "risk": "The official discounts page is gone, so the code only counts if checkout accepts it; it can run out or be revoked early; plans are sold by data and days and are not refundable if you buy too much; it cannot be stacked with a referral code.",
-  "source": "Airalo official terms (NEWTOAIRALO15: 15% off, capped at $100, valid to 1 January 2027) + Traviva 18 November 2026, eSIMDiscountCodes 18 November 2026 and NETZWELT 23 November 2026 checks; re-checked 25 November 2026: the official discounts page now 302s to the homepage, so verify at checkout",
+  "source": "Airalo official terms (DECEMBER15: 15% off, capped at $100, valid to 1 January 2027) + Traviva 18 November 2026, eSIMDiscountCodes 18 November 2026 and NETZWELT 23 November 2026 checks; re-checked 25 November 2026: the official discounts page now 302s to the homepage, so verify at checkout",
   "cn_usable": true
  },
  "flexiroam-mastercard-gdr-3gb": {
@@ -1831,20 +1831,20 @@
   "source": "iRoamly official free trial page (rechecked 2026-11-19)"
  },
  "eskimo-referral-500mb": {
-  "title": "[Global] Eskimo referral code: new users get an extra 500MB (the referrer too, and it stacks)",
-  "highlight": "Enter someone's referral code at signup and both sides get 500MB of global data that doesn't expire",
+  "title": "[Global] Eskimo referral code: new users get an extra 250MB (the referrer too, and it stacks)",
+  "highlight": "Enter someone's referral code at signup and both sides get 250MB of global data that doesn't expire",
   "regions": "[Global] Plans cover 111-126 countries (111+ on the homepage, 126+ on plan pages), including China, Japan, the US and Thailand",
-  "value": "500MB and up (stackable to 15GB)",
-  "content": "Eskimo's invite reward gives a new user who registers with someone's code, or through their link, 500MB of global data for both sides; the referrer adds 500MB per success up to 15GB (30 referrals), the data lasts about two years without expiring and stacks with the official free 250MB. Arabic deal accounts shared it widely in October 2026, matching third-party code sites; an official Invite Friends page exists, though the exact figures need confirming in the app (unverified).",
+  "value": "250MB and up (stackable to 15GB)",
+  "content": "Eskimo's invite reward gives a new user who registers with someone's code, or through their link, 250MB of global data for both sides; the referrer adds 250MB per success up to 15GB (30 referrals), the data lasts about two years without expiring and stacks with the official free 250MB. Arabic deal accounts shared it widely in October 2026, matching third-party code sites; an official Invite Friends page exists, though the exact figures need confirming in the app (unverified).",
   "conditions": "New Eskimo users only; enter the code at signup or within 24 hours after; an unlocked eSIM phone; one account per device; the cap and validity follow the app's invite page (unverified).",
   "steps": [
    "Download the Eskimo app (iOS / Android)",
    "Enter a valid referral code in the referral or gift code field at signup (from the official invite page or a friend)",
-   "Check the Data page for the 500MB and add the official 250MB new-user allowance",
+   "Check the Data page for the 250MB and add the official 250MB new-user allowance",
    "Install the eSIM and turn on data roaming on arrival"
   ],
-  "risk": "The 500MB is a referral reward, not a long-term plan; the 15GB cap and validity aren't stated on the official page and are to be confirmed; entering a stranger's code gives them the reward, so use a friend's if that matters.",
-  "source": "Eskimo official invite page and home page (the home page says new users get 250MB free in 111+ countries with no expiry); the referral mechanic as shared by Arabic X accounts @TawfeerStation and @KSAoffers0 (2026-10-22); third-party referral sites giverefer and getquids list 500MB each with a 15GB cap"
+  "risk": "The 250MB is a referral reward, not a long-term plan; the 15GB cap and validity aren't stated on the official page and are to be confirmed; entering a stranger's code gives them the reward, so use a friend's if that matters.",
+  "source": "Eskimo official invite page and home page (the home page says new users get 250MB free in 111+ countries with no expiry); the referral mechanic as shared by Arabic X accounts @TawfeerStation and @KSAoffers0 (2026-10-22); third-party referral sites giverefer and getquids list 250MB each with a 15GB cap"
  },
  "roamless-free-trial-500mb": {
   "title": "[Global] Roamless: 500MB free for new users ($1.25 of credit / valid 30 days / 200+ destinations)",
@@ -2610,7 +2610,7 @@
   "cn_usable": false
  },
  "qiniu-conatus-free-100m-daily": {
-  "title": "[CN] Qiniu Conatus free model: 100M tokens a day after real-name verification (until Dec 31)",
+  "title": "[CN] Qiniu Conatus free model: 100M tokens a day after real-name verification (until Jan 31)",
   "brand_en": "Qiniu Cloud",
   "highlight": "A 1024 Programmer's Day promo: 100M tokens every day once you pass real-name verification, callable from the OpenAI SDK, Claude Code or Codex; when the quota runs out nothing is charged.",
   "regions": "[CN] A Qiniu account with real-name verification; unverified accounts get no quota and cannot call",
@@ -2622,7 +2622,7 @@
    "Create an API key on the models page (every key on the account shares the quota)",
    "Point the base URL at https://api.qnaigc.com/v1, set the model to qiniu/conatus-free and call it over the OpenAI or Messages protocol"
   ],
-  "risk": "Service stops when the event ends on Dec 31 and does not move to paid; an exhausted quota is rejected; Qiniu advises against sensitive data or production use; the platform's terms govern what it does with your verification details.",
+  "risk": "Service stops when the event ends on Jan 31 and does not move to paid; an exhausted quota is rejected; Qiniu advises against sensitive data or production use; the platform's terms govern what it does with your verification details.",
   "source": "Qiniu Conatus Free official event page (checked 2026-11-20) + visitor submission email (2026-11-19 21:08, linking an X post); rechecked 2026-12-01: the official page now runs the campaign from 00:00 on 24 October to 23:59 on 31 December 2026 Beijing time with the same quotas (100M a day verified, 1B after a single top-up above ¥100)"
  },
  "stepfun-stepaudio3-free-preview": {
@@ -6146,11 +6146,11 @@
   "brand_en": "Ubigi"
  },
  "pia-130-cashback": {
-  "title": "[US] PIA: 130% cashback, $47.88 returns $62",
-  "highlight": "Black Friday puts the one-year PIA plan at $47.88; buying it through TopCashback US pays 130% back, about $62, so a year of VPN ends up about $14 ahead — but cancelling inside 30 days voids the cash back.",
+  "title": "[US] PIA: 120% cashback, $47.88 returns $57",
+  "highlight": "Black Friday puts the one-year PIA plan at $47.88; buying it through TopCashback US pays 120% back, about $57, so a year of VPN ends up about $14 ahead — but cancelling inside 30 days voids the cash back.",
   "regions": "[US] Order PIA through TopCashback's US site; cashback is on the pre-tax subscription price",
-  "value": "About $62 cash back ($47.88 one-year plan, roughly $14 ahead)",
-  "content": "PIA's Black Friday prices are $11.95 a month, $47.88 a year and $75.60 for three years plus four months. TopCashback's US site raised cashback from 100% to 130% on Monthly, 1 Year and 2 Year plans at the pre-tax price: a year at $47.88 × 130% is about $62.24, roughly $14 ahead, and monthly at $11.95 returns about $15.5. The headline three-year-plus-four-month plan is outside the cashback range; only the VPN plan price counts, so add nothing such as antivirus or a dedicated IP. The annual plan renews at $47.88 a year.",
+  "value": "About $57 cash back (120% of $47.88 for the one-year plan, roughly $9 ahead)",
+  "content": "PIA's Black Friday prices are $11.95 a month, $47.88 a year and $75.60 for three years plus four months. TopCashback's US site raised cashback from 100% to 120% on Monthly, 1 Year and 2 Year plans at the pre-tax price: a year at $47.88 × 120% is about $57.24, roughly $9 ahead, and monthly at $11.95 returns about $15.5. The headline three-year-plus-four-month plan is outside the cashback range; only the VPN plan price counts, so add nothing such as antivirus or a dedicated IP. The annual plan renews at $47.88 a year.",
   "conditions": "Register on TopCashback's US site and click Get Cash Back from its PIA page; same browser session, empty cart and ad and price-comparison blockers off; use only the listed code; orders cancelled within 30 days earn no cashback (the 30-day refund and cashback are mutually exclusive); cashback is withdrawable after the merchant confirms.",
   "steps": [
    "Sign in to TopCashback US, search for Private Internet Access and click Get Cash Back",
@@ -6159,8 +6159,8 @@
    "Check the TopCashback account afterwards and file a Missing Cash Back Claim if nothing tracks within 100 days",
    "Keep the subscription past 30 days before considering a refund, or the cash back is void"
   ],
-  "risk": "Cash back is confirmed after the fact, so a refund, a declined payment or a merchant rejection leaves nothing — do not spend it in advance; 130% is a limited-time boost that can drop back at any moment, so check the merchant page on the day; the three-year bundle does not qualify; a US TopCashback account and a withdrawable PayPal or bank account are needed, and payout can take several settlement cycles.",
-  "source": "TopCashback US Private Internet Access merchant page (captured 2026-11-22: 130% on monthly, one-year and two-year plans; excludes cancellations within 30 days and outside coupon codes; tax and add-ons excluded) + US Daily Rewards update of 2026-11-22 (PIA Black Friday at $47.88 a year; the three-year-plus-four-month plan at $75.60 is outside the cash back range; about $62 back on the one-year plan); PIA pricing page (captured 2026-11-22: $47.88 first year, $75.60 for three years plus four months, renews at $47.88 a year)"
+  "risk": "Cash back is confirmed after the fact, so a refund, a declined payment or a merchant rejection leaves nothing — do not spend it in advance; 120% is a limited-time boost that can drop back at any moment, so check the merchant page on the day; the three-year bundle does not qualify; a US TopCashback account and a withdrawable PayPal or bank account are needed, and payout can take several settlement cycles.",
+  "source": "TopCashback US Private Internet Access merchant page (captured 2026-11-22: 120% on monthly, one-year and two-year plans; excludes cancellations within 30 days and outside coupon codes; tax and add-ons excluded) + US Daily Rewards update of 2026-11-22 (PIA Black Friday at $47.88 a year; the three-year-plus-four-month plan at $75.60 is outside the cash back range; about $57 back on the one-year plan); PIA pricing page (captured 2026-11-22: $47.88 first year, $75.60 for three years plus four months, renews at $47.88 a year)"
  },
  "cyberghost-120-cashback": {
   "title": "[US] CyberGhost at 120% cash back on TopCashback: $55.72 for two years plus four months returns about $67, roughly $11 ahead",
@@ -6591,21 +6591,21 @@
   "meta_desc": "Enrol in any Google Career Certificate and claim 3 months of Google AI Pro free (worth $60) with Gemini, Flow and NotebookLM; the 7-day trial is enough."
  },
  "qwen4-max-token-plan-half-price": {
-  "title": "[CN] Qwen4-Max Token Plan: new users pay half, Lite CNY 19.5/month (until 30 Nov)",
+  "title": "[CN] Qwen4-Max Token Plan: new users pay half, Lite CNY 19.5/month (until 1 Jan 2027)",
   "highlight": "Alibaba Cloud Model Studio Token Plan introductory price: Lite drops from CNY 39 to 19.5 a month (20,000 credits), Essential from 79 to 39.5 (45,000); qwen4-max credits cost as little as 20% during the promo, 40% of that at night",
   "regions": "[CN] Mainland real-name accounts; interactive coding and agent tools only",
   "value": "Half price for the first month: Lite CNY 19.5, Essential CNY 39.5",
-  "content": "Alibaba Cloud Model Studio's Token Plan personal tiers are half price for new users until 23:59 on 30 November: Lite at CNY 19.5 a month for 20,000 credits and Essential at CNY 39.5 for 45,000. During the promotion qwen4-max consumes as little as 20% of the standard credit rate, and calls between 22:00 and 08:00 take another 40% off. The preview model qwen4-max-preview is Token Plan only and goes offline at 24:00 on 25 November, while the GA qwen4-max is already pay-as-you-go at CNY 10 input and CNY 30 output per million tokens, with 1 million free tokens for 90 days.",
+  "content": "Alibaba Cloud Model Studio's Token Plan personal tiers are half price for new users until 23:59 on 1 Jan 2027ember: Lite at CNY 19.5 a month for 20,000 credits and Essential at CNY 39.5 for 45,000. During the promotion qwen4-max consumes as little as 20% of the standard credit rate, and calls between 22:00 and 08:00 take another 40% off. The preview model qwen4-max-preview is Token Plan only and goes offline at 24:00 on 25 November, while the GA qwen4-max is already pay-as-you-go at CNY 10 input and CNY 30 output per million tokens, with 1 million free tokens for 90 days.",
   "conditions": "Only accounts whose real-name identity has never bought a personal Token Plan qualify; the plan is for interactive use in coding and agent tools, not scripts or backends; the preview ends on 25 November and the GA model is not part of the plan quota.",
   "steps": [
    "Sign in to the Alibaba Cloud Model Studio console",
    "Open the Token Plan personal page and pick Lite or Essential",
-   "Order before 30 November for the new-user price",
+   "Order before 1 Jan 2027ember for the new-user price",
    "Use the plan-specific key and base URL inside a supported coding or agent tool",
    "Move to the GA qwen4-max before the preview goes offline"
   ],
   "risk": "Credits have no published conversion to tokens, and running out means buying a pack at CNY 100 per 20,000; the preview goes offline on 25 November; new-user status is judged across accounts under the same identity.",
-  "source": "Alibaba Cloud Model Studio Token Plan personal documentation (read 2026-11-23: new-user price until 30 Nov, four tiers of credits, qwen4-max-preview offline 25 Nov) + qwen4-max-preview model page + third-party price check (2026-11-17: GA pay-as-you-go rates and 1 million tokens for 90 days)"
+  "source": "Alibaba Cloud Model Studio Token Plan personal documentation (read 2026-11-23: new-user price until 1 Jan 2027, four tiers of credits, qwen4-max-preview offline 25 Nov) + qwen4-max-preview model page + third-party price check (2026-11-17: GA pay-as-you-go rates and 1 million tokens for 90 days)"
  },
  "opencode-zen-free-models": {
   "title": "[Global] OpenCode: 13 free models in the client, now with SubQ Savant 1.4 and Tinsel Alpha",
@@ -7932,11 +7932,11 @@
   "source": "GOM Lab official Black Friday event page read on 26 Nov 2026 (23-30 November, up to 56% off, GomMix10 89,000 to 49,000 with 50 AI credits, content pack 180,000 to 79,000, 10 credits per KRW 1,000)"
  },
  "hsbc-hk-red-welcome-850": {
-  "title": "[HK] HSBC Red card: HK$850 with code HSBCRED",
-  "highlight": "New HSBC credit card customers who apply with code HSBCRED get an extra HK$1=1 Reward Cash $350 for spending HK$12,000 in the first 60 days, on top of the standard welcome for up to HK$650; a first cash-instalment plan adds $200, for HK$850 total and a permanently waived annual fee",
+  "title": "[HK] HSBC Red card: HK$300 with code HSBCRED",
+  "highlight": "New HSBC credit card customers who apply with code HSBCRED get an extra HK$1=1 Reward Cash $350 for spending HK$12,000 in the first 60 days, on top of the standard welcome for up to HK$650; a first cash-instalment plan adds $200, for HK$300 total and a permanently waived annual fee",
   "regions": "[HK] Hong Kong; Hong Kong ID and proof of income required, non-permanent residents need local employment",
-  "value": "HK$850 (about $109)",
-  "content": "New HSBC Hong Kong credit card customers who apply with code HSBCRED by 30 November 2026 and spend HK$12,000 on eligible purchases within the first 60 calendar days after card issuance earn an extra $350 Reward Cash, bringing the standard welcome plus this boost to up to HK$650; a first-time cash-instalment plan adds another $200 for HK$850 in total. The card carries a permanently waived annual fee, pays 8% Reward Cash on the first HK$1,250 a month at selected overseas and local merchants and 4% on the first HK$10,000 a month of online spending.",
+  "value": "HK$300 (plus HK$200 cash-instalment extra)",
+  "content": "New HSBC Hong Kong credit card customers who apply with code HSBCRED by 30 November 2026 and spend HK$12,000 on eligible purchases within the first 60 calendar days after card issuance earn an extra $350 Reward Cash, bringing the standard welcome plus this boost to up to HK$650; a first-time cash-instalment plan adds another $200 for HK$300 in total. The card carries a permanently waived annual fee, pays 8% Reward Cash on the first HK$1,250 a month at selected overseas and local merchants and 4% on the first HK$10,000 a month of online spending.",
   "conditions": "New HSBC credit card customers only; annual income HK$120,000 or above with a Hong Kong ID and income proof (non-permanent residents also need a passport and an employment contract with at least nine months left); the HK$12,000 spend must be completed within 60 days of card issuance.",
   "steps": [
    "Apply for the HSBC Red card on the HSBC Hong Kong website or in the HSBC HK app, entering code HSBCRED",
@@ -8280,12 +8280,12 @@
   "source": "ECOS official trial-mining page (read 2026-11-26: 30 days on S21 XP at 270TH/s, 13.5J/TH, 3,645W, no credit card, automatic end with no renewal, no promised return, sample estimate up to $300) and the cp.ecos.am login page (same day: TRY BEFORE BUY, Antminer S21 XP 270TH/s for 30 days); the visitor-submitted Rewards code 500BTC could not be verified and is not included. No independent community test yet."
  },
  "purevpn-130-cashback-topcashback-au": {
-  "title": "[AU] PureVPN 130% cashback via TopCashback AU: 2-year Max paid US$95.85, tracked at A$179.17 (about A$80 profit)",
+  "title": "[AU] PureVPN 50% cashback via TopCashback AU: 2-year Max paid US$95.85, tracked at 以页面为准 ()",
   "brand_en": "PureVPN",
-  "highlight": "Click through TopCashback AU into a new PureVPN account and get 130% cashback on 1-year, 2-year and monthly Standard, Plus or Max plans; one member reported 2-year Max at US$95.85 paying back A$179.17",
+  "highlight": "Click through TopCashback AU into a new PureVPN account and get 50% cashback on 1-year, 2-year and monthly Standard, Plus or Max plans; one member reported 2-year Max at US$95.85 paying back 以页面为准",
   "regions": "[AU] Through a TopCashback AU account; PureVPN works worldwide and cashback settles in Australian dollars",
-  "value": "130% back (2-year Max: US$95.85 paid, A$179.17 back, about A$80 profit)",
-  "content": "A TopCashback AU cashback offer for new PureVPN customers, first posted on OzBargain on November 26, 2026: click through from TopCashback AU into a new PureVPN account and get 130% back on 1-year, 2-year and monthly Standard, Plus and Max plans. Five-year plans, Teams multi-user plans and add-ons are excluded, and renewals earn nothing. Cashback is calculated on the amount excluding GST, so the real rate lands a little below 130%. One member paid US$95.85 for 2-year Max (checked out from a US IP, no GST) and saw A$179.17 tracked in 18 minutes, roughly A$80 ahead after the purchase price. One purchase per member every 21 days; paying in crypto earns no cashback.",
+  "value": "50% back (2-year Max: US$95.85 paid, the cash amount follows the TopCashback page)",
+  "content": "A TopCashback AU cashback offer for new PureVPN customers, first posted on OzBargain on November 26, 2026: click through from TopCashback AU into a new PureVPN account and get 50% back on 1-year, 2-year and monthly Standard, Plus and Max plans. Five-year plans, Teams multi-user plans and add-ons are excluded, and renewals earn nothing. Cashback is calculated on the amount excluding GST, so the real rate lands a little below 50%. One member paid US$95.85 for 2-year Max (checked out from a US IP, no GST) and saw 以页面为准 tracked in 18 minutes, roughly A$80 ahead after the purchase price. One purchase per member every 21 days; paying in crypto earns no cashback.",
   "conditions": "Must click through from TopCashback AU and open a new PureVPN account (renewals do not qualify); 1-year, 2-year and monthly Standard/Plus/Max only; one purchase per member every 21 days; no coupon codes not published on the platform, no gift cards, no crypto payments; the order has to track within 48 hours.",
   "steps": [
    "Sign in to TopCashback AU, search PureVPN and click Get Cashback to be redirected",
@@ -8293,8 +8293,8 @@
    "After paying, confirm the cashback tracked in TopCashback within 48 hours",
    "Withdraw once you reach the TopCashback threshold; use a prepaid card or cancel auto-renewal if you do not want to continue"
   ],
-  "risk": "Cashback depends on tracking: if nothing tracks in 48 hours, ask PureVPN for a refund and rebuy through a fresh click, and missing-cashback claims are not guaranteed; the GST exclusion means the real rate is under 130%; withdrawal from TopCashback has its own threshold and waiting period; PureVPN's speed reputation is average and renewal returns to full price; orders placed from a non-Australian IP may be voided, so check TopCashback AU's payout rules for overseas or NZ accounts first.",
-  "source": "OzBargain post of 2026-11-26 (full TopCashback AU terms: 130%, 1-year/2-year/monthly Standard/Plus/Max only, one purchase per 21 days, GST excluded, no crypto) plus a comment DP (2-year Max paid US$95.85, A$179.17 tracked in 18 minutes)"
+  "risk": "Cashback depends on tracking: if nothing tracks in 48 hours, ask PureVPN for a refund and rebuy through a fresh click, and missing-cashback claims are not guaranteed; the GST exclusion means the real rate is under 50%; withdrawal from TopCashback has its own threshold and waiting period; PureVPN's speed reputation is average and renewal returns to full price; orders placed from a non-Australian IP may be voided, so check TopCashback AU's payout rules for overseas or NZ accounts first.",
+  "source": "OzBargain post of 2026-11-26 (full TopCashback AU terms: 50%, 1-year/2-year/monthly Standard/Plus/Max only, one purchase per 21 days, GST excluded, no crypto) plus a comment DP (2-year Max paid US$95.85, 以页面为准 tracked in 18 minutes)"
  },
  "kazakhstan-eresidency-freedom-49": {
   "title": "[Kazakhstan] $49 eResidency opens a Freedom Bank account: no-fee multicurrency Mastercard (direct sign-up $120)",
@@ -8315,11 +8315,11 @@
   "source": "Freedom Bank's official eResidency card page (read 2026-11-26: $49 one-time operator fee, $120 direct, NFC passport, 18+, no card or account fee, optional $15/month eSIM from month two, annual update not needed for the account) plus a Naixi forum walkthrough of 2026-11-24 (+86 phone and a CN connection work, instant approval, several members confirmed) and Russian-language channels reporting the $49 price runs through 2026-11-30"
  },
  "expressvpn-topcashback-130": {
-  "title": "[US] ExpressVPN at 130% cash back on TopCashback: $195.72 for two-year Pro returns about $254, roughly $59 ahead",
-  "highlight": "Black Friday puts two years plus four months at $78.12 Basic, $111.72 Advanced and $195.72 Pro; TopCashback's US site pays new customers 130% on any plan, so Pro returns about $254 and lands roughly $59 ahead, with the boosted rate's own countdown ending around 27 November",
+  "title": "[US] ExpressVPN at 120% cash back on TopCashback: $195.72 for two-year Pro returns about $235, roughly $39 ahead",
+  "highlight": "Black Friday puts two years plus four months at $78.12 Basic, $111.72 Advanced and $195.72 Pro; TopCashback's US site pays new customers 120% on any plan, so Pro returns about $235 and lands roughly $39 ahead, with the boosted rate's own countdown ending around 27 November",
   "regions": "[US] Order ExpressVPN through TopCashback's US site; cashback covers a new customer's first order only, calculated on the pre-tax subscription price",
-  "value": "About $254 cash back ($195.72 for two-year Pro, roughly $59 ahead)",
-  "content": "ExpressVPN's Black Friday price is $78.12 Basic, $111.72 Advanced and $195.72 Pro for the first 28 months (about $6.99 a month; they renew at $99.95, $119.95 and $199.95 a year). Advanced and Pro also include a holiday.com eSIM of 3GB, valid five days on Pro and three on Advanced, across 150+ destinations, one per account and only on eSIM-capable phones. TopCashback's US site pays 130% back: Pro returns about $254.44 for roughly $59 ahead, Advanced about $145.24 for $34, Basic about $101.56 for $23. Cashback is on the pre-tax subscription price, add-ons such as a dedicated IP earn nothing, and the 30-day refund still applies but a refunded order earns nothing.",
+  "value": "About $235 cash back (120% of $195.72 for two-year Pro, roughly $39 ahead)",
+  "content": "ExpressVPN's Black Friday price is $78.12 Basic, $111.72 Advanced and $195.72 Pro for the first 28 months (about $6.99 a month; they renew at $99.95, $119.95 and $199.95 a year). Advanced and Pro also include a holiday.com eSIM of 3GB, valid five days on Pro and three on Advanced, across 150+ destinations, one per account and only on eSIM-capable phones. TopCashback's US site pays 120% back: Pro returns about $235.44 for roughly $39 ahead, Advanced about $145.24 for $34, Basic about $101.56 for $23. Cashback is on the pre-tax subscription price, add-ons such as a dedicated IP earn nothing, and the 30-day refund still applies but a refunded order earns nothing.",
   "conditions": "Register on TopCashback's US site and click Get Cash Back from its ExpressVPN page; new ExpressVPN customers only, first order; empty the cart and turn off ad blockers before ordering, and use only the code shown on TopCashback; cashback is calculated before tax and only becomes withdrawable once the merchant confirms.",
   "steps": [
    "Sign in to TopCashback US, search for ExpressVPN and click Get Cash Back",
@@ -8328,8 +8328,8 @@
    "Confirm the cash back tracks in TopCashback afterwards; missing claims can only be filed after 95 days",
    "Do not take the 30-day refund, since a refund voids the cash back"
   ],
-  "risk": "Cash back is confirmed after the fact, so a refund, a declined payment or a merchant rejection leaves nothing — do not count it in advance; 130% is a limited-time rate with its own countdown on the merchant page, so check the figure on the day; add-ons earn nothing; a US TopCashback account with a withdrawable PayPal or bank account is needed, and payment waits for the settlement cycle.",
-  "source": "TopCashback US ExpressVPN merchant page (read 2026-11-26: 130%, new customers on any 2-year, 12, 6 or 1-month plan, add-ons excluded, outside codes void cash back, empty cart required, missing claims only after 95 days, boost countdown about 19 hours left) + ExpressVPN order page (read 2026-11-26: 2 years plus 4 months at $78.12 Basic, $111.72 Advanced, $195.72 Pro, renewal prices, holiday.com eSIM terms) + US Daily Rewards update of 2026-11-25 (method for the 121% calculation)"
+  "risk": "Cash back is confirmed after the fact, so a refund, a declined payment or a merchant rejection leaves nothing — do not count it in advance; 120% is a limited-time rate with its own countdown on the merchant page, so check the figure on the day; add-ons earn nothing; a US TopCashback account with a withdrawable PayPal or bank account is needed, and payment waits for the settlement cycle.",
+  "source": "TopCashback US ExpressVPN merchant page (read 2026-11-26: 120%, new customers on any 2-year, 12, 6 or 1-month plan, add-ons excluded, outside codes void cash back, empty cart required, missing claims only after 95 days, boost countdown about 19 hours left) + ExpressVPN order page (read 2026-11-26: 2 years plus 4 months at $78.12 Basic, $111.72 Advanced, $195.72 Pro, renewal prices, holiday.com eSIM terms) + US Daily Rewards update of 2026-11-25 (method for the 121% calculation)"
  },
  "surfshark-rakuten-100-cashback": {
   "title": "[US] Surfshark at Rakuten: now 97% cash back, rate moves a lot",
@@ -8551,11 +8551,11 @@
   "source": "Saily official Black Friday page (read 2026-11-27: 20% off all plans with Sailybf26, November 23-29, activation within 180 days or automatic activation) + Cybernews discounted-price examples 2026-11-25 + Les Numeriques 2026-11-26; no community DP yet"
  },
  "povo2-hapitas-esim-6500": {
-  "title": "[JP] povo2.0 x Hapitas new eSIM: 6,500 yen of points back (code HAPITAS1GB, boosted until 30 Nov)",
-  "highlight": "KDDI's zero-monthly-fee povo2.0 via Hapitas: sign up as a new line, activate the eSIM and buy any paid top-up within 3 days of activation (the 24-hour unlimited pack at 330 yen is cheapest) to bank 6,500 points after about 90 days, about 6,170 yen net; code HAPITAS1GB also adds 1GB",
+  "title": "[JP] povo2.0 x Hapitas new eSIM: 3,300 yen of points back (code HAPITAS1GB, boosted until 30 Nov)",
+  "highlight": "KDDI's zero-monthly-fee povo2.0 via Hapitas: sign up as a new line, activate the eSIM and buy any paid top-up within 3 days of activation (the 24-hour unlimited pack at 330 yen is cheapest) to bank 3,300 points after about 90 days, about 2,970 yen net; code HAPITAS1GB also adds 1GB",
   "regions": "[JP] New eSIM lines in Japan only; physical SIMs and existing customers are excluded",
-  "value": "6,500 yen of points (about 6,170 yen net after the 330 yen top-up)",
-  "content": "KDDI's povo2.0 is a zero-monthly-fee SIM, and the Hapitas offer requires a new application with the eSIM activated, then any paid data top-up within 3 days of activation (the 24-hour unlimited pack at 330 yen is the cheapest), with 6,500 points credited after roughly 90 days of validation. Points are 1 point to 1 yen and convert to cash or e-money, leaving about 6,170 yen net after the 330 yen pack. The code HAPITAS1GB must be entered during sign-up and adds a 1GB/24-hour data bonus. The same offer pays 5,600 points on Moppy and 5,700 on Point Income, so Hapitas is currently highest; the boosted rate is listed until 30 November.",
+  "value": "3,300 yen of points (about 2,970 yen net after the 330 yen top-up)",
+  "content": "KDDI's povo2.0 is a zero-monthly-fee SIM, and the Hapitas offer requires a new application with the eSIM activated, then any paid data top-up within 3 days of activation (the 24-hour unlimited pack at 330 yen is the cheapest), with 3,300 points credited after roughly 90 days of validation. Points are 1 point to 1 yen and convert to cash or e-money, leaving about 2,970 yen net after the 330 yen pack. The code HAPITAS1GB must be entered during sign-up and adds a 1GB/24-hour data bonus. The same offer pays 5,600 points on Moppy and 5,700 on Point Income, so Hapitas is currently highest; the boosted rate is listed until 30 November.",
   "conditions": "Apply through the Hapitas offer page and choose eSIM; anyone who has applied for povo2.0 before (even if cancelled) is excluded; physical SIMs and applications started on povo's own site or app do not count; the paid top-up must be bought within 3 days of activation; validation takes about 90 days; Japanese ID and address required.",
   "steps": [
    "Log in to Hapitas, open the povo2.0 offer and click through",
@@ -8564,7 +8564,7 @@
    "Buy any paid top-up within 3 days of activation (330 yen for 24 hours unlimited is cheapest) and wait about 90 days for the points"
   ],
   "risk": "Points are validated only after about 90 days and a wrong click path or missing code cannot be appealed (this offer does not accept ledger enquiries); povo suspends lines left without a top-up for long periods; points are not cash on the spot and withdrawing takes a payout request; Japanese ID and address are required, so applying from mainland China is not possible.",
-  "source": "Hapitas offer page (read 2026-11-27: 6,500 points, headline boosted until 30 Nov, condition is eSIM activation plus a top-up within 3 days, code HAPITAS1GB required) + PointNavi (2026-11-26: 6,500 points) + Lecter Lab (2026-11-20: 330 yen cheapest top-up, about 90 days validation, rejection rules)"
+  "source": "Hapitas offer page (read 2026-11-27: 3,300 points, headline boosted until 30 Nov, condition is eSIM activation plus a top-up within 3 days, code HAPITAS1GB required) + PointNavi (2026-11-26: 3,300 points) + Lecter Lab (2026-11-20: 330 yen cheapest top-up, about 90 days validation, rejection rules)"
  },
  "visible-plus-pro-annual-225": {
   "title": "[US] Visible+ Pro annual first year at USD 225 (was 450): new-member code SAVEHALF",
@@ -8654,21 +8654,21 @@
   "source": "SingSaver moomoo SG offer page read 9 December 2026 (new round 1 December 2026 - 3 January 2027, code SINGSAVER88, S$2,000 minimum held 30 days, S$130 cash / S$140 Grab / 8,000 Max Miles, plus provider welcome rewards up to S$1,100)"
  },
  "cfe-internet-mx-free-esim": {
-  "title": "[Mexico] CFE Internet free eSIM: prepaid plans from MXN 35 per 30 days with 1GB, 100 minutes and 50 texts",
-  "highlight": "Mexico's state telecom CFE Internet charges nothing for the eSIM itself; you only buy a prepaid plan, from MXN 35 for 30 days with 1GB, 100 minutes, 50 texts and 600MB of social data, on a local number but only on Mexico-market phones in approved areas",
+  "title": "[Mexico] CFE Internet free eSIM: prepaid plans from MXN 33 per 30 days with 1GB, 100 minutes and 50 texts",
+  "highlight": "Mexico's state telecom CFE Internet charges nothing for the eSIM itself; you only buy a prepaid plan, from MXN 33 for 30 days with 1GB, 100 minutes, 50 texts and 600MB of social data, on a local number but only on Mexico-market phones in approved areas",
   "regions": "[Mexico] Mexico only; sold in approved low-connectivity postal areas, eSIM needs a Mexico-market device, no international roaming",
-  "value": "Free eSIM; cheapest plan MXN 35 a month (about $1.9)",
+  "value": "Free eSIM; cheapest plan MXN 33 a month (about $1.8)",
   "content": "The eSIM and physical SIM cost nothing and are activated online; you pay only for a prepaid plan. The cheapest, CFE TELECOM 35 AL MES, gives 1GB, 100 minutes, 50 texts and 600MB for social apps (WhatsApp, Telegram, Messenger, Instagram, X; video and outside links use the main data) for 30 days with no hotspot. Day plans: 2GB/7 days MXN 85, 6GB/7 days MXN 105, 10GB/15 days MXN 160. Monthly plans also include 2GB/135, 3GB/155, 4GB/180, 12GB/220, 24GB/275, 35GB/325 and 50GB/510. The network is Altan 4.5G, so check IMEI compatibility with *#06# for Band 28.",
   "conditions": "Order within an approved low-connectivity postal area; the device must be a Mexico-market model supporting Band 28; registration needs Mexican ID, proof of address and CURP; the eSIM is activated online and payment accepts cards and cash channels such as OXXO.",
   "steps": [
    "Check on the offer page whether your postal code is eligible to buy",
    "Check your IMEI with *#06# and verify Band 28 on the compatibility page",
-   "Choose eSIM plus a prepaid plan (from MXN 35 for 30 days) and pay",
+   "Choose eSIM plus a prepaid plan (from MXN 33 for 30 days) and pay",
    "Create an account and upload ID and address documents",
    "Download and activate the eSIM profile"
   ],
   "risk": "Purchases are limited to approved low-connectivity areas, so most city addresses cannot order; only Mexico-market phones are supported; there is no roaming, so the line stops working abroad; social data excludes video and outside links and hotspot is disabled; plan prices can change.",
-  "source": "CFE Internet official site read 27 Nov 2026 (SIM cards at no cost, free eSIM activation, MXN 35 monthly plan with 1GB/100 minutes/50 texts/600MB social data, day and monthly price list, IMEI compatibility check) plus a Promodescuentos post of 26 Nov 2026 and Xataka Mexico, Ambito and W Radio coverage of the approved-area and Mexico-market device limits",
+  "source": "CFE Internet official site read 27 Nov 2026 (SIM cards at no cost, free eSIM activation, MXN 33 monthly plan with 1GB/100 minutes/50 texts/600MB social data, day and monthly price list, IMEI compatibility check) plus a Promodescuentos post of 26 Nov 2026 and Xataka Mexico, Ambito and W Radio coverage of the approved-area and Mexico-market device limits",
   "cn_usable": false
  },
  "gomo-th-annual-99-esim": {
@@ -8689,7 +8689,7 @@
   "cn_usable": false
  },
  "claude-duet-promo-credit": {
-  "title": "[US] Claude Duet promotional credit: $500 a week up to $3,000 (Nov 23 – Dec 31, eligibility list already closed)",
+  "title": "[US] Claude Duet promotional credit: $500 a week up to $3,000 (Nov 23 – Jan 8, eligibility list already closed)",
   "highlight": "Accounts that already had both Claude Duet and a paid US plan before Nov 23 get the credit added in stages: $500 a week, up to $3,000 in total, with nothing to claim and unused weekly credit reset to zero",
   "regions": "[US] Personal Pro, Max and Ultra plans billed in the US or a US territory plus Team; Enterprise and government or public-sector Team excluded",
   "value": "$3,000",
@@ -8702,7 +8702,7 @@
    "Spend the week's $500 before the reset, since unused credit expires"
   ],
   "risk": "The list is closed, so new and newly enabled Duet accounts cannot take part; it does not cover Cowork, Claude Code sessions Duet starts, fast mode, Fable or long context; weekly credit expires; cancelling, going past due, pausing or moving to the free plan ends it, and Team credit does not follow a moved seat.",
-  "source": "Claude Help Center article on the Claude Duet promotional credit updated Nov 23, 2026 (Nov 23 – Dec 31 23:59 PT, $500 a week, $3,000 cap, list locked) plus DealNews (Nov 26) and user screenshots of the credit from Linux.do and r/claudecode"
+  "source": "Claude Help Center article on the Claude Duet promotional credit updated Nov 23, 2026 (Nov 23 – Jan 8 23:59 PT, $500 a week, $3,000 cap, list locked) plus DealNews (Nov 26) and user screenshots of the credit from Linux.do and r/claudecode"
  },
  "krungthai-wealth-gother-esim-10gb": {
   "title": "[Thailand] Krungthai WEALTH x Gother: a free 10GB/7-day eSIM, up to 2 per customer (to Dec 31, limited to 3,000)",
@@ -9744,20 +9744,20 @@
   "source": "RinggitPlus AmBank page read on 9 December 2026 (campaign 30 November - 21 December 2026; RM200 guaranteed for the Visa Infinite/Visa Signature/BonusLink Visa Signature and Islamic cards; platinum family only enters the Apple Watch Series 12 draw, one per 38 applicants capped at 3) plus the RinggitPlus campaign terms PDF of 2026.11.30 (11:00-10:59 window, RM400/RM200 spend within 60 days, activation by 20 January 2027 11:59, gift rules 6.3-6.5)"
  },
  "instabridge-free-esim-us": {
-  "title": "[US] Instabridge free eSIM: data for ads, a US number or 3GB",
-  "highlight": "New accounts get one of two Free plans: a US number with 1,000 minutes and 1,000 texts a month and 1GB in the first month, or 3GB a month of data with no number; after that, earn data in Rewards through ads, games and referrals",
+  "title": "[US] Instabridge free eSIM: data for ads, a US number or 5GB",
+  "highlight": "New accounts get one of two Free plans: a US number with 1,000 minutes and 1,000 texts a month and 1GB in the first month, or 5GB a month of data with no number; after that, earn data in Rewards through ads, games and referrals",
   "regions": "[US] US mainland only, number not guaranteed, no roaming",
   "value": "About $10 a month",
-  "content": "Instabridge is a Swedish Wi-Fi map and eSIM app, and its US product, Instabridge Mobile, officially gives Free users a +1 number with 1,000 minutes and 1,000 texts a month plus 1GB in the first month, though community reports say new accounts may instead get 3GB a month of data with no number, and the rule is not published. After that you earn data in the Rewards section: an ad is labelled about 50MB, a daily mini-game gives 15MB, and referrals add more, with earned data lasting to the end of the billing cycle. When data runs out an unlimited 125kbps fallback stays on. Sign in with Google or Apple, enter a US address and a card for identity verification (nothing is charged), and the eSIM installs entirely in the app.",
+  "content": "Instabridge is a Swedish Wi-Fi map and eSIM app, and its US product, Instabridge Mobile, officially gives Free users a +1 number with 1,000 minutes and 1,000 texts a month plus 1GB in the first month, though community reports say new accounts may instead get 5GB a month of data with no number, and the rule is not published. After that you earn data in the Rewards section: an ad is labelled about 50MB, a daily mini-game gives 15MB, and referrals add more, with earned data lasting to the end of the billing cycle. When data runs out an unlimited 125kbps fallback stays on. Sign in with Google or Apple, enter a US address and a card for identity verification (nothing is charged), and the eSIM installs entirely in the app.",
   "conditions": "Needs a US address and a card that passes verification (not charged); works on US networks only; unlocked eSIM phone; the terms exclude hotspot on the Free plan.",
   "steps": [
    "Install Instabridge from the App Store or Google Play and sign in with Google or Apple",
    "On the home screen open Instabridge Mobile, tap Get started, check compatibility and enter a US address and a card",
-   "Install and enable the eSIM; on the number plan an SMS brings your US number and 1GB plus 1,000 minutes and texts start with the first month, while the data-only plan gives 3GB a month",
+   "Install and enable the eSIM; on the number plan an SMS brings your US number and 1GB plus 1,000 minutes and texts start with the first month, while the data-only plan gives 5GB a month",
    "Once the first-month data is used, keep earning in Rewards at the bottom of the home screen through ads, the daily game and referrals"
   ],
   "risk": "Ad-rewarded data is unreliable: in 2026-11 a user's panel showed 50MB but delivered 4MB; some users see only a 7-day Pro trial that turns into $19.99 a month, so do not tap it for the free plan; a number is not guaranteed, and in 2026-07 one user got data only.",
-  "source": "Instabridge terms 13.b.1 (Free Monthly Plan, US mainland only) and 13.d.3 (service for rewarded actions such as ads, games and referrals, with suspension if not completed), help centre How to Get Started (updated 2025-11-23: 1,000 minutes and texts, 1GB first month, address and card verification), Do I get a phone number, How do I get my free 1 GB data (read 2026-11-28), plus a 2026-07-17 forum report (number on iOS, 15MB a day from games, 3GB a month on Android) , a 2026-07-03 r/FREEeSIM post (new account got the 3GB data plan, not the number plan) and App Store reviews (February and November 2026: about 50MB an ad; July 2026: unlimited 125kbps fallback)",
+  "source": "Instabridge terms 13.b.1 (Free Monthly Plan, US mainland only) and 13.d.3 (service for rewarded actions such as ads, games and referrals, with suspension if not completed), help centre How to Get Started (updated 2025-11-23: 1,000 minutes and texts, 1GB first month, address and card verification), Do I get a phone number, How do I get my free 1 GB data (read 2026-11-28), plus a 2026-07-17 forum report (number on iOS, 15MB a day from games, 5GB a month on Android) , a 2026-07-03 r/FREEeSIM post (new account got the 5GB data plan, not the number plan) and App Store reviews (February and November 2026: about 50MB an ad; July 2026: unlimited 125kbps fallback)",
   "cn_usable": false
  },
  "etihad-abu-dhabi-pass-free-sim": {

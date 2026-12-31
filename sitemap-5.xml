@@ -2,24 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://clmow.github.io/d/swarms-cloud-black-friday/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/swarms-cloud-black-friday/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/swarms-cloud-black-friday/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/swarms-cloud-black-friday/"/>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/swarms-cloud-black-friday/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/swarms-cloud-black-friday/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/swarms-cloud-black-friday/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/swarms-cloud-black-friday/"/>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
     <loc>https://clmow.github.io/d/ava-hosting-nano-11-eur/</loc>
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/ava-hosting-nano-11-eur/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/ava-hosting-nano-11-eur/"/>
@@ -2304,6 +2286,14 @@
     <lastmod>2026-12-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/d/purevpn-130-cashback-topcashback-au/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/purevpn-130-cashback-topcashback-au/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/d/purevpn-130-cashback-topcashback-au/"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://clmow.github.io/d/mistral-pro-education-student/</loc>
