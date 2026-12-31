@@ -146,7 +146,6 @@ content:
             - { value: "pc-place-free-100h-cloud-pc", label: "[全球]PC Place免费云电脑：每月100运行小时、1GB内存（免绑卡，GitHub登录） · pc-place-free-100h-cloud-pc" }
             - { value: "tencent-lighthouse-10-08-year", label: "[全球]腾讯云国际站Lighthouse年付$10.08：2核2G，仅限首购 · tencent-lighthouse-10-08-year" }
             - { value: "wiro-student-200-credits", label: "[全球]Wiro学生认证送最高$200额度：学校邮箱申请，12个月有效 · wiro-student-200-credits" }
-            - { value: "inferaft-5m-tokens-free-daily", label: "[全球]Inferaft每天免费500万token：DeepSeek V4.1 Flash，免… · inferaft-5m-tokens-free-daily" }
             - { value: "openrouter-intellect-4-free", label: "[全球]OpenRouter免费跑INTELLECT-4：284B MoE、1M上下文的开源旗舰 · openrouter-intellect-4-free" }
             - { value: "google-vids-25-free-videos", label: "[全球]Google Vids免费生成25条AI视频：个人号也能领，1月31日前 · google-vids-25-free-videos" }
             - { value: "replit-pro-2-months-free", label: "[全球]Replit Pro免费2个月：企业邮箱注册即可，12-31 前 · replit-pro-2-months-free" }
@@ -317,7 +316,6 @@ content:
             - { value: "waymatrix-free-matrix-api", label: "[美区/加区]WayMatrix 免费距离矩阵 API：每月25,000 elements、免… · waymatrix-free-matrix-api" }
             - { value: "zapier-mcp-free-tool-calls-2027", label: "[全球]Zapier MCP 限时免任务：成功调用不计任务数（至2027/1/5） · zapier-mcp-free-tool-calls-2027" }
             - { value: "netfront-hk-kvm-1gb-bf2026", label: "[港区]NetFront黑五KVM：1核1GB/20GB年付$28，HKIX直连＋4个快照 · netfront-hk-kvm-1gb-bf2026" }
-            - { value: "hostnamaste-bf2026-kvm-1gb", label: "[全球]HostNamaste黑五KVM：1GB年付$14.99再送1GB内存（洛杉矶/多伦多… · hostnamaste-bf2026-kvm-1gb" }
             - { value: "mbank-ekonto-biedronka-1300", label: "[波区]mBank新户eKonto最高1000zł现金：开户200+活跃3×100+额外最高5… · mbank-ekonto-biedronka-1300" }
             - { value: "gladia-50-eur-credit", label: "[全球]Gladia新账号送€50语音转写额度：1年有效，约312小时（Solaria-3） · gladia-50-eur-credit" }
             - { value: "nevtan-mail-free-10-mailboxes", label: "[全球]NevTan Mail 免费版：自有域名企业邮箱 1GB×10 个永久免费（免费版只给… · nevtan-mail-free-10-mailboxes" }
@@ -343,8 +341,8 @@ content:
             - { value: "jetfi-mgm-free-esim", label: "[全球]JetFi新会员免费110国eSIM（24小时1GB起）+全站7折券 · jetfi-mgm-free-esim" }
             - { value: "stayconnected365-free-trial-esim", label: "[全球]StayConnected365免费旅行eSIM试用：500MB–1GB/7天、13个… · stayconnected365-free-trial-esim" }
             - { value: "e2b-hobby-100-sandbox-credits", label: "[全球]E2B新号送$100沙盒额度：免绑卡、单次最长1小时、10并发 · e2b-hobby-100-sandbox-credits" }
-            - { value: "klarmobil-100gb-bf2026", label: "[德区]klarmobil黑五100GB 5G：月€9.99终身价、月可解约、可选eSIM（V… · klarmobil-100gb-bf2026" }
             - { value: "yesim-promo-codes-nov2026", label: "[全球]Yesim折扣码实测：TEE20/DEALZEU20无限量套餐8折、TECHYESIM… · yesim-promo-codes-nov2026" }
+            - { value: "klarmobil-100gb-bf2026", label: "[德区]klarmobil黑五100GB 5G：月€9.99终身价、月可解约、可选eSIM（V… · klarmobil-100gb-bf2026" }
             - { value: "xserver-vpscloud-3m-extend", label: "[日区]XServer VPSクラウド：新规年付送3个月使用期（至2027/1/27，4GB档… · xserver-vpscloud-3m-extend" }
             - { value: "natvps-cybermonday-cm30", label: "[全球]natvps网一码CM30：NAT LXC VPS首期7折，最低$5.25/首年 · natvps-cybermonday-cm30" }
             - { value: "autoclaw-new-user-200m-tokens", label: "[中国区/全球]智谱AutoClaw新用户：注册即领2亿Tokens（价值¥120） · autoclaw-new-user-200m-tokens" }
@@ -554,7 +552,6 @@ content:
             - { value: "smarterasp-60-day-free-windows", label: "[全球]SmarterASP.NET 60天免费Windows主机：ASP.NET/.NET到… · smarterasp-60-day-free-windows" }
             - { value: "antideploy-free-1vcpu-1gb", label: "[全球]Antideploy首个部署免费，再部署₹99/月 · antideploy-free-1vcpu-1gb" }
             - { value: "lxi-be-free-hosting-5gb", label: "[全球]LXI.be永久免费主机：5GB空间+无限流量+PHP/MySQL，免绑卡 · lxi-be-free-hosting-5gb" }
-            - { value: "rime-free-50-monthly", label: "[全球]Rime免费层每月送$50语音额度：TTS／STT／语音到语音全模型通用，免绑卡 · rime-free-50-monthly" }
             - { value: "vps-taxi-24-softbank-secondhand", label: "[美区/日区]NodeSeek二手：VPS.taxi年付$24机，原价¥150.85平出 · vps-taxi-24-softbank-secondhand" }
             - { value: "wawo-hk-simple-1g-secondhand", label: "[港区]NodeSeek二手：Wawo HK-Simple-1G年付¥158，按剩余价值9折¥… · wawo-hk-simple-1g-secondhand" }
             - { value: "smarthost-las-vegas-x3700", label: "[美区]SmartHost拉斯维加斯X3700 Ryzen：1C1G／20G NVMe／2T流… · smarthost-las-vegas-x3700" }
@@ -708,7 +705,6 @@ content:
             - { value: "cloady-free-tier", label: "[全球]Cloady免费容器云：0.5vCPU/1GB内存/5GB SSD，免绑卡 · cloady-free-tier" }
             - { value: "deepgram-200-free-credit", label: "[全球]Deepgram$200免费额度：免绑卡、不过期（约700小时转写） · deepgram-200-free-credit" }
             - { value: "td-bank-checking-300", label: "[美区]TD Bank新支票账户：$300/$200直存奖励（至2027/1/30） · td-bank-checking-300" }
-            - { value: "bybit-eu-card-welcome-120", label: "[欧区]Bybit EU卡新客：€120返现+订阅实付返还最高€50 · bybit-eu-card-welcome-120" }
             - { value: "rakuten-alliant-checking-200", label: "[美区]Rakuten×Alliant高息支票账户：$100返现 · rakuten-alliant-checking-200" }
             - { value: "xiaomi-india-google-ai-pro-3m", label: "[印度区]Xiaomi用户3个月Google AI Pro免费：印度小米/红米设备可领 · xiaomi-india-google-ai-pro-3m" }
             - { value: "openrouter-qwen4-max-free", label: "[全球]OpenRouter免费旗舰模型：Qwen4-Max/Hy4 Flash（100万上下… · openrouter-qwen4-max-free" }

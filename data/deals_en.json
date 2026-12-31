@@ -527,7 +527,7 @@
    "Wait for Cashback Booster on the card dashboard, then spend with the card during the next 30 days",
    "Convert points to USDC/BTC under Rewards or redeem them in the store"
   ],
-  "risk": "Open to EEA residents only — mainland China can't take part and a VPN won't help because KYC will refuse; cashback is limited to selected MCCs and counted at settlement, so spending after the window doesn't count; €120 is a cap you won't reach at normal spending; crypto price risk is yours.",
+  "risk": "[Archived] Rechecked 2026-12-31: 'This offer ended on 23 December 2026, 08:00 UTC'; Open to EEA residents only — mainland China can't take part and a VPN won't help because KYC will refuse; cashback is limited to selected MCCs and counted at settlement, so spending after the window doesn't count; €120 is a cap you won't reach at normal spending; crypto price risk is yours.",
   "source": "Bybit EU official Bybit Card Welcome Offer page and promo terms (rechecked 2026-11-19; the global 120 USDT version ended 2026-11-11 10:00 UTC)"
  },
  "elevenlabs-black-friday-creator": {
@@ -1581,7 +1581,7 @@
    "Choose eSIM and pay the $7 card fee online",
    "After activation 3GB arrives each month for 3 months"
   ],
-  "risk": "You pay $7 up front for the card and the online signup needs a Lebanese passport, so non-Lebanese users are effectively shut out; the free data is local only, issued monthly and not replaced if it expires; the offer ends 14 December.",
+  "risk": "[Archived] Rechecked 2026-12-31: official page states offer valid until December 14th 2026; You pay $7 up front for the card and the online signup needs a Lebanese passport, so non-Lebanese users are effectively shut out; the free data is local only, issued monthly and not replaced if it expires; the offer ends 14 December.",
   "source": "touch official campaign page (offer valid until December 14th 2026) + touch's digital onboarding launch (2026-10-23) and LeBusiness coverage",
   "cn_usable": false
  },
@@ -2638,7 +2638,7 @@
    "Call the voice models as documented; during the free window use the stepaudio-3-* names listed in the console (the pricing page now uses the final names without -preview), and audition voices in the playground first",
    "Stop temporary scripts and background calls before noon on 23 November to avoid billing at the new rates"
   ],
-  "risk": "New prices apply automatically from noon on Nov 23, so a call left running will be charged. The exact set of free models should be confirmed in the console. Verification data falls under the platform's terms.",
+  "risk": "[Archived] Rechecked 2026-12-31: StepFun pricing doc states StepAudio 3 limited-time free policy ended 2026-11-23 12:00 Beijing time; New prices apply automatically from noon on Nov 23, so a call left running will be charged. The exact set of free models should be confirmed in the console. Verification data falls under the platform's terms.",
   "source": "StepFun platform API pricing page (read 2026-11-20, stating StepAudio 3 free until 11:59:59 on 11-23) + extension coverage (Cyber Egg 2026-11-17, AI Promo Radar) + X daily digest (2026-11-19)"
  },
  "nous-portal-qwen4-max-free": {
@@ -2683,7 +2683,7 @@
    "Create a key on the API Keys page; the free credit lands automatically",
    "Call Mercury 3 with any OpenAI-compatible SDK, and add a card under Billing only when the credit runs low"
   ],
-  "risk": "The API shuts down on 2026-12-28, so do not tie long-term projects to it. The credit is one-time, and data submitted will be unreachable after the shutdown.",
+  "risk": "[Archived] Rechecked 2026-12-31: Inception docs: Mercury API winds down after 2026-12-28 (no longer accessible); The API shuts down on 2026-12-28, so do not tie long-term projects to it. The credit is one-time, and data submitted will be unreachable after the shutdown.",
   "source": "Inception official Quick Start and FAQ (checked 2026-11-20, including the shutdown notice) + official 10x free tokens post (2026-10-19) + aifree.dev recheck (2026-11-15) + X @bobolv235824 (2026-11-19)"
  },
  "heygen-voice-turbo-free": {
@@ -3596,7 +3596,7 @@
    "Choose a region (Beijing, Shanghai or Guangzhou) and an image, then confirm 109 yuan a year",
    "Set up the firewall and a snapshot, and plan whether to renew at list price"
   ],
-  "risk": "The \"first order\" rule is strict, so any past Lighthouse purchase (even refunded) disqualifies the account; flash-sale stock is limited and sells out; renewals revert to list price, so weigh the long-term cost; 3 Mbps is a peak bandwidth that is throttled at busy times.",
+  "risk": "[Archived] Rechecked 2026-12-31: Tencent Lighthouse sale page states promotion runs only until 2026-12-30 (now past); The \"first order\" rule is strict, so any past Lighthouse purchase (even refunded) disqualifies the account; flash-sale stock is limited and sells out; renewals revert to list price, so weigh the long-term cost; 3 Mbps is a peak bandwidth that is throttled at busy times.",
   "source": "Tencent Cloud official Lighthouse sale page and price list (read 2026-11-20) + NodeSeek Thursday community flash-sale thread (2026-11-19/20) + Telegram channel vpsuu (2026-11-19 18:00 round)"
  },
  "uupay-new-user-1usdt-card": {
@@ -3970,7 +3970,7 @@
    "Once you have the mailbox, change its password and the panel password immediately",
    "After installing, test the 9929 and 10099 return paths before deciding on the ¥30 renewal"
   ],
-  "risk": "Only about a month of term is left, so ¥120 is a clear premium that replies already criticise; with the original mailbox you must change passwords quickly or the seller can take it back; German 9929 latency to China is not low, so do not buy expecting US CN2; ReCloud is a small provider with its own continuity risk; the 4TB is bidirectional.",
+  "risk": "[Archived] Rechecked 2026-12-31: NodeSeek listing's VPS expiry was 2026-12-25, now past; listing itself marked ended; Only about a month of term is left, so ¥120 is a clear premium that replies already criticise; with the original mailbox you must change passwords quickly or the seller can take it back; German 9929 latency to China is not low, so do not buy expecting US CN2; ReCloud is a small provider with its own continuity risk; the 4TB is bidirectional.",
   "source": "NodeSeek trade thread (posted 20 Nov 2026, table and replies rechecked 21 Nov 2026 at 01:50) + submitted tip (21 Nov 2026, 00:36)"
  },
  "nodeseek-racknerd-5c6g-secondhand": {
@@ -3983,7 +3983,7 @@
   "steps": [
    "This box has been sold and the post is marked 【已出】; do not message to buy it or send any payment"
   ],
-  "risk": "Sold, so do not pay anyone against this post; watch out for anyone impersonating the seller to collect payment. The original post stated neither the data centre nor the expiry, so the remaining value could not be judged; replies widely considered the price poor value; cheap annual boxes are oversold, their routes to China are ordinary, and a used box may carry an abusive history.",
+  "risk": "[Archived] Rechecked 2026-12-31: NodeSeek listing marked sold (already sold); Sold, so do not pay anyone against this post; watch out for anyone impersonating the seller to collect payment. The original post stated neither the data centre nor the expiry, so the remaining value could not be judged; replies widely considered the price poor value; cheap annual boxes are oversold, their routes to China are ordinary, and a used box may carry an abusive history.",
   "source": "NodeSeek trade thread checked 29 December 2026: marked 【已出】 (sold); original transfer details from the earlier recheck of the thread on 21 November 2026"
  },
  "shandun-us-8off-4usd": {
@@ -4615,7 +4615,7 @@
    "Send a short text or audio sample with the official quickstart to confirm usage comes off the free tier",
    "Upgrade to Flex or Scale on the pricing page when the allowance runs out"
   ],
-  "risk": "Data submitted on the free plan, apart from recordings, human voices and third-party personal data, can be used permanently to improve and train Rime's models; caller audio, PHI and third-party personal data are barred; the allowance cannot be resold and extra accounts to farm free usage are prohibited; the free tier carries no SLA.",
+  "risk": "[Archived] Rechecked 2026-12-31: Rime STT marked 'Free until Nov 19'; \"Data submitted on the free plan, apart from recordings, human voices and third-party personal data, can be used permanently to improve and train Rime's models; caller audio, PHI and third-party personal data are barred; the allowance cannot be resold and extra accounts to farm free usage are prohibited; the free tier carries no SLA.\"",
   "source": "Rime's official pricing page, FAQ and terms of service at rime.ai/terms (pricing and FAQ read 21 November 2026; terms effective 29 October 2026 and read 16 December 2026: section 1 limits the service to businesses and users aged 18 or over for business purposes; section 6.3(b) licenses free-plan data other than recordings, human voices and third-party personal data to Rime permanently and irrevocably for improving and training its models; caller audio, PHI and third-party personal data are barred on the free plan), plus a visitor submission received 21 November 2026 at 09:04 (lead from X)"
  },
  "deapi-5-free-credits": {
@@ -6052,7 +6052,7 @@
    "Confirm activation; 300 credits land once and the Pro Lite term appears in the account",
    "Put the end date in a calendar so the workspace does not quietly fall back to Free"
   ],
-  "risk": "It starts with paying for LinkedIn Premium, so it is not free; only US, UK, Canadian and Australian accounts qualify; the Lovable side works only in a new or free workspace, not a paid one; Pro Lite has no monthly credits, only 5 bonus generations a day, which run out fast.",
+  "risk": "[Archived] Rechecked 2026-12-31: page states 'This offer is paused. You can't redeem it right now.'; It starts with paying for LinkedIn Premium, so it is not free; only US, UK, Canadian and Australian accounts qualify; the Lovable side works only in a new or free workspace, not a paid one; Pro Lite has no monthly credits, only 5 bonus generations a day, which run out fast.",
   "source": "Lovable official 'LinkedIn Premium x Lovable' offer page (read 22 November 2026: 12 months Pro Lite, 300 credits, four countries, workspace limits, redemption steps) + LinkedIn Help 'Premium partner benefits FAQ' (Lovable row: one year plus 300 one-time credits, iOS restriction) + vibecoding.app terms check (29 October 2026)",
   "meta_desc": "Official Lovable and LinkedIn perk: paid Premium accounts in the US, UK, Canada or Australia get a year of Pro Lite plus 300 credits, worth about $300."
  },
@@ -6771,7 +6771,7 @@
    "On macOS, unzip it, move SIMHub.app to Applications and open it (it is notarized); on Android, allow installing unknown apps and open the APK, with no re-signing needed",
    "Attach a reader, read the EID and profile list, then download a new profile by scanning a QR code or entering an activation code; for Wi-Fi Calling pick the carrier profile and test with a number already on the card"
   ],
-  "risk": "The iOS build left the App Store on 2026-10-07 and can only be self-signed; a free Apple ID signature expires after 7 days and the app then fails to open; Android has no emergency calling and blocks +86 numbers; VoWiFi depends on the carrier.",
+  "risk": "[Archived] Rechecked 2026-12-31: github.com/maow318/simhubforum returns CRAWL_NOT_FOUND (404); The iOS build left the App Store on 2026-10-07 and can only be self-signed; a free Apple ID signature expires after 7 days and the app then fails to open; Android has no emergency calling and blocks +86 numbers; VoWiFi depends on the carrier.",
   "source": "GitHub maow318/simhubforum and its Releases (read 2026-11-23: 388 stars, 90 forks; README lists iOS 29.3, macOS 29.22 and Android 23.0, while Releases carry android-v23.1 from 2026-10-30 plus SIMKit.ipa and mac-v29.22) + Google Play cc.forserein.simhub.esim (read 2026-11-23: $2.99, 50+ installs, updated 2026-11-21, no ads, no in-app purchases listed, publisher SIMKIT LTD) + iTunes lookup for id6759248276 returned zero results in the us/jp/hk/gb/de/sg storefronts (the app is no longer on the App Store)"
  },
  "wechat-miniapp-ai-growth-10b-tokens": {
@@ -7961,7 +7961,7 @@
    "Send one chat completion request and check that the usage block comes back",
    "Watch for the switch to paid billing before 16 December; delete the key if you do not want to pay"
   ],
-  "risk": "Billing starts automatically when the free window ends and is charged to the account wallet. No rate limit is published, so requests can be throttled at peak times. DeepSeek runs as NVIDIA's 4-bit NVFP4 build, so results may differ slightly from the official release. The platform is newly launched and the model list can change; Kimi K3 is only announced.",
+  "risk": "[Archived] Rechecked 2026-12-31: Token Factory page now shows paid per-token pricing only; no free API offer; Billing starts automatically when the free window ends and is charged to the account wallet. No rate limit is published, so requests can be throttled at peak times. DeepSeek runs as NVIDIA's 4-bit NVFP4 build, so results may differ slightly from the official release. The platform is newly launched and the model list can change; Kimi K3 is only announced.",
   "source": "Packet.ai official Token Factory page read on 26 November 2026 (three models, DeepSeek V4.1 Flash NVFP4, MiniMax M3.1 Flash and Qwen2.5 1.5B Instruct, page states free at launch for one month) plus the official blog post of 24 November 2026 (input and output tokens free until 16 December 2026, no card, SMS verification only, per-model prices afterwards)"
  },
  "bt-panel-new-user-free-dv-ssl": {
@@ -7979,7 +7979,7 @@
    "Add the CNAME record or place the validation file, then run domain validation and wait for the CA review",
    "Deploy the certificate once the status reads issued"
   ],
-  "risk": "Claiming does not mean the certificate is issued: if domain validation or the CA review fails you get nothing. Only 4,000 are available and they can run out early. The panel needs a server with a public IP, and file validation needs the site reachable over port 80 or 443. The certificate lasts one year, so you have to renew or switch to a free one later. .su domains are not supported.",
+  "risk": "[Archived] Rechecked 2026-12-31: claim deadline 2026-11-30, limited to 4,000; Claiming does not mean the certificate is issued: if domain validation or the CA review fails you get nothing. Only 4,000 are available and they can run out early. The panel needs a server with a public IP, and file validation needs the site reachable over port 80 or 443. The certificate lasts one year, so you have to renew or switch to a free one later. .su domains are not supported.",
   "source": "BT Panel official notice on the free DV certificate for new 13.2.0 users, read on 26 November 2026 (4,000 certificates, claim by 30 November 23:59, issuance by 30 December 23:59, one per account, no .su domains) plus the official NodeLoc promotion post of 25 November 2026",
   "brand_en": "BT Panel"
  },
@@ -8398,7 +8398,7 @@
    "Confirm the annual price and pay by card, PayPal or Alipay",
    "Log in over SSH and install any panel you need; promotional plans cannot be upgraded later, so choose the spec carefully"
   ],
-  "risk": "Very cheap annual VPS are always oversold and neighbours can hurt performance; promotional plans cannot be upgraded or swapped, so a wrong pick means buying again; ordinary international routing is unstable to mainland China at peak times; the storage line is SSD-cached (spinning disks with cache) and unsuited to databases; stock may simply be pulled or repriced when it runs out.",
+  "risk": "[Archived] Rechecked 2026-12-31: BF-26-STOR-VPS-1/2/3 all 'Out Of Stock'; Very cheap annual VPS are always oversold and neighbours can hurt performance; promotional plans cannot be upgraded or swapped, so a wrong pick means buying again; ordinary international routing is unstable to mainland China at peak times; the storage line is SSD-cached (spinning disks with cache) and unsuited to databases; stock may simply be pulled or repriced when it runs out.",
   "source": "CloudCone's official Black Friday announcement (news.cloudcone.com, published 2026-11-26) and its three official sale pages (read 2026-11-26: storage from $12.24, one IPv4 + three IPv6, root access) plus a 2026-11-26 checkout check reported by the VPS deal blog (St. Louis $13.89 / Los Angeles $14.89, three and five server per-account caps)"
  },
  "topcashback-au-apple-10pct-cashback": {
@@ -8782,7 +8782,7 @@
    "Check that the checkout shows the extra Black Friday 30% before paying",
    "Note the renewal date and review the plan before it renews at full price"
   ],
-  "risk": "The discount covers the first year only and renews at full price; songs made on the free plan cannot be downloaded or used commercially, so commercial use needs a paid plan; 50 credits a day is roughly three to five songs; prices and taxes vary by region, so the checkout page is the reference.",
+  "risk": "[Archived] Rechecked 2026-12-31: 官方 pricing 页无任何黑五折扣（Free/Pro $10→$8 月付）; The discount covers the first year only and renews at full price; songs made on the free plan cannot be downloaded or used commercially, so commercial use needs a paid plan; 50 credits a day is roughly three to five songs; prices and taxes vary by region, so the checkout page is the reference.",
   "source": "Data embedded in Suno's official pricing page (read 27 November 2026: saleSeed slug bfcm-2026, ends_at 2026-12-01T02:00:00Z, offer label Extra 30% off annual plans; Free $0 with 50 credits a day, Pro $10 a month or $96 a year, Premier $30 a month or $288 a year)"
  },
  "keybank-checking-300-500-nov2026": {
@@ -8981,7 +8981,7 @@
    "Verify the institutional email and subscribe at $5.99/month",
    "Collect the $150 Vibe Code and $15 API credit, and copy the subscription-only API key if you want to use it in other clients"
   ],
-  "risk": "Student status rests entirely on the email domain: lose the mailbox or fail a review and the student price goes. Forget to cancel and it renews at $14.99. Community reports say billing is all at peak rates with low cache hits, so the $165 face value buys less than it looks. Using someone else's school email breaks the terms and can get the account closed.",
+  "risk": "[Archived] Rechecked 2026-12-31: 官方 pricing 页只剩 Free/Pro $14.99/Max $74.99，学生价 $5.99 已不存在; Student status rests entirely on the email domain: lose the mailbox or fail a review and the student price goes. Forget to cancel and it renews at $14.99. Community reports say billing is all at peak rates with low cache hits, so the $165 face value buys less than it looks. Using someone else''s school email breaks the terms and can get the account closed.",
   "source": "Mistral official pricing page FAQ (read 2026-11-27: \"Verified students can get Mistral Pro for $5.99 / month (normally $14.99)\", 12-month cap, first-time Vibe users only) and the Mistral Help Center Education plan article (institutional email only) | Community: NodeSeek post-1037112 and post-1036101 (2026-11-06/07: $15 API + $150 Vibe Code = $165, mainland edu emails pass, domestic Visa accepted, peak-rate billing)"
  },
  "dartnode-black-friday-vps-10": {
@@ -9405,7 +9405,7 @@
    "Wait 12 to 24 hours for the review and the setup details",
    "Install before flying; data stops at 1GB with optional paid top-ups"
   ],
-  "risk": "The manual review can miss a flight booked at short notice; the page says approval decides, so submitting is not a guarantee; coverage is limited to selected destinations, so check the list first.",
+  "risk": "[Archived] Rechecked 2026-12-31: \"The free starter trial has closed.\"; The manual review can miss a flight booked at short notice; the page says approval decides, so submitting is not a guarantee; coverage is limited to selected destinations, so check the list first.",
   "source": "RoameoGo official free-eSIM page and FAQ (read 2026-11-27: 1GB/7 days, £0, no card, email code, 12–24 hour review, one per customer, no automatic charge)",
   "cn_usable": false
  },
@@ -9422,7 +9422,7 @@
    "Install the eSIM with one tap in the app (it is issued only once, so do not delete it)",
    "Enable data roaming on arrival; earn more data as the balance runs down"
   ],
-  "risk": "The service shut down on 27 November 2026; the app and the task-for-data offers no longer work. Kept for the archive.",
+  "risk": "[Archived] Rechecked 2026-12-31: \"Airvoy shut down on November 27, 2026.\"; The service shut down on 27 November 2026; the app and the task-for-data offers no longer work. Kept for the archive.",
   "source": "Airvoy official site and FAQ (read 2026-11-27: tasks for data, 512kbps, no expiry, no daily cap, WhatsApp/SMS signup, no card, 190+ countries) plus the official note From ads to tasks (2026-08-13) and the Google Play listing"
  },
  "yoho-mobile-free-esim-asia": {
@@ -9839,7 +9839,7 @@
    "For Hong Kong, switch to the HongKong (AP East) region and pick HKPro Festival, comparing memory and traffic",
    "Register, log in and order, checking the annual total and any tax at checkout; if it disappoints you, self-cancel within 6 hours of delivery under the refund policy"
   ],
-  "risk": "A host opened in 2026, with reviews describing lines that swing fast and slow, so keep nothing needing stable uptime; the renewal price and throttling rule come from third parties rather than the site (unconfirmed); a year is paid up front, so a shutdown loses the whole year.",
+  "risk": "[Archived] Rechecked 2026-12-31: panstar.ai/servers shows \"No Products Available\" / \"No coupon\"; A host opened in 2026, with reviews describing lines that swing fast and slow, so keep nothing needing stable uptime; the renewal price and throttling rule come from third parties rather than the site (unconfirmed); a year is paid up front, so a shutdown loses the whole year.",
   "source": "PanstarCloud official product pages read on 28 November 2026 (DEPro Festival $47.88 a year, HKPro Festival $99 a year, with specs, traffic, bandwidth and stock Available) + the official Coupons page (by then only usdc3290, a 10% recurring coupon for LAX Premium DC2; the Hong Kong 15% coupon in third-party posts is no longer on the official page) + the official Refund Policy (6-hour full-refund terms) + an Agent.sb forum thread (24 November 2026)"
  },
  "dewlance-free-web-hosting": {
@@ -10180,7 +10180,7 @@
   "steps": [
    "The free monthly basic pack has stopped being issued and historical credits will not be restored, so there is nothing to claim"
   ],
-  "risk": "The free monthly basic pack has stopped and historical credits will not be restored, so do not plan around 10 ink drops a month any more. The current status of the 5,000 compute points, 30GB disk and the three zero-cost models was not verified in this check, so go by what the platform shows. The widely quoted 500 million tokens was a cached-hit theoretical ceiling, not a grant.",
+  "risk": "[Archived] Rechecked 2026-12-31: monthly free base package stops from December 2026; The free monthly basic pack has stopped and historical credits will not be restored, so do not plan around 10 ink drops a month any more. The current status of the 5,000 compute points, 30GB disk and the three zero-cost models was not verified in this check, so go by what the platform shows. The widely quoted 500 million tokens was a cached-hit theoretical ceiling, not a grant.",
   "source": "Checked 29 December 2026: the free monthly basic pack stopped being issued from December 2026 and historical credits will not be restored; original plan details from the Shanghai AI Lab official announcement of 13 September 2026 and earlier verification records"
  },
  "dots-studio-dots3-note-free-api": {
@@ -10269,7 +10269,7 @@
   ],
   "url": "https://natvps.cc/",
   "source": "natvps.cc homepage banner (read 2026-11-30: Cyber Monday 30% off first billing cycle, code CM30, from $0.62/mo or $7.50/yr, excl. VAT and fees, US/Lithuania/Finland) plus a 2026-11-29 taofai.com report on the NAT-256 spec and IPv6 detail",
-  "risk": "Shared NAT addressing with a fixed port count rules out anything needing a dedicated IPv4, all ports or wide UDP; the discount is first cycle only and renewals revert to list price; a young 2026 vendor with little track record; the code's quota and deadline are undocumented, so it may stop early; VAT and gateway fees push the real price up."
+  "risk": "[Archived] Rechecked 2026-12-31: natvps 站上已无 CM30 优惠码，NAT 起步价改为 $5.50/年; Shared NAT addressing with a fixed port count rules out anything needing a dedicated IPv4, all ports or wide UDP; the discount is first cycle only and renewals revert to list price; a young 2026 vendor with little track record; the code's quota and deadline are undocumented, so it may stop early; VAT and gateway fees push the real price up."
  },
  "liteserver-bf2026-nvme-40": {
   "title": "[NL] LiteServer Black Friday: 40% off annual NVMe VPS (code BF2026-NVME), 60% off web hosting",
@@ -10305,7 +10305,7 @@
   ],
   "url": "https://www.huntington.com/business/checking",
   "source": "HustlerMoneyBlog Huntington promotions roundup updated 2026-11-25 (read 2026-11-30: Unlimited Plus Business Checking $1,000, $20,000 new money within 30 days, $20,000 daily balance for 60 days, paid within 14 days, expires 02/11/2027; Unlimited Business Checking $400; availability CO/IL/IN/KY/MI/MN/OH/PA/WV/WI; soft ChexSystems pull; 1099-INT)",
-  "risk": "A check on 2026-12-05 found the official page returning 404, so it counts as withdrawn; a US business entity and an address in the ten states are required, and the $20,000 must stay 60 days as outside money; Unlimited Plus costs $40 a month unless $50,000 sits in linked balances."
+  "risk": "[Archived] Rechecked 2026-12-31: huntington.com/business/checking returns CRAWL_NOT_FOUND (404); A check on 2026-12-05 found the official page returning 404, so it counts as withdrawn; a US business entity and an address in the ten states are required, and the $20,000 must stay 60 days as outside money; Unlimited Plus costs $40 a month unless $50,000 sits in linked balances."
  },
  "cornerstone-community-fcu-250": {
   "title": "[US] Cornerstone Community FCU $250 checking bonus: two direct deposits totaling $250 (New York, to 12/9)",
@@ -10357,7 +10357,7 @@
    "Check the new expiry date in the control panel"
   ],
   "source": "XServer VPS Cloud official campaign and pricing pages (read 2026-11-30: campaign 2026-08-31 14:00 to 2027-01-27 17:00, 3 extra months on new 1-month and 12-month contracts; 4GB tier ¥2,480 monthly / ¥2,068 on 12 months, tax included) plus server-map.com's campaign list (updated 2026-11-26)",
-  "risk": "Only the first contract gets the 3 months and renewals are at list price; changing plans inside the extended period costs the difference; a Japanese contract and payment method are expected and the site does not say whether overseas customers can sign; payments are non-refundable."
+  "risk": "[Archived] Rechecked 2026-12-31: XServer VPS campaign page states the campaign ended early (本キャンペーンは早期終了いたしました); Only the first contract gets the 3 months and renewals are at list price; changing plans inside the extended period costs the difference; a Japanese contract and payment method are expected and the site does not say whether overseas customers can sign; payments are non-refundable."
  },
  "colorfulbox-bf2026-55off": {
   "title": "[JP] ColorfulBox Black Friday: 55% off the first term, BOX2 from ¥436 a month, free WordPress migration (until 8 Dec)",
@@ -10391,7 +10391,7 @@
    "Complete the identity check from the email and activate the eSIM"
   ],
   "source": "klarmobil official homepage plan block (read 2026-11-30: 100GB all-net flat at EUR 9.99 a month, up to 100Mbit/s, 5G on the D network, still EUR 9.99 from the 25th month, EUR 0 connection fee) plus DealDoktor's Black Friday article (2026-11-29: monthly cancellable, eSIM selectable, start date up to 2026-12-31, no same-network porting, no connection fee)",
-  "risk": "A German contract needs an identity check and the passport rules are not published; without a German address and IBAN or card it is effectively unavailable; 100Mbit/s is a ceiling and speeds vary; the official page gives no end date, so the price can be withdrawn at any time; no porting within the same network.",
+  "risk": "[Archived] Rechecked 2026-12-31: klarmobil 首页无 100GB/€9.99 黑五套餐; A German contract needs an identity check and the passport rules are not published; without a German address and IBAN or card it is effectively unavailable; 100Mbit/s is a ceiling and speeds vary; the official page gives no end date, so the price can be withdrawn at any time; no porting within the same network.",
   "cn_usable": false
  },
  "yesim-promo-codes-nov2026": {
@@ -10514,7 +10514,7 @@
    "Sign in with the same email and tap Get free eSIM",
    "Install the eSIM over Wi-Fi before the trip; the 7 days started at the first connection in the destination"
   ],
-  "risk": "The offer is gone, so do not follow old posts: the trial page now redirects to the /en/esim shop with no trial entry; no closure date was announced, so it is archived as of the day before the last check (2026-12-07); the only route now is a paid plan from €2.99.",
+  "risk": "[Archived] Rechecked 2026-12-31: no trial offer on page; listing marks it ended; The offer is gone, so do not follow old posts: the trial page now redirects to the /en/esim shop with no trial entry; no closure date was announced, so it is archived as of the day before the last check (2026-12-07); the only route now is a paid plan from €2.99.",
   "source": "StayOn official free-trial page and guide (read 1 December 2026: 500MB for 7 days, 1GB for 7 days in Turkey, all 20 destinations listed, new customers, one per person and phone, daily quota, no card or subscription, 7 days from first connection, same-eSIM paid plans from €2.99, data only); rechecked 8 December 2026: https://getstayon.com/en/free-trial now redirects (HTTP 307 by curl) to https://getstayon.com/en/esim, which returns 200 with no occurrence of \"free\", so the trial is withdrawn and, with no shutdown date announced, 7 December 2026 is recorded as the end date",
   "cn_usable": false
  },
@@ -10687,7 +10687,7 @@
    "Pay for a year and receive the IP and root password by email",
    "Read the fair use terms before running sustained full-bandwidth work"
   ],
-  "risk": "The €5 tiers are 512MB with 5–10GB of disk, so panels or databases easily run out of memory; several cheap tiers show Out of stock with no restock date; deal plans cannot be upgraded, so growing means buying again; location and upstream changes affect routing, so start with a single year.",
+  "risk": "[Archived] Rechecked 2026-12-31: both 5.50 and 7.00 euro plans marked 'Out of stock'; The €5 tiers are 512MB with 5–10GB of disk, so panels or databases easily run out of memory; several cheap tiers show Out of stock with no restock date; deal plans cannot be upgraded, so growing means buying again; location and upstream changes affect routing, so start with a single year.",
   "source": "DeluxHost deals page, read 2026-12-01 (ALPHA €5.00, K/M €5.00, BETA/GAMMA €5.50, DELTA €7.00; 1 vCore / 512MB / 5–10GB, 1Gbit/s unmetered, Amsterdam and Germany, some tiers out of stock, deal plans cannot be upgraded)"
  },
  "prized-cloud-dev-credit-30": {
@@ -11026,7 +11026,7 @@
   ],
   "url": "https://www.hostnamaste.com/special-offers.php",
   "source_url": "https://lowendtalk.com/discussion/223815/hostnamaste-black-friday-cyber-monday-2026-kvm-vps-from-14-99-year-free-1gb-ram-free-vps",
-  "risk": "Unmanaged VPS, so the OS and security are your job; the RAM bonus depends on order review and some promo tiers may be excluded; the cheap Los Angeles route is slow from China at peak hours; the Black Friday rate is not guaranteed on renewal, so check the billing term; the provider is small, so keep your own backups.",
+  "risk": "[Archived] Rechecked 2026-12-31: BF window closed ('Offers end in 30 Nov 2026'); $14.99 KVM not shown; Unmanaged VPS, so the OS and security are your job; the RAM bonus depends on order review and some promo tiers may be excluded; the cheap Los Angeles route is slow from China at peak hours; the Black Friday rate is not guaranteed on renewal, so check the billing term; the provider is small, so keep your own backups.",
   "source": "HostNamaste official LowEndTalk offer post dated 25 November 2026 (six plans, free 1GB RAM each, three locations, shared and reseller coupons) + official special-offers.php rechecked on 2 December 2026"
  },
  "netfront-hk-kvm-1gb-bf2026": {
@@ -11732,7 +11732,7 @@
   ],
   "url": "https://www.simlocal.com/",
   "source": "Official Sim Local help center article /hc/en-gb/articles/35898189004061-Do-you-still-offer-a-free-trial (notice dated 2026-05-06 19:00 that the free trial promotion has ended and is no longer available on the website); simlocal.com and the Asia plan page /esim/sim-local/asia-1-gb-for-3-days/ (read 2026-12-03: 15 Asian countries, networks including China Unicom and China Telecom, hotspot allowed, data only, from US$4.50, install later at will, plan starts at first connection and auto-activates after 60 days); the 500MB one-day no-card hotspot trial comes from the trial page as described before it was withdrawn; the EXPERTASIA regional code failed at checkout in a test on 2026-12-03.",
-  "risk": "The free trial left the site on 2026-05-06, so ignore tutorials and region codes claiming otherwise; paid plans are not cheap (Asia 1GB for 3 days from US$4.50); data only, with calls needing VoIP."
+  "risk": "[Archived] Rechecked 2026-12-31: simlocal.com shows paid plans only (\"1GB From US$4.00\"); listing already marks 已结束; The free trial left the site on 2026-05-06, so ignore tutorials and region codes claiming otherwise; paid plans are not cheap (Asia 1GB for 3 days from US$4.50); data only, with calls needing VoIP."
  },
  "pp-ua-free-domain": {
   "title": "[Global] pp.ua free domain: registration and renewal at zero cost, activated by SMS or Telegram (3 per 30 days)",
@@ -13012,7 +13012,7 @@
    "Follow the four steps on the page to migrate QClaw data to the new server",
    "After a successful migration, click Claim reward to extend three months"
   ],
-  "risk": "Only 100 places a day, which run out at busy times; without migration within 30 days the extension never appears, so it is worth one month; once claimed or used it cannot be revoked or transferred; renewal follows the 90 yuan a month list price; 30 days is too short for ICP filing.",
+  "risk": "[Archived] Rechecked 2026-12-31: official Tencent activity page no longer resolves (CRAWL_NOT_FOUND); listing already marked ended; Only 100 places a day, which run out at busy times; without migration within 30 days the extension never appears, so it is worth one month; once claimed or used it cannot be revoked or transferred; renewal follows the 90 yuan a month list price; 30 days is too short for ICP filing.",
   "source": "Tencent Cloud activity page cloud.tencent.com/act/pro/datamigration (read 9 December 2026: one free month, 3 more months after a successful migration, an AI-type plan with 2 vCPU, 4 GB, 3 Mbps and 1,000 AI credits, regions Shanghai, Guangzhou and Beijing, one month, offer price 0 and a regular price of CNY 90, daily quota first come first served) plus the page activity rules (read in full the same day: runs until 24 December 2026; registered China-site users with personal or company real-name verification, excluding collaborators and sub-accounts; 100 free units a day until they run out; claims only through this page; one per person; 30 days from instance creation; 3 months of renewal claimed after a successful migration; no cancellation, transfer or re-claim, and releasing the instance does not restore eligibility; hoarding, long idling or illegal use lets Tencent Cloud reclaim resources; real-name verification with email, phone and ID; the lightweight server cannot be resized, renews at the official list price, takes one ordinary public IP without EIP, and needs at least three months of term to be used for an ICP filing)"
  },
  "priorlabs-tabpfn-free-api": {
@@ -13840,7 +13840,7 @@
   "value": "Three known December games, about $32 at Steam list price",
   "conditions": "A Legion Gaming Community account (Lenovo ID) and an email-verified Twitch account; cookies on and blockers off; refresh at start time for the Gleam widget; the voucher is redeemed at Gamesplanet with your Lenovo ID at $0 to get the Steam key.",
   "regions": "[Global] Claim online; follow a Twitch channel as Gleam asks",
-  "risk": "Stock is limited: the 12/2 Fallout: New Vegas drop showed all keys claimed the same day and no per-drop quantity is published; keys open at 12pm ET, 01:00 the next day in Beijing and Singapore, and the claim widget only appears after a refresh; the Gleam flow requires following a Twitch channel.",
+  "risk": "[Archived] Rechecked 2026-12-31: Lenovo key-drop page marks Evoland 2 and Prey drops as (Ended); Stock is limited: the 12/2 Fallout: New Vegas drop showed all keys claimed the same day and no per-drop quantity is published; keys open at 12pm ET, 01:00 the next day in Beijing and Singapore, and the claim widget only appears after a refresh; the Gleam flow requires following a Twitch channel.",
   "content": "Lenovo's Legion Gaming Community runs Game Key Drops all year: several drops a month, each giving one game's Steam key away free, with the official page marking Eligible countries: Global and a $0 cost throughout. December 2026 runs to 30 December: Slowly Sliding Ducks on 16 December, Evoland on 21 December, a mystery game on 23 December and Evoland 2 on 30 December; the 2 December Fallout: New Vegas drop ran dry the same day and the page now reads all keys claimed. Each drop starts at 12pm ET (17:00 UTC) and the Gleam widget only loads after a refresh. What you get is a Gamesplanet voucher, and you need to sign in to Gamesplanet with your Lenovo ID to turn it into a Steam key. The calendar and the step-by-step are in our guide on this site.",
   "steps": [
    "Have a Legion Gaming Community account (Lenovo ID) and an email-verified Twitch account ready before the drop",
@@ -13979,7 +13979,7 @@
   "value": "Back to per-minute billing: CNY 0.25 a minute for voice, 0.40 for video",
   "conditions": "The privacy policy sets out two routes: a phone number with an SMS code on mainland services and pages, and an email (Google sign-in also supported) on overseas services and pages; it says identity-card real-name verification is not currently required and that the open platform and API do not yet require personal or company verification, which is the current state rather than a promise; only the WebSocket endpoint /v1/realtime works, since Chat Completions and Responses are not supported; up to 3 connections per user at once; each connection runs 60 minutes at most, timed from session_attached, and a reconnection counts as a new session with its own clock; when platform capacity is full a new session may be refused; during the free period nothing is deducted and the hold is CNY 0.",
   "regions": "[Global] platform.moss.cn, priced in yuan; the privacy policy describes a mainland phone-number route and an email or Google sign-in route, and says real-name checks are not currently required",
-  "risk": "The free run has ended and usage now bills per minute (the pricing page read on 24 December 2026 no longer carries the free marking): voice activity CNY 0.25 a minute, video activity CNY 0.40, voice standby CNY 0.05, video standby CNY 0.08, and in-session web search CNY 0.02 a call, with part minutes prorated; only /v1/realtime works and each connection stops at 60 minutes; the privacy policy uses inputs and outputs for training.",
+  "risk": "[Archived] Rechecked 2026-12-31: platform.moss.cn/pricing lists paid per-token rates; listing itself notes 已恢复收费; The free run has ended and usage now bills per minute (the pricing page read on 24 December 2026 no longer carries the free marking): voice activity CNY 0.25 a minute, video activity CNY 0.40, voice standby CNY 0.05, video standby CNY 0.08, and in-session web search CNY 0.02 a call, with part minutes prorated; only /v1/realtime works and each connection stops at 60 minutes; the privacy policy uses inputs and outputs for training.",
   "content": "MOSS-Live-1.1 is a realtime audio and video model for voice assistants, video questions and screen sharing, and its limited-time free run has ended: the pricing page read on 24 December 2026 lists realtime interaction at list price again, CNY 0.25 a minute for voice activity, CNY 0.40 for video activity, CNY 0.05 and 0.08 for standby and CNY 0.02 a call for in-session web search, with part minutes prorated. Only the WebSocket endpoint /v1/realtime at api.mosi.cn works, each user can hold 3 connections at once, and a connection lasts 60 minutes from session_attached. The entry stays up as a record of the offer and of what the product costs now.",
   "steps": [
    "Register at the offer page (mainland phone number, or email or Google sign-in) and create an API key in the console",
@@ -14752,7 +14752,7 @@
   "value": "180 days of full Premium (about $29.94 at $4.99/month)",
   "conditions": "Create an account with an email address and password on the web, the official path being to redeem first and install the app afterwards; FREE6M is open through 28 December 2026 with no timezone stated; the code activates immediately, with the 180 days running from then; the terms say one account per person and no sharing of credentials; no country is excluded in the official text.",
   "regions": "[Global] No regional limits stated; 60+ countries incl. Hong Kong, Singapore",
-  "risk": "The operator is a brand-new Pakistani company (POP MOBILE, 100+ Play installs) with no track record, so this is an early-adopter stress test. Its zero-logs claim has no independent audit yet, only an audit roadmap. PopVPN states no regional limits and no per-account cap; after 180 days the account drops to the free tier, with no card stored.",
+  "risk": "[Archived] Rechecked 2026-12-31: \"Promo code FREE6M is invalid, expired, or has reached its usage limit.\"; The operator is a brand-new Pakistani company (POP MOBILE, 100+ Play installs) with no track record, so this is an early-adopter stress test. Its zero-logs claim has no independent audit yet, only an audit roadmap. PopVPN states no regional limits and no per-account cap; after 180 days the account drops to the free tier, with no card stored.",
   "content": "PopVPN is a new independent VPN that opened in October 2026, and its Early Adopters Program works from the web: enter code FREE6M, create an account, and it upgrades to 180 days of full Premium without any card. Premium is the whole service, with 2,400+ servers in 60 countries (the US, UK, Germany, Japan, Singapore, Hong Kong and more, plus VIP 4K streaming nodes), unlimited data, no ads, 5 devices at once, and the desktop clients for macOS 14+ (.pkg) and Windows 10/11 (64-bit .exe). The Starter tier that needs no code is $0 forever, needs no card, runs on Android and iOS only, one device, and is ad-supported: data is still unlimited but the servers are the core ones in the US, Canada, Germany, the Netherlands, the UK and Singapore. Redemption happens on the web: open the offer link with the code already filled in, sign up with an email address and password, and the code applies to the new account, and Premium activates immediately with the 180 days running from then; install the app from Google Play or the App Store, or the macOS and Windows clients from the site, and sign in with the same account. PopVPN says there is no billing card on file and no auto-charge when the term ends; the account then returns to the free Starter tier. The operator is POP MOBILE (SMC-PRIVATE) LIMITED of DG Khan, Pakistan (the App Store seller record, DUNS 775329041); the Android app com.popvpn appeared on Google Play on 2 October 2026, was updated to 1.1.3 on 13 December, sits in the 100+ installs bracket (a third-party mirror counts 297) and carries ads and in-app purchases, while the App Store lists iOS 17.0 or later (the download page says iOS 15+, so the two official pages differ). The October 2026 terms say one account per person; PopVPN states no regional limits and no limit on redemptions per account.",
   "steps": [
    "Open the offer link where FREE6M is already filled in",
@@ -14769,7 +14769,7 @@
   "value": "2GB / 5 days (about $10)",
   "conditions": "An eSIM-capable, carrier-unlocked phone and a working email; risk checks can block registration, so retry on another network or browser if it says the request cannot be completed; the pack must be activated within 90 days of purchase, then runs 5 continuous days or until 2GB is used.",
   "regions": "[Global] KnowRoaming's Global plan covers about 155 countries; the app lists the free pack's countries",
-  "risk": "[Archived] On 2026-12-16 the official traveloffer page returned 404 and the free banner was gone, so the offer is dead; the 5 days and no-card terms were community reports; registration was often risk-blocked; some reported no signal in mainland China; mainland iPhones cannot install eSIM.",
+  "risk": "[Archived] Rechecked 2026-12-31: official traveloffer page no longer resolves (CRAWL_NOT_FOUND); listing already marked ended; [Archived] On 2026-12-16 the official traveloffer page returned 404 and the free banner was gone, so the offer is dead; the 5 days and no-card terms were community reports; registration was often risk-blocked; some reported no signal in mainland China; mainland iPhones cannot install eSIM.",
   "content": "KnowRoaming runs a travel signup offer: enter a first name, last name and email on its traveloffer page, confirm the email and the pack arrives straight away - 2GB of global data that community tests say lasts 5 days from activation and stops when the data runs out, with no card and no payment details. The official page only promises a free 2GB global plan. The 5-day window and the Singapore exit IP come from community reports. The terms require activation within 90 days of purchase, so a pack claimed now can wait for the trip. It is data only with no number, so the home SIM keeps taking calls and texts, and 2GB covers maps, ride-hailing and messages on arrival. The Visa France offer on this site is a separate campaign.",
   "steps": [
    "Open the offer link and fill in first name, last name and email",
@@ -14896,7 +14896,7 @@
   "value": "Lifetime unlock $9.99 to $0 (monthly stays $2.99)",
   "conditions": "Redeeming needs iOS/iPadOS 16.3 or later (on an older iPad, redeem from a newer device signed in to the same Apple account and the unlock carries over); the 14-day trial turns into the $2.99 monthly plan under Apple subscription rules, so skip the monthly plan if you take Lifetime; if a trial is already running, cancel it in the Apple subscription settings after redeeming, since the developer does not say whether redeeming ends it (an inference); the code runs to 25 December 2026 or while the allocation lasts, with no time zone given in the post, so read it as Australian Eastern time since the developer is in Australia; redemption goes through the App Store offer-code page, and the official site has no code page or redeem instructions.",
   "regions": "[Global] iOS/iPadOS 15+, redeem 16.3+, not usable in mainland China",
-  "risk": "The code comes only from the developer's own OzBargain post, and the official site has neither the code nor redeem instructions; check the App Store for whether the code and allocation still stand; it ends on 25 December or once the allocation is claimed; redeeming needs iOS/iPadOS 16.3 or later; anyone with a trial already running should cancel it in Apple subscriptions after redeeming, or the charge may still land at the end (an inference); the app is listed on the China App Store, but Google Photos does not open in mainland China, so it cannot be used there; a single-developer product, so long-term upkeep is uncertain.",
+  "risk": "[Archived] Rechecked 2026-12-31: no CHRISTMASLAUNCH code or free lifetime unlock; page now sells 14-day trial then $2.99/mo or $9.99 one-off lifetime; The code comes only from the developer''s own OzBargain post, and the official site has neither the code nor redeem instructions; check the App Store for whether the code and allocation still stand; it ends on 25 December or once the allocation is claimed; redeeming needs iOS/iPadOS 16.3 or later; anyone with a trial already running should cancel it in Apple subscriptions after redeeming, or the charge may still land at the end (an inference); the app is listed on the China App Store, but Google Photos does not open in mainland China, so it cannot be used there; a single-developer product, so long-term upkeep is uncertain.",
   "content": "Google Photos Frame turns an iPhone or iPad into a photo frame for Google Photos without signing in to Google and without downloading photos: you share an album in Google Photos, paste that shared link into the app, and it streams the photos at full resolution as a slideshow, with morning and evening play windows, as a lightweight app for older iPads that keeps playing through short Wi-Fi drops and claims no ads, no trackers and no data collection. The app is free with a 14-day full trial, then $2.99 a month or a one-time $9.99 Lifetime, with Apple Family Sharing on both. On 15 December 2026 the developer, LOMAN pty ltd, posted its own Christmas deal on OzBargain with the code CHRISTMASLAUNCH, which makes the Lifetime unlock free until 25 December or while the Christmas allocation lasts, and the post carries an App Store offer-code link for app id 6840594619; the redeem screen needs iOS or iPadOS 16.3, so an older frame iPad is unlocked from a newer device on the same Apple account. The official site does not list the code anywhere, so the post is its only source.",
   "steps": [
    "Install Google Photos Frame from the App Store (iOS/iPadOS 15 or later; developer LOMAN pty ltd)",
@@ -15115,11 +15115,11 @@
  "inferaft-5m-tokens-free-daily": {
   "title": "[Global] Inferaft: 5 million free tokens a day on DeepSeek V4.1 Flash, no card",
   "highlight": "Inferaft's pricing page states that until 30 March 2027 DeepSeek V4.1 Flash is free at 5 million tokens a day, with no plan and no card, resetting at 00:00 UTC. Paid plans start at $10 per 30 days, and every plan carries every model and API format with no tier gating.",
-  "value": "5 million tokens a day until 30 March 2027",
-  "conditions": "The free allowance covers DeepSeek V4.1 Flash only, 5 million tokens a day, resetting at 00:00 UTC and not rolling over; no plan or card is needed to start; the offer runs to 30 March 2027; paid billing goes through Paddle with cards, Apple Pay and Google Pay.",
+  "value": "5 million tokens a day (ended 30 December 2026)",
+  "conditions": "The free allowance covers DeepSeek V4.1 Flash only, 5 million tokens a day, resetting at 00:00 UTC and not rolling over; no plan or card is needed to start; the free daily allowance ended on 30 December 2026; paid billing goes through Paddle with cards, Apple Pay and Google Pay.",
   "regions": "[Global] No regional limits stated",
-  "risk": "Free covers DeepSeek V4.1 Flash only, so other models need a paid plan; the daily 5 million does not carry over; the offer ends on 30 March 2027 and can change before then; paid plans cap usage at 50% within any 7 days, so plan concentrated jobs; Paddle is the merchant of record for payments.",
-  "content": "Inferaft's pricing page gives DeepSeek V4.1 Flash away free until 30 March 2027: 5 million tokens a day, without a plan or a card, resetting at 00:00 UTC. Paid plans start at $10 per 30 days and every plan carries every model and API format with no tier gating, billed through Paddle by card, Apple Pay or Google Pay. The free allowance covers only that one model and does not roll over.",
+  "risk": "[Archived] Rechecked 2026-12-31: Inferaft FAQ: free daily text tokens ended 2026-12-30; only prepaid credits/plans now; Free covers DeepSeek V4.1 Flash only, so other models need a paid plan; the daily 5 million does not carry over; the free daily tokens ended on 30 December 2026 even though the page still lists 30 March 2027; paid plans cap usage at 50% within any 7 days, so plan concentrated jobs; Paddle is the merchant of record for payments.",
+  "content": "Inferaft's pricing page gives DeepSeek V4.1 Flash away free until 30 March 2027: 5 million tokens a day, without a plan or a card, resetting at 00:00 UTC. Paid plans start at $10 per 30 days and every plan carries every model and API format with no tier gating, billed through Paddle by card, Apple Pay or Google Pay. The free allowance covers only that one model and does not roll over. Rechecked 31 December 2026: the official FAQ says the free daily tokens ended on 30 December 2026, so this entry is archived.",
   "steps": [
    "Sign up at the offer page; no card needed",
    "Pick DeepSeek V4.1 Flash and call it on the free allowance",
@@ -15345,7 +15345,7 @@
   "value": "14 days (7 at signup plus 7 with the code)",
   "conditions": "New users only; the code DCH7JOY must be redeemed by 26 December 2026; the regular price is €16.90 a month, so check the account page after redeeming because the official pages do not spell out auto-renewal.",
   "regions": "[Global] Online service, sign-up is enough; the registration page does not mention a card",
-  "risk": "New accounts only, an existing one cannot add it; the code expires on 26 December; the official pages say nothing about auto-renewal or cancellation, so check the account page after redeeming; the 14 days are two seven-day blocks, not one 14-day pass.",
+  "risk": "[Archived] Rechecked 2026-12-31: \"a free seven-day trial with the code DCH7JOY, redeemable until 26 December 2026\"; New accounts only, an existing one cannot add it; the code expires on 26 December; the official pages say nothing about auto-renewal or cancellation, so check the account page after redeeming; the 14 days are two seven-day blocks, not one 14-day pass.",
   "content": "The Berliner Philharmoniker's Digital Concert Hall gives a new account seven days free of charge and without obligation, and its Advent story page adds a second week with the code DCH7JOY, redeemable until 26 December 2026, so a new user can watch for 14 days in total. The library covers roughly 50 live concerts a year, more than 900 concert recordings, interviews and documentaries, and the New Year's Eve concert on 31 December 2026 falls inside the window. The regular subscription is €16.90 a month.",
   "steps": [
    "Open the Digital Concert Hall registration page and sign up with an email for the seven free days",
@@ -15986,7 +15986,7 @@
   "value": "DLC ($6.99 normally, limited-time 100% off)",
   "conditions": "A Steam account; this is a DLC and needs the base game Avatar Legends: The Fighting Game, which is a separate paid title; the button reads Add to Account and the item stays in your library; claim before 2026-12-28 09:00 SGT",
   "regions": "[Global] Any Steam account; the store page shows times in your local timezone, and we read 28 December 09:00 Singapore time",
-  "risk": "Without the base game the DLC is unusable; Steam shows the deadline in your own timezone, so do not compute it from UTC; the page carries the standard \"Some limitations apply\" note",
+  "risk": "[Archived] Rechecked 2026-12-31: listing marked ended; promo price no longer shown; Without the base game the DLC is unusable; Steam shows the deadline in your own timezone, so do not compute it from UTC; the page carries the standard \"Some limitations apply\" note",
   "content": "The Tagah Character Pack for Avatar Legends: The Fighting Game is free to keep on Steam right now: $6.99 marked down 100%, and pressing Add to Account keeps it in your library for good. Note that it is a DLC, so without the base game Avatar Legends: The Fighting Game, a separate paid title, you cannot actually play it. The offer runs until 28 December 09:00 Singapore time.",
   "steps": [
    "Sign in to Steam",
