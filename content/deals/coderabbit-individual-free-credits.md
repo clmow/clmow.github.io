@@ -8,7 +8,7 @@ brand: 'CodeRabbit'
 value: '每月 $50 评审额度（50 Carrot）'
 value_num: 50
 cost: '真正免费'
-value_tier: medium
+value_tier: mid
 utility: false
 backlogged: false
 highlight: '每月 50 Carrot credits（$50），1 Carrot = $1；Essentials 每次评审 1 Carrot，Advanced 每次 3 Carrots；一个开发者一个余额，绑个人 GitHub 账号；未用完的月度额度在续期时作废'

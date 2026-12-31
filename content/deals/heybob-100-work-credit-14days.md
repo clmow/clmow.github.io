@@ -8,7 +8,7 @@ brand: 'HeyBob'
 value: '$100 用量（14 天）'
 value_num: 100
 cost: '真正免费'
-value_tier: medium
+value_tier: mid
 utility: false
 backlogged: false
 highlight: '$100 用量额度，14 天内花完；两种入口：Slack 工作区，或 Mac/Windows/Linux 客户端；可给每个人设硬性月度上限；Bob 做错了免费重跑'
