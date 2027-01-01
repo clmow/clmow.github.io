@@ -102,7 +102,10 @@ class Measurer:
 
 
 def read_title(path: Path) -> str | None:
-    m = re.search(r"<title>(.*?)</title>", path.read_text(encoding="utf-8"), re.S)
+    text = path.read_text(encoding="utf-8")
+    if 'http-equiv="refresh"' in text:
+        return None
+    m = re.search(r"<title>(.*?)</title>", text, re.S)
     return html.unescape(m.group(1)) if m else None
 
 
