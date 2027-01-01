@@ -21287,6 +21287,56 @@
   "backlogged": false
  },
  {
+  "id": "freetz-tz-kg-free-domain",
+  "title": "[全球]FreeTZ免费tz.kg域名：兑换码 HELLO2027 送2027积分，新后缀 ld.kg 1积分起",
+  "brand": "FreeTZ",
+  "domain": "nic.tz.kg",
+  "category": "cloud",
+  "value": "免费域名（$0/年，积分制）",
+  "value_num": 0,
+  "cost": "真正免费",
+  "highlight": "FreeTZ（nic.tz.kg）做 tz.kg 免费子域，tz.kg 已进 Public Suffix List（2027-01-01 核对），所以 x.tz.kg 会被浏览器当成独立站点、cookie 不串；论坛贴称兑换码 HELLO2027 能领 2027 积分，新后缀 ld.kg 1 积分起（名字需 5 位以上），注册要邮箱验证并填姓名、地址与手机号；官方站 2026-12-23 公告系统仍在升级、参数在调，积分与价格以站内实际为准。",
+  "regions": "[全球] 注册表单要选国家/地区、州省、城市、街道、邮编与手机号；服务不限制地区",
+  "start": "",
+  "end": "",
+  "end_time": "",
+  "content": "FreeTZ 在 nic.tz.kg 上发 tz.kg 的免费子域名。这件事真正有价值的一点是 tz.kg 已经进了 Public Suffix List（2027-01-01 在 publicsuffix.org 核对过）：一旦 tz.kg 是公共后缀，yourname.tz.kg 就会被浏览器当成一个独立的可注册站点，cookie 只在你自己这个名字下面生效，不会像大多数免费子域那样整个后缀串在一起。注册需要邮箱验证码，还要填一段联系信息——真实姓名、国家/州/城市/街道/邮编、手机号，站内写明只用于核验注册人、处理滥用与联系，不会公开、也不进 WHOIS。2027-01-01 的论坛贴称兑换码 HELLO2027 能领 2027 积分、新后缀 ld.kg 名字 5 位以上只要 1 积分、用推荐码还能叠新人积分；但官方站没有公开价目，而且 2026-12-23 的站内公告说系统还在升级、很多参数正在调整、约需一周。所以积分和价格以你注册后控制台显示为准，别照抄论坛数字；这种免费域名适合放副项目，别挂重要业务或主邮箱。",
+  "conditions": "要注册账号并通过邮箱验证码；表单要求真实姓名、国家/州/城市/街道/邮编与手机号（站内说明仅用于核验注册人、处理滥用与联系，不公开、不进 WHOIS）；兑换码与积分单价目前只见于论坛贴，官方站内没有公开价目，注册后在控制台以实际显示为准；站点公告说系统仍在升级，参数可能随时调整。",
+  "steps": [
+   "打开 nic.tz.kg，Sign up，填用户名、邮箱、邮箱验证码、密码；有推荐码可以填在 Referral code 一栏",
+   "填联系信息（姓名、国家/州/城市/街道/邮编、手机号），过 Cloudflare 人机验证后提交",
+   "登录控制台，找兑换／积分入口，输入 HELLO2027 领积分（论坛口径，站内未公开列出）",
+   "用积分注册 x.tz.kg 或 x.ld.kg（名字 5 位以上），再配 DNS 解析"
+  ],
+  "url": "https://nic.tz.kg/",
+  "aff_url": "",
+  "affiliate": false,
+  "source_url": "https://nic.tz.kg/",
+  "source": "nic.tz.kg（FREETZ）首页、注册页与 /pricing 状态公告 2027-01-01 实读：站点自述 \"Free tz.kg subdomains\"，注册表单含邮箱验证码与 Referral code 字段，联系信息要求姓名／国家／州／城市／街道／邮编／手机号，支持 linux.do 登录；2026-12-23 公告原文「目前FREETZ正在进行系统的升级，很多参数正在调整／目前尚未完成最后的优化，大概还需要一周的时间」；publicsuffix.org 2027-01-01 核对 tz.kg 在列、ld.kg 不在列。兑换码 HELLO2027／2027 积分／ld.kg 1 积分／名字需 5 位以上：nodeloc.com/t/125449（2027-01-01，二手口径）",
+  "risk": "官方站 2026-12-23 公告「系统升级、很多参数正在调整、约需一周」，积分规则与可注册后缀可能变；首页计数器对匿名访客显示 0 活跃用户／0 域名，规模与稳定性无从判断；HELLO2027、2027 积分、ld.kg 1 积分、5 位起都来自论坛贴，官方站内没有公开确认；免费域名服务历史上关停与跑路很常见，别把重要业务或登录邮箱挂上去；tz.kg 进 PSL 只影响浏览器的站点隔离与 cookie 作用域，不代表这个域名可信。",
+  "origin": "phone",
+  "last_verified": "2027-01-01",
+  "verified": true,
+  "kyc_level": "none",
+  "identity_requirement": "email",
+  "residency_requirement": "none",
+  "phone_requirement": "any_number",
+  "funding_requirement": "none",
+  "value_tier": "low",
+  "utility": 1,
+  "backlogged": false,
+  "platform_requirement": [
+   "web"
+  ],
+  "geo_restriction": [
+   "GLOBAL"
+  ],
+  "added": "2027-01-01",
+  "status": "active",
+  "added_at": "2027-01-01T13:53:01+08:00",
+  "dedup_key": "freetz|cloud|global|tz-kg-free-domain"
+ },
+ {
   "id": "google-cloud-tts-free-monthly",
   "title": "Google Cloud 语音合成免费额度：WaveNet 400 万字/月、Standard 400 万字/月（需绑卡）",
   "brand": "Google Cloud",
