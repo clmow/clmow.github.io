@@ -632,6 +632,24 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://clmow.github.io/d/epic-payday3-free/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/epic-payday3-free/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/epic-payday3-free/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/epic-payday3-free/"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/epic-payday3-free/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/epic-payday3-free/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/epic-payday3-free/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/epic-payday3-free/"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://clmow.github.io/d/ubigi-cnet-free-500mb/</loc>
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/ubigi-cnet-free-500mb/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/ubigi-cnet-free-500mb/"/>
@@ -4030,24 +4048,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/yahoo-japan-agent-i-stamp-rally/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/yahoo-japan-agent-i-stamp-rally/"/>
     <lastmod>2026-12-02</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/d/muse-ember-1-1-free-api/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/muse-ember-1-1-free-api/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/muse-ember-1-1-free-api/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/muse-ember-1-1-free-api/"/>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/muse-ember-1-1-free-api/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/muse-ember-1-1-free-api/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/muse-ember-1-1-free-api/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/muse-ember-1-1-free-api/"/>
-    <lastmod>2026-12-09</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

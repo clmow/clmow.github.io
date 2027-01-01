@@ -29817,6 +29817,48 @@
   "backlogged": false
  },
  {
+  "id": "epic-payday3-free",
+  "title": "[美区]Epic限时免费PAYDAY 3：1-8 00:00 前领（北京/新加坡）",
+  "brand": "Epic Games",
+  "domain": "epicgames.com",
+  "category": "software",
+  "value": "标准版 $0（页面划线价 $29.99，为折扣前 30 天最低价）",
+  "value_num": 0,
+  "cost": "真正免费",
+  "highlight": "Epic 美国商店页显示 PAYDAY 3 标准版为 Free，领取后永久入库；页面上的 $29.99 是折扣前 30 天最低价（划线价）。窗口到 2027-01-07 16:00 UTC，即 2027-01-08 00:00 北京/新加坡时间。",
+  "regions": "美区实测（Epic 美国商店页显示 Free / $0）；其他区以自己账号商店页是否显示 Free/$0 为准",
+  "start": "2026-12-31",
+  "end": "2027-01-08",
+  "end_time": "00:00",
+  "content": "Epic 本周在送 PAYDAY 3 基础版：窗口从 2026-12-31 16:00 UTC 到 2027-01-07 16:00 UTC，也就是 2027-01-08 00:00 北京/新加坡时间结束。Starbreeze 在自己的新闻页确认了这次赠送，并说明过去所有付费 heist 都已并入基础版，另外还有 Campaign Mode、CRIME.NET 服务器浏览器与重做后的技能和护甲系统，Nebula 账号也不再强制。免费的只有基础版：武器包、服装包、角色包与 Crimebonds 仍是独立付费品类（部分附加已免费）。窗口内到商店页点「获取」即永久入库，不要求在窗口内玩。Epic 美国商店页显示为 Free，页面上的 $29.99 是折扣前 30 天最低价（划线价）。",
+  "conditions": "需 Epic 账号；在窗口内于商店页点「获取」即永久入库，不要求在窗口内玩；领取免费游戏通常需要账号已开启两步验证（Epic 通用规则）；heist 内容已全部并入基础版，付费附加是武器包、服装包、角色包等独立品类。",
+  "steps": [
+   "登录 Epic，打开 PAYDAY 3 商店页，确认自己区显示 Free 或 $0",
+   "在 2027-01-07 16:00 UTC（2027-01-08 00:00 北京/新加坡）之前点「获取」",
+   "入库后随时下载安装，不需要在窗口内游玩"
+  ],
+  "url": "https://store.epicgames.com/en-US/p/payday-3",
+  "aff_url": "",
+  "affiliate": false,
+  "source_url": "https://www.paydaythegame.com/news/payday3/2026/12/epicgiveaway/",
+  "source": "PAYDAY 官方新闻（2026-12-31：Base Game 本周在 Epic 免费，含全部昔日付费 heist、Campaign Mode、CRIME.NET、Nebula 账号不再强制）+ Starbreeze 支持页（2026-09-22：2026-08-25 起付费 heist DLC 与 Year 1 Edition/Pass 全部下架，过去与未来的 heist 都并入 Base Game，武器/服装/角色包不受影响）+ Epic 美国商店页（2027-01-01 实读：标准版 Free，划线价 $29.99）+ Epic 促销接口（窗口 2026-12-31T16:00Z 至 2027-01-07T16:00Z，discountPrice 0）",
+  "risk": "窗口按 UTC 计，本地时间要自己换算；只有基础版免费，武器包、服装包、角色包与 Crimebonds 等附加仍可能收费（部分附加已免费）；Starbreeze 说明过去的付费 heist 已全部下架并并入基础版，看到旧攻略里卖 heist DLC 的链接不必理会；Epic 可能提前结束或调整促销。",
+  "origin": "phone",
+  "last_verified": "2027-01-01",
+  "verified": true,
+  "kyc_level": "none",
+  "value_tier": "mid",
+  "utility": 0,
+  "backlogged": false,
+  "geo_restriction": [
+   "GLOBAL"
+  ],
+  "added": "2027-01-01",
+  "status": "expiring_soon",
+  "added_at": "2027-01-01T10:56:36+08:00",
+  "dedup_key": "epic-games|software|us|payday3-free"
+ },
+ {
   "id": "ubigi-cnet-free-500mb",
   "title": "[全球]CNET×Ubigi免费500MB全球eSIM+首单9折（合作码CNET_WW500MB2D_10POFF）",
   "brand": "Ubigi",

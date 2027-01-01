@@ -95,6 +95,7 @@ content:
         options:
           placeholder: 搜索或选择条目
           values:
+            - { value: "epic-payday3-free", label: "[美区]Epic限时免费PAYDAY 3：1-8 00:00 前领（北京/新加坡） · epic-payday3-free" }
             - { value: "google-cloud-tts-free-monthly", label: "Google Cloud 语音合成免费额度：WaveNet 400 万字/月、Standard… · google-cloud-tts-free-monthly" }
             - { value: "databricks-trial-400", label: "Databricks 试用：最高 $400 额度、4 周、起步免绑卡（用自己云会另计费） · databricks-trial-400" }
             - { value: "heybob-100-work-credit-14days", label: "HeyBob 新工作区：$100 用量免费用 14 天，Slack 或桌面客户端接入 · heybob-100-work-credit-14days" }
