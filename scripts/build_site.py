@@ -5873,7 +5873,7 @@ def write_deal_pages(deals: list[dict], en_map: dict, today, zh_only: list[dict]
             out = base / deal["id"] / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
             if lang == "en" and deal["id"] in _EN_HELD:
-                emit_tree(out, redirect_stub(deal_url(deal["id"], "zh"), "en", deal.get("title", "")), compact=False)
+                emit_tree(out, redirect_stub(deal_url(deal["id"], "zh"), "en", ""), compact=False)
             else:
                 emit_page(out, finalize_model(render_deal_page(
                     deal, en, lang, today, en_map, related_zh if lang == "zh" else related_en, alternatives
@@ -5928,7 +5928,7 @@ def write_redirect_stubs(live_ids: set[str], today, titles: dict[str, str] | Non
         for lang, base in (("zh", DEALS_DIR), ("en", DEALS_DIR_EN)):
             if dest in live_ids:
                 target = deal_url(dest, lang)
-                title = (titles or {}).get(dest, "")
+                title = (titles or {}).get(dest, "") if lang == "zh" else ""
             elif dest.startswith("/") and not dest.startswith("//") and ".." not in dest.split("/"):
                 path = dest.lstrip("/")
                 if lang == "en" and not path.startswith("en/"):
