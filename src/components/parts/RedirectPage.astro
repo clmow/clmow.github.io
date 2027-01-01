@@ -8,7 +8,7 @@ const p = Astro.props;
 <head>
 <meta charset="utf-8">
 <H n={p.security_meta} />
-<title>{p.target}</title>
+<title>{p.title || p.target}</title>
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href={p.target}>
 <meta http-equiv="refresh" content={`0; url=${p.target}`}>
