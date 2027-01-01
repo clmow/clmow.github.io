@@ -5873,13 +5873,14 @@ def write_deal_pages(deals: list[dict], en_map: dict, today, zh_only: list[dict]
             out = base / deal["id"] / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
             if lang == "en" and deal["id"] in _EN_HELD:
-                emit_tree(out, redirect_stub(deal_url(deal["id"], "zh"), "en"), compact=False)
+                emit_tree(out, redirect_stub(deal_url(deal["id"], "zh"), "en", deal.get("title", "")), compact=False)
             else:
                 emit_page(out, finalize_model(render_deal_page(
                     deal, en, lang, today, en_map, related_zh if lang == "zh" else related_en, alternatives
                 )))
             count += 1
-    write_redirect_stubs({d["id"] for d in deals + zh_only}, today)
+    write_redirect_stubs({d["id"] for d in deals + zh_only}, today,
+                         {d["id"]: d.get("title", "") for d in deals + zh_only})
     return count
 
 
@@ -5900,7 +5901,7 @@ def load_redirects() -> dict[str, str]:
     return {str(k): str(v) for k, v in raw.items() if not str(k).startswith("_")}
 
 
-def redirect_stub(target: str, lang: str) -> str:
+def redirect_stub(target: str, lang: str, title: str = "") -> str:
     is_en = lang == "en"
     text = "This page has moved:" if is_en else "本页已迁移至："
     return H(
@@ -5909,10 +5910,11 @@ def redirect_stub(target: str, lang: str) -> str:
         security_meta=security_meta(),
         target=target,
         text=text,
+        title=title,
     )
 
 
-def write_redirect_stubs(live_ids: set[str], today) -> int:
+def write_redirect_stubs(live_ids: set[str], today, titles: dict[str, str] | None = None) -> int:
     """按 data/redirects.json 给旧 id 写跳转占位页；去处不存在或旧 id 仍在用就停止构建。"""
     count = 0
     errors: list[str] = []
@@ -5926,6 +5928,7 @@ def write_redirect_stubs(live_ids: set[str], today) -> int:
         for lang, base in (("zh", DEALS_DIR), ("en", DEALS_DIR_EN)):
             if dest in live_ids:
                 target = deal_url(dest, lang)
+                title = (titles or {}).get(dest, "")
             elif dest.startswith("/") and not dest.startswith("//") and ".." not in dest.split("/"):
                 path = dest.lstrip("/")
                 if lang == "en" and not path.startswith("en/"):
@@ -5936,12 +5939,13 @@ def write_redirect_stubs(live_ids: set[str], today) -> int:
                         errors.append(f"{old_id}：去处 {dest} 在站内不存在")
                         break
                 target = SITE_URL + path
+                title = ""
             else:
                 errors.append(f"{old_id}：去处 {dest} 既不是现存条目 id，也不是站内路径")
                 break
             out = base / old_id / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
-            emit_tree(out, redirect_stub(target, lang), compact=False)
+            emit_tree(out, redirect_stub(target, lang, title), compact=False)
             count += 1
     if errors:
         print("data/redirects.json 有问题，已停止构建：", file=sys.stderr)
