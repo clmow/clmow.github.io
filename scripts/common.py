@@ -315,10 +315,14 @@ def _sitemap_groups(deals: list[dict], today_iso: str, zh_only: set[str] | froze
         deal_id = str(deal.get("id") or "").strip()
         if not deal_id:
             continue
+        # 2027-01-01 站长「按建议」：已过期条目不再进 sitemap。页面本身照旧 200、可搜可查档，
+        # 只是不再向 Google 提交——过期条目中英两版曾占约 648 条 URL，把抓取预算摊薄，
+        # GSC 里提交的 2,094 条有 1,147 条至今没被抓过。过期条目仍进 /archive/ 列表页（照旧）。
+        if deal.get("status") == "expired":
+            continue
         # 条目内容最后一次被核验 / 收录的日期；两者都缺就用今天
         lastmod = lastmod_of(deal, today_iso)
-        expired = deal.get("status") == "expired"
-        freq, prio = ("yearly", "0.3") if expired else ("weekly", "0.6")
+        freq, prio = "weekly", "0.6"
         if deal_id in zh_only:
             zh = deal_url(deal_id, "zh")
             groups.append([{"loc": zh, "alts": [(HREFLANG_ZH, zh), ("x-default", zh)],
@@ -369,8 +373,9 @@ def write_sitemap(deals: list[dict], today: date | None = None,
     体积最小，用来排查 Google 是否因 xhtml:link 复杂度或文件体积拒抓。
 
     maintain_deals.py（每轮巡检）与 build_site.py（每次构建）都调这里，
-    保证「数据里有多少条」与「sitemap 里有多少个详情页」永远一致；
-    已过期条目同样保留在 sitemap 里：它们是长期有效的查档页。
+    保证「数据里有多少条在架条目」与「sitemap 里有多少个详情页」永远一致。
+    已过期条目不进 sitemap（2027-01-01 起）：页面保留可开、进 /archive/ 查档，
+    但不再提交给 Google——过期页占的 URL 曾把整站抓取预算摊薄。
     """
     day = today or today_local()
     today_iso = day.isoformat()
