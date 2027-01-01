@@ -153,7 +153,6 @@ content:
             - { value: "render-free-tier", label: "[全球]Render免费档：512MB Web Service，每月750实例小时 · render-free-tier" }
             - { value: "koyeb-free-instance", label: "[全球]Koyeb免费实例：512MB/0.1vCPU（需绑卡，注册扣Pro折算） · koyeb-free-instance" }
             - { value: "hive-codes-20-free-credits", label: "[全球]Hive早期访问送$20额度：Google/GitHub登录即得，免绑卡不过期（只抵G… · hive-codes-20-free-credits" }
-            - { value: "megaseek-100m-tokens-daily", label: "[全球]MegaSeek每天1亿免费tokens：OpenAI兼容、免绑卡（DeepSeek … · megaseek-100m-tokens-daily" }
             - { value: "pc-place-free-100h-cloud-pc", label: "[全球]PC Place免费云电脑：每月100运行小时、1GB内存（免绑卡，GitHub登录） · pc-place-free-100h-cloud-pc" }
             - { value: "tencent-lighthouse-10-08-year", label: "[全球]腾讯云国际站Lighthouse年付$10.08：2核2G，仅限首购 · tencent-lighthouse-10-08-year" }
             - { value: "wiro-student-200-credits", label: "[全球]Wiro学生认证送最高$200额度：学校邮箱申请，12个月有效 · wiro-student-200-credits" }
