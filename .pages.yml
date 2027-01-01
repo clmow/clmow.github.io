@@ -95,6 +95,7 @@ content:
         options:
           placeholder: 搜索或选择条目
           values:
+            - { value: "gog-annas-quest-free", label: "[多区]GOG限免《Anna's Quest》：1月2日22:00前点 Add to libr… · gog-annas-quest-free" }
             - { value: "freetz-tz-kg-free-domain", label: "[全球]FreeTZ免费tz.kg域名：兑换码 HELLO2027 送2027积分，新后缀 l… · freetz-tz-kg-free-domain" }
             - { value: "epic-payday3-free", label: "[美区]Epic限时免费PAYDAY 3：1-8 00:00 前领（北京/新加坡） · epic-payday3-free" }
             - { value: "google-cloud-tts-free-monthly", label: "Google Cloud 语音合成免费额度：WaveNet 400 万字/月、Standard… · google-cloud-tts-free-monthly" }
@@ -145,7 +146,7 @@ content:
             - { value: "snapdeploy-free-tier", label: "[全球]SnapDeploy 30天免费试用：免绑卡，需连30天以上GitHub账号 · snapdeploy-free-tier" }
             - { value: "orkestr-starter-free", label: "[全球]orkestr免费档：€0，1个项目+300构建分钟 · orkestr-starter-free" }
             - { value: "fizz-free-trial-15d", label: "[加区]Fizz免费试用：15天3GB eSIM，免绑卡 · fizz-free-trial-15d" }
-            - { value: "devin-free-with-chatgpt-2026", label: "[全球]Devin $0领$200额度，要连ChatGPT与GitHub · devin-free-with-chatgpt-2026" }
+            - { value: "devin-free-with-chatgpt-2026", label: "Devin $0领$200 Cloud额度：要连付费ChatGPT（Go/Plus/Pro/B… · devin-free-with-chatgpt-2026" }
             - { value: "cmlink-qoder-lite-free-month", label: "[多区]CMLink新购SIM送1个月Qoder Lite（价值$10，2027-01-18前… · cmlink-qoder-lite-free-month" }
             - { value: "antdigital-dtmaas-free-credits", label: "[中国区]蚂蚁数科DTMaaS大模型平台：免费版1,000 Credits，调20+模型 · antdigital-dtmaas-free-credits" }
             - { value: "fusemobile-uk-free-trial-esim", label: "[英区]Fuse Mobile免费eSIM试用：500MB/7天、四大网络自动切换 · fusemobile-uk-free-trial-esim" }
