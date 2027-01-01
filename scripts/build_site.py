@@ -10520,7 +10520,7 @@ def write_guide_pages(deals: list[dict], en_map: dict, today) -> int:
                 continue
             out = base / slug / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
-            emit_tree(out, redirect_stub(target, lang), compact=False)
+            emit_tree(out, redirect_stub(target, lang, ""), compact=False)
     # 本次发布的指南清单：下次构建 guard_published_guides() 的基线（见 published_guide_pages）
     GUIDES_PUBLISHED.write_text(json.dumps(
         {slug: [lang for lang in ("zh", "en") if guide_in(slug, lang)]
