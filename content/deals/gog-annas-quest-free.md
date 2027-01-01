@@ -38,7 +38,7 @@ source: 'gog.com 首页与《Anna''s Quest》商品页 2027-01-01 实读：首�
 last_verified: '2027-01-01'
 verified: true
 draft: false
-title_en: '[Multi-region] GOG giveaway: Anna''s Quest free until Jan 2, 22:00 Beijing time (DRM-free)'
+title_en: 'GOG: Anna''s Quest free until Jan 2, 22:00 Beijing'
 value_en: Free to claim ($0)
 highlight_en: 'GOG is giving away Anna''s Quest: press Add to library on the GOG homepage and the game lands in your library, until 2027-01-02 22:00 Beijing time (14:00 UTC). It is DRM-free and officially supported on Windows, macOS and Linux, with no activation or online check to play. Pressing that button also means you agree to receive marketing emails from GOG and its partners. What the claim button looks like depends on your region.'
 regions_en: '[Multi-region] All you need is a GOG account. Whether the giveaway is open where you are, and how the button is worded, depends on the page you see.'
