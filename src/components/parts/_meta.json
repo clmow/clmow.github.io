@@ -2760,7 +2760,8 @@
    "lang": "attr_raw",
    "security_meta": "html",
    "target": "text",
-   "text": "html"
+   "text": "html",
+   "title": "text"
   }
  },
  "RegionValueRgCode": {
