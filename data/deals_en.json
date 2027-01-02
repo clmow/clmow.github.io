@@ -1736,7 +1736,7 @@
  },
  "eskimo-free-esim": {
   "title": "[Global] Eskimo free eSIM: 500MB of global data for new users (111+ countries, no expiry)",
-  "highlight": "Register a new account in the app for 500MB of free global data covering 111+ countries and regions, with no expiry and no credit card",
+  "highlight": "Register a new account in the app for 500MB of free global data covering 111+ countries and regions, with no expiry and no credit card; the referral reward is stated as 250MB on one official page and 500MB on another, see below",
   "regions": "[Global] 111+ countries including Japan, China, the US, Italy and Thailand; new users only",
   "value": "500MB (about $4)",
   "content": "A free trial from travel eSIM brand Eskimo (Singapore's Datapro): new users register in the app and get 500MB of global data across 111+ countries, with no code and no card. The page says one install covers many countries and the data never expires, suiting maps, rides and messages on arrival; the data stops once the allowance is used and Eskimo does not auto-charge. See the separate entry for the referral code that adds another 500MB.",
@@ -1748,8 +1748,8 @@
    "Install directly on an eSIM-capable phone, or ask support for the QR code to write to a blank card on a mainland-China handset",
    "On arrival set mobile data to that eSIM and turn on data roaming"
   ],
-  "risk": "500MB is only enough for emergencies (a few hours of maps and messages) with no calls; the official page no longer lists the FREE250MB code, so check the amount shown in the app (500MB confirmed on a live claim, 22 Dec 2026); mainland-China phones need an extra blank eUICC card, and a failed write has to be redone.",
-  "source": "Eskimo official free eSIM page (eskimo.travel/en/free-esim, rechecked 2026-12-22: 500MB / 111+ countries / no expiry / no card; a live claim the same day confirmed 500MB)"
+  "risk": "500MB is only enough for emergencies (a few hours of maps and messages) with no calls; the official page no longer lists the FREE250MB code, so check the amount shown in the app (500MB confirmed on a live claim, 22 Dec 2026); mainland-China phones need an extra blank eUICC card, and a failed write has to be redone. Two official pages disagree (rechecked 2027-01-02) the free-trial page's FAQ says an invited friend receives 250MB (https://www.eskimo.travel/en/free-esim), while the official update post of 15 July 2026 says inviter and friend each get 500MB (https://www.eskimo.travel/en/blog/esim-data-plans-no-expiry-cashback-update). The app's invite page is what actually credits the reward.",
+  "source": "Eskimo official free eSIM page (https://www.eskimo.travel/en/free-esim, rechecked 2027-01-02: 500MB / 111+ countries / no expiry / no card; its FAQ says an invited friend gets 250MB) plus the official update post https://www.eskimo.travel/en/blog/esim-data-plans-no-expiry-cashback-update (15 July 2026: 500MB for both sides) and the signup promo post https://www.eskimo.travel/en/blog/eskimo-esim-signup-promo-get-free-500mb-global-data (code FREE500MB); a live claim on 22 Dec 2026 confirmed 500MB"
  },
  "gohub-free-trial-esim": {
   "title": "[12 Asian countries] GoHub free trial eSIM: 300MB / 1 day",
@@ -1843,8 +1843,8 @@
    "Check the Data page for the 250MB and add the official 250MB new-user allowance",
    "Install the eSIM and turn on data roaming on arrival"
   ],
-  "risk": "The 250MB is a referral reward, not a long-term plan; the 15GB cap and validity aren't stated on the official page and are to be confirmed; entering a stranger's code gives them the reward, so use a friend's if that matters.",
-  "source": "Eskimo official invite page and home page (the home page says new users get 250MB free in 111+ countries with no expiry); the referral mechanic as shared by Arabic X accounts @TawfeerStation and @KSAoffers0 (2026-10-22); third-party referral sites giverefer and getquids list 250MB each with a 15GB cap"
+  "risk": "The 250MB is a referral reward, not a long-term plan; the 15GB cap and validity aren't stated on the official page and are to be confirmed; entering a stranger's code gives them the reward, so use a friend's if that matters. The two official pages disagree (rechecked 2027-01-02) the free-trial FAQ says an invited friend gets 250MB (https://www.eskimo.travel/en/free-esim), while the official update post of 15 July 2026 says both sides get 500MB (https://www.eskimo.travel/en/blog/esim-data-plans-no-expiry-cashback-update); the app's invite page is what actually credits it.",
+  "source": "Rechecked 2027-01-02 on both official pages - https://www.eskimo.travel/en/free-esim (free-trial page, 500MB / 111+ countries in the body, FAQ says an invited friend gets 250MB) and https://www.eskimo.travel/en/blog/esim-data-plans-no-expiry-cashback-update (15 July 2026, 500MB for both sides); Eskimo official invite page and home page (the home page says new users get 250MB free in 111+ countries with no expiry); the referral mechanic as shared by Arabic X accounts @TawfeerStation and @KSAoffers0 (2026-10-22); third-party referral sites giverefer and getquids list 250MB each with a 15GB cap"
  },
  "roamless-free-trial-500mb": {
   "title": "[Global] Roamless: 500MB free for new users ($1.25 of credit / valid 30 days / 200+ destinations)",
