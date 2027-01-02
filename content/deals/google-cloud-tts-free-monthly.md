@@ -38,10 +38,10 @@ conditions_en: 'A billing account with a card is required; the free allowance is
 risk_en: 'Overage bills automatically with no hard cap; the free allowance is per billing account per month and does not stack per project, per the official billing page; Chirp 3: HD gets only 1 million characters a month, less than WaveNet; terms can change, so check again before publishing'
 body_en: 'Google Cloud TTS gives 0-4 million characters a month free for WaveNet and Standard voices, and 0-1 million for Chirp 3: HD and Neural2. A billing account with a card is required and overage is billed automatically.'
 steps_en:
-- '开通 Google Cloud 项目并绑定结算账户'
-- '启用 Text-to-Speech API'
-- '用 API key 或服务账号调用'
-- '在结算报表里盯字符用量'
+- Create a Google Cloud project and attach a billing account
+- Enable the Text-to-Speech API
+- Call it with an API key or a service account
+- Watch character use in the billing report
 source_en: 'https://cloud.google.com/text-to-speech/pricing; https://cloud.google.com/free/docs/free-cloud-features'
 ---
 官方定价表原文：WaveNet voices "0 to 4 million characters"、Standard voices "0 to 4 million characters"、Chirp 3: HD voices "0 to 1 million characters"、Neural2 "0 to 1 million characters"，超出后按每字符计费（如 Standard US$4/百万字符）。绑卡是硬性要求：Google Cloud 免费层文档写 "During signup, you must provide a credit card or other payment method that is valid for the period of the Free Trial"。注意：候选里写的"1M WaveNet / 4M Standard"是错的，WaveNet 和 Standard 都是 400 万字/月。

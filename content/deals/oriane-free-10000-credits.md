@@ -38,10 +38,10 @@ conditions_en: 'The free tier caps at 50 people; 10,000 credits a month that do 
 risk_en: 'Credits do not carry over, so unused ones are wasted; what it searches is social video and archives, not a general LLM; beyond the free tier you buy Plus or Pro by card or Apple Pay; the vendor publishes no data-retention policy, so judge sensitive queries yourself'
 body_en: 'Oriane''s Free plan is $0 forever with 10,000 monthly credits and no card required, covering social video and profile search through the API and MCP. Unused credits do not roll over.'
 steps_en:
-- '在 oriane.xyz 注册，选 Free'
-- '在 dashboard 拿 API key 或接 MCP'
-- '按 credits 消耗做检索'
-- '每月刷新，不结转'
+- Sign up at oriane.xyz and choose Free
+- Take an API key in the dashboard, or connect over MCP
+- Run retrieval, spending credits as you go
+- The allowance refreshes monthly and does not roll over
 source_en: 'https://oriane.xyz/pricing'
 ---
 官方定价页原文：Free 档 "$0 Free forever 10,000 monthly credits"、"No card required"，FAQ 写 "The Free plan is free forever, with no card required. It includes 10,000 monthly credits, searching and filtering, CSV exports, API access and MCP access." 免费档最多 50 人，未用额度不结转（"Unused credits do not roll over"）。定位是社交视频/档案检索，不是生成式推理。

@@ -38,10 +38,10 @@ conditions_en: 'The allowance is one-time and does not reset monthly; speech tra
 risk_en: 'It never resets, so test scripts have to count characters; the official page does not say whether a card is required, so do not promise it; it covers the translation API only, not DeepL Write or speech; sharing one key across people eats the same million characters'
 body_en: 'DeepL''s API Developer plan allows free API translation up to a total of 1,000,000 characters. The limit does not reset; you upgrade to API Growth to continue. Speech-to-text is not included.'
 steps_en:
-- '在 DeepL 官网进 API 专区，注册 API 账号'
-- '在账号里拿 API key'
-- '按文档调用 REST API'
-- '100 万字符用完后升级 Growth 才能继续'
+- Go to the DeepL site, open the API section and register an API account
+- Take the API key from the account
+- Call the REST API as the docs describe
+- Once the million characters are gone you need Growth to keep going
 source_en: 'https://support.deepl.com/hc/en-us/articles/360021200939-DeepL-API-plans; https://www.deepl.com/en/pro-api'
 ---
 官方支持页原文："The DeepL API Developer plan allows developers to try out DeepL's API for free, with a total translation limit of 1,000,000 characters. Once this limit has been reached, it will not reset and you will need to upgrade to the DeepL API Growth plan." 同一页写明 Developer 计划不含语音转写，也写明旧的 DeepL API Free（50 万字符/月）"can no longer be purchased"。API 计划与网页版/桌面版 Pro 是两套，注册 API 需要单独建 API 账号。

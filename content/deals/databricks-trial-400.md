@@ -38,10 +38,10 @@ conditions_en: 'A four-week trial; no card to start, but you need a card or Mark
 risk_en: 'Running it on your own AWS, Azure or GCP adds a separate cloud bill; without a card the trial simply stops at the end; third-party Marketplace resources may bill separately; the claim that personal email addresses get a smaller allowance is not on the official page, so do not write it'
 body_en: 'Databricks'' trial gives up to $400 in free usage over four weeks with no credit card to start. Using your own AWS/Azure/GCP account incurs separate cloud charges; personal-email signups land in the separate forever-free Free Edition.'
 steps_en:
-- '在 databricks.com 点 Try Databricks，注册试用'
-- '选云与区域（用 Databricks 托管还是自己的云）'
-- '建 workspace，跑 notebook / SQL'
-- '4 周内用完 $400 额度'
+- Open databricks.com and choose Try Databricks to register for the trial
+- Choose the cloud and region, either Databricks-managed or your own cloud
+- Create a workspace and run notebooks or SQL
+- Spend the $400 within the four weeks
 source_en: 'https://www.databricks.com/try-databricks; https://www.databricks.com/product/pricing'
 ---
 官方试用页原文："Start your Databricks trial with up to $400 in free usage"、"No credit card or payment required"，对照表里 Trial 写 "Full Databricks platform access to four (4) weeks"。同一页也写明："if you use your own cloud provider (AWS, Azure or GCP), you may incur charges for underlying" 云资源。个人邮箱注册对应的是另一栏 Free Edition（"Forever free with daily limits on usage"，不需要云账号），不是"试用额度打折"。

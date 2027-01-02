@@ -38,10 +38,10 @@ conditions_en: 'The free plan gives 300 credits a month; there is no overage bil
 risk_en: 'One project hitting the cap pauses every project on the account; a pause is not deletion, but nothing resumes until the next cycle or an upgrade; deploy previews, bandwidth and functions all draw on the same credits; the official page does not say a card is optional'
 body_en: 'Netlify''s Free plan is $0 forever with 300 usage credits a month covering deploys, compute, forms, bandwidth and requests. AI Gateway and Agent Runners are included on every plan; hitting the limit pauses projects until the next cycle.'
 steps_en:
-- '注册 Netlify，选 Free 档'
-- '把站点或函数部署上去'
-- '在 dashboard 看 credits 消耗'
-- '接近上限会收到 50%/75%/100% 的邮件与应用内提醒'
+- Sign up to Netlify and stay on the Free plan
+- Deploy a site or a function
+- Watch credit use in the dashboard
+- Email and in-app notices arrive at 50%, 75% and 100% of the cap
 source_en: 'https://www.netlify.com/pricing/'
 ---
 官方定价页：Free 档 "$0 / forever"，每月 300 credit limit，覆盖 production deploys、compute、form submissions、bandwidth、web requests；Personal 是 $9/月 1,000 credits，Pro 从 3,000 credits 起。AI Gateway 和 Agent Runners 在四个档位都标为 Included。FAQ 原文：项目到达月度使用上限后 "it enters a paused state until the start of the next billing cycle"，并且 "if one project exceeds its limits, all projects on your account will be paused"，升级后可以立刻恢复。官方页没有写是否需要绑卡，所以不要写"免绑卡"。

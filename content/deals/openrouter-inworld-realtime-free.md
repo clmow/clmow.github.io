@@ -38,10 +38,10 @@ conditions_en: 'Use the free variant, whose model name carries (free); 50 reques
 risk_en: 'It is an alpha, so models and endpoints can change without notice; the 50-a-day limit is per account, not per model; the free variant is tightly rate limited, so build retries into realtime voice; do not write that it is free until 2026-12-31, because the official page carries no such date'
 body_en: 'Inworld''s realtime speech models on OpenRouter have free variants priced at $0: Realtime STT-1.5, TTS-2 and TTS-2 Flash. Accounts without purchased credits are limited to 50 free-model requests per day.'
 steps_en:
-- '注册 OpenRouter，拿 API key'
-- '在模型列表里选带 (free) 后缀的 Inworld 实时语音模型'
-- '按 OpenAI 兼容格式调用'
-- '注意每天 50 次的免费模型限额'
+- Sign up to OpenRouter and take an API key
+- Pick the Inworld realtime voice model whose name carries the (free) suffix
+- Call it in the OpenAI-compatible format
+- Mind the 50-requests-a-day limit on free models
 source_en: 'https://openrouter.ai/inworld; https://openrouter.ai/docs/faq'
 ---
 OpenRouter 的 Inworld 模型页把 Inworld: Realtime STT-1.5 (free)、Realtime TTS-2 (free)、Realtime TTS-2 Flash (free) 标为 Free variant，价格 $0（付费变体分别是 $0.10/小时、$15/百万字符等）。官方 FAQ 原文："For free models, rate limits are determined by the credits that you have purchased. If you have purchased at least 10 credits, your free model rate limit will be 1000 requests per day. Otherwise, you will be rate limited to 50 free model API requests per day." 页面顶部标着 Alpha。

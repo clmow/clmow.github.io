@@ -33,7 +33,7 @@ conditions_en: 'This second-hand box has been sold and the original post is mark
 risk_en: '[Archived] Rechecked 2026-12-31: NodeSeek listing marked sold (already sold); Sold, so do not pay anyone against this post; watch out for anyone impersonating the seller to collect payment. The original post stated neither the data centre nor the expiry, so the remaining value could not be judged; replies widely considered the price poor value; cheap annual boxes are oversold, their routes to China are ordinary, and a used box may carry an abusive history.'
 body_en: 'This second-hand box has been sold: the original post is marked as sold, so do not message to buy it or send any payment. The NodeSeek trading post offered RackNerd''s Black Friday 5-core/6GB plan at its original $89.46 for two years (about $44.73 a year), asking interested buyers to message privately; replies mostly pushed back on price and asked about location and routing, and the seller admitted it had sat unused. This year''s official 6GB plan was 6GB/85GB/15TB at $74.98 a year, so $44.73 a year was genuinely cheaper, but the seller gave no datacentre, expiry date or fixed transfer price.'
 steps_en:
-- 'This box has been sold and the post is marked 【已出】; do not message to buy it or send any payment'
+- This box has been sold and the post is marked as sold; do not message to buy it or send any payment
 source_en: 'NodeSeek trade thread checked 29 December 2026: marked as sold; original transfer details from the earlier recheck of the thread on 21 November 2026'
 ---
 该二手已售：原帖已标【已出】，不要再私聊购买或付款。NodeSeek交易版原出RackNerd黑五款5核/6GB，按原价两年付$89.46（年化$44.73）转，正文写「有意向的私」，跟帖多为劝退压价（「很贵啊」「传家吧」「7折」），也有人问机房与线路，楼主回「买来就吃灰」。今年官网6GB档是6GB/85GB/15TB $74.98/年，折$44.73/年确实更低，但卖家没写机房、到期日与明盘转让价。

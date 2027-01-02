@@ -38,10 +38,10 @@ conditions_en: 'A personal GitHub account (team and organization accounts are ou
 risk_en: 'The allowance resets each month, so it cannot be saved up; past the allowance you must switch on paid usage by hand or you get no reviews that month; the official page does not say whether a card is required; public and private repositories have different rate limits'
 body_en: 'CodeRabbit''s Individual Developer plan gives one developer on a personal GitHub account 50 Carrot credits ($50) each month; 1 Carrot = $1 and unused credit expires at renewal.'
 steps_en:
-- '用个人 GitHub 账号在 coderabbit.ai 登录并安装 App'
-- '选至少一个仓库开启评审'
-- '发 PR，机器人按 Carrots 扣额度'
-- '额度用完当月停，续期后重新给 50 Carrots'
+- Sign in to coderabbit.ai with a personal GitHub account and install the app
+- Pick at least one repository to review
+- Open a pull request and the bot draws on your Carrot allowance
+- When the allowance runs out reviews stop until the next cycle brings another 50 Carrots
 source_en: 'https://www.coderabbit.ai/pricing'
 ---
 官方定价页原文："Individual developers get 50 free credits ($50) every month"。这块额度是给个人 GitHub 账号上的一个开发者用的单一月度余额，Essentials 计划每次评审 1 Carrot、Advanced 每次 3 Carrots；公共仓库的评审走单独的限流规则。额度不够时可以开启付费按量（只付额度没覆盖的部分）。官方页没有写是否需要绑卡，所以不要写"免绑卡"。
