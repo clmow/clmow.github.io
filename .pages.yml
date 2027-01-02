@@ -118,7 +118,7 @@ content:
             - { value: "tinyfish-hobby-free", label: "[全球]TinyFish Hobby 免费档：搜索 500 次/小时、抓取 1000 URL/天 · tinyfish-hobby-free" }
             - { value: "oneshot-pancake-episode-free", label: "[全球]Steam 永久免费：OneShot 番外篇 The Pancake Episode · oneshot-pancake-episode-free" }
             - { value: "claude-holiday-2026-2x-usage", label: "[全球]Claude 节日用量翻倍：Pro/Max/Ultra/Team 到 2027-01-… · claude-holiday-2026-2x-usage" }
-            - { value: "steam-holiday-express-free", label: "[全球]Steam 限免：Train Simulator 圣诞列车 Holiday Expre… · steam-holiday-express-free" }
+            - { value: "steam-holiday-express-free", label: "[全球]Steam限免（原价 $6.99）：Train Simulator 圣诞列车 Holi… · steam-holiday-express-free" }
             - { value: "steam-tsw7-metrolink-holiday-pack-free", label: "[全球]Steam 限免：TSW7 Metrolink 圣诞列车包（原价 $5.99，01-0… · steam-tsw7-metrolink-holiday-pack-free" }
             - { value: "phoneproud-free-trial-esim-100mb", label: "[全球]Phone Proud 免费试用 eSIM：100MB/7 天 · phoneproud-free-trial-esim-100mb" }
             - { value: "ghostrack-25-github-trial", label: "[全球]GhostRack试用：$25额度（GitHub满90天） · ghostrack-25-github-trial" }
