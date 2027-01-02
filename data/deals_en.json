@@ -16301,5 +16301,37 @@
    "Do it before 2027-01-02 22:00 Beijing time, after which the button turns back into a purchase"
   ],
   "source": "Read on 2027-01-01 on the gog.com homepage and the Anna's Quest product page: the homepage Giveaway block says Giveaway: Claim Anna's Quest and don't miss the best GOG offers, followed by By clicking the Add to library button, I agree to receive marketing communications from GOG on my email address and through GOG services and GOG's Trusted Partners' services, to get Anna's Quest, with an Add to library button. The product page shows Now on giveaway, Offer ends in 1d 05h 22m 26s, DRM FREE. No activation or online connection required to play, and Anna's Quest is officially supported on Windows, Linux, macOS."
+ },
+ "courier-of-the-dead-free": {
+  "title": "Courier of the Dead is free on Epic until 4 January 2027 (07:00 SGT)",
+  "highlight": "The Epic store price block reads \"Free, was $6.99, -100%. Sale ends 1/4/2027 at 7:00 AM GMT+8\": a first-person psychological horror game, kept for good once you finish the $0 checkout, no card needed",
+  "value": "Full game ($6.99 normally, limited-time 100% off)",
+  "conditions": "An Epic account; the price block reads \"Free, was $6.99, -100%. Sale ends 1/4/2027 at 7:00 AM GMT+8\", the button reads Get, and a $0 checkout keeps the game for good with no card; claiming free games usually requires two-factor authentication on the account.",
+  "regions": "[Global] The store page gives the deadline as 07:00 GMT+8 on 4 January 2027, and Epic's promotions feed read the same window as 2026-12-15T23:00Z to 2027-01-03T23:00Z; whether you can claim it depends on your region's store page",
+  "risk": "The deadline follows the store page's GMT+8 wording, \"Sale ends 1/4/2027 at 7:00 AM GMT+8\", which is also 07:00 Beijing time on 4 January; you have to finish the $0 Get checkout, adding it to the cart does not count; Epic can end or change the promotion early.",
+  "content": "Courier of the Dead is free on Epic from 15 December 2026 until 07:00 GMT+8 on 4 January 2027, which the store page writes as \"Sale ends 1/4/2027 at 7:00 AM GMT+8\". It is a slow-burn first-person horror game: you play the courier delivering letters meant for the dead, reading clues out of the letters to find where each recipient lies, while cursed entities roam the village after sunset and grow more aggressive the longer you stay outside. Yela Studios develops and publishes it, it came out on 23 October 2026, it runs on Windows, and it is rated ESRB Teen for violence. Press Get and complete the $0 checkout and the game stays in your library; no card and no subscription are involved.",
+  "steps": [
+   "Sign in to an Epic account, in the browser or the launcher",
+   "Open the Courier of the Dead store page and check that the price block reads Free",
+   "Press Get and complete the $0 checkout, which adds the game to your library (not a trial, not a cart add)",
+   "Finish before 07:00 GMT+8 on 4 January 2027; you can download it any time afterwards"
+  ],
+  "source": "Epic store page read 3 January 2027 04:36 SGT (price block \"Free, was $6.99, -100%. Sale ends 1/4/2027 at 7:00 AM GMT+8\", Get button, Base Game, developer and publisher Yela Studios, released 23 October 2026, Windows, ESRB Teen) + Epic promotions feed read at the same moment (window 2026-12-15T23:00Z to 2027-01-03T23:00Z, discountPercentage 0, original price 699)"
+ },
+ "two-skateboards-driving-simulator-free": {
+  "title": "Two Skateboards Driving Simulator is free on Epic until 11 January 2027",
+  "highlight": "The Epic store price block reads \"Free, was $1.99, -100%. Sale ends 1/11/2027 at 7:00 AM GMT+8\": a two-player skateboard simulator built around staying in sync, kept for good once you finish the $0 checkout",
+  "value": "Full game ($1.99 normally, limited-time 100% off)",
+  "conditions": "An Epic account; the price block reads \"Free, was $1.99, -100%. Sale ends 1/11/2027 at 7:00 AM GMT+8\", the button reads Get, and a $0 checkout keeps the game for good with no card; claiming free games usually requires two-factor authentication on the account.",
+  "regions": "[Global] The store page gives the deadline as 07:00 GMT+8 on 11 January 2027, and Epic's promotions feed read the same window as 2026-12-27T23:00Z to 2027-01-10T23:00Z; whether you can claim it depends on your region's store page",
+  "risk": "The deadline follows the store page's GMT+8 wording, \"Sale ends 1/11/2027 at 7:00 AM GMT+8\", which is also 07:00 Beijing time on 11 January; you have to finish the $0 Get checkout, adding it to the cart does not count; at $1.99 normally it is a small title, so do not expect a full-price game; Epic can end or change the promotion early.",
+  "content": "Two Skateboards Driving Simulator is free on Epic from 27 December 2026 until 07:00 GMT+8 on 11 January 2027, which the store page writes as \"Sale ends 1/11/2027 at 7:00 AM GMT+8\". It is a small skateboard simulator built around teamwork: two players, one board each, working through levels together where one mistake takes both of them down, with a skate shop for boards, wheels and accessories along the way. Atomic Fabrik develops and publishes it, it first came out on 8 December 2022, it runs on Windows with controller support, and it is rated ESRB Everyone. Press Get and complete the $0 checkout and the game stays in your library; no card and no subscription are involved.",
+  "steps": [
+   "Sign in to an Epic account, in the browser or the launcher",
+   "Open the Two Skateboards Driving Simulator store page and check that the price block reads Free",
+   "Press Get and complete the $0 checkout, which adds the game to your library (not a trial, not a cart add)",
+   "Finish before 07:00 GMT+8 on 11 January 2027; you can download it any time afterwards"
+  ],
+  "source": "Epic store page read 3 January 2027 04:36 SGT (price block \"Free, was $1.99, -100%. Sale ends 1/11/2027 at 7:00 AM GMT+8\", Get button, Base Game, developer and publisher Atomic Fabrik, released 8 December 2022, Windows, controller support, ESRB Everyone) + Epic promotions feed read at the same moment (window 2026-12-27T23:00Z to 2027-01-10T23:00Z, discountPercentage 0, original price 199)"
  }
 }
