@@ -1186,7 +1186,7 @@
   "source": "Database Mart Cyber Monday page read 2026-12-01 (countdown endTime 2026-12-05 23:59; Lite Linux VPS $0.99/mo on 36-month billing; Lite dedicated $19.60/mo; E5-2670 $39.50/mo; P1000 GPU $33.30/mo; stale 'Cyber Monday 2025--Ended' header) plus the Black Friday page read 2026-11-24"
  },
  "airalo-first-order": {
-  "title": "[Global] Airalo new-customer code DECEMBER15: 15% off the first eSIM, up to $100 (valid to 1 Jan 2027)",
+  "title": "[Global] Airalo 15% off the first eSIM: old code expired",
   "highlight": "Airalo's official partner code for new customers, DECEMBER15, takes 15% off the first eSIM up to $100, with terms running to 1 January 2027 or until redemptions run out; the separate BLACK25 Unlimited deal is covered in its own entry",
   "regions": "[Global] Any country Airalo sells; new accounts only, one code per order",
   "value": "15% off (capped at $100)",
@@ -8690,11 +8690,11 @@
   "cn_usable": false
  },
  "claude-duet-promo-credit": {
-  "title": "[US] Claude Duet promotional credit: $500 a week up to $3,000 (Nov 23 – Jan 8, eligibility list already closed)",
-  "highlight": "Accounts that already had both Claude Duet and a paid US plan before Nov 23 get the credit added in stages: $500 a week, up to $3,000 in total, with nothing to claim and unused weekly credit reset to zero",
+  "title": "[US] Claude Duet promotional credit: $500 a week up to $3,500 (Nov 23 – Jan 8, eligibility list already closed)",
+  "highlight": "Accounts that already had both Claude Duet and a paid US plan before Nov 23 get the credit added in stages: $500 a week, up to $3,500 in total, with nothing to claim and unused weekly credit reset to zero",
   "regions": "[US] Personal Pro, Max and Ultra plans billed in the US or a US territory plus Team; Enterprise and government or public-sector Team excluded",
-  "value": "$3,000",
-  "content": "From Nov 23 to Dec 31, 2026 at 11:59 PM PT, Anthropic adds promotional credit to some Claude Duet accounts: $500 a week, capped at $3,000, following each account's weekly reset. The credit shows up as Claude Duet credit under Settings > Usage on the web, with nothing to apply for or buy. It is spent inside Claude Duet at standard API rates before your plan limits, but it does not reset those limits and does not cover Cowork sessions, Claude Code sessions started by Duet, fast mode, Claude Fable, or long-context work that needs usage credits. Unused weekly credit expires at each reset; the final week's credit lasts until Dec 31.",
+  "value": "$3,500",
+  "content": "From Nov 23, 2026 to Jan 8, 2027 at 11:59 PM PT, Anthropic adds promotional credit to some Claude Duet accounts: $500 a week, capped at $3,500, following each account's weekly reset. The credit shows up as Claude Duet credit under Settings > Usage on the web, with nothing to apply for or buy. It is spent inside Claude Duet at standard API rates before your plan limits, but it does not reset those limits and does not cover Cowork sessions, Claude Code sessions started by Duet, fast mode, Claude Fable, or long-context work that needs usage credits. Unused weekly credit expires at each reset; the final week's credit lasts until Jan 8.",
   "conditions": "The eligibility list closed at 00:00 PT on Nov 23, 2026: it covers accounts that already had Claude Duet and a paid US plan (personal Pro/Max/Ultra billed in the US or a US territory with no plan billed elsewhere; Team uses its billing country on file) and had actually used Duet. New subscriptions, new Team seats and turning Duet on later do not qualify. One credit per person, and accounts that fit both a personal plan and Team get it on the personal plan.",
   "steps": [
    "Open Settings > Usage on the Claude web app and look for Claude Duet credit",
@@ -15650,9 +15650,9 @@
   "source": "Added by the site editor, 2026-12-24"
  },
  "sybil-free-inference-until-2027": {
-  "title": "Sybil: all open-model inference free until 2027-01-01",
-  "highlight": "The pricing page states that usage is free until January 1, 2027 at 9:00 AM Pacific Time and that there is no free plan afterwards; the catalog holds over a hundred open-weight models, most of them checkpointed so the first request wakes them",
-  "value": "Every open model free to call until 2027-01-01 09:00 PT",
+  "title": "Sybil: free period ended, prepaid credits from $10",
+  "highlight": "The pricing page now says there is no free plan and that plans are not on sale right now; the catalog holds over a hundred open-weight models, most of them checkpointed so the first request wakes them",
+  "value": "Free period ended 2027-01-02 01:00 Beijing time",
   "conditions": "The promotion runs until 2027-01-01 09:00 Pacific, with every model free in chat and from the API while requests still show on the Usage page without being charged; after that a plan or credits are required and the terms say there is no free plan; paid plans start at Starter $20 a month with $60 of usage and Pro $100 a month with $400; models are marked Live, Checkpointed (asleep, woken by the first request), On demand (first request may take minutes) or Coming soon; the API is OpenAI-compatible at api.hub.sybil.com/v1 with model ids from GET /v1/models; whether signup needs a card is unverified, since the docs only say to sign up with email or Google and the signup page would not load.",
   "regions": "[Global] sybil.com, sign up with email or Google; operated by Manifold Labs, Inc. of the United States",
   "risk": "This is a limited promotion rather than a free tier: after 2027-01-01 09:00 Pacific you must pay, and the terms say there is no free plan; the Billing docs state that requests which are not paid for may be stored while the free promotion runs, so keep private data, company code and customer material out; whether signup needs a card is unverified, so do not assume no card is needed; most catalog models are checkpointed and wake on the first request, and on-demand models may take minutes; the counterparty is Manifold Labs, Inc., and the terms do not name a state.",
