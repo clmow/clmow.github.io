@@ -31,11 +31,11 @@ last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: 'OpenRouter Inworld realtime free endpoints: STT-1.5, TTS-2, TTS-2 Flash at $0, 50 requests/day'
-value_en: '$0 端点，每天 50 次'
+value_en: 'Endpoints at $0, 50 requests a day'
 highlight_en: 'Inworld''s realtime speech models on OpenRouter have free variants priced at $0: Realtime STT-1.5, TTS-2 and TTS-2 Flash. Accounts without purchased credits are limited to 50 free-model requests per day.'
-regions_en: '全球（OpenRouter 账号）'
-conditions_en: '用 free 变体（模型名带 (free)）；账号没买过额度时每天 50 次；买满 10 credits 变 1,000 次/天；属于公开 alpha'
-risk_en: 'alpha 阶段，模型或接口可能随时调整；每天 50 次是账号级限额，不是每模型 50 次；免费变体限流严，实时语音要留重试；别在条目里写"免费到 2026-12-31"，官方页没有这个日期'
+regions_en: 'Global, with an OpenRouter account'
+conditions_en: 'Use the free variant, whose model name carries (free); 50 requests a day while the account has bought no credits; 10 credits bought lifts it to 1,000 a day; it is a public alpha'
+risk_en: 'It is an alpha, so models and endpoints can change without notice; the 50-a-day limit is per account, not per model; the free variant is tightly rate limited, so build retries into realtime voice; do not write that it is free until 2026-12-31, because the official page carries no such date'
 body_en: 'Inworld''s realtime speech models on OpenRouter have free variants priced at $0: Realtime STT-1.5, TTS-2 and TTS-2 Flash. Accounts without purchased credits are limited to 50 free-model requests per day.'
 steps_en:
 - '注册 OpenRouter，拿 API key'

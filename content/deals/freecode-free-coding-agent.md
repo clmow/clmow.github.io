@@ -31,11 +31,11 @@ last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: 'freecode: free AI coding agent, no API key or card (sessions may be licensed, opt-out available)'
-value_en: '每日免费额度（额度未公布）'
+value_en: 'A free daily allowance (size not published)'
 highlight_en: 'freecode is a free AI coding agent with no API key, subscription or credit card. A personal daily allowance resets 24 hours after your first request; the terms let it license eligible coding sessions to approved partners for AI training, with an opt-out.'
-regions_en: '全球（运营方 Freecode Inc）'
-conditions_en: '年满 18 岁（条款要求，且需满足所在地更高年龄门槛）；账号为个人使用，每日额度按账号算'
-risk_en: '条款允许把 eligible coding sessions/项目基线/改动/使用数据授权给合作方做 AI 训练；条款写明在需要单独同意的场景下贡献默认关闭，且可随时 opt out；额度大小不公布，重度使用会不够；界面里有赞助卡片（这是它免费的原因）；不要把公司代码或客户数据放进去'
+regions_en: 'Global (run by Freecode Inc)'
+conditions_en: '18 or older, as the terms require, and any higher age limit where you live applies; the account is for personal use and the daily allowance is per account'
+risk_en: 'The terms let the operator license eligible coding sessions, project baselines, changes and usage data to partners for AI training; they also say contribution is off by default where separate consent is needed and that you can opt out at any time; the allowance size is unpublished and heavy use will outrun it; sponsored cards appear in the interface, which is why it is free; do not put company code or customer data in it'
 body_en: 'freecode is a free AI coding agent with no API key, subscription or credit card. A personal daily allowance resets 24 hours after your first request; the terms let it license eligible coding sessions to approved partners for AI training, with an opt-out.'
 steps_en:
 - '打开 freecode.sh，注册并登录（不需要 API key）'

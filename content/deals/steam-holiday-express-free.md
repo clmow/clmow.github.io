@@ -1,5 +1,5 @@
 ---
-title: '[全球]Steam 限免：Train Simulator 圣诞列车 Holiday Express（原价 $6.99，01-05 02:00 止）'
+title: '[全球]Steam限免（原价 $6.99）：Train Simulator 圣诞列车 Holiday Express'
 url: steam-holiday-express-free
 category: software
 link: https://store.steampowered.com/app/222621/

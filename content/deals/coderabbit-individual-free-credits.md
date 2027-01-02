@@ -31,11 +31,11 @@ last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: 'CodeRabbit Individual Developer: 50 Carrot credits ($50) free every month'
-value_en: '每月 $50 评审额度（50 Carrot）'
+value_en: '$50 of review credit a month (50 Carrot)'
 highlight_en: 'CodeRabbit''s Individual Developer plan gives one developer on a personal GitHub account 50 Carrot credits ($50) each month; 1 Carrot = $1 and unused credit expires at renewal.'
-regions_en: '全球'
-conditions_en: '个人 GitHub 账号（团队/组织账号不在这个额度内）；至少连接一个仓库；未用额度不结转'
-risk_en: '续期清零，攒不下来；超额度要手动开付费按量，否则当月没评审；官方页未写明是否免绑卡；公共仓库与私有仓库的限流规则不同'
+regions_en: 'Global'
+conditions_en: 'A personal GitHub account (team and organization accounts are outside this allowance); at least one repository connected; unused credit does not roll over'
+risk_en: 'The allowance resets each month, so it cannot be saved up; past the allowance you must switch on paid usage by hand or you get no reviews that month; the official page does not say whether a card is required; public and private repositories have different rate limits'
 body_en: 'CodeRabbit''s Individual Developer plan gives one developer on a personal GitHub account 50 Carrot credits ($50) each month; 1 Carrot = $1 and unused credit expires at renewal.'
 steps_en:
 - '用个人 GitHub 账号在 coderabbit.ai 登录并安装 App'

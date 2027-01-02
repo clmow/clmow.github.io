@@ -1,5 +1,5 @@
 ---
-title: '[全球]Steam 限免：Avatar Legends 游戏 Tagah 角色包（原价 $6.99，12-28 09:00 止）'
+title: '[全球]Steam限免（原价 $6.99）：Avatar Legends Tagah 角色包'
 url: steam-avatar-legends-tagah-pack-free
 category: software
 link: https://store.steampowered.com/app/5557680/

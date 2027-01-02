@@ -31,11 +31,11 @@ last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: 'DeepL API Developer: 1,000,000 characters free, one-time, no reset'
-value_en: '100 万字符（一次性）'
+value_en: '1,000,000 characters, one time'
 highlight_en: 'DeepL''s API Developer plan allows free API translation up to a total of 1,000,000 characters. The limit does not reset; you upgrade to API Growth to continue. Speech-to-text is not included.'
-regions_en: '全球（DeepL 支持的语言对）'
-conditions_en: '额度是一次性的，不是每月重置；不含语音转写；API 账号与网页版订阅分开'
-risk_en: '用尽不重置，测试脚本要算字符数；官方页未写是否免绑卡，别替它保证；只覆盖翻译 API，不覆盖 DeepL Write / 语音；多人共用同一 key 会一起吃掉这 100 万字符'
+regions_en: 'Global, for the language pairs DeepL supports'
+conditions_en: 'The allowance is one-time and does not reset monthly; speech transcription is not included; the API account is separate from a web subscription'
+risk_en: 'It never resets, so test scripts have to count characters; the official page does not say whether a card is required, so do not promise it; it covers the translation API only, not DeepL Write or speech; sharing one key across people eats the same million characters'
 body_en: 'DeepL''s API Developer plan allows free API translation up to a total of 1,000,000 characters. The limit does not reset; you upgrade to API Growth to continue. Speech-to-text is not included.'
 steps_en:
 - '在 DeepL 官网进 API 专区，注册 API 账号'

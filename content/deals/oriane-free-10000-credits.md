@@ -31,11 +31,11 @@ last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: 'Oriane Free: 10,000 monthly credits, no card, API and MCP included'
-value_en: '每月 1 万 credits'
+value_en: '10,000 credits a month'
 highlight_en: 'Oriane''s Free plan is $0 forever with 10,000 monthly credits and no card required, covering social video and profile search through the API and MCP. Unused credits do not roll over.'
-regions_en: '全球（Oriane Inc，官方页脚地址在旧金山）'
-conditions_en: '免费档最多 50 人；每月 10,000 credits，不结转；检索类用量，不含生成式模型'
-risk_en: 'credits 不结转，用不完就浪费；检索的是社交视频与档案，不是通用 LLM；超出要买 Plus/Pro（按卡或 Apple Pay）；官方没写数据保留政策，敏感查询自己掂量'
+regions_en: 'Global (Oriane Inc, with a San Francisco address in the page footer)'
+conditions_en: 'The free tier caps at 50 people; 10,000 credits a month that do not roll over; it covers retrieval use, not generative models'
+risk_en: 'Credits do not carry over, so unused ones are wasted; what it searches is social video and archives, not a general LLM; beyond the free tier you buy Plus or Pro by card or Apple Pay; the vendor publishes no data-retention policy, so judge sensitive queries yourself'
 body_en: 'Oriane''s Free plan is $0 forever with 10,000 monthly credits and no card required, covering social video and profile search through the API and MCP. Unused credits do not roll over.'
 steps_en:
 - '在 oriane.xyz 注册，选 Free'

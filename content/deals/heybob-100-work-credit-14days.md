@@ -31,11 +31,11 @@ last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: 'HeyBob: $100 of work free for 14 days in a new workspace'
-value_en: '$100 用量（14 天）'
+value_en: '$100 of usage for 14 days'
 highlight_en: 'A new HeyBob workspace gets $100 of work credit to spend in 14 days. Add Bob to Slack or use the desktop app; per-person hard spending caps and a free redo when a job goes wrong.'
-regions_en: '官方页未限定地区'
-conditions_en: '新工作区（老工作区没有这笔额度）；需要 Slack 工作区权限或桌面客户端；额度 14 天有效'
-risk_en: '14 天到期额度作废，不会攒着；官方页未说明是否要绑卡/预授权，别替它保证；定价页有"所有套餐半价至 2026-12-31"的活动，和试用额度是两件事，别混写；团队人数与额度上限要自己设，否则容易超'
+regions_en: 'The official page names no region limit'
+conditions_en: 'A new workspace, since existing ones do not get the credit; Slack workspace access or the desktop client is needed; the credit lasts 14 days'
+risk_en: 'The credit expires after 14 days and does not carry over; the official page does not say whether a card or pre-authorization is needed, so do not promise it; the pricing page runs a separate half-price offer on all plans to 2026-12-31, which is not the trial credit, so keep them apart; set seat and spend caps yourself or you will overshoot'
 body_en: 'A new HeyBob workspace gets $100 of work credit to spend in 14 days. Add Bob to Slack or use the desktop app; per-person hard spending caps and a free redo when a job goes wrong.'
 steps_en:
 - '在 heybob.ai 新建工作区'

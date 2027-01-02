@@ -31,11 +31,11 @@ last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: 'Netlify Free: 300 monthly credits, AI Gateway and Agent Runners included, paused at the limit'
-value_en: '每月 300 credits'
+value_en: '300 credits a month'
 highlight_en: 'Netlify''s Free plan is $0 forever with 300 usage credits a month covering deploys, compute, forms, bandwidth and requests. AI Gateway and Agent Runners are included on every plan; hitting the limit pauses projects until the next cycle.'
-regions_en: '全球'
-conditions_en: '免费档按月给 300 credits；没有超额计费，到顶就暂停；AI Gateway/Agent Runners 免费用但要吃 credits'
-risk_en: '一个项目超限会连累账号下所有项目暂停；暂停不是停机，但要等下个周期或升级才恢复；部署预览、带宽、函数计算都吃同一份 credits；官方页未写免绑卡'
+regions_en: 'Global'
+conditions_en: 'The free plan gives 300 credits a month; there is no overage billing and the account pauses at the cap; AI Gateway and Agent Runners cost no extra but still draw on the same credits'
+risk_en: 'One project hitting the cap pauses every project on the account; a pause is not deletion, but nothing resumes until the next cycle or an upgrade; deploy previews, bandwidth and functions all draw on the same credits; the official page does not say a card is optional'
 body_en: 'Netlify''s Free plan is $0 forever with 300 usage credits a month covering deploys, compute, forms, bandwidth and requests. AI Gateway and Agent Runners are included on every plan; hitting the limit pauses projects until the next cycle.'
 steps_en:
 - '注册 Netlify，选 Free 档'

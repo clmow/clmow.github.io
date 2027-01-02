@@ -31,11 +31,11 @@ last_verified: '2026-12-31'
 verified: true
 draft: false
 title_en: 'Google Cloud Text-to-Speech free monthly tier: 4M WaveNet, 4M Standard characters (card required)'
-value_en: '每月 400 万字符（WaveNet）'
+value_en: '4 million characters a month (WaveNet)'
 highlight_en: 'Google Cloud TTS gives 0-4 million characters a month free for WaveNet and Standard voices, and 0-1 million for Chirp 3: HD and Neural2. A billing account with a card is required and overage is billed automatically.'
-regions_en: 'Google Cloud 可用地区'
-conditions_en: '必须有结算账户（信用卡）；免费额度按月，不累积；免费额度按语音类型分别计算'
-risk_en: '超额自动扣费，没有硬性上限；免费额度是每账号每月的，不按项目叠加（以官方计费口径为准）；Chirp 3: HD 只有 100 万字符/月，比 WaveNet 少；条款随时可能调整，发布前再核一次'
+regions_en: 'Wherever Google Cloud runs'
+conditions_en: 'A billing account with a card is required; the free allowance is monthly and does not accumulate; it is counted separately per voice type'
+risk_en: 'Overage bills automatically with no hard cap; the free allowance is per billing account per month and does not stack per project, per the official billing page; Chirp 3: HD gets only 1 million characters a month, less than WaveNet; terms can change, so check again before publishing'
 body_en: 'Google Cloud TTS gives 0-4 million characters a month free for WaveNet and Standard voices, and 0-1 million for Chirp 3: HD and Neural2. A billing account with a card is required and overage is billed automatically.'
 steps_en:
 - '开通 Google Cloud 项目并绑定结算账户'

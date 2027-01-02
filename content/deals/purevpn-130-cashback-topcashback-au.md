@@ -34,19 +34,19 @@ source: OzBargain 2026-11-26 首发帖（TopCashback AU条款全文：50%、仅1
 last_verified: '2026-12-31'
 verified: true
 draft: false
-title_en: '[AU] PureVPN 50% cashback via TopCashback AU: 2-year Max paid US$95.85, tracked at 以页面为准 ()'
+title_en: '[AU] PureVPN 50% cashback via TopCashback AU: 2-year Max paid US$95.85, tracked at the rate shown on the TopCashback page'
 value_en: '50% back (2-year Max: US$95.85 paid, the cash amount follows the TopCashback page)'
-highlight_en: Click through TopCashback AU into a new PureVPN account and get 50% cashback on 1-year, 2-year and monthly Standard, Plus or Max plans; one member reported 2-year Max at US$95.85 paying back 以页面为准
+highlight_en: Click through TopCashback AU into a new PureVPN account and get 50% cashback on 1-year, 2-year and monthly Standard, Plus or Max plans; one member reported 2-year Max at US$95.85 with the cash amount following the TopCashback page
 regions_en: '[AU] Through a TopCashback AU account; PureVPN works worldwide and cashback settles in Australian dollars'
 conditions_en: Must click through from TopCashback AU and open a new PureVPN account (renewals do not qualify); 1-year, 2-year and monthly Standard/Plus/Max only; one purchase per member every 21 days; no coupon codes not published on the platform, no gift cards, no crypto payments; the order has to track within 48 hours.
 risk_en: 'Cashback depends on tracking: if nothing tracks in 48 hours, ask PureVPN for a refund and rebuy through a fresh click, and missing-cashback claims are not guaranteed; the GST exclusion means the real rate is under 50%; withdrawal from TopCashback has its own threshold and waiting period; PureVPN''s speed reputation is average and renewal returns to full price; orders placed from a non-Australian IP may be voided, so check TopCashback AU''s payout rules for overseas or NZ accounts first.'
-body_en: 'A TopCashback AU cashback offer for new PureVPN customers, first posted on OzBargain on November 26, 2026: click through from TopCashback AU into a new PureVPN account and get 50% back on 1-year, 2-year and monthly Standard, Plus and Max plans. Five-year plans, Teams multi-user plans and add-ons are excluded, and renewals earn nothing. Cashback is calculated on the amount excluding GST, so the real rate lands a little below 50%. One member paid US$95.85 for 2-year Max (checked out from a US IP, no GST) and saw 以页面为准 tracked in 18 minutes, roughly A$80 ahead after the purchase price. One purchase per member every 21 days; paying in crypto earns no cashback.'
+body_en: 'A TopCashback AU cashback offer for new PureVPN customers, first posted on OzBargain on November 26, 2026: click through from TopCashback AU into a new PureVPN account and get 50% back on 1-year, 2-year and monthly Standard, Plus and Max plans. Five-year plans, Teams multi-user plans and add-ons are excluded, and renewals earn nothing. Cashback is calculated on the amount excluding GST, so the real rate lands a little below 50%. One member paid US$95.85 for 2-year Max (checked out from a US IP, no GST) and saw the cashback tracked at the rate shown on the page within 18 minutes, roughly A$80 ahead after the purchase price. One purchase per member every 21 days; paying in crypto earns no cashback.'
 steps_en:
 - Sign in to TopCashback AU, search PureVPN and click Get Cashback to be redirected
 - Open a new PureVPN account and choose 2-year Max (or a 1-year or monthly plan), checking the price excludes GST
 - After paying, confirm the cashback tracked in TopCashback within 48 hours
 - Withdraw once you reach the TopCashback threshold; use a prepaid card or cancel auto-renewal if you do not want to continue
-source_en: 'OzBargain post of 2026-11-26 (full TopCashback AU terms: 50%, 1-year/2-year/monthly Standard/Plus/Max only, one purchase per 21 days, GST excluded, no crypto) plus a comment DP (2-year Max paid US$95.85, 以页面为准 tracked in 18 minutes)'
+source_en: 'OzBargain post of 2026-11-26 (full TopCashback AU terms: 50%, 1-year/2-year/monthly Standard/Plus/Max only, one purchase per 21 days, GST excluded, no crypto) plus a comment DP (2-year Max paid US$95.85, tracked at the rate shown on the page within 18 minutes)'
 brand_en: PureVPN
 ---
 TopCashback AU×PureVPN新客返现（2026-11-26由OzBargain首发）：经TopCashback AU点击进入PureVPN新开账号，1年、2年与月付的Standard/Plus/Max套餐返50%；5年套餐、Teams多人版与加购不在范围内，续费也不返。返现按不含GST的金额计算，实际比例略低于50%。社区实测：2年Max用美国IP结账实付US$95.85（不含GST），18分钟跟踪到以页面为准，扣掉本金仍。同一会员每21天只能买1单，加密货币付款不返现。
