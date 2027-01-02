@@ -130,7 +130,6 @@ content:
             - { value: "antinuous-free-20-ai-usage", label: "[全球]Antinuous免费档每月$20 AI额度：按周发放 · antinuous-free-20-ai-usage" }
             - { value: "gainflow-free-1000-credits", label: "[全球]Gainflow免费额度：每月1000积分 · gainflow-free-1000-credits" }
             - { value: "kilo-code-free-models", label: "[全球]Kilo Code免费模型：Nemotron 3.5 Super VL与3 Ultra · kilo-code-free-models" }
-            - { value: "render-15-credit-gitpush2027", label: "[全球]Render送$15额度：码GITPUSH2027，2027-01-02前兑换 · render-15-credit-gitpush2027" }
             - { value: "dlnew-free-weekly-deepseek-tokens", label: "[全球]dl.new免费档：每周1000万DeepSeek tokens，免绑卡 · dlnew-free-weekly-deepseek-tokens" }
             - { value: "openorange-sunport-free-trial", label: "[全球]OpenOrange Sunport免费试用：免绑卡，验证账号即开 · openorange-sunport-free-trial" }
             - { value: "google-conversational-agents-trial-credits", label: "[全球]Google Dialogflow CX试用金：$600+$1,000，12个月 · google-conversational-agents-trial-credits" }
@@ -247,7 +246,6 @@ content:
             - { value: "grok-builders-ultra", label: "[全球]xAI「Grok for Builders」：开发者与开源维护者申请，入选送Ultra… · grok-builders-ultra" }
             - { value: "moontel-survey-free-esim", label: "[全球]Moontel做问卷换免费流量：完成首份问卷解锁永久eSIM · moontel-survey-free-esim" }
             - { value: "wajo-og-fo-invite", label: "[全球]Wajo Fo AI代办助理：走OG Fo邀请链接免费解锁不限任务与通话 · wajo-og-fo-invite" }
-            - { value: "wisecleaner-christmas-giveaway-2026", label: "[全球]WiseCleaner圣诞赠送2026：11款付费软件每3天送一款（$435.63，至… · wisecleaner-christmas-giveaway-2026" }
             - { value: "opencsg-newuser-30-token-voucher", label: "[中国区]OpenCSG传神社区：新用户实名送30元Token券+CSGLite月订阅，报名盐… · opencsg-newuser-30-token-voucher" }
             - { value: "daytona-200-free-compute", label: "[全球]Daytona个人组织$200一次性额度：绑卡$100+验证邮箱$100 · daytona-200-free-compute" }
             - { value: "modelscope-notebook-free-cpu-gpu", label: "[中国区]魔搭Notebook免费算力：CPU长期免费＋GPU 36小时 · modelscope-notebook-free-cpu-gpu" }

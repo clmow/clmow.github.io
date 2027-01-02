@@ -650,24 +650,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://clmow.github.io/d/travesim-asia-1gb-100yen/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/travesim-asia-1gb-100yen/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/travesim-asia-1gb-100yen/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/travesim-asia-1gb-100yen/"/>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://clmow.github.io/en/d/travesim-asia-1gb-100yen/</loc>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/travesim-asia-1gb-100yen/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/travesim-asia-1gb-100yen/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/travesim-asia-1gb-100yen/"/>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://clmow.github.io/d/airsime-500-yen-credit/</loc>
     <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/airsime-500-yen-credit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/airsime-500-yen-credit/"/>
@@ -4048,6 +4030,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/wajo-og-fo-invite/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/wajo-og-fo-invite/"/>
     <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/d/priorlabs-tabpfn-free-api/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/priorlabs-tabpfn-free-api/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/priorlabs-tabpfn-free-api/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/priorlabs-tabpfn-free-api/"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://clmow.github.io/en/d/priorlabs-tabpfn-free-api/</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://clmow.github.io/d/priorlabs-tabpfn-free-api/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://clmow.github.io/en/d/priorlabs-tabpfn-free-api/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://clmow.github.io/en/d/priorlabs-tabpfn-free-api/"/>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
