@@ -1,5 +1,5 @@
 ---
-title: '[全球]Dahl Inference：新注册送1亿tokens，充值半价$0.01/百万（至11/3021:00UTC）'
+title: '[全球]Dahl Inference：新注册送1亿tokens，充值半价$0.01/百万（至11/30 21:00 UTC）'
 url: dahl-inference-100m-tokens
 category: ai
 link: https://inference.dahl.global/

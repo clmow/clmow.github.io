@@ -25,8 +25,8 @@ steps:
 - 到 my-purchases 取消Coursera试用
 risk: Coursera试用到期自动按月扣费，要提前退订；AI Pro三个月后按$19.99/月续订；家庭组、已有更高档或折扣Pixel捆绑账号不适用；兑换会顶掉现有AI Pro。
 source_url: https://www.coursera.org/professional-certificates/google-ai
-source: Coursera Google AI Professional Certificate页（2026-11-23实读：报课送3个月Google AI Pro，兑换经Saritasa跳one.google.com）+ Coursera LinkedIn公告（2026-11-16）+ PerkSensei条款（11/9–1/1，需Google Payments，每户一次）
-last_verified: '2026-11-23'
+source: 2027-01-02 复核：原记截止 2027-01-01 已过，Gemini 交叉核查发现 Google/Coursera 页面日期不一致（有页面写 2027-01-31），证书页仍挂 3 个月试用；Coursera Google AI Professional Certificate页（2026-11-23实读：报课送3个月Google AI Pro，兑换经Saritasa跳one.google.com）+ Coursera LinkedIn公告（2026-11-16）+ PerkSensei条款（11/9–1/1，需Google Payments，每户一次）
+last_verified: '2027-01-02'
 verified: true
 draft: false
 title_en: '[Global] Google AI Pro 3 Months Free via Coursera ($60 Value)'
@@ -46,3 +46,5 @@ steps_en:
 source_en: 'Coursera Google AI Professional Certificate page (read 2026-11-23: 3-month Google AI Pro with enrolment, redemption via Saritasa to one.google.com) + Coursera LinkedIn announcement (2026-11-16) + PerkSensei terms (9 Nov to 1 Jan, Google Payments required, one per person)'
 ---
 Coursera的Google Career Certificate（含Google AI Professional Certificate）限时送3个月Google AI Pro：报名后在AI Fundamentals第2单元找到Redeem your Google AI Pro trial，生成Google One兑换链接即可。Coursera给7天免费试用，试用期内就能拿码；兑换需要Google Payments支付方式，AI Pro到期后按$19.99/月续订。
+
+截止时间要按活动页为准：本条目原先记的 2027-01-01 已过，而 2027-01-02 的交叉核查（免登录 Gemini）发现 Google 与 Coursera 两侧页面上的日期不一致，有页面写 2027-01-31。证书页目前仍挂着 3 个月试用，但能否兑换要以报名后的课程页和结账页为准，别按已过日期当在架。

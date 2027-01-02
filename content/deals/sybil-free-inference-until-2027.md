@@ -1,11 +1,11 @@
 ---
-title: '[全球]Sybil全模型推理免费至2027-01-01，之后无免费档'
+title: '[全球]Sybil免费期已结束：只剩$10起预付额度'
 url: sybil-free-inference-until-2027
 category: ai
 link: https://sybil.com/pricing
 domain: sybil.com
 brand: Sybil
-value: '全部开放模型免费调用至 2027-01-01 09:00 PT'
+value: '免费期已于 2027-01-02 01:00（北京）结束'
 value_num: 0
 cost: 免费试用
 value_tier: mid
@@ -34,14 +34,14 @@ steps:
 - 2027-01-01 09:00 PT 之后要订阅或买额度才能继续用
 risk: '这是限时促销，不是免费档：2027-01-01 09:00 PT（北京 01-02 01:00）之后必须付费，官方写明没有免费 plan；**官方 Billing 文档明确「Requests that are not paid for may be stored while the free promotion runs」——促销期内的请求可能被保存，别传隐私数据、公司代码或客户资料**；注册是否需要绑卡我没能核实，别按「免绑卡」预期；目录里多数模型是 Checkpointed 休眠态，首个请求要等唤醒；休眠模型与按需模型的首请求延迟可能几分钟；条款方是 Manifold Labs, Inc.，条款页未写州名。'
 source_url: https://sybil.com/pricing
-source: 'Sybil 官方定价页 sybil.com/pricing（2026-12-24 实读，cache-busted）：「Usage is free until January 1, 2027 at 9:00 AM Pacific Time. From then, a plan or credits pay for usage; there is no free plan.」；官方文档 docs.sybil.com/guides/billing 同日实读：「Inference is free until January 1, 2027. Requests need an API key, but no credits are charged and no plan allowance is used.」「Data: Requests that are not paid for may be stored while the free promotion runs.」；条款 sybil.com/terms：「Starting January 1, 2027 at 9:00 AM Pacific Time, use of the Service is paid. Before then, usage is free as a promotion. There is no free plan after billing starts.」「an agreement between you and Manifold Labs, Inc.」；Getting Started 文档写「Sign up with email or Google」，未提绑卡；Models 页同日实读列出 119 行模型条目（19 Live / 95 Checkpointed / 2 On demand / 3 Coming soon）。条款页未见州名，Jun 口述为德州。'
-last_verified: '2026-12-24'
+source: 'Sybil 官方定价页 sybil.com/pricing（2027-01-02 复核：「There is no free plan」「Plans are not on sale right now」、预付额度 $10 起、未用额度 14 天内可退、Ten Door Calendar 折扣 1 月 31 日前领取）｜2026-12-24 实读：「Usage is free until January 1, 2027 at 9:00 AM Pacific Time. From then, a plan or credits pay for usage; there is no free plan.」；官方文档 docs.sybil.com/guides/billing 同日实读：「Inference is free until January 1, 2027. Requests need an API key, but no credits are charged and no plan allowance is used.」「Data: Requests that are not paid for may be stored while the free promotion runs.」；条款 sybil.com/terms：「Starting January 1, 2027 at 9:00 AM Pacific Time, use of the Service is paid. Before then, usage is free as a promotion. There is no free plan after billing starts.」「an agreement between you and Manifold Labs, Inc.」；Getting Started 文档写「Sign up with email or Google」，未提绑卡；Models 页同日实读列出 119 行模型条目（19 Live / 95 Checkpointed / 2 On demand / 3 Coming soon）。条款页未见州名，Jun 口述为德州。'
+last_verified: '2027-01-02'
 verified: true
 draft: false
 meta_desc: 'Sybil 全部开放模型免费到 2027-01-01 09:00 PT（北京 01-02 01:00），之后没有免费档；促销期请求可能被保存，勿传隐私与公司数据；注册是否绑卡未核实。'
-title_en: 'Sybil: all open-model inference free until 2027-01-01'
-value_en: 'Every open model free to call until 2027-01-01 09:00 PT'
-highlight_en: 'The pricing page states that usage is free until January 1, 2027 at 9:00 AM Pacific Time and that there is no free plan afterwards; the catalog holds over a hundred open-weight models, most of them checkpointed so the first request wakes them'
+title_en: 'Sybil: free period ended, prepaid credits from $10'
+value_en: 'Free period ended 2027-01-02 01:00 Beijing time'
+highlight_en: 'The pricing page now says there is no free plan and that plans are not on sale right now; the catalog holds over a hundred open-weight models, most of them checkpointed so the first request wakes them'
 regions_en: '[Global] sybil.com, sign up with email or Google; operated by Manifold Labs, Inc. of the United States'
 conditions_en: 'The promotion runs until 2027-01-01 09:00 Pacific, with every model free in chat and from the API while requests still show on the Usage page without being charged; after that a plan or credits are required and the terms say there is no free plan; paid plans start at Starter $20 a month with $60 of usage and Pro $100 a month with $400; models are marked Live, Checkpointed (asleep, woken by the first request), On demand (first request may take minutes) or Coming soon; the API is OpenAI-compatible at api.hub.sybil.com/v1 with model ids from GET /v1/models; whether signup needs a card is unverified, since the docs only say to sign up with email or Google and the signup page would not load.'
 risk_en: 'This is a limited promotion rather than a free tier: after 2027-01-01 09:00 Pacific you must pay, and the terms say there is no free plan; the Billing docs state that requests which are not paid for may be stored while the free promotion runs, so keep private data, company code and customer material out; whether signup needs a card is unverified, so do not assume no card is needed; most catalog models are checkpointed and wake on the first request, and on-demand models may take minutes; the counterparty is Manifold Labs, Inc., and the terms do not name a state.'
@@ -53,7 +53,7 @@ steps_en:
 - Call the models during the promotion, watching the Usage page without being charged
 - After 2027-01-01 09:00 Pacific, subscribe or buy credits to keep going
 ---
-Sybil 用一套 OpenAI 兼容接口提供开放权重模型，定价页把当前这段写得很直白：用量免费到 2027-01-01 09:00 太平洋时间（北京 2027-01-02 01:00），之后要靠订阅或买额度，官方明确「没有免费档」。促销期内所有模型在 chat 和 API 里都免费，请求照样记在 Usage 页上，只是不扣费。
+Sybil 的免费期已经结束：官方定价页 2027-01-02 复核时写明「There is no free plan」，并且「Plans are not on sale right now」——现在能买的只有预付额度，$10 起，按各模型 list price 逐次扣费；额度在账号存续期间不过期，未用掉的额度 14 天内可退。页面上还挂着一个 Ten Door Calendar 折扣，要求 1 月 31 日前登录领取。原来那条「免费到 2027-01-01 09:00 太平洋时间（北京 2027-01-02 01:00）」的促销期已过，本条目按已结束处理。
 
 两件比价格更该注意的事。第一，官方 Billing 文档写明「未付费的请求在促销期内可能被保存」，所以隐私数据、公司代码、客户资料别往这里放。第二，注册是否需要绑卡我没能核实：文档只写用邮箱或 Google 注册，注册页两次都打不开，卡片上就按「未核实」标着，别按免绑卡预期。
 

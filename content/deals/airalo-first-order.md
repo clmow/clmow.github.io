@@ -1,5 +1,5 @@
 ---
-title: '[全球]Airalo新客15%码DECEMBER15：首单85折、上限$100（至2027/1/1）'
+title: '[全球]Airalo新客首单85折：旧码已过期，看结账页'
 url: airalo-first-order
 category: esim
 link: https://www.airalo.com/
@@ -29,11 +29,11 @@ steps:
 - 到目的地后启用 eSIM
 risk: 官方折扣页已下线，码是否仍生效以结账页为准；码可能提前用完或撤销；套餐按流量+天数计，买多了不退；不能与推荐码叠加。
 source_url: https://traviva.com/us/esim/airalo-review/
-source: Airalo 官方条款（DECEMBER15：15%off、上限$100、有效期至2027-01-01）+ Traviva 2026-11-18、eSIMDiscountCodes 2026-11-18、NETZWELT 2026-11-23 三源复核；2026-11-25 复核：官方折扣页已 302 跳首页，码需在结账页验证；2026-12-01 复核：Airalo 官方 China eSIM 页（China Unicom，$4 起）在架，首单在 App 内云端开通，标 cn_usable
-last_verified: '2026-12-31'
+source: 2027-01-02 复核：DECEMBER15 条款已到期，官方折扣页无可核对的现行码（Gemini 交叉核查提到 JANUARY15%，未经官方页确认，故不写入）；Airalo 官方条款（DECEMBER15：15%off、上限$100、有效期至2027-01-01）+ Traviva 2026-11-18、eSIMDiscountCodes 2026-11-18、NETZWELT 2026-11-23 三源复核；2026-11-25 复核：官方折扣页已 302 跳首页，码需在结账页验证；2026-12-01 复核：Airalo 官方 China eSIM 页（China Unicom，$4 起）在架，首单在 App 内云端开通，标 cn_usable
+last_verified: '2027-01-02'
 verified: true
 draft: false
-title_en: '[Global] Airalo new-customer code DECEMBER15: 15% off the first eSIM, up to $100 (valid to 1 Jan 2027)'
+title_en: '[Global] Airalo 15% off the first eSIM: old code expired'
 value_en: 15% off (capped at $100)
 highlight_en: Airalo's official partner code for new customers, DECEMBER15, takes 15% off the first eSIM up to $100, with terms running to 1 January 2027 or until redemptions run out; the separate BLACK25 Unlimited deal is covered in its own entry
 regions_en: '[Global] Any country Airalo sells; new accounts only, one code per order'
@@ -47,4 +47,4 @@ steps_en:
 - Install the eSIM when you arrive
 source_en: 'Airalo official terms (DECEMBER15: 15% off, capped at $100, valid to 1 January 2027) + Traviva 18 November 2026, eSIMDiscountCodes 18 November 2026 and NETZWELT 23 November 2026 checks; re-checked 25 November 2026: the official discounts page now 302s to the homepage, so verify at checkout'
 ---
-Airalo的新客15%码目前是DECEMBER15：任何eSIM套餐首单85折、折扣上限$100，官方条款写到2027-01-01（额度用完即止），网页与App都能用，支持卡、PayPal、支付宝、Apple Pay与Google Pay。一个订单只能用一码，不能与Airmoney推荐码叠加，用码的订单也不累积Airmoney。之前挂在官方折扣页的按月码（如NOVEMBER15!）页面已 302 跳首页，新码以下单结账页显示为准（2026-11-25 待核实）。
+Airalo 的新客首单折扣以前挂在 DECEMBER15 这个码上（首单 85 折、上限 $100），官方条款写到 2027-01-01，现在这个码已随条款到期，别再照旧码输入。2027-01-02 复核：官方折扣页不再给可核对的现行码，第三方券站列出的码无法验证，所以本条目不再写死任何码——下单时在结账页点 Redeem code 看当时能用的码与折后金额，以结账页实际扣款为准。规则部分不变：仅限首次下单的新账号，一个订单只能用一个码，不能与 Airmoney 推荐码叠加，用码订单不累积 Airmoney。

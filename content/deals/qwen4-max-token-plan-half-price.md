@@ -25,8 +25,8 @@ steps:
 - 预览版到期前切到正式版qwen4-max
 risk: Credits与token没有公开换算，月额度用完要买用量包（¥100/2万）；预览版到期即下线；新客资格按实名关联账号判定，踩线会被按原价收。
 source_url: https://help.aliyun.com/zh/model-studio/token-plan-personal-overview
-source: 阿里云百炼Token Plan个人版文档（2026-11-23实读：新客价至11/30、四档Credits、qwen4-max-preview 11/25下线）+ qwen4-max-preview模型页 + 第三方价格核对（2026-11-17：正式版按量价与100万Tokens/90天）；阿里云Token Plan个人版文档（2026-11-24复核：Lite新客19.5元/月，限时价至11/30 23:59:59 UTC+8）；2026-11-26 复核：官方文档仍写「新用户限时价有效期至 2027-01-01 23:59:59（UTC+8）」，Lite¥19.5/月、Essential¥39.5/月；另确认 decision-model-preview 调用不消耗 Credits。；2026-11-27 复核：阿里云官方文档仍写 Lite ¥39→新用户¥19.5/月（Essential ¥79→¥39.5），新用户限时价有效期至 2027-01-01 23:59:59（UTC+8），且须该用户全部账号从未购买过 Token Plan 个人版；2026-11-28 复核：官方文档仍写「新用户限时价有效期至 2027-01-01 23:59:59（UTC+8）」，Lite ¥19.5/月、Essential ¥39.5/月未变
-last_verified: '2026-12-31'
+source: 2027-01-02 复核官方帮助页：新用户限时价有效期至 2027-01-01 00:00:00（UTC+8），现价 Lite 39 元/月、Essential 79 元/月，用量包 100 元/2万 Credits，仅华北2（北京），qwen4-max-preview 已下线；阿里云百炼Token Plan个人版文档（2026-11-23实读：新客价至11/30、四档Credits、qwen4-max-preview 11/25下线）+ qwen4-max-preview模型页 + 第三方价格核对（2026-11-17：正式版按量价与100万Tokens/90天）；阿里云Token Plan个人版文档（2026-11-24复核：Lite新客19.5元/月，限时价至11/30 23:59:59 UTC+8）；2026-11-26 复核：官方文档仍写「新用户限时价有效期至 2027-01-01 23:59:59（UTC+8）」，Lite¥19.5/月、Essential¥39.5/月；另确认 decision-model-preview 调用不消耗 Credits。；2026-11-27 复核：阿里云官方文档仍写 Lite ¥39→新用户¥19.5/月（Essential ¥79→¥39.5），新用户限时价有效期至 2027-01-01 23:59:59（UTC+8），且须该用户全部账号从未购买过 Token Plan 个人版；2026-11-28 复核：官方文档仍写「新用户限时价有效期至 2027-01-01 23:59:59（UTC+8）」，Lite ¥19.5/月、Essential ¥39.5/月未变
+last_verified: '2027-01-02'
 verified: true
 draft: false
 title_en: '[CN] Qwen4-Max Token Plan: new users pay half, Lite CNY 19.5/month (until 1 Jan 2027)'
@@ -44,4 +44,4 @@ steps_en:
 - Move to the GA qwen4-max before the preview goes offline
 source_en: 'Alibaba Cloud Model Studio Token Plan personal documentation (read 2026-11-23: new-user price until 1 Jan 2027, four tiers of credits, qwen4-max-preview offline 25 Nov) + qwen4-max-preview model page + third-party price check (2026-11-17: GA pay-as-you-go rates and 1 million tokens for 90 days)'
 ---
-阿里云百炼Token Plan个人版新客限时价：Lite¥19.5/月（2万Credits）、Essential¥39.5/月（4.5万Credits），到11月30日23:59；活动期qwen4-max的Credits消耗低至2折，22:00–08:00再享4折。预览版qwen4-max-preview只走Token Plan，11月25日24:00下线；正式版qwen4-max已按量在售，输入¥10、输出¥30每百万Tokens，另送100万Tokens/90天。
+阿里云百炼Token Plan个人版新客限时价：Lite¥19.5/月（2万Credits）、Essential¥39.5/月（4.5万Credits），官方写新客限时价有效期至 2027-01-01 00:00（UTC+8），现已结束，按原价 Lite¥39/月、Essential¥79/月；活动期qwen4-max的Credits消耗低至2折，22:00–08:00再享4折。预览版qwen4-max-preview只走Token Plan，11月25日24:00下线；正式版qwen4-max已按量在售，输入¥10、输出¥30每百万Tokens，另送100万Tokens/90天。
